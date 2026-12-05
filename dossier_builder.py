@@ -258,7 +258,7 @@ def _render_html(
   pre {{ background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }}
   .page-break {{ break-before: page; page-break-before: always; }}
   .marker {{ font-size: 7pt; color: #64748b; float: right; }}
-  .shot img {{ max-width: 100%; max-height: 82mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }}
+  .shot img {{ max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }}
   .box {{ background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }}
 </style>
 </head>
@@ -318,6 +318,7 @@ def _render_html(
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  {cluster_shot_html}
   <p><strong>TLS SAN:</strong> {_esc(', '.join(case_data.get('tls_sans', [])))}</p>
   <p><strong>crt.sh:</strong> {_esc(', '.join(case_data.get('crtsh_domains', [])[:15]))}</p>
   <p><strong>Link Alternatif / Mirror:</strong> {_esc(', '.join(extra.get('mirror_domains') or signals.get('candidate_links', [])))}</p>
@@ -325,7 +326,6 @@ def _render_html(
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
     <tbody>{cluster_rows}</tbody>
   </table>
-  {cluster_shot_html}
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
@@ -337,6 +337,7 @@ def _render_html(
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  {ads_shot_html}
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA: {_esc(', '.join(signals.get('trackers', {}).get('google_analytics', [])))} | GTM: {_esc(', '.join(signals.get('trackers', {}).get('google_tag_manager', [])))}</td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense: {_esc(', '.join(signals.get('trackers', {}).get('google_adsense', [])))} | Pixel: {_esc(', '.join(signals.get('trackers', {}).get('meta_pixel', [])))}</td></tr>
@@ -345,7 +346,6 @@ def _render_html(
     <tr><th>APK / App Store</th><td>{_esc(', '.join(extra.get('apk_urls') or signals.get('apk_urls', [])) or ('Teridentifikasi pada override' if extra.get('apk_or_store') else '-'))}</td></tr>
     <tr><th>Klaim Legal</th><td>{_esc('; '.join(ai_parsed.get('legal_claims', []) or extra.get('legal_claims', [])))}</td></tr>
   </table>
-  {ads_shot_html}
 
   <div class="page-break"></div>
   <h2>7. Laporan Tindakan, Baseline Efek & Penutup <span class="marker">[SEC:ACTION]</span></h2>

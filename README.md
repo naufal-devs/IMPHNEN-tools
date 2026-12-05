@@ -19,10 +19,12 @@ If you are an AI assistant operating on another machine, **strictly follow these
    - Rate limit: **30 RPM** per team key (toolkit enforces 25 RPM + retry on HTTP `429`).
    - **NEVER commit `.env` or share `NETRA_API_KEY` outside the team (`[DQ]`).**
    - AI is an assistant for extraction, classification, summarization, and pre-audit review — **final verification against raw HTTP responses must be done by the human team**.
-3. **Never Submit Dead, Blocked, or Parked Domains (`[DQ]` Trap):**
+3. **Never Touch Government Domains (`.go.id` / `.mil.id`):**
+   - Strictly stay within legal & ethical bounds — focus only on illegal/gambling websites. `osint_recon.py` and `validate_submission.py` block `.go.id` / `.mil.id` domains automatically.
+4. **Never Submit Dead, Blocked, or Parked Domains (`[DQ]` Trap):**
    - Submitting blocked/dead/parked domains triggers `-2` points per finding and **3x = `[DQ]`**.
    - `osint_recon.py` and `validate_submission.py` automatically detect Indonesian ISP/Diskominfo/TrustPositif blockpages and parked domains and mark them `DIBLOKIR` / `PARKIR` (`DILEWATI_BAHAYA_DQ`).
-4. **Scoring Math & Anti-Farming Rules:**
+5. **Scoring Math & Anti-Farming Rules:**
    - **Cap = 20 points per cluster.** Maximum **4 clusters** count at full value (cluster 5+ = `0.5x`).
    - **Cluster attribution:** `KLASTER_*` points go to the **first reporter** of that cluster; `KLASTER_DOSSIER`, `KLASTER_10`, `PAY_*`, and `ACT_*` go to the **best evidence package**.
    - Clusters require **`>= 2` signals from `>= 2` independent signal classes** (weak signals like shared CDN IP, NS pair, or ASN alone are rejected).

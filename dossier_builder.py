@@ -145,13 +145,21 @@ def _render_html(
     home_shot_html = ""
     if shots.get("home") and Path(shots["home"]).exists():
         uri = Path(shots["home"]).resolve().as_uri()
-        home_shot_html = f"<div class='shot'><img src='{_esc(uri)}' alt='Screenshot Home'/></div>"
+        home_shot_html = (
+            f"<div class='shot'><img src='{_esc(uri)}' alt='Screenshot Home'/>"
+            f"<p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>"
+            f"Screenshot 01 | URL: {_esc(home.get('final_url') or domain)} | Captured: {_esc(claims_obj['found_at'])}</p></div>"
+        )
 
     pay_shot_html = ""
     for key in ("/deposit", "deposit"):
         if shots.get(key) and Path(shots[key]).exists():
             uri = Path(shots[key]).resolve().as_uri()
-            pay_shot_html = f"<div class='shot'><img src='{_esc(uri)}' alt='Screenshot Deposit'/></div>"
+            pay_shot_html = (
+                f"<div class='shot'><img src='{_esc(uri)}' alt='Screenshot Deposit'/>"
+                f"<p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>"
+                f"Screenshot Deposit | URL: https://{_esc(domain)}/deposit | Captured: {_esc(claims_obj['found_at'])}</p></div>"
+            )
             break
 
     cluster_rows = "\n".join(

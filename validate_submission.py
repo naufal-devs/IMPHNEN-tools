@@ -19,7 +19,7 @@ from constants import (
     VALID_CATEGORIES,
 )
 from netra_client import DEFAULT_LOG_PATH, NetraClient
-from osint_recon import BLOCKPAGE_MARKERS, PARKED_MARKERS, etld_plus_one as _etld_plus_one
+from osint_recon import BLOCKPAGE_MARKERS, PARKED_MARKERS, etld_plus_one as _etld_plus_one, is_forbidden_gov_domain
 
 WIB = timezone(timedelta(hours=7))
 
@@ -38,10 +38,12 @@ def validate_submission(claims_path: Path, pdf_path: Path, ask_ai: bool = False)
 
     claims_data = json.loads(claims_path.read_text(encoding="utf-8"))
 
-    # 1. seed_domain normalization
+    # 1. seed_domain normalization & government domain ban (.go.id / .mil.id)
     seed = str(claims_data.get("seed_domain", ""))
     if not seed or seed != seed.lower() or "://" in seed or "/" in seed or ":" in seed or seed.startswith("www."):
         errors.append(f"seed_domain tidak valid/belum dinormalisasi: {seed!r}")
+    if is_forbidden_gov_domain(seed):
+        errors.append(f"[LARANGAN KERAS] Dilarang menyentuh/melaporkan situs pemerintah (.go.id / .mil.id): {seed}")
 
     # 2. category_claim
     cat = claims_data.get("category_claim")

@@ -51,6 +51,15 @@ def is_valid_domain(domain: str) -> bool:
     return bool(re.fullmatch(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}", domain))
 
 
+FORBIDDEN_GOV_TLDS = (".go.id", ".mil.id")
+
+
+def is_forbidden_gov_domain(domain: str) -> bool:
+    """Return True if domain belongs to Indonesian government/military (.go.id / .mil.id)."""
+    d = normalize_domain(domain)
+    return any(d == t.lstrip(".") or d.endswith(t) for t in FORBIDDEN_GOV_TLDS)
+
+
 def etld_plus_one(domain: str) -> str:
     """Extract registered domain (eTLD+1) for subdomain deduplication."""
     parts = domain.lower().strip(".").split(".")
@@ -430,6 +439,8 @@ def run_recon(
 ) -> Path:
     """Run full passive OSINT pipeline for a single seed domain and persist artifacts."""
     domain = normalize_domain(raw_domain)
+    if is_forbidden_gov_domain(domain):
+        raise ValueError(f"DILARANG menyentuh/memindai domain pemerintah (.go.id / .mil.id): {domain}")
     reg_domain = etld_plus_one(domain)
     now_dt = datetime.now(WIB)
     now_wib = now_dt.isoformat(timespec="seconds")

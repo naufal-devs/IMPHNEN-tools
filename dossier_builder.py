@@ -162,8 +162,48 @@ def _render_html(
             )
             break
 
+    detail_map = extra.get("cluster_domain_details") or {}
+    trk_info = signals.get("trackers") or {}
+    trk_parts = []
+    if trk_info.get("google_analytics"):
+        trk_parts.append("GA: " + ", ".join(trk_info["google_analytics"]))
+    if trk_info.get("google_tag_manager"):
+        trk_parts.append("GTM: " + ", ".join(trk_info["google_tag_manager"]))
+    if trk_info.get("meta_pixel"):
+        trk_parts.append("Pixel: " + ", ".join(trk_info["meta_pixel"]))
+    trk_summary = "; ".join(trk_parts)
+    redir_hops_list = extra.get("ads_redirect_hops") or []
+    mirror_list = extra.get("mirror_domains") or signals.get("candidate_links") or []
+
+    def _default_cluster_detail(dom_name: str) -> str:
+        if dom_name in detail_map:
+            return str(detail_map[dom_name])
+        facts: list[str] = []
+        if dom_name == domain:
+            if trk_summary:
+                facts.append(trk_summary)
+            if home.get("favicon_mmh3") is not None:
+                facts.append(f"favicon mmh3: {home.get('favicon_mmh3')}")
+            if case_data.get("tls_sans"):
+                facts.append(f"TLS SAN: {', '.join(case_data['tls_sans'][:3])}")
+            return " | ".join(facts) or f"Seed aktif HTTP {home.get('status_code')}"
+        for hop in redir_hops_list:
+            if dom_name in str(hop):
+                facts.append(f"Redirect: {hop}")
+                break
+        for mir in mirror_list:
+            if dom_name in str(mir):
+                facts.append(f"Tautan/Mirror: {mir}")
+                break
+        if any(dom_name in s for s in (case_data.get("tls_sans") or [])):
+            facts.append("TLS SAN bersama")
+        if any(dom_name in s for s in (case_data.get("crtsh_domains") or [])):
+            facts.append("Log sertifikat crt.sh")
+        return " | ".join(facts) or (trk_summary or "Terverifikasi pada observasi klaster")
+
     cluster_rows = "\n".join(
-        f"<tr><td>{_esc(d)}</td><td>{_esc(', '.join(extra.get('signal_classes', [])))}</td></tr>"
+        f"<tr><td>{_esc(d)}</td><td>{_esc(', '.join(extra.get('signal_classes', [])))}</td>"
+        f"<td>{_esc(_default_cluster_detail(d))}</td></tr>"
         for d in (extra.get("cluster_domains") or [domain])
     )
 
@@ -271,7 +311,7 @@ def _render_html(
   <p><strong>crt.sh:</strong> {_esc(', '.join(case_data.get('crtsh_domains', [])[:15]))}</p>
   <p><strong>Link Alternatif / Mirror:</strong> {_esc(', '.join(extra.get('mirror_domains') or signals.get('candidate_links', [])))}</p>
   <table>
-    <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th></tr></thead>
+    <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
     <tbody>{cluster_rows}</tbody>
   </table>
 

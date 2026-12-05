@@ -76,7 +76,7 @@ def _compute_auto_claims(case_data: dict[str, Any], extra: dict[str, Any]) -> tu
         add("ADS_NETWORK", "[SEC:ADS]")
     if len(home.get("redirect_hops", [])) > 1 or extra.get("ads_redirect_hops"):
         add("ADS_REDIRECT", "[SEC:ADS]")
-    if sum(len(v) for v in trackers.values()) >= 2:
+    if sum(len(v) for v in trackers.values()) + len(extra.get("affiliate_trackers") or []) >= 2:
         add("ADS_AUDIT", "[SEC:ADS]")
     if extra.get("apk_or_store"):
         add("ADS_STORE", "[SEC:ADS]")
@@ -288,6 +288,7 @@ def _render_html(
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA: {_esc(', '.join(signals.get('trackers', {}).get('google_analytics', [])))} | GTM: {_esc(', '.join(signals.get('trackers', {}).get('google_tag_manager', [])))}</td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense: {_esc(', '.join(signals.get('trackers', {}).get('google_adsense', [])))} | Pixel: {_esc(', '.join(signals.get('trackers', {}).get('meta_pixel', [])))}</td></tr>
+    {('<tr><th>Pelacak Afiliasi / Postback</th><td>' + _esc(', '.join(extra.get('affiliate_trackers') or [])) + '</td></tr>') if extra.get('affiliate_trackers') else ''}
     <tr><th>Redirect Hops</th><td>{redirect_cell_html}</td></tr>
     <tr><th>APK / App Store</th><td>{_esc(', '.join(extra.get('apk_urls') or signals.get('apk_urls', [])) or ('Teridentifikasi pada override' if extra.get('apk_or_store') else '-'))}</td></tr>
     <tr><th>Klaim Legal</th><td>{_esc('; '.join(ai_parsed.get('legal_claims', []) or extra.get('legal_claims', [])))}</td></tr>

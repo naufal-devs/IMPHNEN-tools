@@ -1,0 +1,32 @@
+{
+  "submission_id": "SUB-000093",
+  "team": "MEKARA",
+  "seed_domain": "2.hongkongtoto.art",
+  "category_claim": "tidak_yakin",
+  "found_at": "2026-12-05T23:41:02+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5
+    }
+  ],
+  "cluster_claim": [],
+  "tools_used": [
+    "dnspython",
+    "none",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

@@ -1,0 +1,8 @@
+Submission ID : SUB-000002
+Seed Domain   : kofitoto88mm.site
+Kategori      : judol
+Found At      : 2026-12-06T02:46:19+07:00
+Halaman PDF   : 12
+Skor Estimasi : 22 mentah -> 20/20 cap
+Min Img/Claim : 1 (seluruh 11 item klaim memuat gambar termasuk EVID_KEYWORD)
+Catatan       : Revisi update portal agar EVID_KEYWORD & semua halaman bukti bergambar.

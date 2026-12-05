@@ -1,0 +1,7 @@
+Submission ID : SUB-000026
+Seed Domain   : thejuicekit.com
+Kategori      : judol
+Found At      : 2026-12-06T02:20:31+07:00
+Halaman PDF   : 9
+Skor Estimasi : 20 mentah -> 20/20 cap
+Min Img/Claim : 1 (semua halaman klaim memuat gambar)

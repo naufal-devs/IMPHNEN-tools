@@ -1,0 +1,820 @@
+{
+  "clientId": "client-laptop-89uc2chr-bc82",
+  "totalUniqueDomains": 116,
+  "lastSyncAt": "2026-12-05T10:54:43.664Z",
+  "pendingCount": 0,
+  "links": [
+    {
+      "domain": "test.test.com",
+      "url": "test.test.com",
+      "addedBy": "client-rethine-30bb",
+      "createdAt": "2026-11-26T14:41:55Z",
+      "synced": true
+    },
+    {
+      "domain": "test.com",
+      "url": "test.com",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T14:53:04Z",
+      "synced": true
+    },
+    {
+      "domain": "nagatoto88.baby",
+      "url": "https://nagatoto88.baby/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:41:49Z",
+      "synced": true
+    },
+    {
+      "domain": "qq8889ba.com",
+      "url": "https://qq8889ba.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "qq1x2dwr.com",
+      "url": "https://qq1x2dwr.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "qq101bjy.com",
+      "url": "https://qq101bjy.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "qq724ojp.com",
+      "url": "https://qq724ojp.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "qq888bet8er.com",
+      "url": "https://qq888bet8er.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "qq828dy2.com",
+      "url": "https://qq828dy2.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "qq882dwr.com",
+      "url": "https://qq882dwr.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "qq801rj1.com",
+      "url": "https://qq801rj1.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "airbet88pastijackpot11.xyz",
+      "url": "https://airbet88pastijackpot11.xyz/mobile/home",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "ibiza168link.com",
+      "url": "https://ibiza168link.com/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "9n9n7f.com",
+      "url": "https://9n9n7f.com/#/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:56:54Z",
+      "synced": true
+    },
+    {
+      "domain": "666i2k.com",
+      "url": "https://666i2k.com/#/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:58:29Z",
+      "synced": true
+    },
+    {
+      "domain": "mjgyg3lg.com",
+      "url": "https://mjgyg3lg.com/#/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:58:29Z",
+      "synced": true
+    },
+    {
+      "domain": "08anueodn5jf.com",
+      "url": "https://08anueodn5jf.com/#/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:59:04Z",
+      "synced": true
+    },
+    {
+      "domain": "6rtwd.com",
+      "url": "https://6rtwd.com/#/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:59:04Z",
+      "synced": true
+    },
+    {
+      "domain": "qqrp8e.com",
+      "url": "https://qqrp8e.com/#/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:59:04Z",
+      "synced": true
+    },
+    {
+      "domain": "rp6789g3.com",
+      "url": "https://rp6789g3.com/#/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:59:04Z",
+      "synced": true
+    },
+    {
+      "domain": "b45uhrzl67gu.com",
+      "url": "https://b45uhrzl67gu.com/#/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T15:59:04Z",
+      "synced": true
+    },
+    {
+      "domain": "d390vi4yt5.com",
+      "url": "https://d390vi4yt5.com/main/inicio?pid=2201433056&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5SJIguAY15Uum71215MQRPXvCjFCTok-BAnmEC_oBBeBxUYeVnIJIjwDr0B_aem_ysodgsOxdFMcsNZtwwIT8A&_ts===gMyUCMwITN0UTOwcTN5cTMyITJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "uhecc08n9.com",
+      "url": "https://uhecc08n9.com/main/inicio?pid=2020094278&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH2gRWixMENvoOw59I4gn7UB3uOg-OsPPlE1CtbamQKVbCP3aCiZuo5uiA3qM_aem_xTLluUq6bI1CCqPbuaGScQ&_ts===gMyUSN5AjN0UTOwcTN5cTMyITJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "8812aosql.com",
+      "url": "https://8812aosql.com/main/inicio?pid=2441059311&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH_zdH4-dINGa9e4xlBJ3NPT8NJE-6CBnpGdT5-rBfo3DDew1y-A4u-uRWqxB_aem_HBgA3qFkKh0sb2koELpLNA&_ts===gMyUSN2gjN0UTOwcTN5cTMyITJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "g0hiqlt.com",
+      "url": "https://g0hiqlt.com/main/inicio?pid=2343710526&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH1s_83ocfltMAL1olMcsnTFai-LApeVUSHLptOHKthh6akhOdlCpGI6vnPLe_aem_0aNQ15F4bDyS9-SW4Mmnvw&_ts===gMyUiMyQDO0UTOwcTN5cTMyITJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "t6g7.rosereports.com",
+      "url": "https://t6g7.rosereports.com/?pid=2175472274&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH1s_83ocfltMAL1olMcsnTFai-LApeVUSHLptOHKthh6akhOdlCpGI6vnPLe_aem_0aNQ15F4bDyS9-SW4Mmnvw&_ts=%3D%3DgMyUyM4ETO0UTOwcTN5cTMyITJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "fku478u4r.com",
+      "url": "https://fku478u4r.com/main/inicio?pid=2364586008&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH1s_83ocfltMAL1olMcsnTFai-LApeVUSHLptOHKthh6akhOdlCpGI6vnPLe_aem_0aNQ15F4bDyS9-SW4Mmnvw&_ts===gMyUSM0cTO0UTOwcTN5cTMyITJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "3rkkk.com",
+      "url": "https://3rkkk.com/#/?invite_code=1BDA9785461",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "777yk3kg.com",
+      "url": "https://777yk3kg.com/#/?invite_code=2DF971273149",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "hb7share.com",
+      "url": "https://hb7share.com/home?c=X6RPU3BG&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH2gRWixMENvoOw59I4gn7UB3uOg-OsPPlE1CtbamQKVbCP3aCiZuo5uiA3qM_aem_xTLluUq6bI1CCqPbuaGScQ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "z399vv3g.com",
+      "url": "https://z399vv3g.com/main/inicio?pid=2995352927&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH0XUlh4rnQiUO22vcMfjBAWvWk2Ig8MQP3IDQY04lMjN65tVbhL0BeL356aj_aem_ctmKHCUHj19HNyerS4OEUw&_ts===gMyUyN3AzM2UTOwcTN5cTMyITJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "c1ezro.vip",
+      "url": "https://c1ezro.vip/#/home?share=c2hhcmVDb2RlPTQ3OTU0NjYyNTU4MTI1MjYwOQ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "q9o5.v0n2f4b.com",
+      "url": "https://q9o5.v0n2f4b.com/main/inicio?pid=2279959878&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH-9uPRBx0SE5cANxyRsmO72_C9A2isGZLUzYb2-mj0F8Ua29p05Tn0hYFsTK_aem_ecEVZ_xwGzev8lf2bKJzmQ&_ts===gMyUSM1UjN2UTOwcTN5cTMyITJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:19:43Z",
+      "synced": true
+    },
+    {
+      "domain": "71h12.com",
+      "url": "https://71h12.com/?pid=2022278677&fromPage=ASSIST_CASH_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "wp88853.com",
+      "url": "https://wp88853.com/?pid=2281663861&fromPage=ASSIST_CASH_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "wp88804.com",
+      "url": "https://wp88804.com/?pid=2201433056&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "bw888xc9.com",
+      "url": "https://bw888xc9.com/?pid=2020094278&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "ru88vip.com",
+      "url": "https://ru88vip.com/?pid=2441059311&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "8hhh5.com",
+      "url": "https://8hhh5.com/?pid=2343710526&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "34r33.com",
+      "url": "https://34r33.com/?pid=2175472274&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "xr8804.com",
+      "url": "https://xr8804.com/?pid=2364586008&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "st88001.com",
+      "url": "https://st88001.com/?pid=2995352927&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "ee333pg2.com",
+      "url": "https://ee333pg2.com/?pid=2279959878&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "8hhh6.com",
+      "url": "https://8hhh6.com/?pid=2990124313&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "nx88805.com",
+      "url": "https://nx88805.com/?pid=2796233390&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "rr78933.com",
+      "url": "https://rr78933.com/?pid=2612904155&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "gx8806.com",
+      "url": "https://gx8806.com/?pid=2202487159&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "mc88808.com",
+      "url": "https://mc88808.com/?pid=2888870205&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "jktelite.com",
+      "url": "https://jktelite.com/?c=J2GS95ZO",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "34r44.com",
+      "url": "https://34r44.com/?pid=2148425421&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "rr78922.com",
+      "url": "https://rr78922.com/?pid=2166950590&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "whatsapp.com",
+      "url": "https://whatsapp.com/channel/0029Vb87pUkK5cD9gTAVHi3z",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T16:42:25Z",
+      "synced": true
+    },
+    {
+      "domain": "www.rejekislots7.com",
+      "url": "https://www.rejekislots7.com/?code=EUTHWZE34YC&t=1795639113",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "ln.run",
+      "url": "https://ln.run/XlzSL",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "heylink.me",
+      "url": "https://heylink.me/LinkRpvip/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "tr735.xyz",
+      "url": "https://tr735.xyz/?pid=64127614&fromPage=AGENT_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "dmd767.com",
+      "url": "https://dmd767.com/?slcode=I29PQnAG7p",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "a.acep777.com",
+      "url": "https://a.acep777.com/?chn=MTAzMDAx&id=MjA0NjI4Nzk%3D",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "mr88808.com",
+      "url": "https://mr88808.com/?pid=2536735825&fromPage=AGENCY_CENTER%F0%9F%91%88%E2%9C%85",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "666ff22.com",
+      "url": "https://666ff22.com/?pid=2398172587&fromPage=AGENCY_CENTER%F0%9F%91%88%E2%9C%85%E2%9C%85",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rp1pulse.com",
+      "url": "https://rp1pulse.com/?slcode=IpFxncWsDh",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "f.rejeki9.vip",
+      "url": "https://f.rejeki9.vip/?slcode=KRIw4rj6sR",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.fb333.win",
+      "url": "https://www.fb333.win/?slcode=vXeyoLYzet",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "71h17.com",
+      "url": "https://71h17.com/?pid=2118879044&fromPage=ASSIST_CASH_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rr78944.com",
+      "url": "https://rr78944.com/?pid=2454376244&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "bw888x21.com",
+      "url": "https://bw888x21.com/?pid=2459566948&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "34r22.com",
+      "url": "https://34r22.com/?pid=2808726091&fromPage=AGENCY_ONE",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "99rk123abc.com",
+      "url": "https://99rk123abc.com/s/298B5209668",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.rejekislots2.com",
+      "url": "https://www.rejekislots2.com/?code=EUTFXLKZFWD&t=179",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "f3231.com",
+      "url": "https://f3231.com/indexd1.html?invite_code=UJF55KHS1&utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "d59download.com",
+      "url": "https://d59download.com/?invitecode=evckjuip9c&sourcetype=proxy/&utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "vt791.com",
+      "url": "https://vt791.com/share/c2hhcmVDb2RlPTM3ODI4ODYxMTY4MDMyMTUzNiZpbnZpdGVBY3Rpdml0eVR5cGU9NDQ?utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rp66abc789.com",
+      "url": "https://rp66abc789.com/s/C9F5B45978?utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "663id.com",
+      "url": "https://663id.com/?pid=63744500&frompage=agent_one/&utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "ketuah1.com",
+      "url": "https://ketuah1.com/s/tw1JUSuObR?utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rajasukses.com",
+      "url": "https://rajasukses.com/?slcode=bcq8EvEGUZ&utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "dan001.com",
+      "url": "https://dan001.com/s/XRX8L12Cdm?utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "sp222.fun",
+      "url": "https://sp222.fun/s/RwDFYeswPq?utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "4c8sy6.com",
+      "url": "https://4c8sy6.com/?slcode=D7KhSWX5rc&utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rajatechgroup.com",
+      "url": "https://rajatechgroup.com/?slcode=9c4gGnUNCU&utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "go2idr.com",
+      "url": "https://go2idr.com/?slcode=QW7pL8oo6I&utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rpwave.com",
+      "url": "https://rpwave.com/?slcode=o7DkuYcJZb&utm_medium=social&utm_source=heylink.me",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "magicly.bio",
+      "url": "https://magicly.bio/Indopola778",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "ads.lak.one",
+      "url": "https://ads.lak.one/sumba79/",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "d.aceparty888.com",
+      "url": "https://d.aceparty888.com/?chn=MTAzMDAy&id=MjA1MjA2NTY%3D",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "d1cfi3o1yjrhrl.cloudfront.net",
+      "url": "https://d1cfi3o1yjrhrl.cloudfront.net/app/?MTA1NDIzOTllLUswOVlPUjk3=",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "vaai.la",
+      "url": "http://vaai.la/A8Yh",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "psce.pw",
+      "url": "http://psce.pw/9bardv",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "javo777.com",
+      "url": "https://javo777.com/s/Z0IXDaM1sm",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.ida777.com",
+      "url": "https://www.ida777.com/?chn=bnRfaWRhNzc3X2N0&id=OTU0NzkyNzcz",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "32211.net",
+      "url": "https://32211.net/?slcode=By64181pPA",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "f.e88.news",
+      "url": "https://f.e88.news/?slcode=bZ0Y6JoLa4",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "l7774.com",
+      "url": "https://l7774.com/?slcode=JP8tGKlEIN",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "cv7771.com",
+      "url": "https://cv7771.com/?slcode=3KKGmwxCTJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rr789.top",
+      "url": "https://rr789.top/?slcode=c9xCkU0te0",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rp1core.com",
+      "url": "https://rp1core.com/?slcode=kqFxPb4CLw",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rp3verse.com",
+      "url": "https://rp3verse.com/?slcode=11tPs4nmk1",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "rp4hub.com",
+      "url": "https://rp4hub.com/?slcode=7q0LUxW2a5",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.svip2011.com",
+      "url": "https://www.svip2011.com/?slcode=DovlG2nb6F",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.svip5011.com",
+      "url": "https://www.svip5011.com/?slcode=EbdPqo0xat",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.6svip011.com",
+      "url": "https://www.6svip011.com/?slcode=cjjkPfsmSu",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.7svip011.com",
+      "url": "https://www.7svip011.com/?slcode=ZQrnYpwpIj",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.8svip011.com",
+      "url": "https://www.8svip011.com/?slcode=mPZnYXyiyZ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.svip9011.com",
+      "url": "https://www.svip9011.com/?slcode=rzl9KwBhHL",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.999zk3.com",
+      "url": "https://www.999zk3.com/?slcode=wc6oYJ1EY8",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "zk7.pro",
+      "url": "https://zk7.pro/s/AROXj3ols2",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.pandoratt.com",
+      "url": "https://www.pandoratt.com/?slcode=KsPnv5aoZe",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.oh845125fidhg.cc",
+      "url": "https://www.oh845125fidhg.cc/?slcode=nuuG4Tod1e",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "6cf88.com",
+      "url": "https://6cf88.com/s/VX65fQEasJ",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "www.hot128.vip",
+      "url": "http://www.hot128.vip/?slcode=3CrCxozXgO",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "8qr38.com",
+      "url": "https://8qr38.com/?slcode=V12q7IJqUk",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "kingjr99indo.online",
+      "url": "http://kingjr99indo.online/?ref=akunpro1",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "lgopro99-alt9.forum",
+      "url": "https://lgopro99-alt9.forum/register?ref=VLGOPAQ00MUT",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "gading389.space",
+      "url": "https://gading389.space/register?ref=D4BZWK6X",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "b.quarkdaa.com",
+      "url": "https://b.quarkdaa.com/?sharecode=4751835",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    },
+    {
+      "domain": "d32gya1qokg9lj.cloudfront.net",
+      "url": "https://d32gya1qokg9lj.cloudfront.net/app/?Mjc4MDU2NDBlLTFTWlpDM1JY=",
+      "addedBy": "client-rethine-465a",
+      "createdAt": "2026-11-26T17:09:23Z",
+      "synced": true
+    }
+  ]
+}

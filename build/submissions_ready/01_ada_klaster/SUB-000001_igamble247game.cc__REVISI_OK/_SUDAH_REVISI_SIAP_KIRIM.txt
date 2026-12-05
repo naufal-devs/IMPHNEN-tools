@@ -1,0 +1,8 @@
+Submission ID : SUB-000001
+Seed Domain   : igamble247game.cc
+Kategori      : judol
+Found At      : 2026-12-06T02:30:44+07:00
+Halaman PDF   : 12
+Skor Estimasi : 25 mentah -> 20/20 cap
+Min Img/Claim : 1 (seluruh 12 item klaim memuat gambar)
+Catatan       : Revisi update portal untuk 5 item yang sebelumnya 0 (EVID_KEYWORD, ADS_REDIRECT, ADS_AUDIT, ADS_STORE, LEGAL_CLAIM).

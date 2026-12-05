@@ -1,0 +1,67 @@
+{
+  "submission_id": "SUB-000024",
+  "team": "MEKARA",
+  "seed_domain": "shop.robo-kala.com",
+  "category_claim": "tidak_yakin",
+  "found_at": "2026-12-05T22:58:14+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 10
+    }
+  ],
+  "cluster_claim": [
+    "18hoki.rajaratu99.com",
+    "alfaris.delivery",
+    "badbatchalert.com",
+    "bankertotologin.com",
+    "basicallyyoursbeauty.com",
+    "buyutjitu.sbs",
+    "casachimayo.nm-unlimited2.net",
+    "countryblessingsbyjody.com",
+    "dindukcapil-lp.pages.dev",
+    "fick-heil.de",
+    "hoepfner-fertighaeuser.de",
+    "jerryseinfeldvegas.com",
+    "judolbet88abc.app",
+    "losreyessouthwest.com"
+  ],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

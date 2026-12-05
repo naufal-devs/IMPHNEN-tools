@@ -1,0 +1,52 @@
+{
+  "submission_id": "SUB-000005",
+  "team": "MEKARA",
+  "seed_domain": "airbet88pastijackpot11.xyz",
+  "category_claim": "judol",
+  "found_at": "2026-12-05T16:12:15+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "ADS_STORE",
+      "evidence_page": 7
+    }
+  ],
+  "cluster_claim": [
+    "bit2air.com",
+    "linknewshortener-ai88.com"
+  ],
+  "tools_used": [
+    "crt.sh",
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

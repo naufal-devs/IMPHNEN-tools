@@ -1,0 +1,38 @@
+{
+  "submission_id": "SUB-000071",
+  "team": "MEKARA",
+  "seed_domain": "gateway.macau303.city",
+  "category_claim": "tidak_yakin",
+  "found_at": "2026-12-05T23:28:49+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 5
+    }
+  ],
+  "cluster_claim": [
+    "rtpgacor.iasia88.repl.co"
+  ],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

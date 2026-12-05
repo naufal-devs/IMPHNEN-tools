@@ -1,0 +1,79 @@
+{
+  "submission_id": "SUB-000047",
+  "team": "MEKARA",
+  "seed_domain": "ketuaslotnusantara.com",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T02:05:48+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 11
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 11
+    },
+    {
+      "item_code": "ADS_STORE",
+      "evidence_page": 11
+    }
+  ],
+  "cluster_claim": [
+    "ketuaslotasikbanget.com",
+    "ketuaslotcuanraya.com",
+    "ketuaslotcuansakti.com",
+    "ketuaslotcuantajir.com",
+    "ketuaslothokiselalu.com",
+    "ketuaslotjawara.com",
+    "ketuaslotketawaterus.com",
+    "ketuaslotlegend.com",
+    "ketuaslotnyengir.com",
+    "ketuaslotpecahlagi.com",
+    "ketuaslotsakti.com",
+    "ketuaslotsultan.com",
+    "ketuaslotteman.com",
+    "ketuaslotultimate88.com"
+  ],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

@@ -179,6 +179,19 @@ def _render_html(
         for a in (extra.get("actions") or [])
     ) or "<tr><td colspan='4'>Belum ada tindakan/tiket abuse yang dicatat.</td></tr>"
 
+    ads_redirects = extra.get("ads_redirect_hops") or []
+    ads_redirect_html = "<br/>".join(
+        _esc(r if isinstance(r, str) else json.dumps(r, ensure_ascii=False))
+        for r in ads_redirects
+    )
+    home_redirect_html = _esc(json.dumps(home.get("redirect_hops", []), ensure_ascii=False))
+    redirect_cell_html = (
+        f"<div><strong>Home:</strong> {home_redirect_html}</div>"
+        f"<div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>{ads_redirect_html}</div>"
+        if ads_redirect_html
+        else home_redirect_html
+    )
+
     return f"""<!DOCTYPE html>
 <html lang="id">
 <head>
@@ -275,7 +288,7 @@ def _render_html(
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA: {_esc(', '.join(signals.get('trackers', {}).get('google_analytics', [])))} | GTM: {_esc(', '.join(signals.get('trackers', {}).get('google_tag_manager', [])))}</td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense: {_esc(', '.join(signals.get('trackers', {}).get('google_adsense', [])))} | Pixel: {_esc(', '.join(signals.get('trackers', {}).get('meta_pixel', [])))}</td></tr>
-    <tr><th>Redirect Hops</th><td>{_esc(json.dumps(home.get('redirect_hops', []), ensure_ascii=False))}</td></tr>
+    <tr><th>Redirect Hops</th><td>{redirect_cell_html}</td></tr>
     <tr><th>APK / App Store</th><td>{_esc(', '.join(extra.get('apk_urls') or signals.get('apk_urls', [])) or ('Teridentifikasi pada override' if extra.get('apk_or_store') else '-'))}</td></tr>
     <tr><th>Klaim Legal</th><td>{_esc('; '.join(ai_parsed.get('legal_claims', []) or extra.get('legal_claims', [])))}</td></tr>
   </table>

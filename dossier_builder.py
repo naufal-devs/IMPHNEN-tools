@@ -362,17 +362,21 @@ def _print_html_to_pdf(html_path: Path, pdf_path: Path) -> None:
     browser = find_browser_executable()
     if not browser:
         raise RuntimeError("Microsoft Edge atau Google Chrome tidak ditemukan untuk render PDF.")
+    pdf_abs = pdf_path.resolve()
+    pdf_abs.parent.mkdir(parents=True, exist_ok=True)
+    if pdf_abs.exists():
+        pdf_abs.unlink()
     cmd = [
         browser,
         "--headless",
         "--disable-gpu",
         "--no-pdf-header-footer",
-        f"--print-to-pdf={pdf_path}",
+        f"--print-to-pdf={pdf_abs}",
         html_path.resolve().as_uri(),
     ]
     proc = subprocess.run(cmd, capture_output=True, text=True, timeout=45)
-    if proc.returncode != 0 or not pdf_path.exists():
-        raise RuntimeError(f"Gagal render PDF: {proc.stderr}")
+    if proc.returncode != 0 or not pdf_abs.exists() or pdf_abs.stat().st_size == 0:
+        raise RuntimeError(f"Gagal render PDF: {proc.stderr or proc.stdout}")
 
 
 def _locate_section_pages(pdf_path: Path) -> dict[str, int]:

@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "8812aosql.com",
+    "ru88vip.com"
+  ],
+  "cluster_domain_details": {
+    "8812aosql.com": "Seed aktif HTTP 200 | favicon mmh3: -951906770",
+    "ru88vip.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  }
+}

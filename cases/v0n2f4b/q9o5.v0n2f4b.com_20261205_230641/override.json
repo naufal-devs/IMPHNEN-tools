@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "q9o5.v0n2f4b.com",
+    "ee333pg2.com"
+  ],
+  "cluster_domain_details": {
+    "q9o5.v0n2f4b.com": "Seed aktif HTTP 200 | favicon mmh3: -794854073",
+    "ee333pg2.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  }
+}

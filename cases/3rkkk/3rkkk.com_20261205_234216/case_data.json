@@ -1,0 +1,92 @@
+{
+  "seed_domain": "3rkkk.com",
+  "found_at": "2026-12-05T23:42:16+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.67.57",
+      "172.67.214.147"
+    ],
+    "AAAA": [
+      "2606:4700:3030::6815:4339",
+      "2606:4700:3037::ac43:d693"
+    ],
+    "NS": [
+      "dara.ns.cloudflare.com.",
+      "walt.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
+    "abuse_email": "abuse@internet.gmo",
+    "created": "2026-11-24T08:51:46Z",
+    "updated": "2026-12-05T16:42:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/3rkkk.com"
+  },
+  "tls_sans": [
+    "*.3rkkk.com",
+    "3rkkk.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://3rkkk.com/",
+    "final_url": "https://3rkkk.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:42:20 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Last-Modified": "Fri, 04 Dec 2026 08:52:12 GMT",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Vary": "Accept-Encoding",
+      "set-cookie": "__cf_bm=P_Vs2BC5xf5MyaZwxBM0ZmT4SNZnqa4jfmPUU150y5w-1796488940.5173457-1.0.1.1-n1XWIfA1gk6tGHqLkUjhLDYEzMiBQ83QnYWLS6dSqwGVseU1EaQtxTgU0vSjcy5ETxgw46fj6RBW_YtHDBEx6hafvDxFen.6b5j5BVqMFcEqzBY2NZ01HTlCnD8xTEqg; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=3rkkk.com; Expires=Sat, 05 Dec 2026 17:12:20 GMT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=poazjCy%2BThmA0h%2BXn4qicFqO3Cb5wNKd6IzvIEuubIIW1UhW%2FSeLLWu9yjyTgrpM%2F%2FmH9DsDJcOyDdyp2mZf%2F3BsTq4er%2BjIO7W%2BzGfOwUEdqJ%2FYSF8PmDRXbrLhryqpcHc64JFSrjM%3D\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65480e638469610-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://3rkkk.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "05d04eba135046765954a3256a91877e3925201f000a8fd0cf2e2c7f750b12ee",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://3rkkk.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\3rkkk\\3rkkk.com_20261205_234216\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

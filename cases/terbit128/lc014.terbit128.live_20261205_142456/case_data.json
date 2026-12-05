@@ -1,0 +1,266 @@
+{
+  "seed_domain": "lc014.terbit128.live",
+  "found_at": "2026-12-05T14:24:56+07:00",
+  "dns": {
+    "A": [
+      "104.16.180.227",
+      "104.16.181.227"
+    ],
+    "AAAA": [
+      "2606:4700::6810:b4e3",
+      "2606:4700::6810:b5e3"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/terbit128.live",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "*.terbit128.live",
+    "terbit128.live"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://lc014.terbit128.live/",
+    "final_url": "https://lc014.terbit128.live/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 07:25:16 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "x-powered-by": "Express",
+      "vary": "Accept-Encoding",
+      "Cache-Control": "no-cache, no-store, must-revalidate",
+      "pragma": "no-cache",
+      "expires": "0",
+      "sw": "627",
+      "strict-transport-security": "max-age=63072000; preload",
+      "x-served-by": "lc014.terbit128.live",
+      "set-cookie": "__cflb=02DiuEk8FmUub2fS64Havbxg7fwqenHBzLTYUKFzYqzVS; HttpOnly; SameSite=None; Secure; Path=/; Expires=Sun, 06 Dec 2026 06:25:16 GMT",
+      "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "gzip",
+      "CF-RAY": "a65150dfd866da7d-CGK",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://lc014.terbit128.live/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "1a44c39d6cc4d4ca0c09fb2be5f4801f77426efb0636f03f857b8cf6e40c6a5e",
+    "favicon_mmh3": 379786209,
+    "signals": {
+      "title": "TERBIT128: Tempat Hiburan Online Terpercaya yang Bikin Kamu Betah.",
+      "text_length": 3098,
+      "text_excerpt": "TERBIT128: Tempat Hiburan Online Terpercaya yang Bikin Kamu Betah. Masuk Lupa Password ? Daftar Panduan Pemain Sports Poker Casino Togel Slot Crash N E W Fishing Arcade N E W Sabung Ayam N E W Promosi VIP | Download App Download TERBIT128 App Salah satu keunggulan TERBIT128 menurut customer kami adalah App nya yang punya design dan performa yang baik, Yuk Download Sekarang dan Buktikan！ Android Scan QR Code diatas untuk mengunduh aplikasi, untuk Pengguna IOS wajib menyetujui sertifikasi Panduan Pemain Masuk Daftar Promosi Pengumuman VIP Versi PC Download APK Web APP Whatsapp Telegram RTP Slot Pengumuman ★ SELAMAT DATANG DI TERBIT128 - TERBIT128 adalah Situs Judi Slot Online Terbaik dan Terpercaya di Indonesia berkerjasama dengan provider online terbaik di dunia ★ DANA OTOMATIS - Saat ini telah tersedia pembayaran transaksi Dana Otomatis ★ Transaksi Q-RIS - Web ini telah menyediakan pembayaran transaksi melalui Q-RIS ★ Kami merekomendasikan untuk mengganti kata sandi anda demi kenyamanan bermain. Klik Disini > > > Togel Show all No. Nama Hasil 1. Aquarius 3 2 0 2 2. Aries 8 2 7 5 3. Cancer 5 3 7 9 4. Capricorn 9 7 6 9 5. Leo 6 7 4 8 6. Libra 5 8 8 7 7. Pisces 0 9 3 2 8. Sagittarius 1 2 1 0 9. Scorpio 2 1 8 1 10. Taurus 1 5 6 7 11. Virgo 3 4 7 9 12. Gemini 5 9 7 0 Hot Games Spin Gratis Sugar Megarush Select Game Blood Howl Select Game Mahjong Fortune 3 Select Game Spin Gratis Gates of Olympus 1000 Select Game Spin Gratis Gates of Olympus POP Select Game Spin Gratis Mahjong Ways Select Game Wild Bounty Showdown Select Game Mahjong Fortune Select Game Slots Show all Sugar Megarush Select Game Blood Howl Select Game Arcane Crash Select Game Mahjong Fortune 3 Select Game Spin Gratis Gates of Olympus 1000 Select Game Spin Gratis Gates of Olympus POP Select Game Spin Gratis Mahjong Ways Select Game Mahjong Ways 2 Select Game Wild Bounty Showdown Select Game Sports Show all BTI Select Game SBO Sports Select Game SABA Sports Select Game CMD Sports Select Game AFB Sports Select Game TFGaming Select Game Crash Show all Spaceman Select Game Space Crash Select Game Comet Hero Select Game High Flyer Select Game Big Bass Crash Select Game Mines Select Game Go Rush Select Game Arcade Show all Goal Smash Select Game Bouncing Godzilla Select Game Bounceball Olympus Select Game Bounceball Space Select Game PLINKO+ Select Game Bounceball Aztec Select Game Thai Fish Prawn Crab Select Game Casino Show all Pragmatic Live Select Game Red Door Roulette Select Game Gates of Olympus Roulette Select Game Amazing Baccarat Select Game Lightning Sic Bo Select Game Baccarat C01 Select Game Age of the Gods Mega Fire Blaze Roulette Select Game Banks Service DEPOSIT Average Time 3 Min WITHDRAWAL Average Time 5 Min PRODUCT SPORTS TERBIT128 Menyediakan Sportbooks paling lengkap dengan odds paling tinggi, tersedia 8 Game sportsbook pilihan yang dapat dipilih. SLOT TERBIT128 berkomitmen untuk memberikan RTP terbaik untuk semua game slot di Platform kami. Lisensi Tangung Jawab Download App Browser HELP & SUPPORT 6287898589486 Platform Penyedia Layanan ©2026 TERBIT128. Copyrights 18+",
+      "trackers": {
+        "google_analytics": [
+          "G-4J67Q8JM32"
+        ],
+        "google_tag_manager": [
+          "GTM-N887RCZ3"
+        ],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "keywords_found": [
+        "dana",
+        "deposit",
+        "pragmatic",
+        "rtp",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://lc014.terbit128.live/favicon.ico",
+      "candidate_links": [
+        "https://lc014.terbit128.live/login",
+        "https://lc014.terbit128.live/register",
+        "https://rtp.terbit128.live"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://lc014.terbit128.live/link-alternatif",
+      "final_url": "https://lc014.terbit128.live/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 07:25:17 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "x-powered-by": "Express",
+        "x-robots-tag": "noindex",
+        "vary": "Accept-Encoding",
+        "Cache-Control": "no-cache, no-store, must-revalidate",
+        "pragma": "no-cache",
+        "expires": "0",
+        "sw": "618",
+        "strict-transport-security": "max-age=63072000; preload",
+        "x-served-by": "lc014.terbit128.live",
+        "set-cookie": "__cflb=02DiuEk8FmUub2fS64Havbxg7fwqenHBzMCMzWpeB7eyr; HttpOnly; SameSite=None; Secure; Path=/; Expires=Sun, 06 Dec 2026 06:25:17 GMT",
+        "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "gzip",
+        "CF-RAY": "a65150e8fd76ea85-CGK",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://lc014.terbit128.live/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "ab04e6365c7aaa6397dd9ddb4e9e1bfeb6116a06a4cb5995496f0c5cb23f2adc",
+      "favicon_mmh3": 379786209,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [
+            "GTM-N887RCZ3"
+          ],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "keywords_found": [],
+        "favicon_url": "https://lc014.terbit128.live/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/rtp": {
+      "requested_url": "https://lc014.terbit128.live/rtp",
+      "final_url": "https://lc014.terbit128.live/rtp",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 07:25:19 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "x-powered-by": "Express",
+        "x-robots-tag": "noindex",
+        "set-cookie": "__cflb=02DiuEk8FmUub2fS64GmgoFWQUzZ9TT2Z38JLpvFjo23W; HttpOnly; SameSite=None; Secure; Path=/; Expires=Sun, 06 Dec 2026 06:25:19 GMT",
+        "vary": "Accept-Encoding",
+        "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+        "Cache-Control": "no-cache, no-store, must-revalidate",
+        "pragma": "no-cache",
+        "expires": "0",
+        "sw": "637",
+        "strict-transport-security": "max-age=63072000; preload",
+        "x-served-by": "lc014.terbit128.live",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "gzip",
+        "CF-RAY": "a65150f11e1b2ce1-CGK",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://lc014.terbit128.live/rtp",
+          "status": 200
+        }
+      ],
+      "content_sha256": "5de9ea3a497f49214d2ef2a90665f1a610a6f74ce2f045a09f2c33f8df9db0d4",
+      "favicon_mmh3": -1395027943,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [
+            "GTM-N887RCZ3"
+          ],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "keywords_found": [],
+        "favicon_url": "https://lc014.terbit128.live/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://lc014.terbit128.live/deposit",
+      "final_url": "https://lc014.terbit128.live/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 07:25:20 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "x-powered-by": "Express",
+        "x-robots-tag": "noindex",
+        "vary": "Accept-Encoding",
+        "Cache-Control": "no-cache, no-store, must-revalidate",
+        "pragma": "no-cache",
+        "expires": "0",
+        "sw": "635",
+        "strict-transport-security": "max-age=63072000; preload",
+        "x-served-by": "lc014.terbit128.live",
+        "set-cookie": "__cflb=02DiuEk8FmUub2fS64GmWPQixrYx7kZ4ecqvDPErWCCh2; HttpOnly; SameSite=None; Secure; Path=/; Expires=Sun, 06 Dec 2026 06:25:20 GMT",
+        "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "gzip",
+        "CF-RAY": "a65150faa9904abc-CGK",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://lc014.terbit128.live/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "ccfe8d403794f439e8d559df54eb40a3cd695064ec4c43e66ad2184f212058d9",
+      "favicon_mmh3": 379786209,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [
+            "GTM-N887RCZ3"
+          ],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "keywords_found": [],
+        "favicon_url": "https://lc014.terbit128.live/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\terbit128\\lc014.terbit128.live_20261205_142456\\screenshots\\home_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\terbit128\\lc014.terbit128.live_20261205_142456\\screenshots\\link-alternatif_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\terbit128\\lc014.terbit128.live_20261205_142456\\screenshots\\rtp_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\terbit128\\lc014.terbit128.live_20261205_142456\\screenshots\\deposit_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

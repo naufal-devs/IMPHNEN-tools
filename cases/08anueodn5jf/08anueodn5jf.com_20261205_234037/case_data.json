@@ -1,0 +1,89 @@
+{
+  "seed_domain": "08anueodn5jf.com",
+  "found_at": "2026-12-05T23:40:37+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.12.154",
+      "104.18.13.154"
+    ],
+    "AAAA": [
+      "2606:4700::6812:c9a",
+      "2606:4700::6812:d9a"
+    ],
+    "NS": [
+      "dara.ns.cloudflare.com.",
+      "walt.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2026-07-09T07:04:56Z",
+    "updated": "2026-12-05T16:40:28Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/08anueodn5jf.com"
+  },
+  "tls_sans": [
+    "*.08anueodn5jf.com",
+    "08anueodn5jf.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://08anueodn5jf.com/",
+    "final_url": "https://08anueodn5jf.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:40:42 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Last-Modified": "Fri, 04 Dec 2026 08:52:12 GMT",
+      "set-cookie": "__cf_bm=5F27ZbrigXYEGnQb_LLi647tBodfNphbUXzcckcSyrA-1796488842.1245341-1.0.1.1-EcaZDKMy70hdsFlgYRCkLOJgPvv2PWaLPwIE6Hsj4Ae6ruWY1f2JlsfgqNR1tH6wZIpx_RU_4CoUcBfRmYNG.vOk1DAKZoVjUfULd7M493VPzkte33iga_c.QqWDi.ZT; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=08anueodn5jf.com; Expires=Sat, 05 Dec 2026 17:10:42 GMT",
+      "Vary": "Accept-Encoding",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "gzip",
+      "CF-RAY": "a6547e7f4ddf1333-CGK"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://08anueodn5jf.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "632bb0be2e6c31e395f61d7b4c7779fb156b510424deeba031d1953500a6c33c",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://08anueodn5jf.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\08anueodn5jf\\08anueodn5jf.com_20261205_234037\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

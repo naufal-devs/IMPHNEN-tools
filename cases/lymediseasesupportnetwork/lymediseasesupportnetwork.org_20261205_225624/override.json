@@ -1,0 +1,18 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "lymediseasesupportnetwork.org",
+    "mainjd388.top"
+  ],
+  "cluster_domain_details": {
+    "lymediseasesupportnetwork.org": "Seed aktif HTTP 200 | google_analytics: G-140Q259PC9 | favicon mmh3: 1915526844",
+    "mainjd388.top": "tracker google_analytics:G-140Q259PC9 == lymediseasesupportnetwork.org | judul_identik == lymediseasesupportnetwork.org"
+  },
+  "legal_claims": [
+    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

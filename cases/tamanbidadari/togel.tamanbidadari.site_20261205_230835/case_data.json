@@ -1,0 +1,195 @@
+{
+  "seed_domain": "togel.tamanbidadari.site",
+  "found_at": "2026-12-05T23:08:35+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "172.66.44.166",
+      "172.66.47.90"
+    ],
+    "AAAA": [
+      "2606:4700:310c::ac42:2ca6",
+      "2606:4700:310c::ac42:2f5a"
+    ],
+    "NS": [
+      "mira.ns.cloudflare.com.",
+      "neil.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-10-28T14:23:35.500Z",
+    "updated": "2026-12-05T16:08:39.737Z",
+    "raw_url": "https://rdap.radix.host/rdap/domain/togel.tamanbidadari.site"
+  },
+  "tls_sans": [
+    "togel.tamanbidadari.site"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://togel.tamanbidadari.site/",
+    "final_url": "https://togel.tamanbidadari.site/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:08:40 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "<https://fonts.googleapis.com>; rel=\"preconnect\"",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "x-content-type-options": "nosniff",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=k%2BLEVFMKQ0uVjSO2oigFlqzuYUXWQ0G5vHsiWYcDWLznGXg9yOrjxOJctepLFSW39wKBKvmHpD%2BvseIc53G61ToU6YpRnCRtP1t3jMJa%2Frv5dHmgyjeK6Bx2yNNef%2B%2FEiFWEJ8SDcukVxUmId1d%2FgpIOUQI4SSI%3D\"}]}",
+      "Content-Encoding": "br",
+      "Server": "cloudflare",
+      "CF-RAY": "a6544f96bd2e1be6-CGK",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://togel.tamanbidadari.site/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "f09c71a5e2ec8d2bb7d52e7a3b0f177dc550f074d956cc9b9e786af9d04295e8",
+    "favicon_mmh3": -2061168660,
+    "signals": {
+      "title": "BIDADARI22 ✨ Situs Togel dan Toto | Panduan Format Angka",
+      "text_length": 943,
+      "text_excerpt": "BIDADARI22 ✨ Situs Togel dan Toto | Panduan Format Angka Telusuri aplikasi & game O BIDADARI22 Aplikasi Download 4.9★ 500 Jt+ Unduhan Dewasa Umur 18+ DOWNLOAD APK LOGIN DAFTAR Tentang BIDADARI22 BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D, periode undian, dan cara memeriksa sumber hasil. Baca aturan permainan serta ketentuan pembayaran; riwayat angka tidak menjamin hasil berikutnya. Contoh Ulasan Panduan BIDADARI22 Nama dan tanggal berikut merupakan data contoh, bukan testimoni pelanggan terverifikasi. B Arga Pratama 30 Oktober 2026 Panduan BIDADARI22 membantu menjelaskan perbedaan format 2D, 3D, dan 4D secara ringkas. S Nadia Larasati 29 Oktober 2026 Catatan tentang periode undian mengingatkan saya untuk mencocokkan tanggal dan sumber hasil. A Fikri Ramadhan 28 Oktober 2026 Penjelasan bahwa riwayat angka tidak menjamin hasil berikutnya membuat informasinya lebih jelas. © 2026. Seluruh hak cipta dilindungi. +18",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "togel"
+      ],
+      "favicon_url": "https://i.ibb.co.com/vCFJLfC9/favicon-bidadari22.png",
+      "candidate_links": [
+        "https://lnkl.st/bidadari22-lp"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://togel.tamanbidadari.site/link-alternatif",
+      "final_url": "https://togel.tamanbidadari.site/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:08:43 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "<https://fonts.googleapis.com>; rel=\"preconnect\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=q9JtA6WbaQ9cpO13PeTBOpspkX%2BJyAPNZlCN2%2FVtFz%2FsH2jGYX%2FqhnUePU%2BH0R7klTvhPoxkobvaSs3X3LREAHV%2FxImLxNBt9GLLBN6eqAR0sQPKcOZpMN1bDsb2Gcd5MSQwwZKXWJVFATDuU9hnvc5zaIj1fgk%3D\"}]}",
+        "Content-Encoding": "br",
+        "Server": "cloudflare",
+        "CF-RAY": "a6544faa9c6e2ce1-CGK",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://togel.tamanbidadari.site/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "f09c71a5e2ec8d2bb7d52e7a3b0f177dc550f074d956cc9b9e786af9d04295e8",
+      "favicon_mmh3": -2061168660,
+      "signals": {
+        "title": "BIDADARI22 ✨ Situs Togel dan Toto | Panduan Format Angka",
+        "text_length": 943,
+        "text_excerpt": "BIDADARI22 ✨ Situs Togel dan Toto | Panduan Format Angka Telusuri aplikasi & game O BIDADARI22 Aplikasi Download 4.9★ 500 Jt+ Unduhan Dewasa Umur 18+ DOWNLOAD APK LOGIN DAFTAR Tentang BIDADARI22 BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D, periode undian, dan cara memeriksa sumber hasil. Baca aturan permainan serta ketentuan pembayaran; riwayat angka tidak menjamin hasil berikutnya. Contoh Ulasan Panduan BIDADARI22 Nama dan tanggal berikut merupakan data contoh, bukan testimoni pelanggan terverifikasi. B Arga Pratama 30 Oktober 2026 Panduan BIDADARI22 membantu menjelaskan perbedaan format 2D, 3D, dan 4D secara ringkas. S Nadia Larasati 29 Oktober 2026 Catatan tentang periode undian mengingatkan saya untuk mencocokkan tanggal dan sumber hasil. A Fikri Ramadhan 28 Oktober 2026 Penjelasan bahwa riwayat angka tidak menjamin hasil berikutnya membuat informasinya lebih jelas. © 2026. Seluruh hak cipta dilindungi. +18",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [
+          "togel"
+        ],
+        "favicon_url": "https://i.ibb.co.com/vCFJLfC9/favicon-bidadari22.png",
+        "candidate_links": [
+          "https://lnkl.st/bidadari22-lp"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://togel.tamanbidadari.site/deposit",
+      "final_url": "https://togel.tamanbidadari.site/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:08:51 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "<https://fonts.googleapis.com>; rel=\"preconnect\"",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "x-content-type-options": "nosniff",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wLHML32LrMn6hNhtq7Udl3e13jhDRFWYsjBSOhdAz%2F2IeN%2BwssIYIGXej5rXk7kyqC6dcuPwTgb82sQU0Sw%2F9a4mhDesr%2F%2F%2FooojyRGx6sZyjHvyId72aKCaEp%2F9DpFaDPIbaZLpB3i4iDWeXmYMLLI6kj07HvU%3D\"}]}",
+        "Content-Encoding": "br",
+        "Server": "cloudflare",
+        "CF-RAY": "a6544fd86bbab5e4-CGK",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://togel.tamanbidadari.site/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "f09c71a5e2ec8d2bb7d52e7a3b0f177dc550f074d956cc9b9e786af9d04295e8",
+      "favicon_mmh3": -2061168660,
+      "signals": {
+        "title": "BIDADARI22 ✨ Situs Togel dan Toto | Panduan Format Angka",
+        "text_length": 943,
+        "text_excerpt": "BIDADARI22 ✨ Situs Togel dan Toto | Panduan Format Angka Telusuri aplikasi & game O BIDADARI22 Aplikasi Download 4.9★ 500 Jt+ Unduhan Dewasa Umur 18+ DOWNLOAD APK LOGIN DAFTAR Tentang BIDADARI22 BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D, periode undian, dan cara memeriksa sumber hasil. Baca aturan permainan serta ketentuan pembayaran; riwayat angka tidak menjamin hasil berikutnya. Contoh Ulasan Panduan BIDADARI22 Nama dan tanggal berikut merupakan data contoh, bukan testimoni pelanggan terverifikasi. B Arga Pratama 30 Oktober 2026 Panduan BIDADARI22 membantu menjelaskan perbedaan format 2D, 3D, dan 4D secara ringkas. S Nadia Larasati 29 Oktober 2026 Catatan tentang periode undian mengingatkan saya untuk mencocokkan tanggal dan sumber hasil. A Fikri Ramadhan 28 Oktober 2026 Penjelasan bahwa riwayat angka tidak menjamin hasil berikutnya membuat informasinya lebih jelas. © 2026. Seluruh hak cipta dilindungi. +18",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [
+          "togel"
+        ],
+        "favicon_url": "https://i.ibb.co.com/vCFJLfC9/favicon-bidadari22.png",
+        "candidate_links": [
+          "https://lnkl.st/bidadari22-lp"
+        ]
+      }
+    }
+  },
+  "screenshots": {},
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "none"
+  ]
+}

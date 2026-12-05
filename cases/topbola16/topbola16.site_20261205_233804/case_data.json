@@ -1,0 +1,109 @@
+{
+  "seed_domain": "topbola16.site",
+  "found_at": "2026-12-05T23:38:04+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.59.2",
+      "172.67.210.164"
+    ],
+    "AAAA": [],
+    "NS": [
+      "apollo.ns.cloudflare.com.",
+      "nova.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-01-15T04:06:00.000Z",
+    "updated": "2026-12-05T16:38:08.666Z",
+    "raw_url": "https://rdap.radix.host/rdap/domain/topbola16.site"
+  },
+  "tls_sans": [
+    "*.topbola16.site",
+    "topbola16.site"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://topbola16.site/",
+    "final_url": "https://topbola16.site/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:38:10 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Bpx-Id": "1796488690069580839-3-69751-135-32",
+      "Cache-Control": "private",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Content-Security-Policy": "object-src  'none';     base-uri    'self';     form-action 'self' https:",
+      "Content-Security-Policy-Report-Only": "default-src 'self'; script-src 'nonce-F7R3ABRtUuP/zL9wP5/iHQ==' 'strict-dynamic' 'unsafe-eval' https: 'unsafe-inline'; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline' https:; font-src 'self' data: https:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' wss: https:; frame-src 'self' https:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Server": "cloudflare",
+      "Set-Cookie": "BPX-STICKY-SESSION=135; Path=/; HttpOnly; Secure; SameSite=Lax, MYSESSIONID=rweyfg2wrgshm3upqy3fwb2l; path=/; HttpOnly; SameSite=Lax",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Xss-Protection": "0",
+      "cf-cache-status": "DYNAMIC",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RV64dq2rFb%2FwRPgoB8esjlpg4tr1qJYJ1aXkFhY7vvqiPLZhfC0BgRP%2BqZEejjLdRiPCY9DsNBw1EOp9Q74yBfg9xxXC6ld14R0g81vF7Wzc89whqE4Aw56e9%2Be%2BddQpoA%3D%3D\"}]}",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6547ac86a5d7b71-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://topbola16.site/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "014fdfd8829b15b7de3121404f03f1e445766211bfc0b41954651ab2309b8566",
+    "favicon_mmh3": -929131577,
+    "signals": {
+      "title": "Topbola | Agen Mix Parlay | Judi Bola Terpercaya",
+      "text_length": 4887,
+      "text_excerpt": "Topbola | Agen Mix Parlay | Judi Bola Terpercaya Official Topbola cs_topbola CS_TopBola +6285928329287 topbolaofficial Contact Official Topbola cs_topbola CS_TopBola +6285928329287 topbolaofficial {{ getGameMenuDisplayNameByLang(menus[key][0]) }} PROMO Live Chat info KELUARAN TOGEL Topbola Situs Judi Bola Online Resmi Togel Online dan Slot Online Terbesar di Indonesia Topbola adalah sebuah situs judi bola online resmi terbesar dan terbaik di Indonesia hingga saat ini situs ini memiliki banyak sekali keleihan yang menjadi daya Tarik utama kenapa situs judi bola online ini paling besar nomor satu di Indonesia. Dan selain itu para penikmat games judi online ini memberikan banyak sekali permainan yang saat ini sudah sangat popular di antaranya sport book yang paling terkenal adalah judi bola, games poker online, games togel online, games slot online dan banyak sekali games yang saat ini sedang viral dan di mainkan di situs judi online terbaik di Indonesia hingga saat ini. Situs bola online ini juga memiliki banyak sekali keuntungan yang bisa di dapatkan akan tetapi syarat untuk mendapatkan keuntungan adalah player yang sudah mendaftar dan bermain di situs judi bola online ini. Untuk proses mendaftaran dan juga bermain di situs judi online ini sangat mudah player hanya perlu mengisi form yang di sediakan dan mengisi dengan sesuai karena dengan mengisi dengan sesuai maka akun yang kita memiliki akan aman. Dan jangan takut akan data diri. Karena data diri di situs Topbola sendiri memiliki keamanan yang tinggi karena memiliki server di luar negeri yang sudah legal sebagai situs judi online sehingga data diri player tersebut aman jika bermain di situs judi online terbaik ini. Keuntungan Bermain di Situs Judi Bola Online Resmi Sbobet Togel Online dan Slot Online Terbaik Tentu saja banyaknya keuntungan yang bisa di dapatkan dalam bermain di situs ini membuat situs ini paling banyak di cari untuk bisa dapat melakukan pendaftaran. Dan selain itu player yang bermain akan mendapatkan banyak sekali keuntungan bermain judi online di situs topbola seperti : - Bonus cashback dan Jackpot sangat besar - Bermain Puluhan Games dan Terlengka - Transaksi Sangat Mudah - CS Standart ISO Judi Online - 100% Kemenangan Di Bayarkan - Server Aman dan Sangat cepat - Sertivicate Judi Online - Dan Lainnya Banyaknya keuntungan bermain di situs judi bola online ini tentu saja membuat situs ini menjadi paling berpengaruh dan sangat seru untuk bisa dapat di mainkan. dan semua keuntungan jika sudah mendaftar dan melakukan permainan di situs judi slot online terbaik ini. Bonus dan Cashback Yang di Dapatkan Di Situs Judi Online Poker Online dan Sbobet Terbesar Terdapat Banyak sekali bonus dan juga cashback yang akan di terima oleh member yang sudah mendaftar di situs judi online topbola ini. Dan semua permainan judi online terbesar dan terbaik ini bisa mendapatkan banyak sekali bonus dan cashback seperti: Judi Bola Online Dalam Permainan Judi bola Online sendiri terdapat cashback hingga 20% dari kekalahan. Jadi tentu saja jika kita kalah kita bisa mendapatkan cashback dan sangat berbeda dari situs judi bola online resmi lainnya. Karena itu player yang bermain di topbola sangat banyak apalagi fans sepak bola sangat besar khususnya di Indonesia ini. Togel Online Untuk Togel Online sendiri memiliki discount yang sangat besar hingga 66%. Jadi jika melakukan pemasangan hanya perlu membayar 34% saja. Sangat menguntungkan bukan jika bermain togel Singapore , togel hongkong dan banyak lagi. Dan para bandar togel darat sering membuang pasangannya di situs togel online terbesar di Indonesia ini. Casino Online Untuk Live Casino sendiri terdapat bonus turn over 0.8% sehinga kalah ataupun menang akan mendapatkan bonus yang sangat besar. Karena itu casino online menjadi situs yang paling popular hingga di mainkan seperti berada Casino akan tetapi bisa di mainkan kapanpun dan juga di manapun. Dan masih banyak jackpot dan juga bonus yang bisa di berikan oleh situs topbola sebagai situs yang paling banyak di buru dan juga di nikmati oleh para penikmat games online yang saat ini karena banyak nya bonus , jackpot dan caskback lainnya seperti jackpot slot online, jackpot poker online, bonus referral dan bonus judi online lainnya. Visi dan Misi Topbola Situs Judi Online, Poker Online, dan Togel Online Terbesar di Indonesia Visi Dari topbola adalah menjadi situs judi bola online terbesar di Indonesia. Dan terus meningkatkan kualitas permainan baik dari kualitas pelayanan hingga memberikan banyak sekali kelebihan tentu saja dengan tujuan agar situs ini menjadi rekomendasi sebagai situs Judi Online terpercaya dan terbesar di Indonesia. Dan selain itu situs judi online terpercaya ini memberikan banyak sekali kelebihan dalam permainan judi bola online terbesar di Indonesia. OVO DANA GOPAY LINKAJA 18+ Copyright © Topbola 2020. all right reserved Live Chat Register",
+      "trackers": {
+        "google_analytics": [
+          "G-VS784E6NH3"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": [
+          "2045433276281851"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "dana",
+        "gopay",
+        "ovo",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://topbolaku.com/Images/theme/v1/img/icon.png",
+      "candidate_links": [
+        "https://login.topbola17.com/"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\topbola16\\topbola16.site_20261205_233804\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

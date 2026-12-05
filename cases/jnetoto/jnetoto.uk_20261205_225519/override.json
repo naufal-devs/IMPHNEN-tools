@@ -1,0 +1,17 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "jnetoto.uk",
+    "icost-unimap-edu-my-index-php-about-us.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "jnetoto.uk": "Seed aktif HTTP 200 | google_analytics: G-281Q3FQN79, G-7LM6LVNFEJ, G-JJGBBN191Z, G-KSM006YMZL | favicon mmh3: 134542937",
+    "icost-unimap-edu-my-index-php-about-us.pages.dev": "tracker google_analytics:G-281Q3FQN79 == jnetoto.uk | tracker google_analytics:G-7LM6LVNFEJ == jnetoto.uk | tracker google_analytics:G-JJGBBN191Z == jnetoto.uk"
+  },
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

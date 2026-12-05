@@ -1,0 +1,198 @@
+{
+  "seed_domain": "login-sbobet.universalstreetgames.com",
+  "found_at": "2026-12-05T23:06:02+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.62.111",
+      "172.67.223.90"
+    ],
+    "AAAA": [
+      "2606:4700:3030::6815:3e6f",
+      "2606:4700:3035::ac43:df5a"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/login-sbobet.universalstreetgames.com",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "login-sbobet.universalstreetgames.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://login-sbobet.universalstreetgames.com/",
+    "final_url": "https://login-sbobet.universalstreetgames.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:06:07 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "x-content-type-options": "nosniff",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2F9Y94A47fnfMhScP8L%2B%2B4DGAeK7eBkcx9mWFjOcIgWqLXclphaXxUA7qZpnnPTL8Qhg%2BjKM8mhPzSawWBtluD8yQgHXXbq9kqcdH96R47MyAhosl4KArljyK04ljGqoUE1TLbzizACo81Aj11hkUumKpAgzmhGVZULBDsaAHW2125XFW\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "Link": "<https://fonts.googleapis.com>; rel=\"preconnect\"",
+      "vary": "accept-encoding",
+      "Server": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "br",
+      "CF-RAY": "a6544bda4afa9c56-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://login-sbobet.universalstreetgames.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "4aed7c9dc5a02f578f4568c4e0ff466bc120384da9e314940477fb926ba3ee26",
+    "favicon_mmh3": 1763325660,
+    "signals": {
+      "title": "GELASTOGEL - Marketplace Bola Sbobet Terpercaya Taruhan Mix Parlay dengan Hadiah Terbesar",
+      "text_length": 398,
+      "text_excerpt": "GELASTOGEL - Marketplace Bola Sbobet Terpercaya Taruhan Mix Parlay dengan Hadiah Terbesar SYSTEM: PHASE SHIFT ARMOR ON S E O  - KADALS GELASTOGEL GELASTOGEL adalah link resmi agen bola yang menyediakan taruhan mix parlay dengan sistem fair play untuk semua pemain, akses super cepat tanpa hambatan dan bisa di gunakan dimanapun dan kapanpun. LOGIN DAFTAR DOWNLOAD APK © Copyright 2026 By GELASTOGEL",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://veldrive.com/oBHWkge1/Gelastogel1.png",
+      "candidate_links": [
+        "https://lnkshort.net/gelaslogin1",
+        "https://lnkshort.net/gelaslogin2"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://login-sbobet.universalstreetgames.com/link-alternatif",
+      "final_url": "https://login-sbobet.universalstreetgames.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:06:11 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "x-content-type-options": "nosniff",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NbcF%2BIvY3blQCCmQbGJ3z4exSTTibwn0bIk181ckra7Bf0ZfRxQYGS%2Fr%2FAL3MAHIkjosbjPcg0LAvWFlGMn7vnPP40hqv3JDtXFxamEK34YXuEK%2B3gGPx6ah3Mdd7qFWxcfAkV2uWrLLvuc2%2FoDXqaVo%2BqIYoCtEnAWU9ehGGJQENKmm\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "Link": "<https://fonts.googleapis.com>; rel=\"preconnect\"",
+        "vary": "accept-encoding",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "br",
+        "CF-RAY": "a6544bef9afb587f-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://login-sbobet.universalstreetgames.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "4aed7c9dc5a02f578f4568c4e0ff466bc120384da9e314940477fb926ba3ee26",
+      "favicon_mmh3": 1763325660,
+      "signals": {
+        "title": "GELASTOGEL - Marketplace Bola Sbobet Terpercaya Taruhan Mix Parlay dengan Hadiah Terbesar",
+        "text_length": 398,
+        "text_excerpt": "GELASTOGEL - Marketplace Bola Sbobet Terpercaya Taruhan Mix Parlay dengan Hadiah Terbesar SYSTEM: PHASE SHIFT ARMOR ON S E O  - KADALS GELASTOGEL GELASTOGEL adalah link resmi agen bola yang menyediakan taruhan mix parlay dengan sistem fair play untuk semua pemain, akses super cepat tanpa hambatan dan bisa di gunakan dimanapun dan kapanpun. LOGIN DAFTAR DOWNLOAD APK © Copyright 2026 By GELASTOGEL",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://veldrive.com/oBHWkge1/Gelastogel1.png",
+        "candidate_links": [
+          "https://lnkshort.net/gelaslogin1",
+          "https://lnkshort.net/gelaslogin2"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://login-sbobet.universalstreetgames.com/deposit",
+      "final_url": "https://login-sbobet.universalstreetgames.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:06:13 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "x-content-type-options": "nosniff",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=GaR9q6TEfFGYjFUro2j6EWfLghB51yo7nmfUK57tg3XJ1G40lO9oEMt7n1W1I3HuawCiknZqQ5hAXloMzoNQ4Jw7tkwlkwqiuuK%2FTUw7xqYWecYQiEs2jeTg2mNXN5M7o1fa59PzvFqOCAhnFHNErdMI%2F4aJqjw3E%2FuzTA3CNskdJbJF\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "Link": "<https://fonts.googleapis.com>; rel=\"preconnect\"",
+        "vary": "accept-encoding",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "br",
+        "CF-RAY": "a6544bfdaa6587e7-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://login-sbobet.universalstreetgames.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "4aed7c9dc5a02f578f4568c4e0ff466bc120384da9e314940477fb926ba3ee26",
+      "favicon_mmh3": 1763325660,
+      "signals": {
+        "title": "GELASTOGEL - Marketplace Bola Sbobet Terpercaya Taruhan Mix Parlay dengan Hadiah Terbesar",
+        "text_length": 398,
+        "text_excerpt": "GELASTOGEL - Marketplace Bola Sbobet Terpercaya Taruhan Mix Parlay dengan Hadiah Terbesar SYSTEM: PHASE SHIFT ARMOR ON S E O  - KADALS GELASTOGEL GELASTOGEL adalah link resmi agen bola yang menyediakan taruhan mix parlay dengan sistem fair play untuk semua pemain, akses super cepat tanpa hambatan dan bisa di gunakan dimanapun dan kapanpun. LOGIN DAFTAR DOWNLOAD APK © Copyright 2026 By GELASTOGEL",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://veldrive.com/oBHWkge1/Gelastogel1.png",
+        "candidate_links": [
+          "https://lnkshort.net/gelaslogin1",
+          "https://lnkshort.net/gelaslogin2"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\universalstreetgames\\login-sbobet.universalstreetgames.com_20261205_230602\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

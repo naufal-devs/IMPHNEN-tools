@@ -1,0 +1,58 @@
+{
+  "submission_id": "SUB-000006",
+  "team": "MEKARA",
+  "seed_domain": "a.acep777.com",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T02:00:08+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "ADS_STORE",
+      "evidence_page": 7
+    }
+  ],
+  "cluster_claim": [
+    "d.aceparty888.com",
+    "dl.acepartyapp.com",
+    "g.acewin1888.com",
+    "web.aceparty55.com"
+  ],
+  "tools_used": [
+    "crt.sh",
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

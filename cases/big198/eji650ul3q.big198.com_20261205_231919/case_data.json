@@ -1,0 +1,162 @@
+{
+  "seed_domain": "eji650ul3q.big198.com",
+  "found_at": "2026-12-05T23:19:19+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [],
+    "AAAA": [],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/eji650ul3q.big198.com",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "*.big198.com",
+    "big198.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://eji650ul3q.big198.com/",
+    "final_url": "https://eji650ul3q.big198.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:19:47 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Access-Control-Allow-Origin": "*",
+      "cf-cache-status": "DYNAMIC",
+      "Age": "432",
+      "Cache-Control": "public, s-maxage=900",
+      "X-Frame-Options": "DENY",
+      "Vary": "Accept-Encoding",
+      "Content-Security-Policy-Report-Only": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://ssl.google-analytics.com https://*.google-analytics.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://tagmanager.google.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://*.g.doubleclick.net https://www.google.com https://pagead2.googlesyndication.com; frame-src 'self' https://*.doubleclick.net https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Cache": "HIT",
+      "X-Cache-Hits": "6",
+      "X-Cacheable": "1",
+      "X-Content-Type-Options": "nosniff",
+      "Set-Cookie": "__cflb=02DiuDYA1y4yrb3ynsVneXZvuxP3cDiobjMTwRBGapGtL; HttpOnly; SameSite=None; Secure; Path=/; Expires=Sun, 06 Dec 2026 15:19:47 GMT, __cf_bm=J7aN87MFKljfttsGUU4Ho60o871dKwyVF8LTDTNcugw-1796487587.4162524-1.0.1.1-FkgjApfjPMKznabRvjE2XUYBFa_bXS43m7WqoFeqeiMi7LSDV22LtEGrVdbp1Gen6Hq9wNcNez3kFT7SMCw_W7YGmn9R52Abb9f0.7x_zglDF0oJJ37_YqcpFeq95kEF; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=eji650ul3q.big198.com; Expires=Sat, 05 Dec 2026 16:49:47 GMT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Ck8Gz%2FpHWt16e5dwp1W56xhku8n63DA%2FZdLqBBNMFGFzzUGzP2lVhX8%2BcX81%2B09uEXAdZVc5fDz5YGGmZldcv7oa7QJsqA90tyv5s638a5tFbSVW6HvMqMFcZXrdnH3jvfH%2BAvFYdjrx%2Fuqq3dBRgLPAODs%3D\"}]}",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6545fdd0c72984f-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://eji650ul3q.big198.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "4bc0cfe0244c109cbd0531e7769f41a0de6c5d8148a9814a20b9a4cb42e16131",
+    "favicon_mmh3": -645762773,
+    "signals": {
+      "title": "TOGELBIG : Link Daftar Togel Online & Slot Online Terpercaya 2026",
+      "text_length": 17071,
+      "text_excerpt": "TOGELBIG : Link Daftar Togel Online & Slot Online Terpercaya 2026 Chat with us , powered by LiveChat LOGIN Info Terkini: Selamat Datang di TOGELBIG - SITUS TOGEL ONLINE & LIVE CASINO Aman, Terbaik & Terpercaya. Cara Bermain History Nomor Buku Mimpi Referral Hubungi Kami Lupa Password Promosi Daftar Hasil Terakhir Berita Terakhir INFO PASARAN 27-09-2026 19:16:18 JADWAL BANK 29-05-2025 00:48:15 Jadwal Bank Bank Online ( ) / Bank Gangguan ( ) / Bank Offline ( ) selamat datang di TOGELBIG SITUS GAME ONLINE TERPERCAYA | AGEN TOGEL RESMI TOGELBIG merupakan situs Bandar Terpercaya terbesar di Indonesia yang telah beroperasi cukup lama. Sejak pertama kali didirikan hingga saat ini, TOGELBIG telah memiliki banyak pengalaman dan ratusan ribu member Indonesia yang mempercayakan kami sebagai situs bandar terpercaya. Ketertarikan para bettor menikmati permainan taruhan online ini cukup besar dikarenakan banyak keuntungan yang selalu bisa didapatkan setiap hari. TOGELBIG mempelajari minat para bettor dan terus melakukan pembaharuan layanan setiap saat. TOGELBIG | BO Togel Online Pasaran Terlengkap Berlisensi Resmi No.1\r\nTOGELBIG BO Togel Online Pasaran Terlengkap Berlisensi Resmi favorit para bettor Indonesia untuk bermain dan bertaruh toto togel yang terbukti membayarkan kemenangan besar. TOGELBIG adalah situs togel dan toto4D yang menawarkan kesempatan emas bagi para pecinta betting online untuk memenangkan hadiah fantastis sebesar 10 juta Rupiah. \r\nTOGELBIG: Situs Togel Terpercaya dan Aman di Tahun 2023\r\nDalam dunia betting online yang berkembang pesat, menemukan situs togel terpercaya dan aman adalah hal yang amat penting. BO Togel terpercaya TOGELBIG, sebuah situs togel yang sudah berdiri teguh di tahun 2023, merupakan salah satu opsi terbaik untuk para pecinta togel.\r\nToto4D berhadiah 9,9jt TOGELBIG sudah membangun reputasi yang kuat sebagai situs togel terpercaya. Mereka menawarkan beragam pasaran togel, mulai dari 2D sampai 4D, dengan hasil yang adil dan transparan. Para bettor dapat memasang taruhan dengan keyakinan bahwa hasilnya adalah hasil undian yang sah.\r\nSelain itu, agen togel TOGELBIG juga menempatkan keamanan bettor di garis depan. Mereka menggunakan teknologi enkripsi terkini untuk melindungi data pribadi dan keuangan bettor. Pengalaman bertaruh yang aman dan terjamin jadi prioritas utama situs ini.\r\n\r\nPasaran Togel Online Terpopuler di Situs TOGELBIG:\r\nTogel adalah salah satu game judi yang sudah jadi fenomena global. Popularitasnya sudah meluas ke dunia daring, dan situs-situs togel online jadi wadah bagi bettor dari berbagai negara untuk mengikuti taruhan dan meraih hadiah besar. \r\nSalah satu situs yang mencuat dalam ranah togel online adalah TOGELBIG, yang menawarkan berbagai pasaran togel online menarik. Di bawah ini, kami akan membahas lima pasaran togel terpopuler di BO Togel terpercaya TOGELBIG.\r\nPasaran Togel Singapura (SGP)\r\nPasaran Togel Singapura (SGP) adalah salah satu yang paling diminati oleh bettor togel online. Togel SGP terkenal karena keakuratannya dalam hasil pengundian. TOGELBIG menyediakan akses mudah ke pasaran ini, yang memungkinkan bettor untuk memasang taruhan dengan keyakinan bahwa mereka berpartisipasi dalam undian yang sah dan adil. \r\nTiap hasil togel SGP di situs togel TOGELBIG adalah hasil resmi dari pengundian yang diawasi penuh. Keunikan togel SGP adalah variasi taruhan yang ditawarkan. Bettor dapat memilih untuk memasang taruhan 2D, 3D, atau 4D. \r\nIni memberikan fleksibilitas dalam berjudi dan meningkatkan peluang bettor untuk memenangkan hadiah besar. Selain itu, togel SGP juga mempunyai sejarah kemenangan yang mengesankan, menjadikannya pilihan utama bagi banyak pecinta togel online.\r\nTidak hanya itu, toto4d berhadiah 9,9jt TOGELBIG juga menawarkan berbagai opsi pasangan taruhan dan hadiah yang menggoda. Dengan CS yang responsif dan kemudahan dalam menyetor serta menarik dana, bettor dapat merasakan pengalaman bertaruh togel SGP yang optimal di situs ini. Pasaran SGP di TOGELBIG adalah tempat yang menarik untuk mencoba keberuntungan Anda dalam berjudi togel.\r\nPasaran Togel Hongkong (HK)\r\nPasaran Togel Hongkong (HK) sudah jadi salah satu yang paling terkenal dan diminati dalam dunia togel online. TOGELBIG memahami daya tarik pasaran HK ini dan memberikan akses mudah ke pengundian yang populer ini. \r\nTogel HK dikenal karena hasil pengundian yang terpercaya, sehingga bettor dapat memasang taruhan mereka dengan rasa percaya diri yang tinggi. Sama seperti togel SGP, togel HK juga menawarkan beragam jenis taruhan, termasuk 2D, 3D, dan 4D. \r\nIni memberikan variasi dalam taruhan dan peluang besar bagi bettor untuk memenangkan hadiah fantastis. Hasil togel HK di BO Togel terpercaya TOGELBIG adalah hasil resmi, sehingga bettor dapat memasang taruhan tanpa keraguan tentang keadilan hasil.\r\nTOGELBIG mempunyai reputasi yang kuat dalam memberikan pengalaman bertaruh togel HK yang aman dan menyenangkan. Keamanan data bettor adalah prioritas utama, dan sistem enkripsi tingkat tinggi digunakan untuk melindungi informasi pribadi bettor. Selain itu, bettor juga dapat menikmati berbagai bonus dan promosi yang menarik, meningkatkan peluang mereka untuk meraih kemenangan besar.\r\nPasaran Togel Sydney (SDY)\r\nPasaran Togel Sydney (SDY) adalah salah satu pilihan menarik di situs togel TOGELBIG. Togel SDY terkenal karena hasil pengundian yang adil dan akurat. Bettor dapat memasang taruhan mereka dengan keyakinan bahwa tiap hasil pengundian adalah hasil resmi yang diawasi penuh.\r\nTOGELBIG menyediakan berbagai jenis taruhan untuk togel SDY, seperti 2D, 3D, dan 4D. Ini memberikan bettor fleksibilitas dalam berjudi dan meningkatkan peluang mereka untuk meraih hadiah besar. Pasaran SDY juga dikenal dengan hadiah-hadiah menarik yang ditawarkan, menjadikannya salah satu pilihan yang menggoda bagi penggemar togel.\r\nSelain taruhan yang beragam, agen togel TOGELBIG juga menawarkan CS yang responsif dan efisien. Bettor dapat menghubungi tim dukungan kapan saja jika ada pertanyaan atau masalah. Proses penyetoran dan penarikan dana juga berjalan lancar, memberikan kemudahan bagi bettor.\r\nPasaran Togel Macau\r\nPasaran totomacau adalah salah satu pilihan menarik lainnya di TOGELBIG. Togel ini terkenal dengan suasana betting online yang mengasyikkan dan beragam jenis taruhan yang ditawarkan. TOGELBIG memungkinkan bettor untuk merasakan sensasi bertaruh togel yang unik ini.\r\nTotomacau di TOGELBIG menawarkan hasil pengundian yang transparan dan sah. Tiap pengundian diawasi dengan ketat untuk memastikan keadilan dan keakuratan hasil. Pasaran ini juga menawarkan berbagai jenis taruhan, termasuk 2D, 3D, dan 4D, sehingga bettor mempunyai banyak opsi untuk ditemukan.\r\nTOGELBIG selalu memberikan perhatian terhadap keamanan bettor. Dengan teknologi enkripsi tingkat tinggi, data pribadi bettor totomacau dijaga dengan baik. CS yang responsif juga tersedia untuk membantu bettor jika mereka mempunyai pertanyaan atau masalah. Dengan berbagai bonus dan promosi, bettor dapat merasa didukung dalam upaya mereka untuk memenangkan hadiah besar.\r\n\r\nTrik Ampuh Menang dalam Tebak Angka Colok Jitu\r\nTebak angka colok jitu adalah salah satu bentuk game togel yang menantang, di mana bettor harus menebak angka yang akan keluar dengan presisi. Meskipun tampak sulit, ada beberapa trik yang dapat membantu meningkatkan peluang Anda untuk meraih kemenangan dalam game ini. \r\nPahami Dasar Tebak Angka Colok Jitu\r\nSebelum memasuki trik-trik khusus, penting untuk memahami dasar dari tebak angka colok jitu. Dalam game ini, Anda harus menebak satu angka dari empat angka yang akan ditarik dalam undian. \r\nAngka yang Anda pilih harus cocok dengan salah satu dari empat angka yang ditarik secara berurutan, sesuai dengan pilihan Anda. Ini adalah game yang memerlukan ketepatan dan pemahaman yang baik tentang bagaimana angka-angka ini akan muncul.\r\nSelain itu, penting untuk mengamati pola pengundian sebelumnya. Ini dapat membantu Anda melihat tren dan pola angka yang sering muncul dalam game ini. Dengan pemahaman dasar dan analisis pengundian sebelumnya, Anda akan mempunyai dasar yang kuat untuk menerapkan trik-trik lebih lanjut.\r\nAnalisis Data Pengundian Sebelumnya\r\nSalah satu trik utama dalam tebak angka colok jitu adalah menganalisis data pengundian sebelumnya. Ini dapat memberikan wawasan yang berharga tentang pola dan tren yang mungkin muncul dalam game ini. Anda dapat melihat angka-angka mana yang sering muncul, berapa kali mereka muncul dalam urutan yang sama, dan apakah ada kecenderungan tertentu.\r\nSitus togel biasanya menyediakan data pengundian sebelumnya, yang dapat Anda gunakan untuk analisis. Selain itu, ada juga program komputer dan aplikasi yang dapat membantu Anda merancang grafik dan grafik untuk mengidentifikasi pola dengan lebih mudah. Dengan analisis data pengundian sebelumnya, Anda dapat membuat keputusan yang lebih terinformasi tentang angka yang akan Anda pilih. \r\nGunakan Strategi Box dan Wheeling\r\nStrategi box dan wheeling adalah dua metode yang sering digunakan dalam tebak angka colok jitu. Strategi box memungkinkan Anda untuk memilih beberapa angka dalam urutan yang sama, tanpa harus memilih secara tepat. \r\nIni berarti bahwa jika Anda menebak angka yang akan keluar dalam kombinasi tertentu, Anda masih bisa menang. Misalnya, jika Anda memilih angka 1, 2, 3, dan 4 dalam urutan apa pun, dan hasil pengundian adalah 3, 1, 2, 4, Anda masih akan menang.\r\nStrategi wheeling melibatkan penggunaan berbagai angka dalam berbagai kombinasi untuk meningkatkan peluang Anda. Ini adalah strategi yang lebih kompleks, yang memerlukan perhitungan matematis yang teliti. Tapi, dengan penggunaan yang tepat, Anda dapat meningkatkan peluang Anda untuk meraih hadiah.\r\nKedua strategi ini memerlukan pemahaman yang kuat tentang cara mengatur angka-angka Anda dan bagaimana mereka akan dipilih dalam pengundian. Mereka juga memerlukan keterampilan analisis yang baik untuk memilih angka-angka yang tepat untuk dimasukkan dalam strategi box atau wheeling.\r\nAtur Angka Berdasarkan Statistik\r\nSatu lagi trik yang dapat membantu Anda meningkatkan peluang Anda dalam tebak angka colok jitu adalah mengatur angka berdasarkan statistik. Ini melibatkan penggunaan data dan statistik untuk mengidentifikasi angka-angka yang mempunyai kemungkinan lebih tinggi untuk muncul dalam pengundian.\r\nAnda dapat memeriksa angka-angka yang sering muncul dalam pengundian sebelumnya dan menggunakannya sebagai referensi. Selain itu, Anda juga dapat memeriksa angka-angka yang belum muncul dalam beberapa pengundian terakhir, karena ada kemungkinan mereka akan muncul dalam pengundian berikutnya.\r\n\r\nLangkah Mudah Join di Situs Togel TOGELBIG\r\nTOGELBIG adalah salah satu situs togel online terkemuka yang menawarkan berbagai pasaran togel dan kesempatan besar untuk meraih kemenangan. Join di situs ini adalah langkah awal untuk memulai pengalaman bertaruh togel yang seru dan menguntungkan.\r\nDi bawah ini, kami akan memberikan panduan langkah demi langkah tentang cara join di situs TOGELBIG agar Anda dapat segera mulai memasang taruhan dan mengejar hadiah besar.\r\nKunjungi Situs Resmi TOGELBIG\r\nLangkah pertama dalam proses join di situs TOGELBIG adalah mengunjungi situs resmi mereka. Pastikan Anda hanya mengakses situs resmi untuk memastikan keamanan dan keandalan. Anda dapat menggunakan mesin pencari atau mengikuti tautan yang sudah direkomendasikan oleh sumber terpercaya.\r\nSaat Anda tiba di toto4d berhadiah 9,9jt TOGELBIG, Anda akan melihat berbagai informasi tentang pasaran togel, bonus, dan layanan yang mereka tawarkan. Halaman utama situs biasanya dirancang dengan baik dan mudah dinavigasi, membuatnya lebih mudah bagi bettor untuk mengeksplorasi opsi yang tersedia.\r\nDaftar Akun Pengguna\r\nSetelah Anda tiba di situs togel TOGELBIG, langkah berikutnya adalah mendaftar akun pengguna. Ini diperlukan untuk memungkinkan Anda memasang taruhan dan berpartisipasi dalam undian togel. Biasanya, Anda akan menemukan tombol atau tautan Daftar atau Join yang perlu Anda klik.\r\nProses pendaftaran melibatkan pengisian formulir dengan informasi pribadi, seperti nama, alamat email, nomor telepon, dan data akun yang Anda inginkan. Pastikan untuk memberikan informasi yang akurat dan valid, karena ini akan diperlukan untuk verifikasi akun dan penarikan dana.\r\nLakukan Verifikasi Akun\r\nSetelah Anda berhasil mendaftar akun pengguna, langkah selanjutnya adalah melakukan verifikasi akun. Proses ini bertujuan untuk memastikan keamanan dan keabsahan akun Anda. Biasanya, situs akan mengirimkan email verifikasi atau mengirimkan kode verifikasi melalui pesan teks ke nomor telepon yang Anda daftarkan.\r\nIkuti petunjuk yang diberikan dalam email atau pesan teks untuk menyelesaikan proses verifikasi. Ini bisa melibatkan klik tautan verifikasi atau memasukkan kode yang diberikan. Setelah akun Anda terverifikasi, Anda siap untuk mulai memasang taruhan di situs TOGELBIG.\r\nSetor Dana ke Akun Anda\r\nAgar dapat memasang taruhan di agen togel TOGELBIG, Anda perlu menyetor dana ke akun Anda. Situs ini biasanya menawarkan berbagai metode pembayaran yang dapat Anda pilih, seperti transfer bank, dompet digital, atau kartu kredit. \r\nIkuti petunjuk yang diberikan dalam situs untuk menyelesaikan proses setoran dana. Pastikan Anda memasukkan informasi dengan benar dan verifikasi jumlah yang ingin Anda setor. Setelah dana Anda masuk ke akun, Anda dapat langsung memulai memasang taruhan pada pasaran togel pilihan Anda.\r\nMemasang Taruhan\r\nSaat akun Anda terverifikasi dan Anda mempunyai dana di dalamnya, Anda siap untuk memasang taruhan dan bertaruh togel di toto4d berhadiah 9,9jt TOGELBIG. Pilih pasaran togel yang Anda minati dan tentukan jenis taruhan yang ingin Anda pasang, seperti 2D, 3D, atau 4D. Situs ini biasanya menyediakan antarmuka yang mudah digunakan untuk memasang taruhan.\r\nJoin di situs TOGELBIG adalah proses yang relatif sederhana, dan dengan mengikuti langkah-langkah di atas, Anda dapat segera memulai pengalaman bertaruh togel online. Penting untuk selalu bertaruh dengan cermat dan memahami aturan game sebelum Anda memasang taruhan. \r\n\r\nKeunggulan Situs Togel Online TOGELBIG\r\nTOGELBIG adalah salah satu situs judi togel online terkemuka yang sudah memperoleh reputasi luar biasa di kalangan para bettor. Dengan berbagai layanan dan fitur yang ditawarkan, TOGELBIG mempunyai sejumlah keunggulan yang menjadikannya pilihan utama bagi pecinta togel. \r\nBeragam Pasaran Togel Terbaik\r\nTOGELBIG menawarkan berbagai pasaran togel yang lengkap dan beragam. Bettor mempunyai pilihan dari beberapa pasaran terkenal. Dengan begitu banyak opsi, bettor dapat memilih pasaran yang paling sesuai dengan preferensi mereka atau mencoba keberuntungan mereka di berbagai pasaran yang berbeda.\r\nTiap pasaran mempunyai ciri khasnya sendiri, termasuk aturan dan jenis taruhan yang berbeda. Ini memberikan variasi dalam pengalaman bertaruh dan meningkatkan kesenangan bagi para bettor. Keberagaman pasaran togel di BO Togel terpercaya TOGELBIG memastikan bahwa ada sesuatu untuk tiap bet",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://hokishj.com/togelbig.apk"
+      ],
+      "keywords_found": [
+        "dana",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://eji650ul3q.big198.com/assets/img/ate/favicon.png?v=5dn5kpudphccx3ahbyar",
+      "candidate_links": [
+        "https://api.whatsapp.com/send?phone=6282113466450&text=Saya%20ingin%20daftar%20di%TOGELBIG",
+        "https://eji650ul3q.big198.com/register"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://eji650ul3q.big198.com/link-alternatif",
+      "final_url": "https://eji650ul3q.big198.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:19:48 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Vary": "Accept-Encoding",
+        "Cache-Control": "no-cache, private",
+        "X-Frame-Options": "DENY",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Permissions-Policy": "geolocation=(), microphone=(), camera=(), payment=()",
+        "Content-Security-Policy-Report-Only": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://ssl.google-analytics.com https://*.google-analytics.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://tagmanager.google.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://*.g.doubleclick.net https://www.google.com https://pagead2.googlesyndication.com; frame-src 'self' https://*.doubleclick.net https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Age": "0",
+        "X-Cache": "MISS",
+        "X-Cache-Hits": "0",
+        "cf-cache-status": "DYNAMIC",
+        "Set-Cookie": "laravel_session=eyJpdiI6InZoZVpEY21JNWw2UThUdkl0djJCT0E9PSIsInZhbHVlIjoiUHdRUlo3TGJabURIdm1FQW5Oa0lRWmppdUcvWDN5TFV3MUVMdUxlM2hTb0c0ZTc2dUZ0RnE1Q3pCdW83aU04K2NmMW5qVVlFbHRNYWNGbzIxTWNlaGllWmhZK2M4cnNMMHk3V0l3UWVXOHVMVVNPNlJtYUl1WVJUYlV6LzhhYkF0LzZObzZFaVZ6cTUzVDNoUXcyc0hiUGFJdC82Ym5oYzdVSno0dEVsY0xGWXdoM21NRVBUNXdaaHJOa2VZU3dBK0pYVDc5MnVFVENjZE1YTG1Xc3o0dkJleDJMMHg1b05WNnRXMlc5bUpqWG9XVU9RaUx1TkNWdE9DWHN3dDVidUdOL1JXT2VHTGxLL2htS3FZa0YvT1h0aWNXTmJac3VMT3d0VVhKS3poSC9jS2REMWsrbC9xQnBKcTlTNW9UbVRreDRReXpVZjJiQldub3ZTT0c2a3ovMTN5L0srcXBPM0trQWk5ckZvQ3JFSFU1Y2VWZlNEd2M5alZaMkw0c0JwcGh5ZW42aUNDSG1YSVppeHdTNTlyQ0xHS0k0bzI0ckQrcXczK0RrT0dIVllORnArTjVLUnM2TnliVGNaQXp1OVU5VFNhWGd5OXhJSGthekU0ajlVU1loRll2ZU1wK3VWcTlURklScW8zaThGMUtYNHh6KzlpallhdzFJaWcrWmwiLCJtYWMiOiJkOWRmMjdiMjhiOTM4ZWQwNTRkOTA4MTIyY2NiODI5ODg5YTU0MGY5OTE5ZTc3N2M3ZTNmNGRkZDdlODc5MTVlIiwidGFnIjoiIn0%3D; path=/; httponly, __cf_bm=6BxHykuzEALmIk4KNG79U9iHd4CaY7jKMe87rr2xPZc-1796487588.6470962-1.0.1.1-q9kIWyrfG55nZstKnwUfCCjSDeIlISQhZz8GY369I8oahruoKYV_zVQLHnTWJYniv00QrvPV5LeBxAGQCer5oJlHmEZm0vZIWcaqlYT2Xkp7ffGKpS5kDLpQT7p9dQuj; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=eji650ul3q.big198.com; Expires=Sat, 05 Dec 2026 16:49:48 GMT, __cflb=02DiuDYA1y4yrb3ynsVneXZvuxP3cDiobk6HTcjvD5wNk; HttpOnly; SameSite=None; Secure; Path=/; Expires=Sun, 06 Dec 2026 15:19:48 GMT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lQizfBXU8L1EuGBJf7MfkLkJ2C6kqJuWNzksUecJNB0%2FC6Y%2BOcF6B7Lydmfe%2Bh8CbLqHtHWjG3hzbyOODCwHOxmodsgBSNwsEM6Lfkw35PX22tAV27z8OMBRnW8XtZpVmLPYLCZ%2FW2va45aM7y8C4%2FGiij4%3D\"}]}",
+        "Access-Control-Allow-Origin": "*",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a6545fe4e841b6c0-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://eji650ul3q.big198.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "e17322d4639bfcf15901ed688549816326674d92e58af863b5de4198120f9d51",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "TOGELBIG : Link Daftar Togel Online & Slot Online Terpercaya 2026",
+        "text_length": 211,
+        "text_excerpt": "TOGELBIG : Link Daftar Togel Online & Slot Online Terpercaya 2026 Home Link Alternatif Selamat Datang di TOGELBIG - SITUS TOGEL ONLINE & LIVE CASINO Aman, Terbaik & Terpercaya. Chat with us , powered by LiveChat",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [
+          "link alternatif",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://eji650ul3q.big198.com/favicon.ico",
+        "candidate_links": [
+          "https://eji650ul3q.big198.com/link-alternatif#"
+        ]
+      }
+    }
+  },
+  "screenshots": {},
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "none"
+  ]
+}

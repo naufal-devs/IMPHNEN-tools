@@ -1,0 +1,290 @@
+{
+  "seed_domain": "gading389.space",
+  "found_at": "2026-12-05T16:15:24+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.36.62",
+      "172.67.186.192"
+    ],
+    "AAAA": [
+      "2606:4700:3031::6815:243e",
+      "2606:4700:3033::ac43:bac0"
+    ],
+    "NS": [
+      "ashley.ns.cloudflare.com.",
+      "bruce.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-09-09T10:20:26.206Z",
+    "updated": "2026-12-05T09:15:27.796Z",
+    "raw_url": "https://rdap.radix.host/rdap/domain/gading389.space"
+  },
+  "tls_sans": [
+    "*.gading389.space",
+    "gading389.space"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://gading389.space/",
+    "final_url": "https://gading389.space/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 09:15:46 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "vary": "Accept-Encoding",
+      "Cache-Control": "no-cache, private",
+      "Set-Cookie": "XSRF-TOKEN=eyJpdiI6Ii91UTdNNWhIRHZMMThDUlg2WU5UMkE9PSIsInZhbHVlIjoid1lBbmVTcFJvT0dESktPK3pUSG13cXFXN2Zkd2xnRnRaNTZPd1ZUTzJXczdFMjJQaW1aM3VoQ0lVUUtTdHFVSFAzNnArbDQvWHR5akd3ZVlrK09IOVI2N0NJQlNZVWpSaWp3VEs4aHdla2l0L3pZZFB0dXUrdExqWmZiZW11ZWEiLCJtYWMiOiJiZGU2MTNmMWNkODFmMmJiODNiOWVkMjM1MTcxZTJmMTBjZmU0NWY5NTc1NTcwMzk4YTljM2FhMDU3NDYxMmI2IiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 11:15:46 GMT; Max-Age=7200; path=/; secure; samesite=lax, gengking-session=eyJpdiI6IjVNb1NTZnUyVjZYK0dzU20zbHJVL1E9PSIsInZhbHVlIjoic2xVUWxyZ0I4N0k4V282SDFWak5GTjgyLzR4SjdKS1Jpa1FjcTFaRGxzWnRUOThwb0YyTG9qRWtqNUlub3BweTNycE1Lckd4amZ4UWMwM2xQYWlSS0RNQ1d3OWlkOWdXMXhpRjZUcStOd1hQUGFCMEErTG1DWG1yamN4dFJ6WU0iLCJtYWMiOiIzYzY5M2Q2NGRkNzI1ODJjNGFjZDA5ODM1MDRiMWY5MDhlZjBlOWFiMmQ1ZjU1NGNkZmU4ZDg4Yjk5MjdkYjg2IiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 11:15:46 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
+      "strict-transport-security": "max-age=31536000",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=L4uuyr%2Biu0LNwDulDt%2FCud9xZYLUNVXHOW9YuV2kcJIkcs86nCb%2FbhrhmtzWBl7TVdKu9xSQv7RvUPmCFwoNyAyR7odP41b4MfCTVnC4H4bnoAq%2FCgHJSoGlmsloqt%2FYQSBp2tintkZwTBA0g%2Fo%3D\"}]}",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a651f2bae9943f76-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://gading389.space/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "4c8d0070952ae622c4799e9411a8340eece245de43ee5e2f2bef36e21c6a4a52",
+    "favicon_mmh3": 2088148627,
+    "signals": {
+      "title": "GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal",
+      "text_length": 2982,
+      "text_excerpt": "GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal HOME PERMAINAN HOT SLOTS HOT LIVE GAMES SPORTS CASINO P2P NEW LOTRE TEMBAK IKAN E-GAMES PROMOSI REFERRAL INFO HUBUNGI KAMI Bahasa Desktop View GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal LOGIN DAFTAR SLOTS HOT LIVE GAMES HOT SPORTS CASINO P2P LOTRE NEW TEMBAK IKAN E-GAMES GAME TERPOPULER JILI SUPER MAHJONG DELUXE PRAGMATIC PLAY Gates of Olympus Super Scatter PLAYSTAR Mahjong Ways 3+_Black limited FASTSPIN Spirit of the Sea PRAGMATIC PLAY Gates of Olympus 1000 PRAGMATIC PLAY Mahjong Wins 3 - Black Scatter PLAYTECH Epic Fish Marlin Madness PRAGMATIC PLAY Sweet Bonanza Candy Land PRAGMATIC PLAY Starlight Princess 1000 PRAGMATIC PLAY Sweet Bonanza 1000 PGSOFT Mahjong Ways 2 PGSOFT Wild Bounty Showdown JILI FORTUNE ZOMBIE JILI Fortune Gems 2 PLAYSTAR MAHJONG:ORIGIN ADVANTPLAY Sugar Crush ADVANTPLAY Dragon Chi's Quest FACHAI Jungle Bang Bang PLAYTECH Buffalo Blitz: Cash Collect SPADE GAMING Legacy of Kong Maxways 568 WIN Great Fortune WOW GAMING The Four Divine Beasts WOW GAMING Barong Sacred Battle GGSOFT Bounceball Classic JILI SUPER MAHJONG DELUXE PRAGMATIC PLAY Gates of Olympus Super Scatter PLAYSTAR Mahjong Ways 3+_Black limited FASTSPIN Spirit of the Sea PRAGMATIC PLAY Gates of Olympus 1000 PRAGMATIC PLAY Mahjong Wins 3 - Black Scatter PLAYTECH Epic Fish Marlin Madness PRAGMATIC PLAY Sweet Bonanza Candy Land PRAGMATIC PLAY Starlight Princess 1000 PRAGMATIC PLAY Sweet Bonanza 1000 PGSOFT Mahjong Ways 2 PGSOFT Wild Bounty Showdown JILI FORTUNE ZOMBIE JILI Fortune Gems 2 PLAYSTAR MAHJONG:ORIGIN ADVANTPLAY Sugar Crush ADVANTPLAY Dragon Chi's Quest FACHAI Jungle Bang Bang PLAYTECH Buffalo Blitz: Cash Collect SPADE GAMING Legacy of Kong Maxways 568 WIN Great Fortune WOW GAMING The Four Divine Beasts WOW GAMING Barong Sacred Battle GGSOFT Bounceball Classic Rekomendasi Pemenang Terakhir top******** IDR 70K luc************** IDR 455K abd********** IDR 300K mus****** IDR 600K art*********** IDR 200K ida****** IDR 591K hen*** IDR 180K diz**************** IDR 100K sya*********** IDR 100K mar**** IDR 120K Deposit Terakhir Hen*** IDR 180K Diz************** IDR 100K Sau********** IDR 50K Sup****** IDR 70K irw************* IDR 49K hus******* IDR 30K nel************* IDR 100K yul****** IDR 49K pas************* IDR 100K abd******** IDR 50K IDR 35,893,679,728.00 DEPOSIT Waktu rata-rata 1Mins WITHDRAW Average Refill Hour 1 Mins Pengguna Online 216462 Cara Bermain SportsBook Lebihnya Cara Bermain Slot Lebihnya Cara Melakukan Deposit Lebihnya Cara Melakukan Withdraw Lebihnya Cara Pembayaran Tentang kami | Info Perbankan | Pusat Info | Hubungi kami @2026 GADING389. Seluruh hak cipta | 18+ | v1.55 Platform Penyedia Layanan HOME PROMOSI LIVE CHAT X Login Nama pengguna Kata sandi Ingat saya Atau Lanjutkan Dengan Login Lupa kata sandi? Tidak terdaftar? Daftar",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": [
+          "2145949882935051",
+          "2536660030184251"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "bonus new member",
+        "deposit",
+        "pragmatic",
+        "slot",
+        "withdraw"
+      ],
+      "favicon_url": "https://imbg.site/uploads/71e2d5c3.webp",
+      "candidate_links": [
+        "https://gading389.space/register"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://gading389.space/link-alternatif",
+      "final_url": "https://gading389.space/link-alternatif",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:15:48 GMT",
+        "Content-Type": "text/html",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=r10vbCzEc9Zf9dYW8%2F1E%2F9uMwCoBnIqIx0BXTlGe94bfSOE1mCinbpst1BbaCsLqzrSdJ7ujaNid5AhQgUfwodOukWmk9ySLrVWTVvN%2FhCusg8pLV2LSRB1E21lNgd8ezRD4uqSO714PuyK%2FuQ8%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651f2c66a19fceb-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://gading389.space/link-alternatif",
+          "status": 404
+        }
+      ],
+      "content_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "404 Not Found",
+        "text_length": 33,
+        "text_excerpt": "404 Not Found 404 Not Found nginx",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://gading389.space/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/alternatif-link": {
+      "requested_url": "https://gading389.space/alternatif-link",
+      "final_url": "https://gading389.space/alternatif-link",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:15:49 GMT",
+        "Content-Type": "text/html",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=T3e5XdH928eGntBuJxr8iYVw%2BfE0V%2BTnYdPyMQuEAkVctFNT5eQieoK2TRDdLQHnbQYcw5ViIRfdJ8nhfgoUGeKQTmWqbv1dBPsLbbJaRqGEZI6aaSBuVPL6J3Ve8Zxfv86pmp4ebyqMPMrPZvk%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651f2d06fcdb216-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://gading389.space/alternatif-link",
+          "status": 404
+        }
+      ],
+      "content_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "404 Not Found",
+        "text_length": 33,
+        "text_excerpt": "404 Not Found 404 Not Found nginx",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://gading389.space/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/rtp": {
+      "requested_url": "https://gading389.space/rtp",
+      "final_url": "https://gading389.space/rtp/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:15:50 GMT",
+        "Content-Type": "text/html",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "last-modified": "Fri, 24 Jul 2026 19:34:25 GMT",
+        "vary": "Accept-Encoding",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=D10QfxI4afhi9z6EznEFD7DG21%2Fd5CJWPqK27i9mbvtl9UXOa04qEQGRYhwzaNinZMVZQOXSesZhES%2Fs%2BA9x0gu6%2BATJMNwEBwWBupKK5jrIeN5n2QOHzdObgqjzAsUrGaLobLkM1ZJNAXZvPtI%3D\"}]}",
+        "strict-transport-security": "max-age=31536000",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651f2da3fb5e82b-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://gading389.space/rtp",
+          "status": 301
+        },
+        {
+          "url": "https://gading389.space/rtp/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "539188546d4c69e37b4043cbec91769d4502ea63af3e4b128d00603d0c5172b3",
+      "favicon_mmh3": -2131644088,
+      "signals": {
+        "title": "INFO TERUPDATE GAME SLOT KINGAGUNG || RTP KINGAGUNG SELALU UPDATE TIAP MENIT !",
+        "text_length": 979,
+        "text_excerpt": "INFO TERUPDATE GAME SLOT KINGAGUNG || RTP KINGAGUNG SELALU UPDATE TIAP MENIT ! LIST RTP GAME SLOT TERUPDATE KINGAGUNG HARI INI !!! LOGIN DAFTAR Pragmatic Play PG Soft Habanero Joker Gaming Spadegaming JILI CQ9 No Limit City FastSpin Microgaming NET|ENT PlayStar TopTrend Gaming Live22 SBO Update RTP: Recent Hot Terbaru Recent Hot Terbaru Home Promosi Daftar Contact Hubungi Kami: Whatsapp : Klik Untuk Chat via WhatsApp Live Chat : Klik Untuk Chat via LiveChat x CQ9 RTP Slot Ini Sedang Rendah, Silahkan Untuk Memilih Slot Dengan RTP Yang Tinggi. x Tips Bermain Slot CQ9 Provider CQ9 Slot Game CQ9 Stake Bet 600 - 10K PAKAI POLA KHUSUS DARI KINGAGUNG TIPS 1 Lakukan Pola Dari Awal & Ulangi Jika Salah (Nyalakan Double Change Jika Ada) TIPS 2 Jika Sudah Mengalami Kekalahan Beruntun Istirahat 15 Menit & Lanjutkan Lagi TIPS 3 Selau Ikuti Pola Dari Kami Untuk Mendapatkan Hasil Terbaik ❮ ❯ Note: JIKA TERSEDIA / INGIN MEMBELI FITUR SPIN LAKUKAN POLA DIATAS SEBANYAK 2X DAFTAR MAIN",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [
+          "habanero",
+          "pg soft",
+          "pragmatic",
+          "rtp",
+          "slot"
+        ],
+        "favicon_url": "https://imbg.site/uploads/cf5c3621.webp",
+        "candidate_links": [
+          "https://ink.imbg.site/kingagung"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://gading389.space/deposit",
+      "final_url": "https://gading389.space/deposit",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:15:52 GMT",
+        "Content-Type": "text/html",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=x%2B8BNSWVx80ovg%2FcaP%2FanK88PJIK6LLN43uiipVZJlyOTxqTZObxvpftSsaTd1LY9Y0CENG9JN6ToefmymeO9nFVLYrNv2qB%2Bs%2FjG9FCuvaZmWGDefCCuGcl0zZgMyGE2i%2B%2BtV4htK0m6WdhKVk%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651f2e3382ef93c-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://gading389.space/deposit",
+          "status": 404
+        }
+      ],
+      "content_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "404 Not Found",
+        "text_length": 33,
+        "text_excerpt": "404 Not Found 404 Not Found nginx",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://gading389.space/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gading389\\gading389.space_20261205_161524\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gading389\\gading389.space_20261205_161524\\screenshots\\rtp_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

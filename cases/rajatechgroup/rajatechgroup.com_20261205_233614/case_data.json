@@ -1,0 +1,196 @@
+{
+  "seed_domain": "rajatechgroup.com",
+  "found_at": "2026-12-05T23:36:14+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "18.64.37.104",
+      "18.64.37.38",
+      "18.64.37.84",
+      "18.64.37.94"
+    ],
+    "AAAA": [],
+    "NS": [
+      "ns-1002.awsdns-61.net.",
+      "ns-127.awsdns-15.com.",
+      "ns-1399.awsdns-46.org.",
+      "ns-1975.awsdns-54.co.uk."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "abuse_email": "complaint@gname.com",
+    "created": "2026-01-25T17:06:09Z",
+    "updated": "2026-12-05T16:35:58Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/rajatechgroup.com"
+  },
+  "tls_sans": [
+    "*.rajatechgroup.com",
+    "rajatechgroup.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://rajatechgroup.com/",
+    "final_url": "https://rajatechgroup.com/",
+    "status_code": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:36:18 GMT",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "no-cache",
+      "domain": "rajatechgroup.com",
+      "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/rajaclub",
+      "Link": "</>; rel=preconnect; crossorigin=\"\"",
+      "Vary": "Accept-Encoding",
+      "X-Cache": "Miss from cloudfront",
+      "Via": "1.1 f575c9e60ef394d4c2f8bb9e6634e99c.cloudfront.net (CloudFront)",
+      "X-Amz-Cf-Pop": "CGK50-P3",
+      "X-Amz-Cf-Id": "WGTImkORyLnjbGpHY5lq5572Jt2OYHHijpod0UCHtd4Zp2qA_eJrOA=="
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rajatechgroup.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "f80bcb6240b9aef02b8af0b7a49ddc339f0e6d1fe05f427eb585ec8662914c6e",
+    "favicon_mmh3": -1935948640,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.rajaclubx.com/android/rajaclub_official_ct3.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.hrethe.com/image/web_back/landingPage/2025-12-02/1764650168234&FZT3Q6ZXSE&icon_88.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://rajatechgroup.com/link-alternatif",
+      "final_url": "https://rajatechgroup.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:36:20 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "rajatechgroup.com",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/rajaclub",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 2d60d4ff6f11a67be2d1a69124e053b6.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK50-P3",
+        "X-Amz-Cf-Id": "rzvWcpYfH3E-XL16oMBUw8VoIGAqYqbJN5aVJjwfqpySHvxLwoZF0A=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://rajatechgroup.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "48ee2a2b967c4b041833dd585dd3febcc092b95da0975f2129b998ad8dd3970f",
+      "favicon_mmh3": -1935948640,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.rajaclubx.com/android/rajaclub_official_ct3.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.hrethe.com/image/web_back/landingPage/2025-12-02/1764650168234&FZT3Q6ZXSE&icon_88.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://rajatechgroup.com/deposit",
+      "final_url": "https://rajatechgroup.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:36:22 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "rajatechgroup.com",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/rajaclub",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 50ce8c6767424eff592aafe3dd227324.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK50-P3",
+        "X-Amz-Cf-Id": "mvrb56kxD5IZacuvzPzdjL5ZhbwJ-mNIXYX19ED_xy3uF6kDUDIDhA=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://rajatechgroup.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "1985abe29e5144b80dbb273b0546261b2c309dfc7e6266d60e9577145d1bdd50",
+      "favicon_mmh3": -1935948640,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.rajaclubx.com/android/rajaclub_official_ct3.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.hrethe.com/image/web_back/landingPage/2025-12-02/1764650168234&FZT3Q6ZXSE&icon_88.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rajatechgroup\\rajatechgroup.com_20261205_233614\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

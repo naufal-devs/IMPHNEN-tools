@@ -1,0 +1,51 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_ga_G_ZKBVC1X78F_dan_gtm_KGCDGPL6_W8KL5Q5",
+    "template_cloaking_marketica2_envato",
+    "tautan_dom_bola234_dan_shortlink_cuttly"
+  ],
+  "cluster_domains": [
+    "summerwren.com",
+    "fighting.bolaterbulat.com",
+    "agamhokistore.com",
+    "github.jasminezheng.com",
+    "github.razza.io",
+    "loginlah.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "summerwren.com": "Seed HTTP 200; NS katja/will.ns.cloudflare.com; favicon mmh3 2016607764; GA G-ZKBVC1X78F, GTM-KGCDGPL6, GTM-W8KL5Q5; template Marketica2 Envato; menautkan fighting.bolaterbulat.com & asset CDN imagebank.b-cdn.net/AgentFolder/bola234/",
+    "fighting.bolaterbulat.com": "HTTP 200; judul identik 'Bola234 : Situs Judi Sbobet Terpercaya'; ditautkan langsung dari HTML summerwren.com; memuat tautan redirect https://cutt.ly/csbola234 dan https://plyin.org/bola234",
+    "agamhokistore.com": "HTTP 200; judul 'AGAMHOKI'; berbagi Google Analytics identik G-ZKBVC1X78F serta aset cloaking Marketica2 Envato (06_marketica2_myaccount_login_page.png)",
+    "github.jasminezheng.com": "HTTP 200; judul 'ADAGAMING168'; berbagi GTM identik GTM-KGCDGPL6 & GTM-W8KL5Q5 serta aset cloaking Marketica2 Envato (06_marketica2_myaccount_login_page.png)",
+    "github.razza.io": "HTTP 200; judul 'Daftar ADAGAMING168 Sekarang'; berbagi GTM identik GTM-KGCDGPL6 & GTM-W8KL5Q5 serta aset cloaking Marketica2 Envato",
+    "loginlah.pages.dev": "HTTP 200; judul 'JUDOLSLOT: Link Situs Slot Gacor Terbaru'; berbagi G-ZKBVC1X78F, GTM-KGCDGPL6, GTM-W8KL5Q5 serta aset Marketica2 Envato"
+  },
+  "mirror_domains": [
+    "https://summerwren.com/",
+    "https://fighting.bolaterbulat.com/",
+    "https://cutt.ly/csbola234",
+    "https://agamhokistore.com/",
+    "https://github.jasminezheng.com/",
+    "https://github.razza.io/",
+    "https://loginlah.pages.dev/"
+  ],
+  "ads_redirect_hops": [
+    "https://cutt.ly/csbola234 -> 301 https://tawk.to/chat/650c1ea1b1aaa13b7a7818bc/1harlfald (HTTP 200 CS LiveChat Bola234, ditautkan dari fighting.bolaterbulat.com)"
+  ],
+  "affiliate_trackers": [
+    "G-ZKBVC1X78F",
+    "GTM-KGCDGPL6",
+    "GTM-W8KL5Q5",
+    "Bing UET bat.bing.com",
+    "Pinterest s.pinimg.com",
+    "cutt.ly/csbola234"
+  ],
+  "legal_claims": [
+    "HTML beranda mengklaim 'SBOBET RESMI BERLISENSI', 'SBOBET RESMI & TERPERCAYA', serta klaim template 'This item is licensed 100% GPL' dan tautan '/licenses/standard', tanpa identitas badan hukum maupun nomor izin regulator perjudian"
+  ],
+  "judol_shot_url": "https://fighting.bolaterbulat.com/",
+  "cluster_shot_url": "https://loginlah.pages.dev/",
+  "ads_shot_url": "https://agamhokistore.com/",
+  "summary": "Situs summerwren.com (HTTP 200, NameCheap, Cloudflare NS katja/will, favicon mmh3 2016607764) mengoperasikan laman judi bola/SBOBET 'Bola234 : Situs Judi Sbobet Terpercaya' dengan teknik cloaking template Envato Marketica2 yang menyisipkan konten dan testimoni deposit/withdraw Bola234 serta aset imagebank.b-cdn.net/AgentFolder/bola234/. Situs ini tertaut langsung ke mirror identik fighting.bolaterbulat.com (serta rantai 301 cutt.ly/csbola234 -> LiveChat tawk.to Bola234) dan berbagi pelacak GA G-ZKBVC1X78F, GTM-KGCDGPL6, GTM-W8KL5Q5, serta aset Marketica2 yang sama dengan 4 domain klaster aktif lain (agamhokistore.com, github.jasminezheng.com, github.razza.io, loginlah.pages.dev)."
+}

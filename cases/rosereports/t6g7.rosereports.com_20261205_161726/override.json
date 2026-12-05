@@ -1,0 +1,15 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "content_tracker_favicon",
+    "apk_dan_infrastruktur"
+  ],
+  "cluster_domains": [
+    "34r22.com",
+    "34r33.com",
+    "34r44.com",
+    "t6g7.rosereports.com"
+  ],
+  "apk_or_store": false,
+  "apk_urls": []
+}

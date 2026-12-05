@@ -1,0 +1,103 @@
+{
+  "seed_domain": "77amanbola.xyz",
+  "found_at": "2026-12-05T23:00:48+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.63.155",
+      "172.67.147.61"
+    ],
+    "AAAA": [
+      "2606:4700:3031::ac43:933d",
+      "2606:4700:3036::6815:3f9b"
+    ],
+    "NS": [
+      "edna.ns.cloudflare.com.",
+      "memphis.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-07-13T23:01:14.0Z",
+    "updated": "2026-08-01T08:15:48.0Z",
+    "raw_url": "https://rdap.centralnic.com/xyz/domain/77amanbola.xyz"
+  },
+  "tls_sans": [
+    "*.77amanbola.xyz",
+    "77amanbola.xyz"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://77amanbola.xyz/",
+    "final_url": "https://77amanbola.xyz/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:00:53 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Bpx-Id": "1796486453027520191-1-75455-118-33",
+      "Cache-Control": "private",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Content-Security-Policy": "object-src  'none';     base-uri    'self';     form-action 'self' https:",
+      "Content-Security-Policy-Report-Only": "default-src 'self'; script-src 'nonce-AHBd+DS58colzmmlpYQHEA==' 'strict-dynamic' 'unsafe-eval' https: 'unsafe-inline'; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline' https:; font-src 'self' data: https:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' wss: https:; frame-src 'self' https:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Server": "cloudflare",
+      "Set-Cookie": "BPX-STICKY-SESSION=118; Path=/; HttpOnly; Secure; SameSite=Lax, MYSESSIONID=5be1u2gairhntsaessv3bibz; path=/; HttpOnly; SameSite=Lax",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Xss-Protection": "0",
+      "cf-cache-status": "DYNAMIC",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=TO0zQebp%2FVxwItekIGHvN6Cj7SkyDOZIdTVDBefixYVhfb7kZlICSf%2Bew%2Bgrls00o2rLz%2F9Ge3O8FeGd%2FUZR9inOIjX9mqUIO97yMHcu911umNJYIpmT%2B8nqukQou5SpenVw6XJgH2so2jMnpg%3D%3D\"}]}",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65444293e97f02d-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://77amanbola.xyz/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "8137cfb68a3ac222852090082d0eb6f71b3828d2c4f6f112c12f02647095d290",
+    "favicon_mmh3": 69859176,
+    "signals": {
+      "title": "AMANBOLA | Taruhan Bola Online, Mix Parlay & Live Betting 2026",
+      "text_length": 4313,
+      "text_excerpt": "AMANBOLA | Taruhan Bola Online, Mix Parlay & Live Betting 2026 {{ getGameMenuDisplayNameByLang(menus[key][0]) }} Taruhan Bola Online di AMANBOLA untuk Liga Domestik dan Internasional Sportsbook AMANBOLA menampilkan jadwal pertandingan, waktu kick-off, odds, dan pilihan pasar taruhan untuk berbagai liga sepak bola domestik dan internasional. Rincian setiap laga dapat dilihat di halaman pertandingan, dengan pilihan pasar yang berbeda sesuai laga dan kompetisinya. Setiap pasar menggunakan periode tertentu untuk menentukan hasil taruhan. Pasar babak pertama mengacu pada skor saat jeda, sedangkan pasar waktu normal umumnya mencakup 90 menit beserta tambahan waktu. Pada laga sistem gugur, ketentuan masing-masing pasar menentukan apakah perpanjangan waktu atau adu penalti ikut dihitung. Membaca Odds dan Memahami Pasar Handicap, Over/Under, serta Live Betting Odds desimal menunjukkan nilai pengembalian jika pilihan menang. Sebagai ilustrasi, taruhan Rp10.000 pada odds 1,85 menghasilkan pengembalian Rp18.500, termasuk nominal taruhan awal. Pada pasar handicap, penyesuaian gol diterapkan pada skor untuk menentukan hasil taruhan. Tim dengan handicap −1,5 perlu menang dengan selisih minimal dua gol. Jika tim tersebut menang 2–1, pilihan handicap −1,5 kalah karena selisihnya hanya satu gol. Pasar over/under dihitung berdasarkan total gol kedua tim pada periode yang ditentukan. Jika garisnya 2,5 dan skor berakhir 2–1, total tiga gol membuat pilihan over menang. Satu laga dapat memiliki beberapa garis total gol, sehingga angka pada tiket menentukan cara hasilnya dihitung. Pada live betting, pasar dibuka saat pertandingan berlangsung. Skor, waktu yang tersisa, dan kejadian di lapangan dapat memengaruhi odds serta ketersediaan pasar. Rincian tiket mencantumkan pertandingan, periode, dan odds untuk pilihan tersebut. Cara Kerja Mix Parlay dan Penyelesaian Setiap Pilihan dalam Satu Tiket Mix parlay menggabungkan beberapa pilihan taruhan dalam satu tiket. Sebuah tiket, misalnya, dapat memuat pilihan hasil pertandingan pada laga pertama, total gol pada laga kedua, dan handicap pada laga ketiga. Setiap pilihan dinilai menurut aturan pasarnya. Jika salah satu pilihan kalah, tiket parlay pada umumnya ikut kalah. Laga yang ditunda atau pilihan yang dinyatakan batal dapat mengubah perhitungan tiket sesuai ketentuan yang berlaku. Untuk memahami hasilnya, periksa setiap pilihan berdasarkan jenis pasar, periode pertandingan, serta garis handicap atau total gol yang tercantum. Pilihan Olahraga dan Aturan Dasar Live Casino, Poker, serta Slot Online Selain sepak bola, sportsbook AMANBOLA menampilkan cabang olahraga lain sesuai jadwal dan pasar yang tersedia. Dasar perhitungannya mengikuti aturan tiap cabang. Dalam olahraga yang menggunakan set, misalnya, pasar satu set mengacu pada hasil set tersebut, sedangkan pasar pertandingan mengacu pada hasil keseluruhan laga. Di kategori live casino, hasil ronde baccarat mengikuti nilai kartu pada tangan Player dan Banker. Pada roulette, hasil ditentukan oleh nomor tempat bola berhenti. Aturan poker bergantung pada varian yang dimainkan, sementara tabel pembayaran slot menjelaskan kombinasi simbol dan ketentuan fitur setiap permainan. Ketentuan Promo, Akses Perangkat, dan Layanan Pelanggan AMANBOLA 24 Jam Halaman promo AMANBOLA memuat penawaran yang sedang berlaku, seperti bonus pendaftaran, bonus deposit, atau cashback, sesuai ketersediaan. Setiap penawaran memiliki masa berlaku, ketentuan kelayakan, dan aturan penarikan. Jika persyaratan taruhan tercantum sebesar 5x, periksa apakah pengali tersebut dihitung dari nilai bonus saja atau dari gabungan deposit dan bonus. Batas penarikan dan pengecualian pasar juga dapat memengaruhi jumlah saldo yang bisa ditarik. AMANBOLA dapat diakses melalui browser di Android, iPhone, tablet, dan komputer. Jadwal pertandingan tersedia di menu sportsbook, ketentuan penawaran dapat dibaca di halaman promo, dan riwayat transaksi dapat diperiksa melalui menu akun. Layanan pelanggan tersedia 24 jam untuk pertanyaan seputar akun, transaksi, dan aturan permainan. Jika pertanyaan berkaitan dengan tiket atau transaksi tertentu, waktu kejadian dan nomor referensi dapat membantu petugas menelusurinya. © Copyright 2022 AmanBola ™ - All Right Reserved. Chat with us , powered by LiveChat Live Chat Register",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "deposit",
+        "slot"
+      ],
+      "favicon_url": "https://77amanbola.xyz/Images/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\77amanbola\\77amanbola.xyz_20261205_230048\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

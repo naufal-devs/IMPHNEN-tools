@@ -1,0 +1,235 @@
+{
+  "seed_domain": "vaai.la",
+  "found_at": "2026-12-05T23:23:26+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.61.116",
+      "172.67.209.157"
+    ],
+    "AAAA": [
+      "2606:4700:3031::6815:3d74",
+      "2606:4700:3033::ac43:d19d"
+    ],
+    "NS": [
+      "rihana.ns.cloudflare.com.",
+      "roan.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": [
+      "google-site-verification=W-yUGMl3VVHU3-cb_l22tSGGOIzBnU8L_r8jolLGyqY",
+      "yandex-verification: 8aa511a1d955d5d2"
+    ]
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/vaai.la",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "*.vaai.la",
+    "vaai.la"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://vaai.la/",
+    "final_url": "https://vaai.la/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:23:31 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "X-Powered-By": "PHP/8.5.2",
+      "Set-Cookie": "PHPSESSID=9fd4edb06b41198cb2617e697afddcac; path=/",
+      "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "Pragma": "no-cache",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+      "Access-Control-Allow-Headers": "Content-Type, Authorization",
+      "Access-Control-Max-Age": "0",
+      "Access-Control-Allow-Credentials": "true",
+      "X-UA-Compatible": "IE=Edge,chrome=1",
+      "X-Served-By": "vaai.la",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=yatBUmnFxhBC%2Fk0vxylMT7ndHKh8X6xi2pjTzRFZIpBvAHsR7DF7PBJhK05rOM3MxSEv2s7VwK4kGEAvmVYMkBAoFe8wY%2BuvAnP%2BtcWA3uGi1MH%2FAyCZCoJqMl6Ekmh4cxdPjIb%2B\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "vary": "accept-encoding",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65465529b9ca030-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://vaai.la/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "d6d91bb953d7aa79fa8d1844ec8c767fa6b2df2c65cbc8127cff063427b5f47e",
+    "favicon_mmh3": -2071127924,
+    "signals": {
+      "title": "Encurtador de URL com QR Code e Métricas - vaai.la",
+      "text_length": 2026,
+      "text_excerpt": "Encurtador de URL com QR Code e Métricas - vaai.la vaai.la Início Métricas QR Code WhatsApp Reportar URL Idioma Português Inglês Espanhol Francês Árabe Bengali Hindi Indonésio Russo Chinês Encurte URLs em segundos Transforme links longos em URLs curtas e memoráveis. Rápido, seguro e gratuito. URL Longa Personalizar URL (opcional) vaai.la/ Use apenas letras, números, - e _ (3-30 caracteres) Encurtar Agora 🎉 Seu link encurtado: Copiar Gerar QR Por que usar o vaai.la? Mais do que um simples encurtador ⚡ Rápido Encurte URLs em menos de 1 segundo. Interface simples e intuitiva. 🔒 Seguro Proteção contra links maliciosos e sistema de reportes de URLs suspeitas. 📊 Rastreável Acompanhe cliques, origens e dispositivos em tempo real. Como funciona 1 Cole sua URL Copie e cole o link longo que deseja encurtar 2 Personalize (opcional) Escolha um nome personalizado ou deixe automático 3 Compartilhe Copie o link curto e compartilhe onde quiser Métricas em tempo real Acompanhe seus links Veja estatísticas detalhadas de cada link encurtado 127K Links criados 2.5M Cliques totais 98% Tempo de atividade 15K Usuários ativos Ações rápidas Acesse as principais ferramentas em um clique Encurtar Crie uma URL curta e fácil de lembrar para compartilhar em mensagens, campanhas e redes sociais. Métricas Confira cliques, datas de atividade e detalhes do destino para entender o resultado de cada link. QR Code Transforme qualquer link em QR Code para impressos, eventos, menus e acesso rápido no celular. WhatsApp Monte links diretos do WhatsApp com mensagens prontas para suporte, vendas e conversas rápidas. Desencurtar Revele o destino final de links encurtados antes de abrir URLs suspeitas ou desconhecidas. Reportar Envie links suspeitos para análise e ajude a manter o vaai.la mais seguro para todos. Pronto para começar? Encurte sua primeira URL em segundos Encurtar Agora vaai.la Encurtador de URLs rápido e seguro Desencurtar Termos de Uso Privacidade Contato © 2026 vaai.la. Todos os direitos reservados. Created by toolz.at",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [
+          "GTM-KS8HFXWT"
+        ],
+        "google_adsense": [
+          "ca-pub-4372050191101810"
+        ],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://vaai.la/public/assets/images/icon/apple-icon-57x57.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://vaai.la/link-alternatif",
+      "final_url": "https://vaai.la/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:23:34 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "X-Powered-By": "PHP/8.5.2",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type, Authorization",
+        "Access-Control-Max-Age": "0",
+        "Access-Control-Allow-Credentials": "true",
+        "X-UA-Compatible": "IE=Edge,chrome=1",
+        "X-Served-By": "vaai.la",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=IKJyfj9guxVVMDMguyNvvMUuVM8%2BBF5G34lcuozYYTP7g7lv142uY00FAL4%2FxgOHSk%2Ff2%2BWpaHsDBCm%2FgrN45GTCu1vnMAnJBlz%2BsMulkduAMKBaUJhpJFhI3ANdA5Xohq%2FsBLps\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "vary": "accept-encoding",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a6546565aa608988-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://vaai.la/link-alternatif",
+          "status": 301
+        },
+        {
+          "url": "https://vaai.la/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "d6d91bb953d7aa79fa8d1844ec8c767fa6b2df2c65cbc8127cff063427b5f47e",
+      "favicon_mmh3": -2071127924,
+      "signals": {
+        "title": "Encurtador de URL com QR Code e Métricas - vaai.la",
+        "text_length": 2026,
+        "text_excerpt": "Encurtador de URL com QR Code e Métricas - vaai.la vaai.la Início Métricas QR Code WhatsApp Reportar URL Idioma Português Inglês Espanhol Francês Árabe Bengali Hindi Indonésio Russo Chinês Encurte URLs em segundos Transforme links longos em URLs curtas e memoráveis. Rápido, seguro e gratuito. URL Longa Personalizar URL (opcional) vaai.la/ Use apenas letras, números, - e _ (3-30 caracteres) Encurtar Agora 🎉 Seu link encurtado: Copiar Gerar QR Por que usar o vaai.la? Mais do que um simples encurtador ⚡ Rápido Encurte URLs em menos de 1 segundo. Interface simples e intuitiva. 🔒 Seguro Proteção contra links maliciosos e sistema de reportes de URLs suspeitas. 📊 Rastreável Acompanhe cliques, origens e dispositivos em tempo real. Como funciona 1 Cole sua URL Copie e cole o link longo que deseja encurtar 2 Personalize (opcional) Escolha um nome personalizado ou deixe automático 3 Compartilhe Copie o link curto e compartilhe onde quiser Métricas em tempo real Acompanhe seus links Veja estatísticas detalhadas de cada link encurtado 127K Links criados 2.5M Cliques totais 98% Tempo de atividade 15K Usuários ativos Ações rápidas Acesse as principais ferramentas em um clique Encurtar Crie uma URL curta e fácil de lembrar para compartilhar em mensagens, campanhas e redes sociais. Métricas Confira cliques, datas de atividade e detalhes do destino para entender o resultado de cada link. QR Code Transforme qualquer link em QR Code para impressos, eventos, menus e acesso rápido no celular. WhatsApp Monte links diretos do WhatsApp com mensagens prontas para suporte, vendas e conversas rápidas. Desencurtar Revele o destino final de links encurtados antes de abrir URLs suspeitas ou desconhecidas. Reportar Envie links suspeitos para análise e ajude a manter o vaai.la mais seguro para todos. Pronto para começar? Encurte sua primeira URL em segundos Encurtar Agora vaai.la Encurtador de URLs rápido e seguro Desencurtar Termos de Uso Privacidade Contato © 2026 vaai.la. Todos os direitos reservados. Created by toolz.at",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [
+            "GTM-KS8HFXWT"
+          ],
+          "google_adsense": [
+            "ca-pub-4372050191101810"
+          ],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://vaai.la/public/assets/images/icon/apple-icon-57x57.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://vaai.la/deposit",
+      "final_url": "https://vaai.la/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:23:37 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "X-Powered-By": "PHP/8.5.2",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Methods": "GET, POST, PUT, PATCH, DELETE, OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type, Authorization",
+        "Access-Control-Max-Age": "0",
+        "Access-Control-Allow-Credentials": "true",
+        "X-UA-Compatible": "IE=Edge,chrome=1",
+        "X-Served-By": "vaai.la",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iq3yq18XmNI5rXOX%2BjOTmjP8yI%2Bw8ZFrY73e3sMFBZe9B0TU%2BsaxggNmGP7Ukal%2BPOkNCGWH3Nw26%2BkBiKkMS0L4jgkH1Q%2FIJ2XeS66jIcOymja9PNhcclaqbXoluXSWZT6GewUe\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "vary": "accept-encoding",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a6546577ff939fd3-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://vaai.la/deposit",
+          "status": 301
+        },
+        {
+          "url": "https://vaai.la/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "d6d91bb953d7aa79fa8d1844ec8c767fa6b2df2c65cbc8127cff063427b5f47e",
+      "favicon_mmh3": -2071127924,
+      "signals": {
+        "title": "Encurtador de URL com QR Code e Métricas - vaai.la",
+        "text_length": 2026,
+        "text_excerpt": "Encurtador de URL com QR Code e Métricas - vaai.la vaai.la Início Métricas QR Code WhatsApp Reportar URL Idioma Português Inglês Espanhol Francês Árabe Bengali Hindi Indonésio Russo Chinês Encurte URLs em segundos Transforme links longos em URLs curtas e memoráveis. Rápido, seguro e gratuito. URL Longa Personalizar URL (opcional) vaai.la/ Use apenas letras, números, - e _ (3-30 caracteres) Encurtar Agora 🎉 Seu link encurtado: Copiar Gerar QR Por que usar o vaai.la? Mais do que um simples encurtador ⚡ Rápido Encurte URLs em menos de 1 segundo. Interface simples e intuitiva. 🔒 Seguro Proteção contra links maliciosos e sistema de reportes de URLs suspeitas. 📊 Rastreável Acompanhe cliques, origens e dispositivos em tempo real. Como funciona 1 Cole sua URL Copie e cole o link longo que deseja encurtar 2 Personalize (opcional) Escolha um nome personalizado ou deixe automático 3 Compartilhe Copie o link curto e compartilhe onde quiser Métricas em tempo real Acompanhe seus links Veja estatísticas detalhadas de cada link encurtado 127K Links criados 2.5M Cliques totais 98% Tempo de atividade 15K Usuários ativos Ações rápidas Acesse as principais ferramentas em um clique Encurtar Crie uma URL curta e fácil de lembrar para compartilhar em mensagens, campanhas e redes sociais. Métricas Confira cliques, datas de atividade e detalhes do destino para entender o resultado de cada link. QR Code Transforme qualquer link em QR Code para impressos, eventos, menus e acesso rápido no celular. WhatsApp Monte links diretos do WhatsApp com mensagens prontas para suporte, vendas e conversas rápidas. Desencurtar Revele o destino final de links encurtados antes de abrir URLs suspeitas ou desconhecidas. Reportar Envie links suspeitos para análise e ajude a manter o vaai.la mais seguro para todos. Pronto para começar? Encurte sua primeira URL em segundos Encurtar Agora vaai.la Encurtador de URLs rápido e seguro Desencurtar Termos de Uso Privacidade Contato © 2026 vaai.la. Todos os direitos reservados. Created by toolz.at",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [
+            "GTM-KS8HFXWT"
+          ],
+          "google_adsense": [
+            "ca-pub-4372050191101810"
+          ],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://vaai.la/public/assets/images/icon/apple-icon-57x57.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\vaai\\vaai.la_20261205_232326\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

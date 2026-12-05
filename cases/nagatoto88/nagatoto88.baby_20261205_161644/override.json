@@ -1,0 +1,42 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "rel_canonical_nagatoto88_com",
+    "livechat_tawkto_6708045eaf33b684b7505937",
+    "tautan_amp_nagatoto_rank_1_dan_redirect_danau_xyz",
+    "tracker_G_003626_dan_judul_dom_identik"
+  ],
+  "cluster_domains": [
+    "nagatoto88.baby",
+    "nagatoto88.com",
+    "nagatoto-rank-1.pages.dev",
+    "danau.xyz"
+  ],
+  "cluster_domain_details": {
+    "nagatoto88.baby": "Seed HTTP 200; NS jaziel/ryleigh.ns.cloudflare.com; rel=canonical https://nagatoto88.com/; GA G-003626; LiveChat tawk.to/chat/6708045eaf33b684b7505937/1i9rl2539; menautkan nagatoto-rank-1.pages.dev",
+    "nagatoto88.com": "HTTP 200; target eksplisit rel=canonical; judul identik NAGATOTO88; LiveChat identik tawk.to/chat/6708045eaf33b684b7505937/1i9rl2539; menautkan nagatoto-rank-1.pages.dev",
+    "nagatoto-rank-1.pages.dev": "HTTP 200 (Cloudflare Pages); judul identik NAGATOTO88; ditautkan langsung dari DOM nagatoto88.baby dan nagatoto88.com; memuat tombol redirect https://danau.xyz/LdCZEK dan nagatoto88.com",
+    "danau.xyz": "Shortlink aktif https://danau.xyz/LdCZEK pada nagatoto-rank-1.pages.dev yang melakukan redirect 301/302 berantai menuju https://nagatoto88.baby/register (HTTP 200)"
+  },
+  "mirror_domains": [
+    "https://nagatoto88.baby/",
+    "https://nagatoto88.com/",
+    "https://nagatoto-rank-1.pages.dev/",
+    "https://danau.xyz/LdCZEK",
+    "https://nagatoto88.baby/register"
+  ],
+  "ads_redirect_hops": [
+    "https://danau.xyz/LdCZEK -> 301 https://danau.xyz/LdCZEK/ -> 302 https://nagatoto88.baby/register (HTTP 200, 3 hop dari halaman AMP nagatoto-rank-1.pages.dev)"
+  ],
+  "affiliate_trackers": [
+    "G-003626",
+    "danau.xyz/LdCZEK",
+    "tawk.to/chat/6708045eaf33b684b7505937/1i9rl2539"
+  ],
+  "apk_or_store": false,
+  "apk_urls": [],
+  "judol_shot_url": "https://nagatoto-rank-1.pages.dev/",
+  "cluster_shot_url": "https://nagatoto88.com/",
+  "ads_shot_url": "https://nagatoto88.baby/register",
+  "summary": "Situs nagatoto88.baby (HTTP 200, NameCheap, Cloudflare NS jaziel/ryleigh) mengoperasikan portal togel dan judi daring NAGATOTO88 (SBOBET Sportsbook, Sabung Ayam, Slot, dan 27+ pasaran togel aktif seperti Bullseye, Cambodia, China, Hongkong, Malaysia) dengan logo bank/e-wallet BCA, BRI, BNI, Mandiri, OVO, dan GOPAY. Domain ini memiliki rel=canonical ke mirror identik nagatoto88.com (judul, LiveChat tawk.to 6708045eaf33b684b7505937, dan tautan nagatoto-rank-1.pages.dev identik), serta rantai redirect 301/302 dari shortlink AMP https://danau.xyz/LdCZEK menuju https://nagatoto88.baby/register."
+}

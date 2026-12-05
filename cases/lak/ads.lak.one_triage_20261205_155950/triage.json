@@ -1,0 +1,49 @@
+{
+  "domain": "ads.lak.one",
+  "etld1": "lak.one",
+  "source_url": "https://ads.lak.one/sumba79/",
+  "checked_at": "2026-12-05T15:59:50+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://ads.lak.one/",
+    "final_url": "https://ads.lak.one/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://ads.lak.one/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -1772515551,
+    "signals": {
+      "title": "",
+      "text_length": 12,
+      "text_excerpt": "NOTFOUND 404",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://ads.lak.one/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

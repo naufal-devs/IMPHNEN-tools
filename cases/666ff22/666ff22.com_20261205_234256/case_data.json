@@ -1,0 +1,103 @@
+{
+  "seed_domain": "666ff22.com",
+  "found_at": "2026-12-05T23:42:56+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.10.146",
+      "104.18.11.146"
+    ],
+    "AAAA": [
+      "2606:4700::6812:a92",
+      "2606:4700::6812:b92"
+    ],
+    "NS": [
+      "rex.ns.cloudflare.com.",
+      "sarah.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-05-10T17:00:49Z",
+    "updated": "2026-12-05T16:42:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/666ff22.com"
+  },
+  "tls_sans": [
+    "666ff22.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://666ff22.com/",
+    "final_url": "https://s6g1.ptiemployment.com/?_ts=%3D%3DgMyUSM1kTO3UTO4QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:43:00 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a65481dfad76b809-CGK",
+      "CF-Cache-Status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=l3fSmKDFNXdU0j6yiPFNNE9C10sYO72e6y82T4TmLdfWxH838vGWtx6fovSlpmY8wfrmuCwxqgIXsqQiR65Y1Go7HZsrHbNEZDZO1pwH2hPE77LwUk5P%2BUkCSCO6c7DridS6pKJun5tx1IF88RncAv5O%2BQ8r\"}]}",
+      "Age": "78",
+      "Cache-Control": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+      "Server": "cloudflare",
+      "X-Cache-Date": "Sat, 05 Dec 2026 16:41:41 GMT",
+      "X-Cache-Source": "INDEX-PAGE",
+      "X-Cache-Status": "HIT",
+      "X-Data-Time": "9ms",
+      "X-From": "R2",
+      "X-Original-Cache-Control": "no-cache",
+      "X-R2-Path": "v109/index.html",
+      "X-Version": "v109",
+      "Content-Encoding": "br",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://666ff22.com/",
+        "status": 302
+      },
+      {
+        "url": "https://s6g1.ptiemployment.com/?_ts=%3D%3DgMyUSM1kTO3UTO4QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "content_sha256": "8668c8f58f14d02f82a50c535874c3c7c5e047deb82e1394d1806cbc14f816b5",
+    "favicon_mmh3": -77954613,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://s6g1.ptiemployment.com/upload-buckets/s3/app-icon/4915273/1789712335210e65643ec-111c-4246-af34-38a9d565b023/APPicon.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\666ff22\\666ff22.com_20261205_234256\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "seed_domain": "citibet88sui.site",
+  "found_at": "2026-12-06T00:34:02+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.47.180",
+      "172.67.171.202"
+    ],
+    "AAAA": [
+      "2606:4700:3033::6815:2fb4",
+      "2606:4700:3033::ac43:abca"
+    ],
+    "NS": [
+      "lady.ns.cloudflare.com.",
+      "norm.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameSilo, LLC",
+    "abuse_email": "abuse@namesilo.com",
+    "created": "2026-07-29T12:28:24.848Z",
+    "updated": "2026-12-05T13:27:38.403Z",
+    "raw_url": "https://rdap.radix.host/rdap/domain/citibet88sui.site"
+  },
+  "tls_sans": [
+    "*.citibet88sui.site",
+    "citibet88sui.site"
+  ],
+  "crtsh_domains": [
+    "citibet88sui.site"
+  ],
+  "home": {
+    "requested_url": "https://citibet88sui.site/",
+    "final_url": "https://citibet88sui.site/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 17:18:51 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Set-Cookie": "AWSALBTG=QYe/GGrtFwd+wPFlhCCVGRpcQFgFQoVNYQUMjV5nm10kNmzk/OdZ43gxsgTlvxnZw3gI5L16gLQtqtHyjCVOVSnDjxfLYstsH19uPk/KDwI7mOQyqE0D//IlkulUdLDjHiz+4R3TDMF7OfYScXXDr0SMd8hRGD35qIdo2aXWbU5VpAHQ48A=; Expires=Sat, 12 Dec 2026 17:18:51 GMT; Path=/, AWSALBTGCORS=QYe/GGrtFwd+wPFlhCCVGRpcQFgFQoVNYQUMjV5nm10kNmzk/OdZ43gxsgTlvxnZw3gI5L16gLQtqtHyjCVOVSnDjxfLYstsH19uPk/KDwI7mOQyqE0D//IlkulUdLDjHiz+4R3TDMF7OfYScXXDr0SMd8hRGD35qIdo2aXWbU5VpAHQ48A=; Expires=Sat, 12 Dec 2026 17:18:51 GMT; Path=/; SameSite=None, AWSALB=DPlB4yNakcWNBwMRCB+dvgeTSy84IL5iv7mShRve//bMRw39PhdcUhheNB8s1bvtY8oTaD/FaK521JaXBYSI/PeUo0g5V0vNjGtAtDwLdL4vWUzx1kOFPmI1A+An; Expires=Sat, 12 Dec 2026 17:18:51 GMT; Path=/, AWSALBCORS=DPlB4yNakcWNBwMRCB+dvgeTSy84IL5iv7mShRve//bMRw39PhdcUhheNB8s1bvtY8oTaD/FaK521JaXBYSI/PeUo0g5V0vNjGtAtDwLdL4vWUzx1kOFPmI1A+An; Expires=Sat, 12 Dec 2026 17:18:51 GMT; Path=/; SameSite=None, ASP.NET_SessionId=wgasxu1hfi0fzzoeqoz5ycjj; path=/; HttpOnly; SameSite=Lax, ASP.NET_SessionId=wgasxu1hfi0fzzoeqoz5ycjj; path=/; HttpOnly; SameSite=Lax, __RequestVerificationToken=7TsulM7omfQJe1mDGVTDBrQoWPc01QRHj9zg0eNEQ8mQRl9RJkMcLp75YYy3uDxaWRdSHV1eU7mvVZX8odkK0Lp5eYM1; path=/; HttpOnly",
+      "Cache-Control": "private, s-maxage=0",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Tf6tpoL92%2FH0ilVLALv4tf%2BTcEtz95McJKfCQU1iftjjauLWnaK3YBEZ%2BRQO1GJ92dwFeXAudm0a4EwiRgqrDDjofpfYsD9%2FvFvRw7omtFt%2FzsNrs5wG1dAErZGYMlp5DjeZP6wSbvXRwGz9stsn7Q%3D%3D\"}]}",
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-Content-Type-Options": "nosniff",
+      "X-Xss-Protection": "1; mode=block",
+      "SERVER": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a654b663ce0144b5-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://citibet88sui.site/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "040e9b82b037977e1ca44db9080a11b562377f9354d6cd1c7242015d7715f8dd",
+    "favicon_mmh3": 1615184236,
+    "signals": {
+      "title": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini",
+      "text_length": 5754,
+      "text_excerpt": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya! Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari CITIBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 05-Des-2026 dari 20.33.56 sampai 06-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 05-Des-2026 dari 20.34.23 sampai 06-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MARBLEX pada 31-Jul-2026 dari 00.00.00 sampai 31-Jul-2027 00.00.00. Selama waktu ini, MARBLEX permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Min, 06-Des-2026 00.18.51 Jackpot Play IDR Nex4D Pools Day Live Draw\r\n                    Sab, 05-Des-2026 00.00.00 Game Populer MAIN Speed Baccarat L41 MAIN Mahjong Wins 3 – Black Scatter MAIN Bang Zeus Super Scatter MAIN MAHJONG ANY MAIN Mahjong Legend MAIN Poker Win MAIN Wild Bounty Showdown MAIN DJ BOOM BOOM MAIN SUPER ELEMENTS 2 MAIN MAHJONG 5 DRAGONS MAIN PINATA 1000 MAIN Duck Hunters MAIN BANDITO RETURNS MAIN Lucky Neko MAIN Mahjong MaxWin MAIN Roma MAIN SuperNiubiDeluxe MAIN Royale House MAIN Roma Legacy MAIN Legacy of Kong Maxways Video Slots Popular PEMENANG MESIN SLOT gacco****8 IDR 34,251,200.00 Sweet Bonanza 2500 seks****s IDR 16,356,600.00 Gates of Olympus Super Scatter j****2 IDR 5,980,000.00 Big Bass Football Bonanza iyas****i IDR 5,075,420.00 Gates of Olympus 2500 kamuna****2 IDR 4,978,800.00 Gates of Olympus 2500 seks****s IDR 4,896,400.00 Gates of Olympus Super Scatter h***y IDR 4,451,200.00 Mahjong Wins Triple Pot jpj****k IDR 4,380,800.00 Sweet Bonanza 2500 j****2 IDR 4,072,000.00 Big Bass Football Bonanza j****2 IDR 3,488,000.00 Big Bass Football Bonanza COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis CITIBET88 App Nikmati berbagai permainan dalam satu genggaman CITIBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh CITIBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. Kebijaksanaan Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Dukungan citibet88 Agencitibet88 Komunitas TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 CITIBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam × PARTNER RESMI AUTO NAIK DERAJAT! Simpan Shortcut CITIBET88 Untuk Akses Sekali Klik 📱 Simpan Shortcut TEMUKAN KAMI DI PENCARIAN GOOGLE KETIK : CITIBET88 OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM cb88_nxbot",
+      "trackers": {
+        "google_analytics": [
+          "G-T9MGEMJYS7"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://d32j6o160xr4gf.cloudfront.net/citibet88-32bit.apk",
+        "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk"
+      ],
+      "keywords_found": [
+        "deposit",
+        "gacor",
+        "maxwin",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://api2-ct8.imgnxb.com/images/mgmpoo9owfe/favicon_cab41b3e-ddd6-4e2a-9ba0-268300ab425e_1796479607283.png",
+      "candidate_links": [
+        "https://citibet88sui.site/#",
+        "https://vpn88.online/citibet88-rtp",
+        "https://vpn88.online/multibet88-daftar"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://citibet88sui.site/link-alternatif",
+      "final_url": "https://citibet88sui.site/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 13:27:48 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=1tP/+tm5/K4FGZGmZDA12D7inosTFl8/95rMtV4+1BKu9RR+ZvYO6Q9gGyAdeVUdkva+Omcy9HZumQkXrCpsmQr92VNQCqLPCLiHhP1JSDy6fi64A5e04giOSMV9yTH3ioEJZqpOm2xS3qkLcdkzUPW3zccWEgjVhWVcVv9NoV0mlejBUCs=; Expires=Sat, 12 Dec 2026 13:27:48 GMT; Path=/, AWSALBTGCORS=1tP/+tm5/K4FGZGmZDA12D7inosTFl8/95rMtV4+1BKu9RR+ZvYO6Q9gGyAdeVUdkva+Omcy9HZumQkXrCpsmQr92VNQCqLPCLiHhP1JSDy6fi64A5e04giOSMV9yTH3ioEJZqpOm2xS3qkLcdkzUPW3zccWEgjVhWVcVv9NoV0mlejBUCs=; Expires=Sat, 12 Dec 2026 13:27:48 GMT; Path=/; SameSite=None, AWSALB=J+7bJoWa5DIX2q8wt4u7gLCqjAtGLlkSI7JHPDJwfXYQxATWSXy0QEG7FE5AuswtV+9ZCK/3at/ZQwgNqFUwyd6QsfsKA7RLhScGRdYZAieUCZ4vacY8WHDsIvfS; Expires=Sat, 12 Dec 2026 13:27:48 GMT; Path=/, AWSALBCORS=J+7bJoWa5DIX2q8wt4u7gLCqjAtGLlkSI7JHPDJwfXYQxATWSXy0QEG7FE5AuswtV+9ZCK/3at/ZQwgNqFUwyd6QsfsKA7RLhScGRdYZAieUCZ4vacY8WHDsIvfS; Expires=Sat, 12 Dec 2026 13:27:48 GMT; Path=/; SameSite=None, __RequestVerificationToken=zUimctqi4sumixdiUBnEoCfVrYse3qrPB5GufDkLOz7sOZ1HyVgvdu3i4oG32EpvsAFa1LTNhwSRMcyodTJUaR1JEMM1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=x59n17itcKKNWSjD1STagzwUZ83Gh4z%2B11ZBfy8%2FbAa%2FeasOTt3SrTIixzKZm8qH1vovzSe0QYgbIHCsY1vl3aaWyhOEZUtiK1olzGiPcad%2FhX39xw%2FsB%2BXqDZ822rvNWeOZQuQrW2eLhD1sXlC3kA%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a65363f0a8079e2e-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://citibet88sui.site/link-alternatif",
+          "status": 302
+        },
+        {
+          "url": "https://citibet88sui.site/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "44447026ae3e2fbb1133c502cb193e097f54704793285fb8990caed9d668f030",
+      "favicon_mmh3": 1615184236,
+      "signals": {
+        "title": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini",
+        "text_length": 5778,
+        "text_excerpt": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya! Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari CITIBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MARBLEX pada 31-Jul-2026 dari 00.00.00 sampai 31-Jul-2027 00.00.00. Selama waktu ini, MARBLEX permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 20.27.48 Jackpot Play IDR TOTO36 Day Live Draw\r\n                    Sab, 05-Des-2026 00.00.00 Game Populer MAIN Speed Baccarat L41 MAIN Fortune Gems 500 MAIN Bang Zeus Super Scatter MAIN Mahjong Ways MAIN Fortune Garuda 1000 MAIN Gates of Olympus 1000 MAIN Goyang Gaib MAIN Sweet Bonanza Xmas 2500 MAIN Bang Gacor 1000 MAIN Wild Bandito MAIN Koi Gate MAIN Duck Hunters MAIN Gates of Olympus Roulette MAIN The Crypt MAIN Mahjong Wins Triple Pot MAIN Roma MAIN SuperNiubiDeluxe MAIN Royale House MAIN Fiery Sevens MAIN Legacy of Kong Maxways Video Slots Popular PEMENANG MESIN SLOT gacco****8 IDR 34,251,200.00 Sweet Bonanza 2500 seks****s IDR 16,356,600.00 Gates of Olympus Super Scatter kamuna****2 IDR 4,978,800.00 Gates of Olympus 2500 seks****s IDR 4,896,400.00 Gates of Olympus Super Scatter jpj****k IDR 4,380,800.00 Sweet Bonanza 2500 benn****0 IDR 3,392,000.00 Gates of Olympus 1000 kamuna****2 IDR 3,146,000.00 Gates of Olympus 2500 ripan****a IDR 2,821,800.00 Gates of Olympus 1000 patka****1 IDR 2,751,900.00 Mahjong Wins 3 – Black Scatter 177na****a IDR 2,733,250.00 Gates of Olympus 1000 COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis CITIBET88 App Nikmati berbagai permainan dalam satu genggaman CITIBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh CITIBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. Kebijaksanaan Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Dukungan citibet88 Agencitibet88 Komunitas TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 CITIBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam × PARTNER RESMI AUTO NAIK DERAJAT! Simpan Shortcut CITIBET88 Untuk Akses Sekali Klik 📱 Simpan Shortcut TEMUKAN KAMI DI PENCARIAN GOOGLE KETIK : CITIBET88 OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM cb88_nxbot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ct8.imgnxb.com/images/mgmpoo9owfe/favicon_cab41b3e-ddd6-4e2a-9ba0-268300ab425e_1795793022600.png",
+        "candidate_links": [
+          "https://citibet88sui.site/#",
+          "https://vpn88.online/citibet88-rtp",
+          "https://vpn88.online/multibet88-daftar"
+        ]
+      }
+    },
+    "/alternatif-link": {
+      "requested_url": "https://citibet88sui.site/alternatif-link",
+      "final_url": "https://citibet88sui.site/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 13:27:50 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=2yOi40ceurnkZEbOf17EAY+tcOjq50g+HEvDAroFWNu/VW7s9+YCio44p9ON8AyglE6M90Nn1qgDBm1V197RCRHVLmBPTDu9fonNUzr8UWZ98IFlqDFm6YymNfzqzvd1AQOwtjM6/H4OdeB+1XNyk+TGE8/hPidAn4D8k3ijnDVkBQ13dHI=; Expires=Sat, 12 Dec 2026 13:27:50 GMT; Path=/, AWSALBTGCORS=2yOi40ceurnkZEbOf17EAY+tcOjq50g+HEvDAroFWNu/VW7s9+YCio44p9ON8AyglE6M90Nn1qgDBm1V197RCRHVLmBPTDu9fonNUzr8UWZ98IFlqDFm6YymNfzqzvd1AQOwtjM6/H4OdeB+1XNyk+TGE8/hPidAn4D8k3ijnDVkBQ13dHI=; Expires=Sat, 12 Dec 2026 13:27:50 GMT; Path=/; SameSite=None, AWSALB=Qan2NcrQVOWEaZOt4IOm/JsKXqWlXT5XcUM6bEEG7A/fuk1OA5omqxvGTs5PL7F8lYSj460bDZVz+X9G7NLm3OK3+rpzhmKpglaz4iiLF+5yd6qhrsKp9CtAghyj; Expires=Sat, 12 Dec 2026 13:27:50 GMT; Path=/, AWSALBCORS=Qan2NcrQVOWEaZOt4IOm/JsKXqWlXT5XcUM6bEEG7A/fuk1OA5omqxvGTs5PL7F8lYSj460bDZVz+X9G7NLm3OK3+rpzhmKpglaz4iiLF+5yd6qhrsKp9CtAghyj; Expires=Sat, 12 Dec 2026 13:27:50 GMT; Path=/; SameSite=None, __RequestVerificationToken=v7Ap_VeZJygtFb6b3mNHHKXg3c0BzVwH0W-8hOf4m4ghxlMlENE9qGUKze-VxpDGUT3b_m-_cHRRaUFsPDEsCuWtGMs1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=s9ZESFwKQNkSWibkRE5i3yjQYgS94y%2BDdqCLJpQ2LrPZyi23LX3Z9%2FcXqrynxRiSoj10ARy3Q9xbsxINd0gqiFhoV69xFpFR2mS%2FGvyGgCTsSBSx3IfHyOAP2doQFaVt1fLxgcx6TI2lM5kf2e%2FSRQ%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a65363fcfc50f8dc-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://citibet88sui.site/alternatif-link",
+          "status": 302
+        },
+        {
+          "url": "https://citibet88sui.site/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "cc04e3e9192d229903e6cf5113ca238fe16b14d61936586035ca5251dbb1a5a6",
+      "favicon_mmh3": 1615184236,
+      "signals": {
+        "title": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini",
+        "text_length": 5779,
+        "text_excerpt": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya! Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari CITIBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MARBLEX pada 31-Jul-2026 dari 00.00.00 sampai 31-Jul-2027 00.00.00. Selama waktu ini, MARBLEX permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 20.27.50 Jackpot Play IDR TOTO36 Day Live Draw\r\n                    Sab, 05-Des-2026 00.00.00 Game Populer MAIN Dragon Tiger Wild A06 MAIN Sweet Bonanza 2500 MAIN Golden Empire 1000 MAIN Gates of Olympus 2500 MAIN Fortune Garuda 1000 MAIN Poker Win MAIN Goyang Gaib MAIN DJ BOOM BOOM MAIN SUPER ELEMENTS 2 MAIN MAHJONG 5 DRAGONS MAIN WILD BOUNTY 2 MAIN Moneyplane MAIN Gates of Olympus POP MAIN Queen of Inca 2 MAIN Mahjong Wins Triple Pot MAIN Roma MAIN Gold Trio 10000 MAIN Royale House MAIN Fiery Sevens MAIN Lucky Twins Wilds Link&Merge Video Slots Popular PEMENANG MESIN SLOT gacco****8 IDR 34,251,200.00 Sweet Bonanza 2500 seks****s IDR 16,356,600.00 Gates of Olympus Super Scatter kamuna****2 IDR 4,978,800.00 Gates of Olympus 2500 seks****s IDR 4,896,400.00 Gates of Olympus Super Scatter jpj****k IDR 4,380,800.00 Sweet Bonanza 2500 benn****0 IDR 3,392,000.00 Gates of Olympus 1000 kamuna****2 IDR 3,146,000.00 Gates of Olympus 2500 ripan****a IDR 2,821,800.00 Gates of Olympus 1000 patka****1 IDR 2,751,900.00 Mahjong Wins 3 – Black Scatter 177na****a IDR 2,733,250.00 Gates of Olympus 1000 COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis CITIBET88 App Nikmati berbagai permainan dalam satu genggaman CITIBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh CITIBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. Kebijaksanaan Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Dukungan citibet88 Agencitibet88 Komunitas TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 CITIBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam × PARTNER RESMI AUTO NAIK DERAJAT! Simpan Shortcut CITIBET88 Untuk Akses Sekali Klik 📱 Simpan Shortcut TEMUKAN KAMI DI PENCARIAN GOOGLE KETIK : CITIBET88 OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM cb88_nxbot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ct8.imgnxb.com/images/mgmpoo9owfe/favicon_cab41b3e-ddd6-4e2a-9ba0-268300ab425e_1795793022600.png",
+        "candidate_links": [
+          "https://citibet88sui.site/#",
+          "https://vpn88.online/citibet88-rtp",
+          "https://vpn88.online/multibet88-daftar"
+        ]
+      }
+    },
+    "/rtp": {
+      "requested_url": "https://citibet88sui.site/rtp",
+      "final_url": "https://citibet88sui.site/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 13:27:52 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=2WVArOwmS0cOYWML6iRA11xRp0GjO95QNOoo99PR+1vRYY70vHhuEVFVdQs1igTtpQi6hQdES+ZcI2Xpu4Nmjh+GZNR5X8hA/92xeEodFsMiIkQ0no/yCMgM5110DkNO2hugsvySr0F6zhXt69+u8zlb/vjWnlpo+Ms1SlMbAaOx5LkAjZE=; Expires=Sat, 12 Dec 2026 13:27:52 GMT; Path=/, AWSALBTGCORS=2WVArOwmS0cOYWML6iRA11xRp0GjO95QNOoo99PR+1vRYY70vHhuEVFVdQs1igTtpQi6hQdES+ZcI2Xpu4Nmjh+GZNR5X8hA/92xeEodFsMiIkQ0no/yCMgM5110DkNO2hugsvySr0F6zhXt69+u8zlb/vjWnlpo+Ms1SlMbAaOx5LkAjZE=; Expires=Sat, 12 Dec 2026 13:27:52 GMT; Path=/; SameSite=None, AWSALB=62tW9t7nFR6rkjIY/IOFqgOQaGbLeWSRmef5v/6voQ1tO4JsGECkwfrqqCuLRYIDCVqb5p7dsWCEuhvCNB/EI9L+Y2K/980qrmLc0gQbsyoIQVpnC/0ospfhROXW; Expires=Sat, 12 Dec 2026 13:27:52 GMT; Path=/, AWSALBCORS=62tW9t7nFR6rkjIY/IOFqgOQaGbLeWSRmef5v/6voQ1tO4JsGECkwfrqqCuLRYIDCVqb5p7dsWCEuhvCNB/EI9L+Y2K/980qrmLc0gQbsyoIQVpnC/0ospfhROXW; Expires=Sat, 12 Dec 2026 13:27:52 GMT; Path=/; SameSite=None, __RequestVerificationToken=6-r4OIbRY2G2DxpQNv9m227eWl5gDRkDOTYdjkEAjqBO5fQ2-Kzn-J_XIQGj8CHA4hYUF2ES_JsVVzypffh9RR1pr9M1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mxT1dfo86vgnQDBfzAtvu3RUFXhxBHYnahwisiXm61FxEuWhMmrsc4Y8g6w7Egsilh1YfTD9XU4lZyRfLjb1YFVnu6fnC5PTV4u7gXBgpdISEHxgc6MTEJjmnmkVnylR3Enjp1Smexqm8A3d1%2FtWeQ%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a653640998a7fb86-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://citibet88sui.site/rtp",
+          "status": 302
+        },
+        {
+          "url": "https://citibet88sui.site/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "5a24b7ff9abf81c606a6ea665fea023fcbfe5170e9a491f606b906e004ca4dc5",
+      "favicon_mmh3": 1615184236,
+      "signals": {
+        "title": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini",
+        "text_length": 5777,
+        "text_excerpt": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya! Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari CITIBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MARBLEX pada 31-Jul-2026 dari 00.00.00 sampai 31-Jul-2027 00.00.00. Selama waktu ini, MARBLEX permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 20.27.52 Jackpot Play IDR TOTO36 Day Live Draw\r\n                    Sab, 05-Des-2026 00.00.00 Game Populer MAIN Dragon Tiger Wild A06 MAIN Mahjong Wins 3 – Black Scatter MAIN Golden Empire 1000 MAIN MAHJONG ANY MAIN MaxWin SicBo P16 MAIN Poker Win MAIN Mahjong MaxWin Black Wilds MAIN DJ BOOM BOOM MAIN Bang Gacor 1000 MAIN Wild Bandito MAIN Koi Gate MAIN Moneyplane MAIN Gates of Olympus POP MAIN Queen of Inca 2 MAIN Mahjong Wins Triple Pot MAIN Roma MAIN Gold Trio 10000 MAIN Hot Hot Nexus MAIN Fiery Sevens MAIN Legacy of Kong Maxways Video Slots Popular PEMENANG MESIN SLOT gacco****8 IDR 34,251,200.00 Sweet Bonanza 2500 seks****s IDR 16,356,600.00 Gates of Olympus Super Scatter kamuna****2 IDR 4,978,800.00 Gates of Olympus 2500 seks****s IDR 4,896,400.00 Gates of Olympus Super Scatter jpj****k IDR 4,380,800.00 Sweet Bonanza 2500 benn****0 IDR 3,392,000.00 Gates of Olympus 1000 kamuna****2 IDR 3,146,000.00 Gates of Olympus 2500 ripan****a IDR 2,821,800.00 Gates of Olympus 1000 patka****1 IDR 2,751,900.00 Mahjong Wins 3 – Black Scatter 177na****a IDR 2,733,250.00 Gates of Olympus 1000 COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis CITIBET88 App Nikmati berbagai permainan dalam satu genggaman CITIBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh CITIBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. Kebijaksanaan Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Dukungan citibet88 Agencitibet88 Komunitas TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 CITIBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam × PARTNER RESMI AUTO NAIK DERAJAT! Simpan Shortcut CITIBET88 Untuk Akses Sekali Klik 📱 Simpan Shortcut TEMUKAN KAMI DI PENCARIAN GOOGLE KETIK : CITIBET88 OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM cb88_nxbot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ct8.imgnxb.com/images/mgmpoo9owfe/favicon_cab41b3e-ddd6-4e2a-9ba0-268300ab425e_1795793022600.png",
+        "candidate_links": [
+          "https://citibet88sui.site/#",
+          "https://vpn88.online/citibet88-rtp",
+          "https://vpn88.online/multibet88-daftar"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://citibet88sui.site/deposit",
+      "final_url": "https://citibet88sui.site/home/InvalidSession",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 13:27:54 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=ToXaArF3mgfESvXVnf+eFWzcPqezPV+JeIYphcsk1S1QocPcJwfYA2N8Io2jagPmYP4jNTvjkw2rJXYgks12TBNNzlQpNYis4HAuQtmecXiJzJzqfo82+9882v6s0Hjsf/4mF3IfAh5cv77MMWRDMVa3D0SfLh2g3rbmyzGNb7IIAj3nQDM=; Expires=Sat, 12 Dec 2026 13:27:54 GMT; Path=/, AWSALBTGCORS=ToXaArF3mgfESvXVnf+eFWzcPqezPV+JeIYphcsk1S1QocPcJwfYA2N8Io2jagPmYP4jNTvjkw2rJXYgks12TBNNzlQpNYis4HAuQtmecXiJzJzqfo82+9882v6s0Hjsf/4mF3IfAh5cv77MMWRDMVa3D0SfLh2g3rbmyzGNb7IIAj3nQDM=; Expires=Sat, 12 Dec 2026 13:27:54 GMT; Path=/; SameSite=None, AWSALB=QuHOBwfPAIyThkGBa0Wqg1RfmygHgUhcfIn/AiD9CJboTw72ZWcZCrZHj1fCeiGLvNJGi94FzSaMy/1GsEql1nBeDqRJck+r5KUpaDeY9eVCVdZDE+UR6kALhrVJ; Expires=Sat, 12 Dec 2026 13:27:54 GMT; Path=/, AWSALBCORS=QuHOBwfPAIyThkGBa0Wqg1RfmygHgUhcfIn/AiD9CJboTw72ZWcZCrZHj1fCeiGLvNJGi94FzSaMy/1GsEql1nBeDqRJck+r5KUpaDeY9eVCVdZDE+UR6kALhrVJ; Expires=Sat, 12 Dec 2026 13:27:54 GMT; Path=/; SameSite=None, __RequestVerificationToken=wzes4CaQMN_nREO3o04mY2ouClcYHpFiQRhvUJYC-HDQFgTJ701vpIGOBi5Mng0SNrVTNp0R2au5Bt6B-XOhJfCXqQQ1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YtwQIjD0unTSlTgWGTLYfthS0DFyBT%2Fcj%2B0VA28gFOWPvgK4rkdwb86fcFN%2Bw9u3TbJYWdAwbx4Dr%2BSXylv8PrG5jCRWHnnAIWLh%2FjKgWImXAx7KNeUiuXDZZqpj%2FrWDZuKyUR4F8MGMpFalbNxN8A%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Redirect-Reason": "InvalidSession",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a6536415db78a11e-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://citibet88sui.site/deposit",
+          "status": 302
+        },
+        {
+          "url": "https://citibet88sui.site/home/InvalidSession",
+          "status": 200
+        }
+      ],
+      "content_sha256": "19b45b796d97b91a9b5c9188cca9375d4bbdc0a8b14b06dc3bc295416d91867e",
+      "favicon_mmh3": 1615184236,
+      "signals": {
+        "title": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini",
+        "text_length": 5690,
+        "text_excerpt": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya! Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari CITIBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MARBLEX pada 31-Jul-2026 dari 00.00.00 sampai 31-Jul-2027 00.00.00. Selama waktu ini, MARBLEX permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 20.27.54 Jackpot Play IDR TOTO36 Day Live Draw\r\n                    Sab, 05-Des-2026 00.00.00 Game Populer MAIN Dragon Tiger Wild A06 MAIN Sweet Bonanza 2500 MAIN Treasures of Aztec MAIN Mahjong Ways MAIN Mahjong Legend MAIN Gates of Olympus 1000 MAIN Mahjong MaxWin Black Wilds MAIN Wild West Wanted MAIN 3 Adventures of Alice Hold & Win MAIN MAHJONG 5 DRAGONS MAIN WILD BOUNTY 2 MAIN Duck Hunters MAIN BANDITO RETURNS MAIN Lucky Neko MAIN Mahjong MaxWin MAIN Sweet Bonanza Candyland MAIN Wild Bounty Queen MAIN Hot Hot Nexus MAIN Roma Legacy MAIN Legacy of Kong Maxways Video Slots Popular PEMENANG MESIN SLOT gacco****8 IDR 34,251,200.00 Sweet Bonanza 2500 seks****s IDR 16,356,600.00 Gates of Olympus Super Scatter kamuna****2 IDR 4,978,800.00 Gates of Olympus 2500 seks****s IDR 4,896,400.00 Gates of Olympus Super Scatter jpj****k IDR 4,380,800.00 Sweet Bonanza 2500 benn****0 IDR 3,392,000.00 Gates of Olympus 1000 kamuna****2 IDR 3,146,000.00 Gates of Olympus 2500 ripan****a IDR 2,821,800.00 Gates of Olympus 1000 patka****1 IDR 2,751,900.00 Mahjong Wins 3 – Black Scatter 177na****a IDR 2,733,250.00 Gates of Olympus 1000 COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis CITIBET88 App Nikmati berbagai permainan dalam satu genggaman CITIBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh CITIBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. Kebijaksanaan Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Dukungan citibet88 Agencitibet88 Komunitas TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 CITIBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam × Silahkan login terlebih dahulu. OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM cb88_nxbot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ct8.imgnxb.com/images/mgmpoo9owfe/favicon_cab41b3e-ddd6-4e2a-9ba0-268300ab425e_1795793022600.png",
+        "candidate_links": [
+          "https://citibet88sui.site/#",
+          "https://vpn88.online/citibet88-rtp"
+        ]
+      }
+    },
+    "/rules": {
+      "requested_url": "https://citibet88sui.site/rules",
+      "final_url": "https://citibet88sui.site/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 13:27:57 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=E5J5FimZ7vkBnuOUmOtDdIgedKJzKw8+xjnqzYDYs7U7mkGEFlsVPzcM/jts90QeuPahI9tGWIHRYEF2hSpBIXk5ZkpWjt+TglSBFbYKN/qmKxxQ9Bbe8POPqYOka05KZLI0dwM07rspV4pa8mvonrxJOk4HZpaaS6x8rgPG9lYnVBlWjqI=; Expires=Sat, 12 Dec 2026 13:27:56 GMT; Path=/, AWSALBTGCORS=E5J5FimZ7vkBnuOUmOtDdIgedKJzKw8+xjnqzYDYs7U7mkGEFlsVPzcM/jts90QeuPahI9tGWIHRYEF2hSpBIXk5ZkpWjt+TglSBFbYKN/qmKxxQ9Bbe8POPqYOka05KZLI0dwM07rspV4pa8mvonrxJOk4HZpaaS6x8rgPG9lYnVBlWjqI=; Expires=Sat, 12 Dec 2026 13:27:56 GMT; Path=/; SameSite=None, AWSALB=JENzbtKddb1n2cnABDjRCAupIZV3IAwmR69qWnSgtcl3Q24yT446gQkqRFtn2Wjh79xNJLOiXtH1xgs1NWuT38sEMdivaKF2HEa0m4L+fF5cyJ1ZIu1ODr2LEQVV; Expires=Sat, 12 Dec 2026 13:27:56 GMT; Path=/, AWSALBCORS=JENzbtKddb1n2cnABDjRCAupIZV3IAwmR69qWnSgtcl3Q24yT446gQkqRFtn2Wjh79xNJLOiXtH1xgs1NWuT38sEMdivaKF2HEa0m4L+fF5cyJ1ZIu1ODr2LEQVV; Expires=Sat, 12 Dec 2026 13:27:56 GMT; Path=/; SameSite=None, __RequestVerificationToken=vsO-vJtKL0bUipHeTOd_6waFiG2d98uq-HGh_y7hnfmQ8vlO4jGZ-otupP8xaxqPND7U_k_BDcPHA7y9QjLG_mMhWzc1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=e6barW6ioKr2DTFplP6gZyZRNA1I004lmJ6wbP20Y%2BdRO9DLOiDhshE5Jr3CHFE16mZ7UhGHZuaRsIsPp6opQEfxrhCHDiYprkMSYR9ftY9R3S3dOtYeTEMGjK1p5hwRNCNCKjZtBrSnHVk%2B8OtBbw%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a6536424ed9bce79-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://citibet88sui.site/rules",
+          "status": 302
+        },
+        {
+          "url": "https://citibet88sui.site/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "48449f1ffa4527546ee42a705c5b8668bf61b85396d68458b040f0a915db01f5",
+      "favicon_mmh3": 1615184236,
+      "signals": {
+        "title": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini",
+        "text_length": 5785,
+        "text_excerpt": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya! Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari CITIBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MARBLEX pada 31-Jul-2026 dari 00.00.00 sampai 31-Jul-2027 00.00.00. Selama waktu ini, MARBLEX permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 20.27.56 Jackpot Play IDR TOTO36 Day Live Draw\r\n                    Sab, 05-Des-2026 00.00.00 Game Populer MAIN Speed Baccarat L41 MAIN Sweet Bonanza 2500 MAIN Golden Empire 1000 MAIN MAHJONG ANY MAIN Mahjong Legend MAIN Gates of Olympus 1000 MAIN Goyang Gaib MAIN Sweet Bonanza Xmas 2500 MAIN SUPER ELEMENTS 2 MAIN Mahjong Wilds Link & Merge MAIN Koi Gate MAIN Duck Hunters MAIN BANDITO RETURNS MAIN Lucky Neko MAIN Mahjong MaxWin MAIN Aztec: Temple Awakening MAIN Gold Trio 10000 MAIN Hot Hot Nexus MAIN Fiery Sevens MAIN Legacy of Kong Maxways Video Slots Popular PEMENANG MESIN SLOT gacco****8 IDR 34,251,200.00 Sweet Bonanza 2500 seks****s IDR 16,356,600.00 Gates of Olympus Super Scatter kamuna****2 IDR 4,978,800.00 Gates of Olympus 2500 seks****s IDR 4,896,400.00 Gates of Olympus Super Scatter jpj****k IDR 4,380,800.00 Sweet Bonanza 2500 benn****0 IDR 3,392,000.00 Gates of Olympus 1000 kamuna****2 IDR 3,146,000.00 Gates of Olympus 2500 ripan****a IDR 2,821,800.00 Gates of Olympus 1000 patka****1 IDR 2,751,900.00 Mahjong Wins 3 – Black Scatter 177na****a IDR 2,733,250.00 Gates of Olympus 1000 COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis CITIBET88 App Nikmati berbagai permainan dalam satu genggaman CITIBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh CITIBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. Kebijaksanaan Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Dukungan citibet88 Agencitibet88 Komunitas TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 CITIBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam × PARTNER RESMI AUTO NAIK DERAJAT! Simpan Shortcut CITIBET88 Untuk Akses Sekali Klik 📱 Simpan Shortcut TEMUKAN KAMI DI PENCARIAN GOOGLE KETIK : CITIBET88 OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM cb88_nxbot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ct8.imgnxb.com/images/mgmpoo9owfe/favicon_cab41b3e-ddd6-4e2a-9ba0-268300ab425e_1795793022600.png",
+        "candidate_links": [
+          "https://citibet88sui.site/#",
+          "https://vpn88.online/citibet88-rtp",
+          "https://vpn88.online/multibet88-daftar"
+        ]
+      }
+    },
+    "/privacy-policy": {
+      "requested_url": "https://citibet88sui.site/privacy-policy",
+      "final_url": "https://citibet88sui.site/privacy-policy",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 13:28:00 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=TgOiX42xF6Rk2EgrI843Dfs/VGXTgtSgbcRs+oZ71itEu9RNgaDoTWQRNqOuoYd8ItHF8qz1VGoWg7pgoFVg+Uzqplrmgq0ToYy5pA60HXEACDdMwUlK5ud3xog3ueIe6n54fXaITHX3RUTOWJ668LXEulTZgze+PGhcVhzF18JLl2eFzns=; Expires=Sat, 12 Dec 2026 13:28:00 GMT; Path=/, AWSALBTGCORS=TgOiX42xF6Rk2EgrI843Dfs/VGXTgtSgbcRs+oZ71itEu9RNgaDoTWQRNqOuoYd8ItHF8qz1VGoWg7pgoFVg+Uzqplrmgq0ToYy5pA60HXEACDdMwUlK5ud3xog3ueIe6n54fXaITHX3RUTOWJ668LXEulTZgze+PGhcVhzF18JLl2eFzns=; Expires=Sat, 12 Dec 2026 13:28:00 GMT; Path=/; SameSite=None, AWSALB=FPhrEHfrDxejTg2wQs1SOpBJhcWpFdtHRHV0i2G1tjSAP+VMnGxC2yP0CKfJi9633C1P6cDSXb9rcYK0P6uD0pdnwT3cHWwbNSC/VyFnvtsrDeWnxv35h8pNjnJQ; Expires=Sat, 12 Dec 2026 13:28:00 GMT; Path=/, AWSALBCORS=FPhrEHfrDxejTg2wQs1SOpBJhcWpFdtHRHV0i2G1tjSAP+VMnGxC2yP0CKfJi9633C1P6cDSXb9rcYK0P6uD0pdnwT3cHWwbNSC/VyFnvtsrDeWnxv35h8pNjnJQ; Expires=Sat, 12 Dec 2026 13:28:00 GMT; Path=/; SameSite=None, ASP.NET_SessionId=rydwnntcs3ehcrzp2mc31ex3; path=/; HttpOnly; SameSite=Lax, ASP.NET_SessionId=rydwnntcs3ehcrzp2mc31ex3; path=/; HttpOnly; SameSite=Lax, __RequestVerificationToken=S_q4wtJrdxJ77t4SS2kn6zlibZDUzI6Au5pWHCRtO2IeuHRa8L3g8CEES1uJLazU5TkYXvawMV2fSdyVxfyvboVATv01; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wkaSD21Ok%2B65hrrJmW5EUumq851X%2FBkU9bYLYgN8hC6fNipE6gokBtAjgbi5nKKQCMlK2pT9Thh97mDQ9quYMoDzlEH7kSJAOB1Zs%2BAyDgPnW1gyQ73Ol4kc5IUyqOhr%2BAAw6z%2FIPO1NWcTZ7TAlUQ%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a65364386fd6797e-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://citibet88sui.site/privacy-policy",
+          "status": 200
+        }
+      ],
+      "content_sha256": "d2dbcd61a256a56518efad537e6b2119b884c8a61df16ee6090b02f3ef95c679",
+      "favicon_mmh3": 1615184236,
+      "signals": {
+        "title": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini",
+        "text_length": 4845,
+        "text_excerpt": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya! Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari CITIBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Promosi Pusat Info Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan PRIVACY POLICY For the preservation of customer data, CITIBET88 has always taken the most cautious attitude and work procedures. Our responsibility and commitment to our customers. In addition, it clearly explains how we handle customer data. By using CITIBET88, you acknowledge and accept the terms and conditions of the CITIBET88 Privacy Policy and understand the purpose of the collection and the manner in which it is processed. If you do not agree to the terms of this Privacy Policy, please do not use the website or provide us with your personal information. INFORMATION COLLECTION AND USE When a customer opens and uses an account at CITIBET88, the information and data we collect include name, address, age, email, phone number, IP address, etc., and the purpose of collecting this information is: Keep account of transaction records Help improve account management Security reasons (including customer identification) Create customer profile Manage customer relationships Provide you with our offers, products and services with your consent Regulate transactions to prevent fraud, irregular betting, money laundering and fraud WEBSITE INFORMATION Our system will automatically record the CITIBET88 viewer's network IP address, but we will never record the website visitor's email address, which is mainly used for website traffic statistic. ADVERTISING SYSTEM Our advertising system automatically records the clicker’s network IP address, which is primarily used to make the site’s promotional features work. SAFETY CITIBET88 is absolutely secure and confidential to ensure that the personal information and information provided to us by our customers. All relevant content sent to us must be stored in our servers after high-tech security facilities. This confidentiality facility is maintained using state-of-the-art firewall technology. Our entertainment websites and software use the best security programs to ensure that the player's personal information is not used by third parties. SECURITY AND ACCURACY OF PERSONAL DATA We are committed to properly maintaining all of our customers' information and maintaining the accuracy of the information. According to the law, the customer has the right to retain personal data and request to change any errors.\r\n    At the same time, we will take all steps to ensure that the customer's data is processed to the most stringent safety standards. In addition, customer information is only disclosed under the applicable law, and the information is mainly disclosed to relevant departments such as CITIBET88 business partners, consultants and suppliers (such as credit card processing agencies). We promise not to sell customer information to third parties. Kebijaksanaan Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Dukungan citibet88 Agencitibet88 Komunitas TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 CITIBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam × OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM cb88_nxbot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ct8.imgnxb.com/images/mgmpoo9owfe/favicon_cab41b3e-ddd6-4e2a-9ba0-268300ab425e_1795793022600.png",
+        "candidate_links": [
+          "https://citibet88sui.site/#",
+          "https://vpn88.online/citibet88-rtp"
+        ]
+      }
+    },
+    "/register": {
+      "requested_url": "https://citibet88sui.site/register",
+      "final_url": "https://citibet88sui.site/home?register",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 13:28:04 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=0mUfw/hz/IAeoQJg8VISmBy5rB8ouHEdhOev2M+Vh3seTo+BJipXzV9IQaSZy3Lkaha75uOpM7+nDdkdkOEqsox+IFLgVAqw4nQ9dr7+3I+5Iht2sPjtNlikNL8ClU5wX3cYnhU6rjGrp6af58vWWKV1OSLhJ/OVhxDzj336QJS9SWOqkmw=; Expires=Sat, 12 Dec 2026 13:28:04 GMT; Path=/, AWSALBTGCORS=0mUfw/hz/IAeoQJg8VISmBy5rB8ouHEdhOev2M+Vh3seTo+BJipXzV9IQaSZy3Lkaha75uOpM7+nDdkdkOEqsox+IFLgVAqw4nQ9dr7+3I+5Iht2sPjtNlikNL8ClU5wX3cYnhU6rjGrp6af58vWWKV1OSLhJ/OVhxDzj336QJS9SWOqkmw=; Expires=Sat, 12 Dec 2026 13:28:04 GMT; Path=/; SameSite=None, AWSALB=K8Q2VOjeMwNMd5sZxY2S/Q3kjGyQIJUofLXBfdovRwt2pUkkzKjf0lRoe5q/Ub5iJoEGVze/wXCq37ieQTKooW0iI/zzP5oWjKCeThtAxIJsbR8aGnLjLcD5FPb3; Expires=Sat, 12 Dec 2026 13:28:04 GMT; Path=/, AWSALBCORS=K8Q2VOjeMwNMd5sZxY2S/Q3kjGyQIJUofLXBfdovRwt2pUkkzKjf0lRoe5q/Ub5iJoEGVze/wXCq37ieQTKooW0iI/zzP5oWjKCeThtAxIJsbR8aGnLjLcD5FPb3; Expires=Sat, 12 Dec 2026 13:28:04 GMT; Path=/; SameSite=None, __RequestVerificationToken=MmgIORG7ItZyOTBtekziNQOXYx5r1PvALVVSZBf8ilqsk57fs7uKjb3vJS1JIxLhT6tTDKoaXvUrz0CIEB9cWavWfqc1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qZs1dkVoM08YubvS%2BsGjqP0hg66ycMldlKjEQS0wDIQ2R4iCdnV4JLAWqgwiEs%2Bb62NX6eVe7CDo3fm5E%2Fp5VPEmGd2k9D1GsZCL5j4zmX0KSnFg2UM1pEwV3bXth1U2hB5eHfvQbhQCFH93hpBxpQ%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a6536451a9d55037-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://citibet88sui.site/register",
+          "status": 302
+        },
+        {
+          "url": "https://citibet88sui.site/home?register",
+          "status": 200
+        }
+      ],
+      "content_sha256": "a6afe8b27728484b95775cc5bc87ae26be9b0dfa1a07c366526aed4b23028fd1",
+      "favicon_mmh3": 1615184236,
+      "signals": {
+        "title": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini",
+        "text_length": 5654,
+        "text_excerpt": "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya! Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari CITIBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MARBLEX pada 31-Jul-2026 dari 00.00.00 sampai 31-Jul-2027 00.00.00. Selama waktu ini, MARBLEX permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 20.28.04 Jackpot Play IDR TOTO36 Day Live Draw\r\n                    Sab, 05-Des-2026 00.00.00 Game Populer MAIN MaxWin Red White MAIN Mahjong Wins 3 – Black Scatter MAIN Bang Zeus Super Scatter MAIN Gates of Olympus 2500 MAIN Mahjong Legend MAIN Poker Win MAIN Goyang Gaib MAIN Sweet Bonanza Xmas 2500 MAIN Bang Gacor 1000 MAIN MAHJONG 5 DRAGONS MAIN Koi Gate MAIN Pedas Gila MAIN Gates of Olympus POP MAIN The Crypt MAIN Mahjong Wins Triple Pot MAIN Aztec: Temple Awakening MAIN Wild Bounty Queen MAIN Hot Hot Nexus MAIN Roma Legacy MAIN Lucky Twins Wilds Link&Merge Video Slots Popular PEMENANG MESIN SLOT gacco****8 IDR 34,251,200.00 Sweet Bonanza 2500 seks****s IDR 16,356,600.00 Gates of Olympus Super Scatter kamuna****2 IDR 4,978,800.00 Gates of Olympus 2500 seks****s IDR 4,896,400.00 Gates of Olympus Super Scatter jpj****k IDR 4,380,800.00 Sweet Bonanza 2500 benn****0 IDR 3,392,000.00 Gates of Olympus 1000 kamuna****2 IDR 3,146,000.00 Gates of Olympus 2500 ripan****a IDR 2,821,800.00 Gates of Olympus 1000 patka****1 IDR 2,751,900.00 Mahjong Wins 3 – Black Scatter 177na****a IDR 2,733,250.00 Gates of Olympus 1000 COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis CITIBET88 App Nikmati berbagai permainan dalam satu genggaman CITIBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh CITIBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. Kebijaksanaan Tentang CITIBET88 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam Dukungan citibet88 Agencitibet88 Komunitas TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 CITIBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam × OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM cb88_nxbot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ct8.imgnxb.com/images/mgmpoo9owfe/favicon_cab41b3e-ddd6-4e2a-9ba0-268300ab425e_1795793022600.png",
+        "candidate_links": [
+          "https://citibet88sui.site/#",
+          "https://vpn88.online/citibet88-rtp"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "/alternatif-link": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\citibet88sui\\citibet88sui.site_20261205_202734\\screenshots\\alternatif-link_framed.png",
+    "/privacy-policy": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\citibet88sui\\citibet88sui.site_20261205_202734\\screenshots\\privacy-policy_framed.png",
+    "/register": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\citibet88sui\\citibet88sui.site_20261205_202734\\screenshots\\register_framed.png",
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\citibet88sui\\citibet88sui.site_20261205_202734\\screenshots\\home_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\citibet88sui\\citibet88sui.site_20261205_202734\\screenshots\\ampciti88_cluster_fresh_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\citibet88sui\\citibet88sui.site_20261205_202734\\screenshots\\download_playstore_ads_fresh_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\citibet88sui\\citibet88sui.site_20261205_202734\\screenshots\\register_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks memuat kata kunci perjudian online seperti 'Slot Gacor', 'Maxwin', 'Togel', 'Live Casino', serta penanda transaksi 'Deposit' dan 'Penarikan', dan menyebut permainan slot populer seperti Sweet Bonanza dan Gates of Olympus.\", \"verbatim_quotes\": [\"CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya!\", \"Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam\", \"PEMENANG MESIN SLOT\", \"Sweet Bonanza 2500\", \"Gates of Olympus Super Scatter\", \"Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses\", \"Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit\", \"©2026 CITIBET88. Hak cipta dilindungi | 18+\", \"Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun.\"], \"judol_elements\": {\"promo_keywords\": [\"Slot Gacor\", \"Maxwin\", \"Gampang Menang\", \"Jackpot\", \"Promosi\", \"Loyalty\", \"Referral\"], \"rtp_mentions\": [], \"togel_markets\": [\"Togel\", \"Nex4D Pools Day\"], \"deposit_wd_cues\": [\"Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit\", \"Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"\", \"account_name\": \"\", \"notes\": \"Hanya disebut 'bank maintenance dan bank offline'; tidak ada nomor rekening atau nama pemilik yang tercantum dalam teks.\"}], \"legal_claims\": [\"Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun.\", \"©2026 CITIBET88. Hak cipta dilindungi | 18+\"], \"dossier_summary_id\": \"CITIBET88 (citibet88sui.site) memposisikan diri sebagai situs link slot dengan klaim 'Slot Gacor Jamin Gampang Menang Maxwin'. Situs menawarkan kategori permainan Slots, Live Casino, Togel, Olahraga, Crash Game, Arcade, Poker, dan Sabung Ayam, serta menampilkan daftar pemenang mesin slot seperti Sweet Bonanza 2500 dan Gates of Olympus Super Scatter. Terdapat indikasi transaksi deposit dan penarikan dengan klaim 'Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit', dan situs menyatakan syarat usia 18+ pada proses pendaftaran. Tersedia pula aplikasi Android (APK) untuk diunduh.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat kata kunci perjudian online seperti 'Slot Gacor', 'Maxwin', 'Togel', 'Live Casino', serta penanda transaksi 'Deposit' dan 'Penarikan', dan menyebut permainan slot populer seperti Sweet Bonanza dan Gates of Olympus.",
+      "verbatim_quotes": [
+        "CITIBET88: Situs Link Slot Gacor Jamin Gampang Menang Maxwin Hari ini Tap Saya!",
+        "Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker Sabung Ayam",
+        "PEMENANG MESIN SLOT",
+        "Sweet Bonanza 2500",
+        "Gates of Olympus Super Scatter",
+        "Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses",
+        "Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit",
+        "©2026 CITIBET88. Hak cipta dilindungi | 18+",
+        "Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Slot Gacor",
+          "Maxwin",
+          "Gampang Menang",
+          "Jackpot",
+          "Promosi",
+          "Loyalty",
+          "Referral"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "Togel",
+          "Nex4D Pools Day"
+        ],
+        "deposit_wd_cues": [
+          "Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit",
+          "Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "",
+          "account_name": "",
+          "notes": "Hanya disebut 'bank maintenance dan bank offline'; tidak ada nomor rekening atau nama pemilik yang tercantum dalam teks."
+        }
+      ],
+      "legal_claims": [
+        "Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun.",
+        "©2026 CITIBET88. Hak cipta dilindungi | 18+"
+      ],
+      "dossier_summary_id": "CITIBET88 (citibet88sui.site) memposisikan diri sebagai situs link slot dengan klaim 'Slot Gacor Jamin Gampang Menang Maxwin'. Situs menawarkan kategori permainan Slots, Live Casino, Togel, Olahraga, Crash Game, Arcade, Poker, dan Sabung Ayam, serta menampilkan daftar pemenang mesin slot seperti Sweet Bonanza 2500 dan Gates of Olympus Super Scatter. Terdapat indikasi transaksi deposit dan penarikan dengan klaim 'Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit', dan situs menyatakan syarat usia 18+ pada proses pendaftaran. Tersedia pula aplikasi Android (APK) untuk diunduh."
+    },
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 2171,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 2841
+    },
+    "timestamp": "2026-12-06T00:19:24+07:00"
+  },
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

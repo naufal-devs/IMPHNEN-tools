@@ -1,0 +1,51 @@
+{
+  "domain": "wp88804.com",
+  "etld1": "wp88804.com",
+  "source_url": "https://wp88804.com/?pid=2201433056&fromPage=AGENCY_ONE",
+  "checked_at": "2026-12-05T15:58:06+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://wp88804.com/",
+    "final_url": "https://d390vi4yt5.com/?_ts=%3D%3DgMyUSO5gDN4YTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://wp88804.com/",
+        "status": 302
+      },
+      {
+        "url": "https://d390vi4yt5.com/?_ts=%3D%3DgMyUSO5gDN4YTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -1000792146,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://d390vi4yt5.com/upload-buckets/s3/app-icon/6420371/app1.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

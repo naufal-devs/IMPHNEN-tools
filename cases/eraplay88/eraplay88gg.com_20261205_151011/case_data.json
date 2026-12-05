@@ -1,0 +1,219 @@
+{
+  "seed_domain": "eraplay88gg.com",
+  "found_at": "2026-12-05T15:10:11+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.84.40",
+      "172.67.186.21"
+    ],
+    "AAAA": [
+      "2606:4700:3036::ac43:ba15",
+      "2606:4700:3037::6815:5428"
+    ],
+    "NS": [
+      "dylan.ns.cloudflare.com.",
+      "itzel.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Gransy, s.r.o.",
+    "abuse_email": "abuse@regtons.com",
+    "created": "2026-09-12T05:43:05Z",
+    "updated": "2026-12-05T08:09:58Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/eraplay88gg.com"
+  },
+  "tls_sans": [
+    "*.eraplay88gg.com",
+    "eraplay88gg.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://eraplay88gg.com/",
+    "final_url": "https://eraplay88gg.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 08:10:30 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Last-Modified": "Thu, 03 Dec 2026 04:58:04 GMT",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Vary": "Accept-Encoding",
+      "Strict-Transport-Security": "max-age=31536000",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RVt7V2djnzsmL7NwPi%2FogS3nic50d6Mf1l6%2FPztMOT3soOTBUB3xnAd9oMgcj0SjZeSgClpESpVjwO0j9S3Sh3pQKbdP0CnzcxgLCDyr0xFZUVss9eylsdSOIfFREr3XZPI7trDKL3Z6UKVjO9U%3D\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65193242fb6fc0c-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://eraplay88gg.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "2655ba6ec0d96dc1437a465a48958511f28ca29909aee316fbf8cbd31fe4f47c",
+    "favicon_mmh3": 317183054,
+    "signals": {
+      "title": "Daftar Akun EraPlay88 Premium: Panduan Registrasi & Keamanan",
+      "text_length": 1899,
+      "text_excerpt": "Daftar Akun EraPlay88 Premium: Panduan Registrasi & Keamanan Lewati ke konten utama Beranda Panduan Game PGR Akses Akun Panduan Keanggotaan Premium Daftar Akun EraPlay88 Premium Kenali proses pendaftaran, informasi keanggotaan, dan langkah sederhana untuk menjaga keamanan akun sebelum menggunakan layanan digital. Akses Akun EraPlay88 Baca Panduan Lengkap Ringkasan Pahami layanan sebelum mendaftar Keanggotaan Premium menjadi pilihan bagi pengguna yang ingin mengenal fasilitas tambahan pada platform hiburan digital. Sebelum membuat akun, pahami persyaratan pendaftaran, kebijakan privasi, dan ketentuan layanan yang tersedia. Langkah Awal Kenali Proses Registrasi Akun Premium Proses pendaftaran dimulai dengan mengisi informasi pada formulir resmi. Pastikan data yang digunakan benar, gunakan kata sandi unik, dan periksa kembali pengaturan profil setelah akun dibuat. Keanggotaan Apa Saja Benefit Keanggotaan? Program Premium dapat mencakup akses informasi event, pembaruan fitur, atau layanan khusus anggota. Fasilitas dapat berubah dan tidak berarti hasil permainan atau keuntungan finansial dijamin. Perlindungan Utamakan Keamanan dan Kenyamanan Periksa alamat situs sebelum memasukkan informasi pribadi dan jangan membagikan kata sandi. Pengguna yang sudah memiliki akun dapat menuju halaman akses akun EraPlay88 . Gunakan layanan secara bijak. Pahami prosedur registrasi dan ketentuan keanggotaan agar dapat mengambil keputusan secara sadar serta menikmati layanan digital sesuai aturan yang berlaku. Â© Copyright 2026 EraPlay88 All rights reserved EraPlay88 Navigasi Beranda Panduan EraPlay88 Game PGR Informasi Premium Proses Registrasi Benefit Keanggotaan Keamanan Akun Dukungan Akses Akun Tutorial Registrasi Informasi Game Akses Cepat Akses Akun Game PGR Metode Pembayaran Mastercard VISA AMEX DISCOVER PayPal Apple Pay Gunakan layanan secara bijak dan sesuai ketentuan yang berlaku.",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://eraplay88gg.com/game/pgr/3/favicon.webp",
+      "candidate_links": [
+        "https://eraplay88gg.com/account/login/"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://eraplay88gg.com/link-alternatif",
+      "final_url": "https://eraplay88gg.com/link-alternatif",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 08:10:31 GMT",
+        "Content-Type": "text/html",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DBD4Sba%2Bi67fiU787JNPmTb%2BICSHhT6M1OnZeTqKY8P4x9v2yE26Ns0Ti%2FttsfSAvgiFTHuTndZX%2F2YsRnxI4cMPCnxemI%2Fvya7tBJUVMjPSHB3EAu1rVTkMHAMskmFZWk3nrEFksMZVe4LTD9k%3D\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a651932a4efa9f9b-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://eraplay88gg.com/link-alternatif",
+          "status": 404
+        }
+      ],
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://eraplay88gg.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/rtp": {
+      "requested_url": "https://eraplay88gg.com/rtp",
+      "final_url": "https://eraplay88gg.com/rtp",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 08:10:32 GMT",
+        "Content-Type": "text/html",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RE0NtONTwIolOn9H1U2qksz%2BS469HDWwaO%2BDYAtyLqqUKaSr%2FSFA3rZ5uSHskdkLhANVJBhMTTqCFpbNNlGi0V9ntcFvZUnTDScb41OgZTV6p%2FsbnC7QgiDXT8Fc%2FTVRmXiTqczyz7sCBAx%2FE%2F4%3D\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a65193305dba44a8-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://eraplay88gg.com/rtp",
+          "status": 404
+        }
+      ],
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://eraplay88gg.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://eraplay88gg.com/deposit",
+      "final_url": "https://eraplay88gg.com/deposit",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 08:10:33 GMT",
+        "Content-Type": "text/html",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=j9gHgSR%2FsVWjUT6atMWufo%2BVXfdSPfWXN%2FC7z%2BecXV5q7TW%2F2Ju5Zfl5uiq%2FpPab1q8xv7Ifqotm%2BrZU987uCTxabty2q6fYrAA3NcXiytcHwDDrB2lTPYBnDn2pPZpbxjZi1sP7KHk5gbscfyk%3D\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "CF-RAY": "a6519337bdfea59d-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://eraplay88gg.com/deposit",
+          "status": 404
+        }
+      ],
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://eraplay88gg.com/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\eraplay88\\eraplay88gg.com_20261205_151011\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

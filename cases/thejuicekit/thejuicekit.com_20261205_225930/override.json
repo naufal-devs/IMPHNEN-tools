@@ -1,0 +1,54 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_ga_G_X26HYP4083_gtm_MF9VVZX_pixel_165971065669324",
+    "cloaking_template_shopify_dan_cloudinary_dxyefbbwu",
+    "tautan_dom_taromaju_dan_rantai_301_302_taromewah",
+    "distribusi_apk_tarotogel_dan_judul_identik"
+  ],
+  "cluster_domains": [
+    "thejuicekit.com",
+    "taromaju.uk.com",
+    "sipendek.com",
+    "tarojago.com",
+    "joiatb00ep.taromewah.com",
+    "2gunsfancybailbonds.com",
+    "ffsynthesis.net"
+  ],
+  "cluster_domain_details": {
+    "thejuicekit.com": "Seed HTTP 200; NS adelaide/marvin.ns.cloudflare.com; favicon mmh3 -356568515; GA G-X26HYP4083, GTM-MF9VVZX, Meta Pixel 165971065669324; cloaking Shopify menyisipkan TAROTOGEL serta tautan taromaju.uk.com dan aset res.cloudinary.com/dxyefbbwu/",
+    "taromaju.uk.com": "HTTP 200; judul identik 'TAROTOGEL | Referensi Situs Togel Bandar Toto'; berbagi aset Cloudinary res.cloudinary.com/dxyefbbwu/tarotogel dan menautkan sipendek.com/daftartaro/ serta sipendek.com/masuktaro/; dirujuk langsung dari HTML seed",
+    "sipendek.com": "Shortlink router sipendek.com/daftartaro/ & masuktaro/ yang mengembalikan HTTP 301 langsung menuju https://tarojago.com/ -> https://joiatb00ep.taromewah.com/",
+    "tarojago.com": "Hop aktif HTTP 302 pada rantai redirect sipendek.com/daftartaro/ -> tarojago.com/register -> joiatb00ep.taromewah.com/register",
+    "joiatb00ep.taromewah.com": "HTTP 200 portal aktif 'TAROTOGEL Website Online Terbaik Indonesia' tujuan akhir rantai 301/302; menampilkan status QRIS/OVO/GOPAY/BCA/BRI/BNI/Mandiri dan menautkan APK https://apk-00.com/apk/tarotogel.apk (2.304.908 byte)",
+    "2gunsfancybailbonds.com": "HTTP 301 -> www.2gunsfancybailbonds.com HTTP 200 ('RAJABANDOT'); berbagi GA G-X26HYP4083, GTM-MF9VVZX, Meta Pixel 165971065669324 serta template cloaking Shopify identik",
+    "ffsynthesis.net": "HTTP 200 ('STK88 - Generator Angka 4D'); berbagi GA G-X26HYP4083, GTM-MF9VVZX, Meta Pixel 165971065669324 serta template cloaking Shopify identik"
+  },
+  "mirror_domains": [
+    "https://thejuicekit.com/",
+    "https://taromaju.uk.com/",
+    "https://sipendek.com/daftartaro/",
+    "https://sipendek.com/masuktaro/",
+    "https://joiatb00ep.taromewah.com/",
+    "https://apk-00.com/apk/tarotogel.apk"
+  ],
+  "ads_redirect_hops": [
+    "https://sipendek.com/daftartaro/ -> 301 https://tarojago.com/register -> 302 https://joiatb00ep.taromewah.com/register (HTTP 200, 3 hop)",
+    "https://sipendek.com/masuktaro/ -> 301 https://tarojago.com/ -> 302 https://joiatb00ep.taromewah.com/ (HTTP 200, 3 hop)"
+  ],
+  "affiliate_trackers": [
+    "G-X26HYP4083",
+    "GTM-MF9VVZX",
+    "Meta Pixel 165971065669324",
+    "sipendek.com/daftartaro/",
+    "sipendek.com/masuktaro/"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://apk-00.com/apk/tarotogel.apk"
+  ],
+  "judol_shot_url": "https://taromaju.uk.com/",
+  "cluster_shot_url": "https://joiatb00ep.taromewah.com/",
+  "ads_shot_url": "https://www.2gunsfancybailbonds.com/",
+  "summary": "Situs thejuicekit.com (HTTP 200, GoDaddy, Cloudflare NS adelaide/marvin, favicon mmh3 -356568515) menyisipkan portal judi togel daring 'TAROTOGEL | Referensi Situs Togel Bandar Toto 4D Resmi Terpercaya' dengan pasaran Singapore, Hongkong, Sydney, Japan, Taiwan, Macau, dan Thailand melalui cloaking template Shopify. Dari HTML beranda, domain ini menautkan mirror identik taromaju.uk.com yang mengarahkan rantai 301/302 sipendek.com/daftartaro/ -> tarojago.com -> joiatb00ep.taromewah.com (portal aktif TAROTOGEL beserta APK tarotogel.apk 2.304.908 byte di apk-00.com), serta berbagi lengkap G-X26HYP4083, GTM-MF9VVZX, dan Meta Pixel 165971065669324 dengan 2gunsfancybailbonds.com dan ffsynthesis.net."
+}

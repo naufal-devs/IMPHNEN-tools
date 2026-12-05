@@ -1,0 +1,52 @@
+{
+  "domain": "c1ezro.vip",
+  "etld1": "c1ezro.vip",
+  "source_url": "https://c1ezro.vip/#/home?share=c2hhcmVDb2RlPTQ3OTU0NjYyNTU4MTI1MjYwOQ",
+  "checked_at": "2026-12-05T15:57:55+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://c1ezro.vip/",
+    "final_url": "https://c1ezro.vip/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://c1ezro.vip/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 1781065961,
+    "signals": {
+      "title": "X17 - Situs Apk Slot Gacor Online Dengan Link Akses Mudah dan Cepat",
+      "text_length": 67,
+      "text_excerpt": "X17 - Situs Apk Slot Gacor Online Dengan Link Akses Mudah dan Cepat",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "gacor",
+        "slot"
+      ],
+      "favicon_url": "https://file.redmacaq.vip/upload/static/favicon.png?t=1795832521806",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

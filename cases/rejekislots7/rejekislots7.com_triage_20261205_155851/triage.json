@@ -1,0 +1,47 @@
+{
+  "domain": "rejekislots7.com",
+  "etld1": "rejekislots7.com",
+  "source_url": "https://www.rejekislots7.com/?code=EUTHWZE34YC&t=1795639113",
+  "checked_at": "2026-12-05T15:58:51+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://rejekislots7.com/",
+    "final_url": "https://rejekislots7.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "openresty",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rejekislots7.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -82924614,
+    "signals": {
+      "title": "REJEKI SLOTS | Trusted Online Gaming site | Discover Exciting Slots, Rummy, Teenpatti, Aviator & Claim Daily Mystery Bonuses!",
+      "text_length": 477,
+      "text_excerpt": "REJEKI SLOTS | Trusted Online Gaming site | Discover Exciting Slots, Rummy, Teenpatti, Aviator & Claim Daily Mystery Bonuses! REJEKI SLOTS Download and register to receive 100,000 real money. Download the app and bind your mobile number to instantly receive 100,000 Indonesian Rupiah. Mainkan 70+ Game dan menangkan uang Tunai Game Teratas Aktif REJEKI SLOTS Penarikan instan 24*7 100% 1 Juta+ Penawaran Dukungan Pelanggan yang Aman & Legal bagi Pengguna Dapatkan Bonus 100,000",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://rejekislots7.com/favicon.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "seed_domain": "atlaswineandliquors.com",
+  "found_at": "2026-12-05T23:24:16+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.42.177",
+      "172.67.207.14"
+    ],
+    "AAAA": [
+      "2606:4700:3030::6815:2ab1",
+      "2606:4700:3033::ac43:cf0e"
+    ],
+    "NS": [
+      "hattie.ns.cloudflare.com.",
+      "john.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2018-06-11T21:51:03Z",
+    "updated": "2026-12-05T16:24:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/atlaswineandliquors.com"
+  },
+  "tls_sans": [
+    "*.atlaswineandliquors.com",
+    "atlaswineandliquors.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://atlaswineandliquors.com/",
+    "final_url": "https://atlaswineandliquors.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:24:22 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "last-modified": "Sat, 19 Sep 2026 06:15:51 GMT",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=4dn3KhjzwokhLgxyvPEr2kYTPW2nUabh8vOP97kJqIskqN%2F54Fr0kfqiFbXTDskJYGuQBc80ua1%2F21W6DUwJfyWsNyi2so5R670OreX37iDNupFVqYQEL5Vrnd1OtED7WRptiADw0%2FQDBYfGnoB%2BtazLq63T9A%3D%3D\"}]}",
+      "vary": "Accept-Encoding",
+      "set-cookie": "__cf_bm=eXO6lCowo7TcHf_b2FDocRmkahDy9cqaOIe6vxbIsTQ-1796487861.9327528-1.0.1.1-FvD7X9TWNuLu4hq0l1tf7V5ajzGpf7d4IeXTqejcA1GBYMP_QxVDlzgj0wgNf_U9sEKC8i56fs0pvE6bcohgw8sLCJanq0gcG1hs84k1ZDv3iL_VZp6piZzGbdKLkVJX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=atlaswineandliquors.com; Expires=Sat, 05 Dec 2026 16:54:22 GMT",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65466911949f87e-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://atlaswineandliquors.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "de895ff21fa5f617cb1b2e3acbb96ebe7ef2055f61076a096b42f35825fdb8d4",
+    "favicon_mmh3": -922960279,
+    "signals": {
+      "title": "TOKYO88 : Situs Slot Depo 5K PG Soft Terbaru Minimal Deposit 5000 via QRIS Gampang Jackpot",
+      "text_length": 8622,
+      "text_excerpt": "TOKYO88 : Situs Slot Depo 5K PG Soft Terbaru Minimal Deposit 5000 via QRIS Gampang Jackpot TOKYO88 Slot Depo 5K Slot 5K RTP Slot Gacor Jackpot Besar Pola Slot Gacor Slot Via QRIS TOKYO88 Official DAFTAR LOGIN PROMO TOKYO88 Situs Slot Depo 5K Terbaru Pelajari lebih lanjut TOKYO88 Slot Depo 5K Slot 5k Slot Deposit 5000 RTP Slot Gacor Rp 5.000 Minimal Deposit Slot 5K Nikmati sensasi main slot gacor modal kecil gampang jackpot LOGIN SLOT DAFTAR SEKARANG Pelajari lebih lanjut TOKYO88 : Situs Slot Depo 5K PG Soft Terbaru Minimal Deposit 5000 via QRIS Gampang Jackpot Rp 5.000 Minimal Deposit Slot 5K TOKYO88 adalah situs slot depo 5K PG SOFT terbaru cukup dengan minimal deposit 5000, Depo via QRIS jadi lebih gampang raih dan main slot jackpot. * Modal Pas Pas-an, Menang Tanpa Syarat dan Batas! INFORMASI ð° SLOT ONLINE SPOTLIGHT TOKYO88 Situs Slot Depo 5K Terbaru Minimal Deposit 5000 Modal Kecil Gampang Jackpot ð° MINIMAL DEPO Deposit 5000 (Depo 5K) Tanpa Potongan ð° GAME SLOT RTP Live Transparan & Pola Slot Gacor Terbaru â¡ TRANSAKSI Deposit & Withdraw Kilat 24 Jam Nonstop ð³ METODE BAYAR Bank Lokal, E-Wallet & QRIS Lengkap ð KEUNGGULAN Modal Kecil Potensi Jackpot Besar Setiap Hari â­ FOKUS Aman, Terpercaya, Cepat, dan Ramah Pemula Modal Kecil Gampang Jackpot, Layanan 24 Jam All Rights Reserved : TOKYO88 Situs Slot Depo 5K Terbaru Pilih Metode Transaksi Deposit QRIS 5K Bank & E-Wallet Kategori Permainan Slot Gacor Depo 5K RTP & Pola Jackpot TOKYO88 Rp 5.000 Minimal Deposit Slot 5K Minimal Deposit Rp 5.000 Minimal Deposit Slot 5K Nikmati sensasi main slot gacor modal kecil gampang jackpot LOGIN SLOT DAFTAR SEKARANG Kelebihan TOKYO88 Situs Slot Depo 5K Terbaru ð° Minimal Deposit Murah 5000 Hanya dengan modal 5K, semua pemain bisa langsung menikmati seluruh pilihan permainan slot gacor tanpa beban biaya tinggi. ð° Peluang Jackpot Sangat Tinggi Dilengkapi update RTP Live harian dan pola slot gacor presisi tinggi yang memperbesar peluang pemain meraih jackpot maxwin. â¡ Transaksi Kilat 24 Jam Nonstop Proses deposit dan withdraw super cepat diproses hitungan detik menggunakan berbagai pilihan transfer bank, E-Wallet, dan QRIS. TOKYO88 adalah situs slot depo 5K PG SOFT terbaru cukup dengan minimal deposit 5000, Depo via QRIS jadi lebih gampang raih dan main slot jackpot. TOKYO88 : Situs Slot Depo 5K PG Soft Terbaru Minimal Deposit 5000 via QRIS Gampang Jackpot TOKYO88 : Situs Slot Depo 5K PG Soft Terbaru Minimal Deposit 5000 via QRIS Gampang Jackpot merupakan platform permainan slot online terpercaya yang hadir memberikan pengalaman bermain paling praktis dan menguntungkan di Indonesia. Mengusung konsep minimal deposit 5000, platform ini dirancang khusus agar dapat dijangkau oleh seluruh kalangan pemain, baik pemula maupun veteran yang ingin menikmati hiburan modal kecil dengan potensi meraih kemenangan maksimal. Setiap game slot gacor PG Soft yang tersedia di TOKYO88 didukung oleh sistem persentase RTP Live terupdate serta bocoran pola gampang jackpot secara real-time. Cukup dengan modal awal 5K, para pemain berkesempatan mengakses deretan permainan unggulan yang memiliki winrate tinggi, tampilan visual modern, dan fitur kelipatan jackpot yang gampang pecah setiap harinya. Selain keunggulan deposit yang sangat terjangkau, transaksi di TOKYO88 diproses secara kilat 24 jam nonstop. Kemudahan pembayaran terasa semakin praktis lewat metode deposit via QRIS yang serba instan tanpa potongan, di samping tersedianya opsi transaksi lengkap melalui transfer bank lokal dan e-wallet populer agar pemain dapat langsung berfokus pada permainan. Bergabung bersama TOKYO88 : Situs Slot Depo 5K PG Soft Terbaru Minimal Deposit 5000 via QRIS Gampang Jackpot memberikan pengalaman bermain slot yang seru, aman, dan berlimpah untung. Mari optimalkan peluang kemenangan Anda hari ini dengan mendaftar akun dan merasakan sensasi meraih jackpot maxwin bersama platform deposit murah terbaik pilihan para pencinta slot. FAQ TOKYO88 Situs Slot Depo 5K Terbaru Apa itu TOKYO88? + TOKYO88 Situs Slot Depo 5K Terbaru adalah situs slot online resmi terpercaya yang menyediakan berbagai pilihan game slot gacor gampang jackpot dengan modal deposit terjangkau. Berapa minimal deposit untuk mulai bermain di TOKYO88? + Minimal deposit untuk bermain di TOKYO88 adalah Rp5.000 (5K) saja. Dengan modal kecil ini, Anda sudah bisa mengakses semua game slot gacor yang tersedia. Metode transaksi apa saja yang tersedia? + TOKYO88 mendukung berbagai saluran pembayaran yang fleksibel, mulai dari transfer bank lokal (BCA, BNI, BRI, Mandiri), E-Wallet (Dana, OVO, Gopay, LinkAja), hingga QRIS kilat 24 jam. Apakah proses transaksi deposit dan withdraw aman serta cepat? + Sangat aman dan cepat. Seluruh proses deposit dan penarikan dana (withdraw) diproses secara otomatis oleh sistem kilat dalam hitungan detik selama 24 jam nonstop. Apakah TOKYO88 menyediakan info RTP Live dan pola slot gacor? + Ya, TOKYO88 menyediakan fitur update RTP Live secara real-time beserta bocoran pola slot gacor harian untuk membantu meningkatkan peluang menang dan meraih jackpot maxwin. Review Pelanggan TOKYO88 Situs Slot Depo 5K Terbaru Bagas Kusuma âââââ Iseng coba deposit 5rb via GoPay, ternyata langsung masuk tanpa kendala. Servernya kenceng, gak lemot, dan pas coba slot provider favorit langsung dapet scatter. Worth it banget! Siti Rahmawati âââââ Baru kali ini nemu situs depo 5K yang gak pelit JP. RTP live-nya akurat banget, tadi ikutin rekomendasi jam gacor langsung tembus withdraw ratusan ribu dari modal receh. Reza Ardiansyah âââââ Proses pencairan dana super cepat, gak sampai 3 menit WD langsung mendarat mulus di rekening. Layanan CS-nya sopan dan sangat membantu waktu saya tanya info promo. Indah Lestari âââââ Sangat terbantu sama deposit receh 5000 tanpa potongan. Transaksi via QRIS instan banget. Pokoknya TOKYO88 rekomendasi utama buat yang mau main aman dan nyaman. Bintang Perkasa âââââ Pilihan game slotnya lengkap banget dan performanya stabil di HP. Ikut bocoran pola gacor hari ini terbukti manjur. Bakal langganan main di TOKYO88 sih ini! Kenapa Pilih TOKYO88 Situs Slot Depo 5K Terbaru? ð° Minimal Deposit Murah 5000 Cukup dengan modal receh Rp5.000 (Depo 5K), Anda sudah bisa langsung menikmati seluruh permainan slot gacor favorit tanpa beban biaya tinggi. ð° Peluang Gampang Jackpot Maxwin Menyediakan deretan game slot online dengan RTP Live tinggi dan tingkat kemenangan tinggi untuk memaksimalkan hasil taruhan Anda. â¡ Transaksi QRIS & E-Wallet Kilat Proses deposit dan withdraw berjalan otomatis dalam hitungan detik 24 jam nonstop via QRIS, E-Wallet, dan seluruh bank lokal. ð Bocoran RTP Live & Pola Gacor Setiap hari selalu tersedia update info RTP Live transparan beserta bocoran pola slot gacor presisi untuk panduan menang pemain. ð Sistem Keamanan Tingkat Tinggi Data pribadi dan saldo transaksi seluruh member dijamin aman 100% dengan enkripsi tingkat lanjut di platform terpercaya. â¨ Layanan CS Respon Cepat 24/7 Customer Service profesional siap membantu menjawab kendala dan melayani proses transaksi Anda dengan ramah kapan saja. Layanan Divine Beauty Slot Depo 5K Slot Gacor Hari Ini RTP Live Transparan Bocoran Pola Jackpot Deposit QRIS 24 Jam Deposit E-Wallet & Bank Link Alternatif Slot DUKUNGAN Panduan Pengguna Pernyataan Garansi Terbatas Service Center Resmi Gerai Terdekat FAQ Poin Mi FAQ Pengiriman Live Chat Layanan Layanan Pemasangan Xiaomi TV Smart Display Max 100\" 2025 Layanan Instalasi AC Layanan Instalasi Kulkas Layanan Instalasi Mesin Cuci TENTANG Tentang kita Leadership Team Kebijakan privasi Integrity & Compliance Trust Center Ikuti TOKYO88 Situs Slot Depo 5K Terbaru Layanan pelanggan Live Chat Senin-Sabtu 09.00-17.00 Dapatkan Info Perawatan buletin kami Copyright Â© 2026 TOKYO88 Situs Slot Depo 5K Terbaru. All Rights Reserved Cookie settings Cookie settings Kebijakan Cookie Peta Situs Indonesia / Bahasa Indonesia Explore TOKYO88 Situs Slot Depo 5K Slot Gacor Hari Ini RTP Live Terbaru Deposit QRIS 24 Jam Bocoran Pola Jackpot Deposit E-Wallet & Bank Link Alternatif Slot Panduan TOKYO88 Cara Depo 5K Info RTP Live Pola Slot Gacor Trik Jackpot Maxwin Daftar Akun VVIP Promo & Bonus Slot Panduan Pemula About Us Tentang Kami Kebijakan Privasi Syarat & Ketentuan Layanan Customer Service 24/7 Ikuti TOKYO88 Situs Slot Depo 5K Terbaru Layanan Pelanggan Dapatkan Info Slot Gacor & RTP Live Copyright Â© 2026 TOKYO88 Situs Slot Depo 5K Terbaru. All Rights Reserved Cookie settings Cookie Policy Peta Situs Indonesia / Bahasa Indonesia PROMO LOGIN DAFTAR RTP LIVE LIVE CHAT",
+      "trackers": {
+        "google_analytics": [
+          "G-M7BZ346GN7"
+        ],
+        "google_tag_manager": [
+          "GTM-5KRKGGMR",
+          "GTM-N7BDPG6"
+        ],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "bri",
+        "dana",
+        "deposit",
+        "gacor",
+        "gopay",
+        "link alternatif",
+        "mandiri",
+        "maxwin",
+        "ovo",
+        "pg soft",
+        "qris",
+        "rtp",
+        "slot",
+        "wd",
+        "withdraw"
+      ],
+      "favicon_url": "https://atlaswineandliquors.com/img/favicon.webp",
+      "candidate_links": [
+        "https://atlaswineandliquors.com/",
+        "https://pub.atlaswineandliquors.com/"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\atlaswineandliquors\\atlaswineandliquors.com_20261205_232416\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "seed_domain": "pandoratt.com",
+  "found_at": "2026-12-05T23:35:24+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "108.138.141.110",
+      "108.138.141.35",
+      "108.138.141.47",
+      "108.138.141.8"
+    ],
+    "AAAA": [],
+    "NS": [
+      "ns-1231.awsdns-25.org.",
+      "ns-1725.awsdns-23.co.uk.",
+      "ns-243.awsdns-30.com.",
+      "ns-806.awsdns-36.net."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2025-09-15T07:50:41Z",
+    "updated": "2026-12-05T16:35:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/pandoratt.com"
+  },
+  "tls_sans": [
+    "*.pandoratt.com",
+    "pandoratt.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://pandoratt.com/",
+    "final_url": "https://pandoratt.com/",
+    "status_code": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:35:28 GMT",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "no-cache",
+      "domain": "pandoratt.com",
+      "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/pandora99",
+      "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+      "Vary": "Accept-Encoding",
+      "X-Cache": "Miss from cloudfront",
+      "Via": "1.1 27a5a677bd39c7a1178c04396d9fcda6.cloudfront.net (CloudFront)",
+      "X-Amz-Cf-Pop": "CGK51-P1",
+      "X-Amz-Cf-Id": "v7AK0uAf39j7DSl57PzZLFNKmISdX_L3JIV4Dullc5xvrmZSZMSViw=="
+    },
+    "redirect_hops": [
+      {
+        "url": "https://pandoratt.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "e1e38896da4cb8578e220e5af576e27b407ace934d7b1ebc776e2bbf4a9f96f6",
+    "favicon_mmh3": -689334619,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.pandoradm.com/android/pandora99_official_ct2.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-09-15/1757919352392&DBDJ2ATBSE&333.jpg",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://pandoratt.com/link-alternatif",
+      "final_url": "https://pandoratt.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:35:30 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "pandoratt.com",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/pandora99",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 52a13229bc4315e14bbc333c14de4fdc.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK51-P1",
+        "X-Amz-Cf-Id": "p_r-jwX3e9FZYi9Ocuwu32eARass7wbjDn5V_b74tSi3F-HuUtM5Kg=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://pandoratt.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "e1e38896da4cb8578e220e5af576e27b407ace934d7b1ebc776e2bbf4a9f96f6",
+      "favicon_mmh3": -689334619,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.pandoradm.com/android/pandora99_official_ct2.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-09-15/1757919352392&DBDJ2ATBSE&333.jpg",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://pandoratt.com/deposit",
+      "final_url": "https://pandoratt.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:35:33 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "pandoratt.com",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/pandora99",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 937de25cc7167c68895558df615895d4.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK51-P1",
+        "X-Amz-Cf-Id": "WLgRND7DXovfUf7QbxpOny44wCyg_B_vPWgZ8oFjNEuS2xvqhlyO_w=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://pandoratt.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "e1e38896da4cb8578e220e5af576e27b407ace934d7b1ebc776e2bbf4a9f96f6",
+      "favicon_mmh3": -689334619,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.pandoradm.com/android/pandora99_official_ct2.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-09-15/1757919352392&DBDJ2ATBSE&333.jpg",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\pandoratt\\pandoratt.com_20261205_233524\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

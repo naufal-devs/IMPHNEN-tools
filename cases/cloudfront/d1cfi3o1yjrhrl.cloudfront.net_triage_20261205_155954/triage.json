@@ -1,0 +1,47 @@
+{
+  "domain": "d1cfi3o1yjrhrl.cloudfront.net",
+  "etld1": "cloudfront.net",
+  "source_url": "https://d1cfi3o1yjrhrl.cloudfront.net/app/?MTA1NDIzOTllLUswOVlPUjk3=",
+  "checked_at": "2026-12-05T15:59:54+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://d1cfi3o1yjrhrl.cloudfront.net/",
+    "final_url": "https://d1cfi3o1yjrhrl.cloudfront.net/",
+    "status_code": 200,
+    "headers": {
+      "server": "AmazonS3",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://d1cfi3o1yjrhrl.cloudfront.net/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 16438695,
+    "signals": {
+      "title": "StarSlot - Siap untuk memenangkan hadiah besar?",
+      "text_length": 91,
+      "text_excerpt": "StarSlot - Siap untuk memenangkan hadiah besar? StarSlot Chat with us , powered by LiveChat",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://d1cfi3o1yjrhrl.cloudfront.net/assets/favicon-Q4QJzqrO.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

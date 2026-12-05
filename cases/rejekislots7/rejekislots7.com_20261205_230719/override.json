@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "rejekislots7.com",
+    "rejekislots2.com"
+  ],
+  "cluster_domain_details": {
+    "rejekislots7.com": "Seed aktif HTTP 200 | favicon mmh3: -82924614",
+    "rejekislots2.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  }
+}

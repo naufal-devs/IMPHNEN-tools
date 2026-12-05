@@ -1,0 +1,29 @@
+{
+  "submission_id": "LATIHAN-01",
+  "team": "Tim Latihan",
+  "seed_domain": "example.com",
+  "category_claim": "tidak_yakin",
+  "found_at": "2026-12-05T12:36:08+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    }
+  ],
+  "cluster_claim": [],
+  "tools_used": [
+    "crt.sh",
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+  ],
+  "contact": "ketua@example.com"
+}

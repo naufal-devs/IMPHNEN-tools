@@ -1,0 +1,196 @@
+{
+  "seed_domain": "fb333.win",
+  "found_at": "2026-12-05T23:28:25+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "54.192.164.100",
+      "54.192.164.31",
+      "54.192.164.74",
+      "54.192.164.8"
+    ],
+    "AAAA": [],
+    "NS": [
+      "ns-1231.awsdns-25.org.",
+      "ns-1725.awsdns-23.co.uk.",
+      "ns-243.awsdns-30.com.",
+      "ns-806.awsdns-36.net."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Name.com, Inc.",
+    "abuse_email": "abuse@name.com",
+    "created": "2023-10-21T07:42:21Z",
+    "updated": "2026-12-05T16:28:29Z",
+    "raw_url": "https://rdap.nic.win/domain/fb333.win"
+  },
+  "tls_sans": [
+    "*.fb333.win",
+    "fb333.win"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://fb333.win/",
+    "final_url": "https://fb333.win/",
+    "status_code": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:28:30 GMT",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "no-cache",
+      "domain": "fb333.win",
+      "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/fb333",
+      "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+      "Vary": "Accept-Encoding",
+      "X-Cache": "Miss from cloudfront",
+      "Via": "1.1 0efa3c9dbf79d1480f985fc9d8b93d42.cloudfront.net (CloudFront)",
+      "X-Amz-Cf-Pop": "CGK61-P1",
+      "X-Amz-Cf-Id": "SA7zc_laV8K1IAHSec0VUqbHeSx-x1WNUF0GNlA1H-dPsXXL-C-Edw=="
+    },
+    "redirect_hops": [
+      {
+        "url": "https://fb333.win/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "397901a6d27e33350c157416b043e38d7231ab660fb046be95dd7a77491318f9",
+    "favicon_mmh3": 519455727,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.fb333.app/android/fb333_official_cm2.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.nsdknbe.com/image/web_back/landingPage/2025-12-04/1764818521628&34EZSLE9BR&icon_120.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://fb333.win/link-alternatif",
+      "final_url": "https://fb333.win/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:28:32 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "fb333.win",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/fb333",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 61406dab243c0ff6d8de3c0bf0fe9fe2.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK61-P1",
+        "X-Amz-Cf-Id": "7Xj8FI7aBt_PwAzLIZXpMClg4YSZuMUO5JRICey__ErHfd-3IGyTlg=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://fb333.win/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "397901a6d27e33350c157416b043e38d7231ab660fb046be95dd7a77491318f9",
+      "favicon_mmh3": 519455727,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.fb333.app/android/fb333_official_cm2.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.nsdknbe.com/image/web_back/landingPage/2025-12-04/1764818521628&34EZSLE9BR&icon_120.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://fb333.win/deposit",
+      "final_url": "https://fb333.win/deposit",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:28:34 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "fb333.win",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/fb333",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 cb0092ef61e73d2a61c002dcad33a868.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK61-P1",
+        "X-Amz-Cf-Id": "lZWZCi1Zg8x8K4iS8iMa_cVkaYnBu9tIUsjrwS-UjftQYw0DbtW_pg=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://fb333.win/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "397901a6d27e33350c157416b043e38d7231ab660fb046be95dd7a77491318f9",
+      "favicon_mmh3": 519455727,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.fb333.app/android/fb333_official_cm2.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.nsdknbe.com/image/web_back/landingPage/2025-12-04/1764818521628&34EZSLE9BR&icon_120.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\fb333\\fb333.win_20261205_232825\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "domain": "rp66abc789.com",
+  "etld1": "rp66abc789.com",
+  "source_url": "https://rp66abc789.com/s/C9F5B45978?utm_medium=social&utm_source=heylink.me",
+  "checked_at": "2026-12-05T15:59:29+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://rp66abc789.com/",
+    "final_url": "https://rp66abc789.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rp66abc789.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://rp66abc789.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

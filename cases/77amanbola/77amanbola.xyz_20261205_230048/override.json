@@ -1,0 +1,17 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "77amanbola.xyz",
+    "amanbola.me"
+  ],
+  "cluster_domain_details": {
+    "77amanbola.xyz": "Seed aktif HTTP 200 | favicon mmh3: 69859176",
+    "amanbola.me": "judul_identik == 77amanbola.xyz"
+  },
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

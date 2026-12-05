@@ -1,0 +1,10 @@
+{
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://apk-depot.s3.ap-northeast-1.amazonaws.com/gr4.apk"
+  ],
+  "legal_claims": [
+    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

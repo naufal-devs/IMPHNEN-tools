@@ -1,0 +1,102 @@
+{
+  "seed_domain": "f3231.com",
+  "found_at": "2026-12-05T23:28:05+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.57.37",
+      "172.67.188.240"
+    ],
+    "AAAA": [
+      "2606:4700:3030::ac43:bcf0",
+      "2606:4700:3033::6815:3925"
+    ],
+    "NS": [
+      "achiel.ns.cloudflare.com.",
+      "kira.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2025-09-11T10:46:08Z",
+    "updated": "2026-12-05T16:27:58Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/f3231.com"
+  },
+  "tls_sans": [
+    "*.f3231.com",
+    "f3231.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://f3231.com/",
+    "final_url": "https://f3231.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:28:09 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Server": "cloudflare",
+      "last-modified": "Fri, 02 Oct 2026 03:47:47 GMT",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-meta-s3b-last-modified": "20261002T034703Z",
+      "x-amz-meta-sha256": "891b39d0e58830480a3afa2e8710d1891f2e223e4f796ebe6777db9ac3c37b63",
+      "x-amz-version-id": "null",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cvk3ZKezh%2F2bpMPlIUbbklww%2B0UQ8FqtlkCZ9FRz0ggHt74Q2ML9CETKIi7hwvG%2BFflBQVuEFNjcwO08KRgzT5ZWO5IMpgXZg1X%2BoVrVU5fLhWT0yxDlIhv%2FDpG8a2UGVlFlHsKuRC8%3D\"}]}",
+      "vary": "Accept-Encoding",
+      "x-cache": "Hit from cloudfront",
+      "via": "1.1 8c1a9dfa61284dda7b526c5fbe6c11b6.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "SIN3-P5",
+      "x-amz-cf-id": "GcUI1531RDsYHFfyceoG186iyCB8Kv_Cv-RJAjhyn48mEPm9xtzxxg==",
+      "Age": "18752",
+      "Cache-Control": "public,max-age=301",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6546c1ce8deffd1-SIN"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://f3231.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "891b39d0e58830480a3afa2e8710d1891f2e223e4f796ebe6777db9ac3c37b63",
+    "favicon_mmh3": 862278378,
+    "signals": {
+      "title": "F32",
+      "text_length": 3,
+      "text_excerpt": "F32",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://dl.down2app.com/961/F32_9513.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://f3231.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\f3231\\f3231.com_20261205_232805\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

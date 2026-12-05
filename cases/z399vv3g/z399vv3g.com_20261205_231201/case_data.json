@@ -1,0 +1,201 @@
+{
+  "seed_domain": "z399vv3g.com",
+  "found_at": "2026-12-05T23:12:01+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.2.37",
+      "104.18.3.37"
+    ],
+    "AAAA": [
+      "2606:4700::6812:225",
+      "2606:4700::6812:325"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Name.com, Inc.",
+    "abuse_email": "abuse@name.com",
+    "created": "2026-08-08T06:06:30Z",
+    "updated": "2026-12-05T16:11:58Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/z399vv3g.com"
+  },
+  "tls_sans": [
+    "z399vv3g.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://z399vv3g.com/",
+    "final_url": "https://z399vv3g.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:12:08 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a65454a639beea86-CGK",
+      "CF-Cache-Status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Q%2FomA83cvvXnfzos3ZUSmotdwxbM2tTlhyeSemBNd7gT4YIdf0eGJxlrCsncWhYAF1VGj40E7SICAYjuK9Lek4gbjNqwbXLYBJmmbanMpAiEXkSo3q4ipcgyZXYr4uexAKeSHsT9h9N0nLI%3D\"}]}",
+      "Age": "92",
+      "Cache-Control": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+      "Server": "cloudflare",
+      "X-Cache-Date": "Sat, 05 Dec 2026 16:10:35 GMT",
+      "X-Cache-Source": "INDEX-PAGE",
+      "X-Cache-Status": "HIT",
+      "X-Data-Time": "9ms",
+      "X-From": "R2",
+      "X-Original-Cache-Control": "no-cache",
+      "X-R2-Path": "v109/index.html",
+      "X-Version": "v109",
+      "Content-Encoding": "br",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://z399vv3g.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "4d682bb7b7a0becab67e9a9503f740b141bcddb69140bd33418c2eb6da0c6910",
+    "favicon_mmh3": -1948969278,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://z399vv3g.com/upload-buckets/s3/app-icon/7156350/APP.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://z399vv3g.com/link-alternatif",
+      "final_url": "https://z399vv3g.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:12:10 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a65454b72bf5a038-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3fkGrsbsMk1VeJvQ2WqTZ3kbq%2FqgOhR%2BiWUkVNHhSO3KRN%2BT3jO8fKZr1YiIvbYGdMxuP2r6PE8oeII8jacggn9M%2FsMYyHcZ%2B0%2BIQCoAmlre0MiUUFXSQFG0Ufv77ObGE4DAa%2BA%2FQVhbEAA%3D\"}]}",
+        "Age": "94",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 16:10:35 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "14ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://z399vv3g.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "4d682bb7b7a0becab67e9a9503f740b141bcddb69140bd33418c2eb6da0c6910",
+      "favicon_mmh3": -1948969278,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://z399vv3g.com/upload-buckets/s3/app-icon/7156350/APP.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://z399vv3g.com/deposit",
+      "final_url": "https://z399vv3g.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:12:13 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a65454cb081f582b-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=XlH0beXfZlPeKk8PglhrpWgJNo2N3d9lLUlkXfg44e5gsI1xpKWTJLYrdbVUMJ9U0dkMWc01NqILfGSoMtcEcMEQEvhzrbmaQIa6u5t%2BZGcK2KstvsRsZ2Io5tx5u0p6tNmMaM%2FBgf0wtF0%3D\"}]}",
+        "Age": "98",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 16:10:35 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "8ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://z399vv3g.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "4d682bb7b7a0becab67e9a9503f740b141bcddb69140bd33418c2eb6da0c6910",
+      "favicon_mmh3": -1948969278,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://z399vv3g.com/upload-buckets/s3/app-icon/7156350/APP.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {},
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "none"
+  ]
+}

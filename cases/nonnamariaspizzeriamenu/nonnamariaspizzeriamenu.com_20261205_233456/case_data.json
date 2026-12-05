@@ -1,0 +1,114 @@
+{
+  "seed_domain": "nonnamariaspizzeriamenu.com",
+  "found_at": "2026-12-05T23:34:56+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.89.64",
+      "172.67.156.227"
+    ],
+    "AAAA": [
+      "2606:4700:3032::6815:5940",
+      "2606:4700:3037::ac43:9ce3"
+    ],
+    "NS": [
+      "adel.ns.cloudflare.com.",
+      "kobe.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": [
+      "google-site-verification=FKACmxBoKYKADEmBRxBctfeqYMhKj4IjkX6ZvtHtOYc",
+      "google-site-verification=OSDBSq4jlmvtUdUtnvR4VKHOmSI30lAmmXdC3MWoxLU"
+    ]
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2022-06-06T14:48:38Z",
+    "updated": "2026-12-05T16:34:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/nonnamariaspizzeriamenu.com"
+  },
+  "tls_sans": [
+    "*.nonnamariaspizzeriamenu.com",
+    "nonnamariaspizzeriamenu.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://nonnamariaspizzeriamenu.com/",
+    "final_url": "https://www.nonnamariaspizzeriamenu.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:35:00 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Last-Modified": "Sat, 12 Sep 2026 00:58:08 GMT",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=z0db2LMpJ8TMIuU0Wfr4heG1K8fQ01PAmkv3JGbvPR4B8I%2FNyDpDB0WSGpRNDSN58Lf4h%2Fg8l5WjC5NoWyd7bzQi4Tp82cq13ONLFthNCqoBhRQlhXXES6H%2BrkAigYTizJ7bNt9OHomJOXLwYIh%2BTjj5%2FED5aQhmKntcEvZo\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6547626fa7bfde0-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://nonnamariaspizzeriamenu.com/",
+        "status": 301
+      },
+      {
+        "url": "https://www.nonnamariaspizzeriamenu.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "51398484a5065cfbf23872b1528e2145eda3b4c483773c0e923a5aa3d897d8ec",
+    "favicon_mmh3": 1173546145,
+    "signals": {
+      "title": "SPACEMAN ^SLOT^ Situs Link Slot Online Spaceman Pragmatic Play Terbaru 2026",
+      "text_length": 24458,
+      "text_excerpt": "SPACEMAN ^SLOT^ Situs Link Slot Online Spaceman Pragmatic Play Terbaru 2026 Skip to content Cari Cari Troli Jumlah Produk : 0 Login Buka Menu Saya Navigation Kembali Cari FEATURED Galaxy Z Fold7 BARU Galaxy S25 FE Galaxy Tab S11 Galaxy Watch Ultra Galaxy Buds3 FE QLED 4K TV Crystal UHD 4K TV The Frame TV Q-series Soundbar Odyssey OLED G5 Bespoke AI Refrigerator 641L Front-load Washer & Dryer Vacuum Cleaner Stick WindFreeâ¢ Ultra AC Previous Next SHOP BY CATEGORY SPACEMAN Explore Shop Shop SPACEMAN SLOT Mobile SLOT SPACEMAN SLOT DEMO SPACEMAN PRAGMATIC SITUS SLOT DEMO SITUS SPACEMAN SLOT DEMO TERBARU SITUS SLOT SPACEMAN SLOT ONLINE LOGIN LOGIN DAFTAR Login/Sign-Up Receive up to 5% of your purchase back in points. Buka Menu Saya Receive up to 5% of your purchase back in points. Cari Cari Troli Jumlah Produk : 0 Login/Sign-Up Login/Sign-Up Receive up to 5% of your purchase back in points. Pesanan Product Registration Members SPACEMAN Buka Menu Saya Receive up to 5% of your purchase back in points. Halaman Saya Pesanan Product Registration Rewards Saya Wishlist Members Komunitas Keluar Close menu Keranjang belanja Anda kosong OK Tutup Layar Popup Maaf, persediaan barang di keranjang belanja tidak cukup. OK Tutup Layar Popup Hapus produk Tanpa produk ini, kupon atau kode promo yang berlaku tidak dapat ditukarkan. Anda yakin ingin menghapus produk ini? Pindahkan ke wishlist Hapus Tutup Layar Popup Privacy Policy Saya telah membaca dan setuju dengan Kebijakan Privasi Samsung.com Centang kSabb ini untuk melanjutkan ke Samsung.com. Dengan mencentang Sabb ini, berarti saya bersedia menerima Pembaruan Layanan Samsung, termasuk: Layanan dan informasi pemasaran Samsung.com, berikut produk baru dan pengumuman layanan serta penawaran khusus, peristiwa dan buletin berkalanya. MELANJUTKAN KE SAMSUNG.COM TINGGALKAN HALAMAN INI Tutup Kebijakan Privasi Periksa Preferensi Berikan rekomendasi untuk memperbaharui preferensi produk Anda. YA NANTI Tutup Preferensi Search Form Kosongkan Scan Barcode Tidak Ada Saran AI Suggested Searches Pencarian yang Disarankan PENCARIAN POPULER PENCARIAN TERBARU PRODUK TERKAIT DIREKOMENDASIKAN Tutup Dapatkan gratis hadiah - Gratis hadiah Travel Adapter 25W dan Case A07 (Stock Terbatas) - Bayar cuman Rp559.300 dengan menambahkan Buds Core ke troli Anda! - Samsung Care+ proteksi diskon 30% Periode: 1 Juli - 31 Agustus 2026 Buka Info Lebih Lanjut Tutup Info Lebih Lanjut {{priceAnchor.priceWrapper.info.noLineOrignal}} SPACEMAN ^SLOT^ Situs Link Slot Online Spaceman Pragmatic Play Terbaru 2026 {{priceAnchor.priceWrapper.info.totalPriceMonthly}} {{priceAnchor.priceWrapper.info.ceExchangePrice}} {{priceAnchor.priceWrapper.info.orignalPriceAddText}} {{priceAnchor.priceWrapper.info.lowestWasPricetext}} Harga awal: {{priceAnchor.priceWrapper.info.orignalPrice}} {{priceAnchor.priceWrapper.info.savePrice}} {{priceAnchor.priceWrapper.info.disclaimer}} Masuk Daftar Fitur Out of Stock Tutup Layar Popup Galaxy A07 Previous Next from Â£55.53/mo for 36 mos or Â£3,299.00 Â£2,399.00 save $ Â£400.00 Tambahan Menarik Lainnya Selected Items( 0 ) Saldo eVoucher saya Biaya Tambahan Clear All Lihat selengkapnya Total VAT Inclusive From $107.50/mo for most at 0% APR or $2,579.96 Layer Popup Close Out of Stock Tutup Layar Popup Lewatkan Selected Items( 0 ) Saldo eVoucher saya Biaya Tambahan Clear All Add to cart Sound devices Previous Next HW-Q900A 7.1.2ch Samsung Q-Symphony Cinematic Dolby Atmos Q-Series Soundbar (2020) HW-Q900A/XU Seller: Vyper Product Ratings : 4.7 ( Number of Ratings : 9,999 ) 7.1.2ch sound True Dolby Atmos & DTS:X 8â Subwoofer Samsung Q-Symphony Alexa Built-In Product detail True 7.1.2ch Sound 3D Object Based Sound Samsung Q-Symphony Built-In Centre Speaker Layer Popup Close Sebelumnya Berikutnya Sebelumnya Berikutnya â â â ð¥ Update Terbaru 20 Juni Sampai 30 Juni 2026 ð¬ 458.254 Komentar Member â­ Rating Pengguna 9.0/10 ð 985 Juta Total Pengguna LIVE CHAT 24/7 +4 lebih banyak Klik atau ketuk untuk memperkecil Klik atau ketuk untuk memperkecil Klik atau ketuk untuk memperkecil Klik atau ketuk untuk memperkecil Klik atau ketuk untuk memperkecil Klik atau ketuk untuk memperkecil Klik atau ketuk untuk memperkecil Klik atau ketuk untuk memperkecil Klik atau ketuk untuk memperkecil Move Thumbnail Image down Move Thumbnail Image up Move Thumbnail Image right Move Thumbnail Image left ð Fitur Unggulan SPACEMAN ð° Game Slot Lengkap Pilihan permainan tersedia dari berbagai provider populer 2026. â¡ Transaksi Cepat Deposit dan withdraw berjalan praktis dengan sistem otomatis. ð RTP Update Informasi permainan diperbarui secara berkala. Close Galaxy A07 Tutup 0% Dimension Spin the angle AR popup close Lihat dengan Augmented Reality Harap pindai Kode QR dengan perangkat mobile Anda, dan letakkan gambar produk di tempat yang diinginkan. popup close SPACEMAN ^SLOT^ SITUS LINK SLOT ONLINE SPACEMAN PRAGMATIC PLAY TERBARU 2026 INFORMASI SITUS SPACEMAN Penilaian Pengguna 896 JUTA PENGGUNA Minimal Deposit Rp 5.000 Layanan Support 24/7 Platform Multi-Device PENAWARAN SPESIAL SPACEMAN BONUS NEW MEMBER 100% Link Spaceman Hari Ini Mudah Menang RTP Live Tinggi & Update Setiap Hari Proses Deposit & Withdraw Cepat dan Aman LOGIN DAFTAR Pilih Antara Anda Layer Popup Close SPACEMAN {{price.priceWrapper.info.salePriceFormatted}} Terpercaya SPACEMAN Terpopuler {{item.name}} {{item.summaryPrice}} SPACEMAN adalah slot online dari pragmatic play dengan tema luar angkasa, tersedia demo, tips, pola gacor, dan link terbaru untuk bermain aman. Masuk/Daftar WishList {{calculator.emiAttr.text}} {{between.purchase.text}} {{between.nonPurchase.text}} {{upgrade.title}} {{upgrade.learnMoreCta.text}} {{upgrade.description}} {{upgrade.yesAttr.text}} {{upgrade.yesAttr.subText}} {{upgrade.noAttr.text}} {{upgradeResult.displayModelName}} {{upgradeResult.discountText1}} {{upgradeResult.description1}} {{upgradeResult.description2}} Tutup {{upgradeResult.description1}} {{upgradeResult.description2}} {{offerFinance.title}} {{offerFinance.learnMoreCta.text}} {{offerFinance.description}} {{galaxyForever.title}} {{galaxyForever.learnMoreCta.text}} {{galaxyForever.learnMoreCta.text}} {{galaxyForever.description}} {{galaxyForever.yesAttr.text}} {{galaxyForever.yesAttr.subText}} {{galaxyForever.noAttr.text}} {{galaxyForeverResult.displayModelName}} {{galaxyForeverResult.discountText1}} {{galaxyForeverResult.description1}} {{galaxyForeverResult.description2}} Tutup Pilih warna Anda Bezel yang dapat disesuaikan dijual terpisah Tidak ada warna (Default) Pilih warna skin Anda Skin yang dapat disesuaikan, dijual terpisah Putih (termasuk) {{item.name}} {{item.name}} Habis Jenis modern {{item.name}} {{item.name}} Habis Jenis bevel Type information details {{item.name}} {{item.name}} Habis Warna skin {{item.name}} {{item.name}} Habis Jenis bezel Jenis modern Bezel kustom pada The Frame terpasang pada tempatnya secara magnetis. Sekarang, Anda dapat berganti gaya dalam sekejap. Layer Popup Close Jenis bezel Jenis bevel Desain bezel jenis bevel yang baru menawarkan tepi bezel dalam sudut 45 derajat yang elegan. Layer Popup Close {{shippingOrBack.shippingOrBack}} {{deliveryMessage.deliveryMessage}} {{tradeIn.title}} {{tradeIn.learnMoreCta.text}} {{tradeIn.learnMoreCta.text}} {{tradeIn.description}} {{tradeIn.yesAttr.text}} {{tradeIn.yesAttr.subText}} {{tradeIn.yesAttr.text}} {{tradeIn.yesAttr.subText}} {{tradeIn.noAttr.text}} {{tradeIn.noAttr.subText}} {{tradeIn.noAttr.text}} You have maximum number of Trade-in in cart already. If you wish to add in Trade-in, please remove from cart. Selamat, Anda telah mendapatkan diskon tukar tambah. {{item.discountPriceTextTile}} {{item.discountPriceText}} {{item.discountText1}} {{item.abondementAmountText}} {{item.spotGuaranteeAmountText}} {{item.tradeinValueText}} {{item.exclusiveTradeinUnitOfferText}} {{item.extraTradeinOfferText}} {{item.exclusiveChannerTradeinOfferText}} {{item.extraTradeinVoucherText}} {{item.specialDiscountText}} {{item.displayModelName}} Hapus Ubah Harga akan bervariasi berdasarkan model dan kondisi perangkat lama. *S&K berlaku. The device you are trading in is more valuable than the phone you are buying. Unfortunately we cannot credit you the excess value, so please remove the trade in device, or change the device you are purchasing Perangkat lama Anda memiliki harga tukar yang lebih besar dari harga Galaxy baru yang akan Anda beli. Kelebihan harga tukar ini tidak dapat diuangkan ataupun dikembalikan. Tambah Trade-in Dealer stock quantity You can check the stock quantity for each region Please select city {{checkDealerStock.selectCity}} {{item.name}} {{checkDealerStock.selectCity}} {{checkDealerStock.selectCity}} {{item.name}} Only {0} left in stock. Sorry, this product is not currently available in selected city. {{assuredBuyBack.title}} Tanpa perlindungan extra {{assuredBuyBack.yesAttr.text}} {{assuredBuyBack.yesAttr.subText}} {{newAssuredBuyBack.title}} {{newAssuredBuyBack.learnMoreCta.text}} {{newAssuredBuyBack.description}} Please select SPACEMAN SLOT Assured Buyback or no coverage {{item.title}} {{item.priceDisplay}} {{newAssuredBuyBack.noAttr.text}} Benefits of SLOT DEMO {{care.learnMoreCta.text}} {{care.learnMoreCta.text}} SPACEMAN ^SLOT^ Situs Link Slot Online Spaceman Pragmatic Play Terbaru 2026 Tambah Samsung Care+ atau lanjutkan tanpa perlindungan extra Akses Cepat & Stabil Banyak Provider & Game Populer Sistem Keamanan Berlapis Support 24/7 Ramah & Responsif Tampilan Bersih & Mudah Dipahami {{warranty.title}} {{warranty.learnMoreCta.text}} {{warranty.learnMoreCta.text}} {{warranty.description}} {{warranty.yesAttr.text}} {{warranty.yesAttr.subText}} {{warranty.noAttr.text}} {{warrantyResult.displayModelName}} {{warrantyResult.discountText1}} {{warrantyResult.description1}} Tutup {{warrantyVd.title}} {{warrantyVd.learnMoreCta.learnMoreText}} {{warrantyVd.description}} {{warrantyVd.yesAttr.text}} {{warrantyVd.noAttr.text}} {{warrantyVdResult.title}} {{warrantyVdResult.priceDisplay}} Close {{delivery.headline}} {{delivery.label}} {{delivery.errorMessage}} Terapkan {{deliveryResult.priorityText}} {{deliveryResult.mainText}} {{deliveryResult.subText}} Standard installation charges may apply. Click here for more details. {{deliveryResult.decText}} {{item.disclaimer}} Tutup {{tariffOption.headline}} Lebih detail {{tariffOption.description}} {{tariffOption.yesAttr.text}} {{tariffOption.noAttr.text}} {{tariffOptionResult.displayModelName}} {{tariffOptionResult.discountText1}} {{tariffOptionResult.description1}} {{tariffOptionResult.description2}} Tutup {{tariffOptionResult.description}} {{tariffOptionResult.price}} {{tariffOptionResult.disclaimer}} {{embedAddon.title}} {{embedAddon.description}} {{item.name}} {{item.iconTitle}} {{item.name}} {{item.modelCode}} {{item.description}} {{item.finalPrice}} {{item.originalPrice}} {{item.savePrice}} Habis Lebih detail {{item.iconTitle}} {{item.name}} {{item.description}} {{item.dotList1}} {{item.dotList2}} {{item.dotList3}} {{item.finalPrice}} {{item.originalPrice}} {{item.savePrice}} Habis Tambah Tambah Lihat selengkapnya {{message.item.offerTitle}} ? {{message.item.offerTooltip}} Close {{message.item.linkText}} {{message.item.tcCTAText}} {{message.item.periodText}} SPACEMAN ^SLOT^ Situs Link Slot Online Spaceman Pragmatic Play Terbaru 2026 Penilaian Pengguna 594 JUTA PENGGUNA Minimal Deposit 10.000 Ribu Minimal Withdraw 25.000 Ribu Layanan Support 24/7 LIVE RTP SPACEMAN Update otomatis... Hallo para gamers! Spaceman Hallo para gamers! Spaceman dari pragmatic play hadir lagi dengan tema luar angksa terbaru yang lebih memukau. Buat kalian yang lagi cari game online gacor terbaru dan menguntungkan spaceman slot adalah jawabannya! Situs game slot spaceman dari pragmatic play ini menjadi pilihan terfavorit dikalangan gamers di Indonesia karena semakin lama dan tinggi kamu terbang maka angka perkalian didapat semakin besar hingga mencapai perkalian x5000. Game spaceman kami hadirkan untuk memberi maxwin buat kalian para member setia situs ini. Selain itu tersedia juga demo, tips, pola gacor dan link terbaru yang selalu diupdate setiap hari agar lebih mudah dimainkan. Ayo rasakan sensasi game spaceman terbaru 2026 sekarang juga! FAQ Seputar Spaceman Apa Itu Spaceman Slot? Spaceman menjadi salah satu permainan crash game paling sering dimainkan setelah slot online. Provider pragmatic play selalu memberikan kejutan dalam menyediakan berbagai macam permainan. Dengan spaceman slot, pemain bisa merasakan permainan baru bernuansa luar angkasa. Spaceman Di Provider Apa? Spaceman merupakan produk crash game dari pragmatic play yang lagi trending dan sering dimainkan oleh pecinta judi online belakangan ini. Mengalahkan jumlah penggemar slot online pada umumnya. Spaceman Termasuk Slot Apa? Spaceman slot merupakan sebutan pecinta judi online belakangan ini meskipun kategori sebenarnya yakni crash game namun pecinta lebih suka menyebutnya dengan spaceman slot. Bukti Nyata! Ini Kata Member Setia Kami Main di SPACEMAN Hinda â Papua âââââ \"Gue tuh jarang banget main game, tapi kali ini gue ketagihan main game spaceman di link slot demo dari rekomendasi teman gue, dan ternyata bagus banget\" 2026-05-18 Pesona Cowo Plenger - Jambi âââââ \"Rekomendasi situs slot demo hari ini gokil woy, biasanya gue ga ketagihan, baru kali ini ada game yang keren banget, semua temen gue main di spaceman slot ini.\" 2026-06-16 Mikha Tambayong - Mataram âââââ \"Cobain dulu main di spaceman baru tau gimana rasanya, gue udah main sejak tahun 2021 dan masih setia sampai sekarang karena pilihan game banyak.\" 2026-06-17 Sabb - Medan âââââ \"Banyak banget promo menariknya di spaceman pragmatic ini woy, semua bisa di klaim dengan mudah dan cepat\" 2026-06-18 Myearthzy - Banten âââââ \"Proses pendaftarannya cepat juga yah, cuma butuh 10 menit gue udah punya akun dan langsung bisa mainin game nya\" 2026-06-19 Nayla - Tangerang âââââ \"Kemarin akun gue sempat dibekukan, tapi dalam waktu 5 menit langsung normal lagi karna customer service nya cepat tanggap dan ramah banget.\" 2026-006-20 Â© 2026 Myearthzy. All rights reserved. SPACEMAN > SPACEMAN &gtgt SLOT SPACEMAN > SLOT SPACEMAN > SLOT DEMO SLOT DEMO TERBARU Tutup Layar Popup Footer Navigation Products Buka SPACEMAN SPACEMAN SLOT SLOT SPACEMAN SPACEMAN PRAGMATIC SITUS SPACEMAN SLOT SPACEMAN GACOR LINK SPACEMAN GACOR Services Buka Promo & Bonus Harian Turnamen & Event Program VIP & Cashback Metode Pembayaran Fitur Deposit Fitur Withdraw Program Referral Support Buka Pusat Bantuan Live Chat 24/7 WhatsApp Support FAQ Kebijakan Privasi Syarat & Ketentuan Responsible Gaming Account Buka Login Member Daftar Akun Baru Lupa Password Riwayat Transaksi Fitur Verifikasi Program VIP Information Buka Fitur Akses Fitur Pemula Aturan & Kebijakan Kontak Resmi About SPACEMAN Buka Tentang Spaceman Kenapa Pilih Spaceman Partner & Affiliate Brand & Identitas Â© 2026 Myearthzy. All rights reserved. Indonesia / Bahasa ",
+      "trackers": {
+        "google_analytics": [
+          "G-V88HCPZTVJ"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "bca",
+        "bonus new member",
+        "deposit",
+        "gacor",
+        "maxwin",
+        "pragmatic",
+        "rtp",
+        "slot",
+        "withdraw"
+      ],
+      "favicon_url": "https://www.nonnamariaspizzeriamenu.com/image/icon-spaceman.webp",
+      "candidate_links": [
+        "https://www.nonnamariaspizzeriamenu.com/",
+        "https://www.nonnamariaspizzeriamenu.com/amp/",
+        "https://www.samsung.com/id/smartphones/galaxy-s25/buy/?modelCode=SM-S731BDBCXID",
+        "https://www.samsung.com/id/smartphones/galaxy-z-fold7/buy/"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\nonnamariaspizzeriamenu\\nonnamariaspizzeriamenu.com_20261205_233456\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

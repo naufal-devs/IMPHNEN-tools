@@ -1,0 +1,49 @@
+{
+  "domain": "qq724ojp.com",
+  "etld1": "qq724ojp.com",
+  "source_url": "https://qq724ojp.com/",
+  "checked_at": "2026-12-05T15:56:47+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://qq724ojp.com/",
+    "final_url": "https://qq724ojp.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": "ASP.NET"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://qq724ojp.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "QQ724 - Pusat Game Online Terlengkap untuk Pecinta Permainan Digital",
+      "text_length": 68,
+      "text_excerpt": "QQ724 - Pusat Game Online Terlengkap untuk Pecinta Permainan Digital",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://qq724ojp.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

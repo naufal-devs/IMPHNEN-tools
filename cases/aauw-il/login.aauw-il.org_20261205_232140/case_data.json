@@ -1,0 +1,115 @@
+{
+  "seed_domain": "login.aauw-il.org",
+  "found_at": "2026-12-05T23:21:40+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.86.191",
+      "172.67.136.27"
+    ],
+    "AAAA": [
+      "2606:4700:3032::6815:56bf",
+      "2606:4700:3032::ac43:881b"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/login.aauw-il.org",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "login.aauw-il.org"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://login.aauw-il.org/",
+    "final_url": "https://login.aauw-il.org/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:21:45 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "x-content-type-options": "nosniff",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vUkR1fNdIiCs5jvy5R3l3vL38bYgmFF5N2e9UneIliJ%2FicC7azlfPfvCut%2BNHmUIFc6uZIRyMywwU%2BveqIBOBHGyfPfrQ5%2BSZEsZOTulssl0BLc1mYmRbr1JwAJosqbpcBp1Bnfkvc7dYV9gF8terA%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "Link": "<https://cdn.ampproject.org>; rel=\"preconnect\"",
+      "vary": "accept-encoding",
+      "Server": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "br",
+      "CF-RAY": "a65462bd0eaafd7c-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://login.aauw-il.org/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "a7af921551c1a1d0c1696106a621f093149d88467b5d74e2c97a60b890753718",
+    "favicon_mmh3": -1429911324,
+    "signals": {
+      "title": "GRAB4D: Login & Daftar Togel Online Resmi Hadiah 4D x9800",
+      "text_length": 8305,
+      "text_excerpt": "GRAB4D: Login & Daftar Togel Online Resmi Hadiah 4D x9800 GRAB4D Login & Daftar Togel Online Resmi — Bandar Togel Terpercaya Hadiah 4D x9800 GRAB4D TOTO TOGEL RESMI DAFTAR VIP+ 🐉 Selamat datang di GRAB4D — Bandar Toto Togel Online Resmi Hadiah Terbesar 4D x9800 · Minimal Bet 100 Perak · Live Draw Transparan 13+ Pasaran · Withdraw Kilat 24 Jam Nonstop. Menangkan Sekarang Juga!! 🐉 LIVE DRAW SEDANG BERLANGSUNG 🐉 KLAIM HADIAH X9800 SEKARANG ▶ Login ★ Daftar ⭐ Hasil Live Draw Terbaru GRAB POOLS RESULT HARI INI 0 2 8 4 ●NEW SYDNEY POOLS RESULT HARI INI 2 3 9 4 ●NEW JAPAN RESULT HARI INI 0 1 2 9 ●NEW KOREA RESULT HARI INI 0 7 8 1 ●NEW CHINA RESULT HARI INI 7 2 4 9 ●NEW VIETNAM RESULT HARI INI 7 6 1 6 ●NEW MALAYSIA RESULT HARI INI 6 1 8 3 ●NEW CAMBODIA RESULT HARI INI 9 5 2 6 ●NEW SINGAPORE RESULT HARI INI 4 8 0 3 ●NEW HONG KONG RESULT HARI INI 1 9 6 2 ●NEW TAIWAN RESULT HARI INI 3 0 7 5 ●NEW MACAU RESULT HARI INI 6 2 4 8 ●NEW MONGOLIA RESULT HARI INI 8 1 5 9 ●NEW 💰 Struktur Hadiah x9800 Hadiah 4D x980 Hadiah 3D x98 Hadiah 2D 🎁 Promo & Event 🎰 Game Gacor Hari Ini ▶ MAIN RTP 97.4% Mahjong Ways 2 ▶ MAIN RTP 98.6% Mahjong Wins 3 ▶ MAIN RTP 98.2% Gates of Olympus 1000 ▶ MAIN RTP 96.7% Starlight Princess 1000 ▶ MAIN RTP 96.3% Sweet Bonanza x1000 ▶ MAIN RTP 95.8% Lucky Neko 🏦 Metode Deposit 👑 Kenapa GRAB4D 🏆 Hadiah Full Dibayar 4D x9800 · 3D x980 · 2D x98 — berapapun menangnya, dibayar lunas tanpa potongan. ⚡ WD Super Kilat Withdraw diproses hitungan menit via bank lokal, e-wallet, dan QRIS 24 jam. 🎯 Live Draw Transparan 13+ pasaran resmi dengan siaran result langsung — tanpa rekayasa, bisa dipantau real-time. 🎁 Event Nonstop Mega Gacor Season 4, Festival Piala Dunia, Daily Gacor Wins, dan lucky spin tiap hari. 📖 Informasi Login & Daftar Togel Online GRAB4D: Semudah Kirim Pesan Buat sebagian orang, yang bikin ragu sebelum main togel online justru bukan soal tebak-menebak angka — tapi soal ribetnya bikin akun dan rasa was-was situsnya susah dihubungi kalau ada masalah. GRAB4D sengaja dibangun untuk menghapus dua keraguan itu. Dari halaman ini Anda cukup menekan tombol LOGIN atau DAFTAR, dan dalam hitungan menit akun sudah siap dipakai memasang angka. Tidak ada formulir berlembar-lembar, tidak ada verifikasi yang menggantung berhari-hari. Sebagai situs togel online resmi , GRAB4D menyiarkan live draw langsung di lebih dari 13 pasaran — mulai Grab Pools eksklusif, Singapore, Hong Kong, Sydney, Japan, Korea, China, Vietnam, Malaysia, sampai Cambodia. Semua hasil keluaran bisa Anda pantau sendiri secara real-time, jadi tidak ada ruang untuk curiga soal angka \"diatur\". Keterbukaan itu, ditambah rekam jejak sebagai bandar togel online terpercaya yang membayar penuh, membuat banyak pemain betah bertahun-tahun. Cara Daftar Togel Online di GRAB4D Prosesnya sesingkat ini. Tekan tombol DAFTAR , isi username, password, lalu satu nomor rekening atau e-wallet yang aktif. Sudah, itu saja. Begitu akun terverifikasi, Anda bisa login kapan pun dan langsung melakukan deposit pertama. Untuk member lama, tombol LOGIN membawa Anda ke dashboard tempat semua aktivitas — pasang angka, cek result, tarik kemenangan — berkumpul dalam satu layar. Karena berperan sebagai agen togel online yang sudah lama beroperasi, GRAB4D paham betul bahwa langkah pertama harus mulus; kalau bikin akun saja susah, orang keburu kabur. Setelah masuk, cara pasang togel online di GRAB4D pun tidak berbelit: pilih pasaran, ketik angka 4D/3D/2D beserta nominal taruhan, konfirmasi sebelum pasaran ditutup. Setiap transaksi tercatat rapi di riwayat akun, sehingga Anda selalu tahu berapa saldo tersisa dan bagaimana hasil taruhan terakhir. Detail kecil semacam ini yang membuat GRAB4D dipercaya sebagai tempat daftar togel online pilihan, baik oleh pemain pemula maupun yang sudah kawakan. Deposit Fleksibel & Aplikasi Togel Online Soal mengisi saldo, GRAB4D tidak memaksa Anda punya rekening bank tertentu. Deposit bisa lewat bank lokal (BCA, BNI, BRI, Mandiri), e-wallet populer (DANA, OVO, GoPay), QRIS yang terverifikasi otomatis, sampai togel deposit pulsa untuk yang lebih nyaman bertransaksi dari pulsa HP. Semuanya diproses cepat, jadi saldo langsung bisa dipakai begitu masuk. Ingin akses lebih gesit? Ada aplikasi togel online GRAB4D dalam bentuk APK Android — login sekali klik, dan seluruh pasaran tetap lancar dibuka meski jaringan sedang padat. Di luar toto togel, GRAB4D juga menyimpan ribuan game slot pendamping dari Pragmatic Play, PG Soft, Hacksaw Gaming, dan Habanero, plus event rutin seperti Mega Gacor Season 4 dan Daily Gacor Wins. Sebagian pemain suka menyandingkan data keluaran dengan prediksi togel online yang beredar sebagai bahan pertimbangan sebelum memasang — meski perlu diingat, hasil live draw sepenuhnya murni dan tidak bisa ditebak pasti oleh siapa pun. Pasaran Lengkap & Jadwal Live Draw Salah satu alasan pemain memilih GRAB4D sebagai bandar togel online adalah kelengkapan pasarannya. Selain Grab Pools yang jadi andalan, ada pasaran populer seperti Singapore dan Hong Kong yang buka setiap hari, plus pilihan Asia lain seperti Japan, Korea, China, dan Vietnam untuk Anda yang suka jadwal berbeda. Masing-masing pasaran punya jam tutup dan jam result sendiri, dan semuanya tercantum jelas di dashboard sehingga Anda tidak perlu menebak-nebak kapan harus memasang. Buat pemain yang menaruh perhatian pada pola angka, riwayat keluaran tiap pasaran juga bisa ditelusuri kapan saja sebagai bahan analisa pribadi — meski tetap, tidak ada rumus yang menjamin hasil undian berikutnya. Kenapa GRAB4D Layak Jadi Situs Togel Online Terpercaya Pada akhirnya, sebuah situs togel online terpercaya diuji dari hal-hal sederhana: apakah kemenangan dibayar penuh, apakah live draw jujur, dan apakah ada orang yang menjawab saat Anda butuh bantuan. GRAB4D menjaga ketiganya — pembayaran togel 4D x9800 tanpa potongan, siaran result yang bisa dipantau langsung, dan layanan 24 jam via live chat, Telegram, serta WhatsApp. Itulah kenapa nama GRAB4D terus disebut ketika orang mencari bandar togel resmi sekaligus togel terpercaya di 2026, sejajar dengan nama-nama situs togel papan atas tapi tetap ramah untuk modal kecil. Kalau Anda baru ingin mencoba, tidak perlu menunggu momen sempurna: tekan LOGIN atau DAFTAR sekarang, dan rasakan sendiri cepatnya withdraw serta jujurnya setiap pasaran. ❓ Pertanyaan Umum Bagaimana cara login dan daftar togel online di GRAB4D? Cukup tekan tombol LOGIN atau DAFTAR di halaman ini, lalu isi username, password, dan satu nomor rekening atau e-wallet aktif. Proses daftar togel online di GRAB4D hanya makan waktu beberapa menit — begitu akun aktif, Anda langsung bisa deposit dan memasang angka di semua pasaran. Apakah GRAB4D situs togel online resmi dan terpercaya? Betul. GRAB4D adalah situs togel online resmi sekaligus bandar togel terpercaya: live draw-nya transparan di 13+ pasaran, setiap kemenangan dibayar penuh tanpa potongan, dan layanannya jalan 24 jam nonstop. Berapa minimal bet dan deposit di GRAB4D? Minimal bet di GRAB4D cuma Rp100 alias 100 perak per line, jadi ramah untuk modal kecil. Untuk deposit, Anda bisa pakai bank lokal (BCA, BNI, BRI, Mandiri), e-wallet (DANA, OVO, GoPay), QRIS, sampai togel deposit pulsa. Apa itu bandar togel online terpercaya seperti GRAB4D? Bandar togel online terpercaya adalah situs yang membayar penuh setiap kemenangan, menayangkan live draw resmi tanpa manipulasi, dan siap melayani 24 jam. GRAB4D memenuhi semuanya, lengkap dengan hadiah togel 4D x9800 dan withdraw yang cair kilat. Bagaimana cara pasang togel online di GRAB4D? Gampang: login ke akun, lakukan deposit, pilih pasaran, ketik angka 4D/3D/2D beserta nominal taruhan, lalu konfirmasi sebelum pasaran ditutup. Hasilnya bisa Anda pantau langsung lewat live draw. Apakah ada aplikasi togel online GRAB4D? Ada. Aplikasi togel online GRAB4D bisa diunduh lewat tombol APK di halaman ini, supaya proses login lebih cepat dan akses ke togel 4D maupun seluruh pasaran tetap stabil di perangkat Android. Pasaran togel apa saja yang tersedia di GRAB4D? GRAB4D menyediakan 13+ pasaran resmi — termasuk Grab Pools eksklusif, Singapore, Hong Kong, Sydney, Japan, Korea, China, Vietnam, Malaysia, dan Cambodia — yang semuanya memakai hasil live draw transparan. © 2026 GRAB4D — HAK CIPTA DILINDUNGI 18+ ⌂ Home ◈ APK 💬 LIVE CHAT ✦ Telegram ★ Daftar",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://apk-depot.s3.ap-northeast-1.amazonaws.com/gr4.apk"
+      ],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "bri",
+        "dana",
+        "deposit",
+        "gacor",
+        "gopay",
+        "habanero",
+        "mandiri",
+        "ovo",
+        "pg soft",
+        "pragmatic",
+        "qris",
+        "rtp",
+        "slot",
+        "togel",
+        "wd",
+        "withdraw"
+      ],
+      "favicon_url": "https://login.aauw-il.org/favicon.svg",
+      "candidate_links": [
+        "https://bingurl.org/grab4d"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\aauw-il\\login.aauw-il.org_20261205_232140\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

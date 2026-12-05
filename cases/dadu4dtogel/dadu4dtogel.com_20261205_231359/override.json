@@ -1,0 +1,81 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "livechat_12401304_dan_telegram_dadu4dofficial",
+    "ns_cloudflare_darl_rosa_dan_favicon_4621521855bf",
+    "http_301_mirror_redirect_chain",
+    "brand_dom_judul_identik_dadu4d_pay4d"
+  ],
+  "cluster_domains": [
+    "dadu4dtogel.com",
+    "link.dadu4dresmi.com",
+    "solusidadu4d.com",
+    "dadu4d.org",
+    "dadu4dtotomacau.com",
+    "kliksafe.org",
+    "dadu4drtp.com",
+    "rtp-dadu4d54.lol",
+    "rtp-dadu4d56.lol"
+  ],
+  "cluster_domain_details": {
+    "dadu4dtogel.com": "Seed HTTP 200 Pay4D; NS andy/collins.ns.cloudflare.com; favicon sha256 2c17b1f553a9; GTM-MXJ2SC2J & Meta Pixel 1521241976769266; LiveChat direct.lc.chat/12401304/; tautan dadu4drtp.com, link.dadu4dresmi.com, solusidadu4d.com, blazingupp.com QRIS",
+    "link.dadu4dresmi.com": "HTTP 200; NS darl/rosa.ns.cloudflare.com; favicon sha256 4621521855bf; judul Dadu4d Situs Utama Togel Toto Macau 4D identik; LiveChat direct.lc.chat/12401304/ identik; memajang tautan https://dadu4d.org/ dan https://kliksafe.org/dadu4d",
+    "solusidadu4d.com": "HTTP 200; NS darl/rosa.ns.cloudflare.com & favicon sha256 4621521855bf identik dengan link.dadu4dresmi.com; menghosting file Dadu4D.apk (3.073.290 byte) yang ditautkan langsung dari dadu4dtogel.com",
+    "dadu4d.org": "HTTP 301 -> dadu4dtotomacau.com -> HTTP 301 -> dadu4dtogel.com (HTTP 200, GTM-MXJ2SC2J, LiveChat 12401304); ditautkan dari link.dadu4dresmi.com",
+    "dadu4dtotomacau.com": "Domain perantara aktif dalam rantai redirect 301 https://dadu4d.org/ -> https://dadu4dtotomacau.com/ -> https://dadu4dtogel.com/",
+    "kliksafe.org": "https://kliksafe.org/dadu4d mengembalikan HTTP 301 langsung ke https://dadu4dtogel.com; hub anti-blokir yang ditautkan langsung dari link.dadu4dresmi.com",
+    "dadu4drtp.com": "HTTP 200; judul 'Dadu4d: Rtp Tergacor Dengan Winrate Terakurat Update 24Jam'; ditautkan langsung dari beranda dadu4dtogel.com dan menautkan ke rtp-dadu4d54.lol",
+    "rtp-dadu4d54.lol": "HTTP 301 -> https://rtp-dadu4d55.site/ -> HTTP 301 -> https://rtp-dadu4d56.lol/ (HTTP 200); ditautkan langsung dari dadu4drtp.com",
+    "rtp-dadu4d56.lol": "HTTP 200; judul identik 'Dadu4d: Rtp Tergacor Dengan Winrate Terakurat Update 24Jam' sebagai tujuan akhir rantai 301 dari dadu4drtp.com & rtp-dadu4d54.lol"
+  },
+  "mirror_domains": [
+    "https://dadu4dtogel.com/",
+    "https://link.dadu4dresmi.com/",
+    "https://dadu4d.org/",
+    "https://kliksafe.org/dadu4d",
+    "https://dadu4drtp.com/",
+    "https://rtp-dadu4d56.lol/",
+    "https://solusidadu4d.com/downloads/app/Dadu4D.apk"
+  ],
+  "payment_claims": [
+    "PAY_BANK",
+    "PAY_EWALLET"
+  ],
+  "payments": [
+    {
+      "method": "Bank Lokal",
+      "detail": "BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BSI, JAGO, SeaBank, OCBC, BJB, PANIN, dll.",
+      "account_name": "Formulir Pendaftaran / Daftar Publik Dadu4D",
+      "notes": "Terpampang pada daftar pilihan bank pendaftaran publik di beranda https://dadu4dtogel.com/"
+    },
+    {
+      "method": "E-Wallet & QRIS",
+      "detail": "DANA, OVO, GOPAY, LinkAja + modul https://blazingupp.com/qris/qris-instant-popup-pay4d-dadu4d.js",
+      "account_name": "Formulir Daftar Publik & Widget QRIS Pay4D Dadu4D",
+      "notes": "Terpampang langsung pada pilihan kanal pembayaran pendaftaran serta skrip popup QRIS di HTML"
+    }
+  ],
+  "ads_redirect_hops": [
+    "https://dadu4d.org/ -> 301 https://dadu4dtotomacau.com/ -> 301 https://dadu4dtogel.com/ (HTTP 200)",
+    "https://kliksafe.org/dadu4d -> 301 https://dadu4dtogel.com (HTTP 200)",
+    "https://rtp-dadu4d54.lol/ -> 301 https://rtp-dadu4d55.site/ -> 301 https://rtp-dadu4d56.lol/ (HTTP 200)"
+  ],
+  "affiliate_trackers": [
+    "GTM-MXJ2SC2J",
+    "Meta Pixel 1521241976769266",
+    "kliksafe.org/dadu4d",
+    "telegram.me/dadu4dofficial",
+    "telegram.me/dadu4d_bot"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://solusidadu4d.com/downloads/app/Dadu4D.apk"
+  ],
+  "legal_claims": [
+    "Menampilkan footer '© 2015 - 2026 Copyright DADU4D.', tautan 'PERATURAN', 'KEBIJAKAN PRIVASI', dan 'PERSETUJUAN COOKIES', namun tidak ditemukan identitas badan hukum maupun nomor lisensi regulator perjudian"
+  ],
+  "judol_shot_url": "https://dadu4drtp.com/",
+  "cluster_shot_url": "https://link.dadu4dresmi.com/",
+  "ads_shot_url": "https://rtp-dadu4d56.lol/",
+  "summary": "Situs dadu4dtogel.com (HTTP 200, mesin Pay4D) mengoperasikan layanan judi daring Togel Toto Macau 4D, Slot Pragmatic Play/PG Soft, Live Casino, dan Sportbook berbahasa Indonesia dengan formulir pendaftaran kanal bank lokal (BCA, Mandiri, BNI, BRI, dll.), E-Wallet (DANA, OVO, GOPAY, LinkAja), serta skrip QRIS blazingupp.com. Dadu4dtogel.com tertaut ke klaster aktif minimal 9 domain termasuk halaman link alternatif link.dadu4dresmi.com, portal APK solusidadu4d.com (Dadu4D.apk 3.073.290 byte), portal RTP dadu4drtp.com -> rtp-dadu4d56.lol, serta rantai redirect 301 dadu4d.org -> dadu4dtotomacau.com -> dadu4dtogel.com dan kliksafe.org/dadu4d -> dadu4dtogel.com. Pelacak aktif GTM-MXJ2SC2J, Meta Pixel 1521241976769266, dan LiveChat 12401304 tercatat langsung pada HTML."
+}

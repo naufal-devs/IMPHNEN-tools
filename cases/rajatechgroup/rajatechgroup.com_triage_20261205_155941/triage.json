@@ -1,0 +1,51 @@
+{
+  "domain": "rajatechgroup.com",
+  "etld1": "rajatechgroup.com",
+  "source_url": "https://rajatechgroup.com/?slcode=9c4gGnUNCU&utm_medium=social&utm_source=heylink.me",
+  "checked_at": "2026-12-05T15:59:41+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://rajatechgroup.com/",
+    "final_url": "https://rajatechgroup.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "",
+      "x_powered_by": "Next.js"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rajatechgroup.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -1935948640,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.rajaclubx.com/android/rajaclub_official_ct3.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.hrethe.com/image/web_back/landingPage/2025-12-02/1764650168234&FZT3Q6ZXSE&icon_88.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

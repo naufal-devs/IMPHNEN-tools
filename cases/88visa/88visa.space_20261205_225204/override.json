@@ -1,0 +1,43 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "88visa.space",
+    "visa150mu.in",
+    "visa150top.com",
+    "visa88idle.net",
+    "visa88zeus.net",
+    "visakita.space",
+    "visabet88indo.net"
+  ],
+  "cluster_domain_details": {
+    "88visa.space": "Seed aktif HTTP 200 | GA G-V3KF10HVTP, GTM-M3K8CV3N | canonical https://visabet88indo.net | APK visabet88.apk (HTTP 200, 5.05 MB) | favicon mmh3 -1070556023",
+    "visa150mu.in": "HTTP 200; GA G-V3KF10HVTP, GTM-M3K8CV3N identik | canonical https://visabet88indo.net | APK visabet88.apk",
+    "visa150top.com": "HTTP 200; GA G-V3KF10HVTP, GTM-M3K8CV3N identik | canonical https://visabet88indo.net | APK visabet88.apk",
+    "visa88idle.net": "HTTP 200; GA G-V3KF10HVTP, GTM-M3K8CV3N identik | APK visabet88.apk identik",
+    "visa88zeus.net": "HTTP 200; GA G-V3KF10HVTP, GTM-M3K8CV3N identik | canonical https://visabet88indo.net | APK visabet88.apk",
+    "visakita.space": "HTTP 200; GA G-V3KF10HVTP, GTM-M3K8CV3N identik | APK visabet88.apk identik",
+    "visabet88indo.net": "Target rel=canonical seluruh klaster VISABET88 (tersemat langsung pada semua mirror)"
+  },
+  "mirror_domains": [
+    "https://88visa.space/",
+    "https://visa150mu.in/",
+    "https://visa150top.com/",
+    "https://visa88idle.net/",
+    "https://visa88zeus.net/",
+    "https://visakita.space/",
+    "https://visabet88indo.net/"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://apk.spvbo.com/visabet88.apk"
+  ],
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan VISABET88 tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ],
+  "judol_shot_url": "https://88visa.space/slots",
+  "cluster_shot_url": "https://88visa.space/link-alternatif",
+  "ads_shot_url": "https://visa88zeus.net/"
+}

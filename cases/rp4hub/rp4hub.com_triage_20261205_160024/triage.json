@@ -1,0 +1,51 @@
+{
+  "domain": "rp4hub.com",
+  "etld1": "rp4hub.com",
+  "source_url": "https://rp4hub.com/?slcode=7q0LUxW2a5",
+  "checked_at": "2026-12-05T16:00:24+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://rp4hub.com/",
+    "final_url": "https://rp4hub.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "Tengine",
+      "x_powered_by": "Next.js"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rp4hub.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 1602887818,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.rp4cloud.com/android/rpvip4_official_ct.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-07-31/1753943957776&X6SW2SCPHY&icon_96.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

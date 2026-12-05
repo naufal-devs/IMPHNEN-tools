@@ -1,0 +1,16 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "d390vi4yt5.com",
+    "wp88804.com",
+    "wp88853.com"
+  ],
+  "cluster_domain_details": {
+    "d390vi4yt5.com": "Seed aktif HTTP 200 | favicon mmh3: -1000792146",
+    "wp88804.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json",
+    "wp88853.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  }
+}

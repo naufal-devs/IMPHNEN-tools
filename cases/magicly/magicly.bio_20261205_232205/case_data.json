@@ -1,0 +1,157 @@
+{
+  "seed_domain": "magicly.bio",
+  "found_at": "2026-12-05T23:22:05+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.75.190",
+      "172.67.180.224"
+    ],
+    "AAAA": [
+      "2606:4700:3031::6815:4bbe",
+      "2606:4700:3036::ac43:b4e0"
+    ],
+    "NS": [
+      "marge.ns.cloudflare.com.",
+      "toby.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": [
+      "google-site-verification=8POUI7dAYAW3VJb6O-2q-zfZCpqiG9ILL6xtcnyyYAs"
+    ]
+  },
+  "rdap": {
+    "registrar": "Name.com, Inc.",
+    "abuse_email": "abuse@name.com",
+    "created": "2026-08-07T16:35:47.958Z",
+    "updated": "2026-12-05T16:22:08.774Z",
+    "raw_url": "https://rdap.identitydigital.services/rdap/domain/magicly.bio"
+  },
+  "tls_sans": [
+    "*.magicly.bio",
+    "magicly.bio"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://magicly.bio/",
+    "final_url": "https://magicly.bio/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:22:09 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "x-powered-by": "Next.js",
+      "Cache-Control": "public, max-age=14400, s-maxage=3600, stale-while-revalidate=86400",
+      "vary": "Accept-Encoding",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0Z%2FN03HCokhLzKZH6lDFK5U0mEyJgU25z5EebvaijCgBD1t5OrKP4%2FwkX7Ewn%2FoPnmVIRa7nzb8G0Tw8D9jSnhj3r71C5cPcC2qhqXernp7vGOCCBQNKh2x3RKC%2FAYvv%2FZ%2FPyI8OXOswHA%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "server": "cloudflare",
+      "via": "1.1 fly.io, 1.1 fly.io",
+      "fly-request-id": "01M93EF5GCVZ3NWPNGCJ1ZH7JH-sin",
+      "Age": "1817",
+      "cf-cache-status": "HIT",
+      "content-encoding": "zstd",
+      "CF-RAY": "a6546356089e0521-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://magicly.bio/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "b77fcc7fffafdadf3f71d8484cc279e1af061ddf71a944122c320cab1e5fcda8",
+    "favicon_mmh3": -1166832050,
+    "signals": {
+      "title": "Magic.ly | Free Link in Bio Tool for Instagram & TikTok",
+      "text_length": 5306,
+      "text_excerpt": "Magic.ly | Free Link in Bio Tool for Instagram & TikTok Explore Categories Top Agents Top Apps Top Artists Top Athletes Top Bloggers Top Businesses Top Cam Models Top Chefs Top Coaches Top Designers Top Developers Top Educators Top Entrepreneurs Top Gamers Top Influencers Top Journalists Top Models Top Musicians Top NGOS Top NPOS Top Others Top Photographers Top Politicians Top Producers Top Professionals Top Public Figures Top Scientists Top Speakers Top Students Top Travelers Top Writers Top YouTubers Guides Influencers guide Instagram guide Tiktoker guide Youtubers guide Bloggers guide Contact us Download app magic.ly Explore Categories Top Agents Top Apps Top Artists Top Athletes Top Bloggers Top Businesses Top Cam Models Top Chefs Top Coaches Top Designers Top Developers Top Educators Top Entrepreneurs Top Gamers Top Influencers Top Journalists Top Models Top Musicians Top NGOS Top NPOS Top Others Top Photographers Top Politicians Top Producers Top Professionals Top Public Figures Top Scientists Top Speakers Top Students Top Travelers Top Writers Top YouTubers Guides Influencers guide Instagram guide Tiktoker guide Youtubers guide Bloggers guide Contact us Download app Create your profile for FREE The Only Link You’ll Ever Need: Connect audiences to all of your content with just one link magic.ly/ Create All your stats, at no cost Our tool is simple and effective. We give you exactly what you need to measure your incoming traffic. In-depth analytics of clicks and visitors Explore your visitors demographics Analyze total number of clicks on every of your links and find out which one is performing best Visualize all your data per day and per week GEO localization Why to use Magic.ly Features Advanced customization magic Free 👍 linktree Paid 👎 Analytics magic Free 👍 linktree Paid 👎 Social icons magic Free 👍 linktree Paid 👎 Collect visitors emails magic Free 👍 linktree Paid 👎 GEO localization magic Free 👍 linktree Paid 👎 Customize your profile With Magic.ly you can change a lot of things on your profile Add any link to your profile. Publish photos and images. Post your multimedia content. Customize fonts and backgrounds. Promote products you love. All your stats, at no cost Our tool is simple and effective. We give you exactly what you need to measure your incoming traffic. In-depth analytics of clicks and visitors Explore your visitors demographics Analyze total number of clicks on every of your links and find out which one is performing best Visualize all your data per day and per week GEO localization Why to use Magic.ly Features Advanced customization magic Free 👍 linktree Paid 👎 Analytics magic Free 👍 linktree Paid 👎 Social icons magic Free 👍 linktree Paid 👎 Collect visitors emails magic Free 👍 linktree Paid 👎 GEO localization magic Free 👍 linktree Paid 👎 Customize your profile With Magic.ly you can change a lot of things on your profile Add any link to your profile. Publish photos and images. Post your multimedia content. Customize fonts and backgrounds. Promote products you love. All your stats, at no cost Our tool is simple and effective. We give you exactly what you need to measure your incoming traffic. In-depth analytics of clicks and visitors Explore your visitors demographics Analyze total number of clicks on every of your links and find out which one is performing best Visualize all your data per day and per week GEO localization Why to use Magic.ly Features Advanced customization magic Free 👍 linktree Paid 👎 Analytics magic Free 👍 linktree Paid 👎 Social icons magic Free 👍 linktree Paid 👎 Collect visitors emails magic Free 👍 linktree Paid 👎 GEO localization magic Free 👍 linktree Paid 👎 1 2 3 Download Magic.ly app Use magic.ly on your phone, and share your link at any time Trending Profiles Dra Diana Pulgarín @ dradianapulgarin Agave Plants @ agaveplants Kate Johansson @ kate_johansson Savana Shanti @ SavanaShanti Anastasia @ russianharleen Luján Agusti @ LujanAgusti Matías Cáceres @ caceres_matias Kendall Frey @ kendallnichole_wombhealing Pablo Molinari @ molinerd Caro Morán @ carolina_moran Dra Diana Pulgarín @ dradianapulgarin Agave Plants @ agaveplants Kate Johansson @ kate_johansson Savana Shanti @ SavanaShanti Anastasia @ russianharleen Luján Agusti @ LujanAgusti Matías Cáceres @ caceres_matias Kendall Frey @ kendallnichole_wombhealing Pablo Molinari @ molinerd Caro Morán @ carolina_moran Dra Diana Pulgarín @ dradianapulgarin Agave Plants @ agaveplants Kate Johansson @ kate_johansson Savana Shanti @ SavanaShanti Anastasia @ russianharleen Luján Agusti @ LujanAgusti More categories view more view all magic.ly Create FREE account 🏆 Top profiles Top users by Social Network Top Instagram users Top Facebook users Top Twitter users Top TikTok users Top Linkedin users Top OnlyFans users Top Twitch users Top YouTube Video users Link in Bio Link in Bio for Instagram Link in Bio for TikTok Link in Bio for YouTube Link in Bio for Twitter Link in Bio for LinkedIn Link in Bio for Twitch Guides Influencers guide Instagram guide Tiktoker guide Youtubers guide Bloggers guide Browse site Create account Login in About Magic.ly Top Creators Install iOS app Contact us Legal Legal Center Terms of Service Privacy Policy Support Payments Policy Cancellation and Refund Policy Acceptable Use Policy Cookie Policy",
+      "trackers": {
+        "google_analytics": [
+          "G-3PQLF9V8VD"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://magicly.bio/favicon.png",
+      "candidate_links": [
+        "https://magicly.bio/login"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/deposit": {
+      "requested_url": "https://magicly.bio/deposit",
+      "final_url": "https://magicly.bio/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:22:12 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "x-powered-by": "Next.js",
+        "Cache-Control": "public, max-age=14400, s-maxage=3600, stale-while-revalidate=86400",
+        "vary": "Accept-Encoding",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BLW7cdO0RCNuyIRitciit%2BpLtE95T1Kc%2FhS7affVC6%2BD6GPZMlQBq8huZ037qHMN1GplS7DJ2aTGw9trqEfpARMdIbgpZfqmJSSSAHDksmXDm1%2FvwiaeqZsUVln%2BpHj%2BMz2YZKu6hcqbMw%3D%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "server": "cloudflare",
+        "via": "1.1 fly.io, 1.1 fly.io",
+        "fly-request-id": "01M92PWMXC4K373HKVYSSVV5YV-sin",
+        "cf-cache-status": "REVALIDATED",
+        "content-encoding": "zstd",
+        "CF-RAY": "a654636748f2d083-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://magicly.bio/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "2b8917e09d44e83624bfb7e7bbfe2039a8805d03dbb07db6b32039f38ff8b144",
+      "favicon_mmh3": -1166832050,
+      "signals": {
+        "title": "DEPO 25 BONUS 25 TO 3x ⭐ (@DEPOSIT) | Custom Link & Article | Magic.ly",
+        "text_length": 713,
+        "text_excerpt": "DEPO 25 BONUS 25 TO 3x ⭐ (@DEPOSIT) | Custom Link & Article | Magic.ly DEPO 25 BONUS 25 TO 3x ⭐ Agent | Jakarta Bonus 100% slot Depo 25 Bonus 25 | Deposit 25k Bonus 25k To 3x 5x 7x 8x 10x Depo 25 Bonus 25 Depo 25 Bonus 25 To 3x Depo 50 Bonus 50 88+ Daftar Bonus New Member 100% Deposit 25k Bonus 25k / Depo 50 Bonus 50 | to x2 x3 x4 x5 x6 x8 x10 | Bonus 100% Kumpulan Bonus 100% Depo 25 Bonus 25 Depo 50 Bonus 50 to Kecil 3x 5x x5 7x 8x\n10x Bebas ip\n\nDeposit 25k Bonus 25k | De... Continue reading 🧑‍💼 See more Agents on Magic.ly i ⭐ Name: DEPO 25 BONUS 25 TO 3x ⭐ 🗺️ City: Jakarta Category: 🧑‍💼 Agent 📌 Bio: Bonus 100% slot Depo 25 Bonus 25 | Deposit 25k Bonus 25k To 3x 5x 7x 8x 10x magic.ly Create FREE Account",
+        "trackers": {
+          "google_analytics": [
+            "G-3PQLF9V8VD"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [
+          "bonus new member",
+          "deposit",
+          "slot"
+        ],
+        "favicon_url": "https://magicly.bio/favicon.png",
+        "candidate_links": [
+          "http://linkr.bio/sempaislot2"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\magicly\\magicly.bio_20261205_232205\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

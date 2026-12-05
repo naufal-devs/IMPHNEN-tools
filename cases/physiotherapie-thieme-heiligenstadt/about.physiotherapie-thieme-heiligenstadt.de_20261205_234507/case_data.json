@@ -1,0 +1,94 @@
+{
+  "seed_domain": "about.physiotherapie-thieme-heiligenstadt.de",
+  "found_at": "2026-12-05T23:45:07+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.87.24",
+      "172.67.168.171"
+    ],
+    "AAAA": [
+      "2606:4700:3035::6815:5718",
+      "2606:4700:3037::ac43:a8ab"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/about.physiotherapie-thieme-heiligenstadt.de",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "*.physiotherapie-thieme-heiligenstadt.de",
+    "physiotherapie-thieme-heiligenstadt.de"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://about.physiotherapie-thieme-heiligenstadt.de/",
+    "final_url": "https://about.physiotherapie-thieme-heiligenstadt.de/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:45:11 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "last-modified": "Sun, 30 Aug 2026 11:29:05 GMT",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cu2VDgldbwZ31WS9HqYr%2F%2FmsqE%2BbpyEQJ12ETc3U3YVohPYMTwrjQ68R79KxTuO1oUsboteRvue5IitmF5u8u9XRQQO%2BHkgMfQO3VWdbPq1578Sl1GV0WDFjyFLDHjhkrzVD7GEToJunl7j79IGRfWKK0f%2BSPq2cJgQdbQCMiTIqDT5Tf%2BKJbd25Vw%3D%3D\"}]}",
+      "vary": "Accept-Encoding",
+      "Server": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65485105da36bcd-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://about.physiotherapie-thieme-heiligenstadt.de/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "a70e536ffe260ed2e79899a42a4c339d25c9845fc3da122406fe6ef78b6ebb65",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "AMAVI5D ~ Link Situs Toto 4D Terpercaya, Daftar Togel Online Resmi Ternama Asia",
+      "text_length": 257,
+      "text_excerpt": "AMAVI5D ~ Link Situs Toto 4D Terpercaya, Daftar Togel Online Resmi Ternama Asia SELAMAT DATANG DI AMAVI5D ~ Link Situs Toto 4D Terpercaya, Daftar Togel Online Resmi Ternama Asia LOGIN DAFTAR LIVE CHAT Â© 2026 AMAVI5D. â All Rights Reserved By. SEO LUFFY88",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "togel"
+      ],
+      "favicon_url": "https://pemaile.me/amavi/icon.webp",
+      "candidate_links": [
+        "https://alltt.me/amavihigh/",
+        "https://alltt.me/amavistar/"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\physiotherapie-thieme-heiligenstadt\\about.physiotherapie-thieme-heiligenstadt.de_20261205_234507\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "bersama365online.com",
+    "rtpklikbets.xyz"
+  ],
+  "cluster_domain_details": {
+    "bersama365online.com": "Seed aktif HTTP 200 | google_analytics: UA-108351024-1 | favicon mmh3: -1094098418",
+    "rtpklikbets.xyz": "Tautan domain tersemat langsung di beranda bersama365online.com"
+  }
+}

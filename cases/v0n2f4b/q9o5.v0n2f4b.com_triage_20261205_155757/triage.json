@@ -1,0 +1,49 @@
+{
+  "domain": "q9o5.v0n2f4b.com",
+  "etld1": "v0n2f4b.com",
+  "source_url": "https://q9o5.v0n2f4b.com/main/inicio?pid=2279959878&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH-9uPRBx0SE5cANxyRsmO72_C9A2isGZLUzYb2-mj0F8Ua29p05Tn0hYFsTK_aem_ecEVZ_xwGzev8lf2bKJzmQ&_ts===gMyUSM1UjN2UTOwcTN5cTMyITJ",
+  "checked_at": "2026-12-05T15:57:57+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://q9o5.v0n2f4b.com/",
+    "final_url": "https://q9o5.v0n2f4b.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://q9o5.v0n2f4b.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -794854073,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://q9o5.v0n2f4b.com/upload-buckets/s3/app-icon/1299580/17944946440561219fcc2-8afa-4942-b4f8-388e6cc38165/512APP5.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

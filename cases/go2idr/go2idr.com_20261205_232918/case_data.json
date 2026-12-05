@@ -1,0 +1,207 @@
+{
+  "seed_domain": "go2idr.com",
+  "found_at": "2026-12-05T23:29:18+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "163.181.18.176",
+      "163.181.18.177",
+      "163.181.18.178",
+      "163.181.18.179",
+      "163.181.18.180",
+      "163.181.18.181",
+      "163.181.18.182",
+      "163.181.18.184"
+    ],
+    "AAAA": [],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "abuse_email": "complaint@gname.com",
+    "created": "2025-11-24T13:39:44Z",
+    "updated": "2026-12-05T16:29:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/go2idr.com"
+  },
+  "tls_sans": [
+    "*.go2idr.com",
+    "go2idr.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://go2idr.com/",
+    "final_url": "https://go2idr.com/",
+    "status_code": 200,
+    "headers": {
+      "Server": "Tengine",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "8433",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:29:23 GMT",
+      "Cache-Control": "no-cache",
+      "domain": "go2idr.com",
+      "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/idrgame",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "link": "</>; rel=preconnect; crossorigin=\"\"",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Via": "ens-cache19.l2id4[77,76,200-0,M], ens-cache15.l2id4[78,0], ens-cache3.id62[93,93,200-0,M], ens-cache1.id62[94,0]",
+      "Ali-Swift-Global-Savetime": "1796488163",
+      "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+      "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:29:23 GMT",
+      "X-Swift-CacheTime": "0",
+      "Timing-Allow-Origin": "*",
+      "EagleId": "a3b5128a17964881636764020e"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://go2idr.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "392e579c4b018b025ff1f50c79910c2595bf6267ecda1bd675b344148cb6ea76",
+    "favicon_mmh3": -364392178,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.idrbase.com/android/idrgame_official_ct5.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.jrewes.com/image/web_back/landingPage/2025-11-25/1764041015882&3FNP8E92BJ&55.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://go2idr.com/link-alternatif",
+      "final_url": "https://go2idr.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "8710",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:29:26 GMT",
+        "Cache-Control": "no-cache",
+        "domain": "go2idr.com",
+        "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/idrgame",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Via": "ens-cache13.l2id4[1103,1102,200-0,M], ens-cache18.l2id4[1104,0], ens-cache1.id62[1122,1121,200-0,M], ens-cache3.id62[1126,0]",
+        "Ali-Swift-Global-Savetime": "1796488166",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:29:26 GMT",
+        "X-Swift-CacheTime": "0",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "a3b5128c17964881650611573e"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://go2idr.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "667cb051fb4ab214f83ad00bb6ecbd6fd702ae98b004707cf202c280a83c45ca",
+      "favicon_mmh3": -364392178,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.idrbase.com/android/idrgame_official_ct5.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.jrewes.com/image/web_back/landingPage/2025-11-25/1764041015882&3FNP8E92BJ&55.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://go2idr.com/deposit",
+      "final_url": "https://go2idr.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "8433",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:29:27 GMT",
+        "Cache-Control": "no-cache",
+        "domain": "go2idr.com",
+        "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/idrgame",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "link": "</>; rel=preconnect; crossorigin=\"\"",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Via": "ens-cache21.l2id4[42,42,200-0,M], ens-cache18.l2id4[43,0], ens-cache9.id62[60,61,200-0,M], ens-cache20.id62[65,0]",
+        "Ali-Swift-Global-Savetime": "1796488167",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:29:27 GMT",
+        "X-Swift-CacheTime": "0",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "a3b512a817964881671756800e"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://go2idr.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "392e579c4b018b025ff1f50c79910c2595bf6267ecda1bd675b344148cb6ea76",
+      "favicon_mmh3": -364392178,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.idrbase.com/android/idrgame_official_ct5.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.jrewes.com/image/web_back/landingPage/2025-11-25/1764041015882&3FNP8E92BJ&55.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\go2idr\\go2idr.com_20261205_232918\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

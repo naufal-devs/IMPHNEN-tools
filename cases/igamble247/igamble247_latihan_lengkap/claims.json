@@ -1,0 +1,79 @@
+{
+  "submission_id": "SUB-000001",
+  "team": "MEKARA",
+  "seed_domain": "igamble247game.cc",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T02:30:44+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 8
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 8
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 8
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 8
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 11
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 11
+    },
+    {
+      "item_code": "ADS_STORE",
+      "evidence_page": 11
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 11
+    }
+  ],
+  "cluster_claim": [
+    "gamingzonaarea.online",
+    "igamble.top",
+    "igamble247.com",
+    "igamble247allinzona.sbs",
+    "igamble247live.blog",
+    "igamble247live.org",
+    "igamble247live.website",
+    "igm247king.link",
+    "igmslotss247go.online"
+  ],
+  "tools_used": [
+    "crt.sh",
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

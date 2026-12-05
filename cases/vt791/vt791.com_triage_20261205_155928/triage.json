@@ -1,0 +1,51 @@
+{
+  "domain": "vt791.com",
+  "etld1": "vt791.com",
+  "source_url": "https://vt791.com/share/c2hhcmVDb2RlPTM3ODI4ODYxMTY4MDMyMTUzNiZpbnZpdGVBY3Rpdml0eVR5cGU9NDQ?utm_medium=social&utm_source=heylink.me",
+  "checked_at": "2026-12-05T15:59:28+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://vt791.com/",
+    "final_url": "https://vt791.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://vt791.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -195538697,
+    "signals": {
+      "title": "ð¥ VT777 ð¥ Dapatkan Bonus 100% Untuk Member Baru ! Super Win Nonstop 24 Jam Dengan RTP Tinggi.  Ribuan Game Seru Jackpot Melebihi 5000x Siap Meledak !",
+      "text_length": 155,
+      "text_excerpt": "ð¥ VT777 ð¥ Dapatkan Bonus 100% Untuk Member Baru ! Super Win Nonstop 24 Jam Dengan RTP Tinggi.  Ribuan Game Seru Jackpot Melebihi 5000x Siap Meledak !",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "rtp"
+      ],
+      "favicon_url": "https://file.ox4p5jlt.com/upload/static/favicon.png?t=1795752001475",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

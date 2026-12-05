@@ -1,0 +1,65 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "ns_cloudflare_gigi_watson",
+    "favicon_sha256_2b8ad2d33455",
+    "tracker_ga_G_2ETJW8HYGE_gtm_GTM_P5T9KBTL",
+    "heylink_site_spaceman88_redirect_hub",
+    "rel_canonical_spaceman88_com"
+  ],
+  "cluster_domains": [
+    "mabcafe.com",
+    "24-spaceman88.buffalocourierlogistic.com",
+    "spaceman88.com",
+    "vip.rtpsp88tercepat.online",
+    "resmi.bukti-kemenangan-sultan.com",
+    "asli.minigamesspaceman88.com",
+    "event.penawaran-terbaik.online",
+    "relay.caltech.it.com"
+  ],
+  "cluster_domain_details": {
+    "mabcafe.com": "Seed HTTP 200 Next.js; NS gigi/watson.ns.cloudflare.com; favicon sha256 2b8ad2d33455 (mmh3 -1562644363); GA G-2ETJW8HYGE & GTM-P5T9KBTL; rel=canonical https://spaceman88.com/; 14 tautan heylink.site & SPACEMAN88.apk",
+    "24-spaceman88.buffalocourierlogistic.com": "HTTP 200; NS identik gigi/watson.ns.cloudflare.com; favicon identik 2b8ad2d33455; GA G-2ETJW8HYGE & GTM-P5T9KBTL identik; judul SPACEMAN88 identik via redirect heylink.site/Server_Indonesia",
+    "spaceman88.com": "HTTP 200; NS hugh/zariyah.ns.cloudflare.com; target eksplisit rel=canonical pada HTML mabcafe.com dengan judul 'SPACEMAN88 | Link Login Alternatif Terbaru'",
+    "vip.rtpsp88tercepat.online": "HTTP 200 via redirect 301 heylink.site/RtpGacor-Spaceman88 yang tertanam di DOM mabcafe.com; judul 'SPACEMAN88: Situs Bocoran RTP Slot Gacor Pragmatic Play Hari Ini'",
+    "resmi.bukti-kemenangan-sultan.com": "HTTP 200 via redirect 301 heylink.site/BuktiJP-Spaceman88 yang tertanam di DOM mabcafe.com; judul 'BUKTI JP SPACEMAN88'",
+    "asli.minigamesspaceman88.com": "HTTP 200 via redirect 301 heylink.site/MYSTERYBOX-SPACEMAN88 di /mystery-box yang tertanam di DOM mabcafe.com; judul 'MISTERY BOX SPACEMAN88'",
+    "event.penawaran-terbaik.online": "HTTP 200 via redirect 301 heylink.site/Promo_Bola_sp8 yang tertanam di DOM mabcafe.com; judul 'PROMO BOLA SPEKTAKULER PARA SULTAN'",
+    "relay.caltech.it.com": "Portal LiveChat /login dengan judul 'CHAT SPACEMAN88' (HTTP 403) yang dirujuk langsung oleh DOM mabcafe.com"
+  },
+  "mirror_domains": [
+    "https://mabcafe.com/",
+    "https://spaceman88.com/",
+    "https://24-spaceman88.buffalocourierlogistic.com/",
+    "https://vip.rtpsp88tercepat.online/",
+    "https://resmi.bukti-kemenangan-sultan.com/",
+    "https://asli.minigamesspaceman88.com/mystery-box",
+    "https://event.penawaran-terbaik.online/"
+  ],
+  "ads_redirect_hops": [
+    "https://heylink.site/Server_Indonesia -> 301 https://heylink.site/Login-Spaceman88 -> 301 https://24-spaceman88.buffalocourierlogistic.com/ (HTTP 200)",
+    "https://heylink.site/Aplikasi-Spaceman88 -> 301 https://storage.googleapis.com/hoki-mobile-apk-download/SPACEMAN88.apk (HTTP 200, 53550929 bytes)",
+    "https://heylink.site/RtpGacor-Spaceman88 -> 301 https://vip.rtpsp88tercepat.online/ (HTTP 200)",
+    "https://heylink.site/BuktiJP-Spaceman88 -> 301 https://resmi.bukti-kemenangan-sultan.com/ (HTTP 200)",
+    "https://heylink.site/MYSTERYBOX-SPACEMAN88 -> 301 https://asli.minigamesspaceman88.com/mystery-box (HTTP 200)",
+    "https://heylink.site/Promo_Bola_sp8 -> 301 https://event.penawaran-terbaik.online/ (HTTP 200)"
+  ],
+  "affiliate_trackers": [
+    "heylink.site/Server_Indonesia",
+    "heylink.site/Aplikasi-Spaceman88",
+    "heylink.site/RtpGacor-Spaceman88",
+    "G-1771851578",
+    "G-FISHING"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://storage.googleapis.com/hoki-mobile-apk-download/SPACEMAN88.apk"
+  ],
+  "legal_claims": [
+    "Mencantumkan elemen 'Play responsibility' (gamcare-logo.webp), 'Syarat dan Ketentuan', serta klaim 'situs game online terpercaya ... sudah berjalan sejak tahun 2015', namun tidak ditemukan nomor lisensi resmi, badge verifikasi regulator, maupun identitas badan hukum"
+  ],
+  "judol_shot_url": "https://asli.minigamesspaceman88.com/mystery-box",
+  "cluster_shot_url": "https://24-spaceman88.buffalocourierlogistic.com/",
+  "ads_shot_url": "https://resmi.bukti-kemenangan-sultan.com/",
+  "summary": "Situs mabcafe.com (HTTP 200, Next.js) mengoperasikan portal judi daring bertema slot/kasino SPACEMAN88 berbahasa Indonesia dengan kata kunci seperti slot gacor, Mahjong Wins 3, Gates of Olympus, Daftar, Deposit (QRIS, DANA, OVO, GOPAY, LINKAJA, BCA/BRI/BNI/Mandiri), dan Withdraw. Melalui tag rel=canonical ke spaceman88.com serta 14 tautan hub redirect heylink.site, situs ini terhubung ke klaster aktif 8 domain termasuk mirror identik 24-spaceman88.buffalocourierlogistic.com yang berbagi NS Cloudflare gigi/watson, hash favicon 2b8ad2d33455, serta pelacak GA G-2ETJW8HYGE dan GTM-P5T9KBTL. Situs juga mendistribusikan file APK langsung SPACEMAN88.apk (53.550.929 byte) melalui Google Cloud Storage di luar toko aplikasi resmi."
+}

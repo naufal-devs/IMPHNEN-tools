@@ -1,0 +1,56 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "content_tracker_dan_apk_cloudfront",
+    "canonical_amphtml_dan_mirror_citibet88"
+  ],
+  "cluster_domains": [
+    "citibet88sui.site",
+    "citibet88xpg.online",
+    "ampciti88.online",
+    "citibet88c.com",
+    "citibet88.download-playstore.com",
+    "rtp-citibet88.online",
+    "vpn88.online",
+    "cb88ku.com"
+  ],
+  "cluster_domain_details": {
+    "citibet88sui.site": "Seed HTTP 200; GA G-T9MGEMJYS7; APK citibet88.apk & citibet88-32bit.apk; aset api2-ct8.imgnxb.com/images/mgmpoo9owfe/",
+    "citibet88xpg.online": "HTTP 200 & target rel=canonical seed; GA G-T9MGEMJYS7 identik; APK citibet88.apk & citibet88-32bit.apk identik",
+    "ampciti88.online": "HTTP 200 & target rel=amphtml seed (/amp/); memuat tautan identik vpn88.online/citibet88* & canonical citibet88c.com",
+    "citibet88c.com": "HTTP 200 target rel=canonical dari ampciti88.online/amp/ & cb88ku.com/citibet88/ dengan judul & brand CITIBET88",
+    "citibet88.download-playstore.com": "HTTP 200 terhubung langsung dari beranda seed; judul CITIBET88; rel=canonical https://vpn88.online/citibet88",
+    "rtp-citibet88.online": "HTTP 200 host GIF resmi (link-alternatif-citibet88.gif, rtp-citibet88.gif) tertanam langsung di beranda seed",
+    "vpn88.online": "Host redirector resmi (/citibet88, /citibet88-rtp, /citibet88-apk) tertanam serempak di seed, ampciti88.online, & download-playstore",
+    "cb88ku.com": "HTTP 200 (/citibet88/); rel=canonical menunjuk langsung ke https://citibet88c.com/"
+  },
+  "mirror_domains": [
+    "https://citibet88sui.site",
+    "https://citibet88xpg.online",
+    "https://ampciti88.online/amp/",
+    "https://citibet88c.com",
+    "https://citibet88.download-playstore.com",
+    "https://rtp-citibet88.online",
+    "https://vpn88.online/citibet88",
+    "https://cb88ku.com/citibet88/"
+  ],
+  "affiliate_trackers": [
+    "condraserdicals.com/d/.js & conversion.js (CID/Payout/TXID)",
+    "suhuklik.com/js/k.min.js & suhuklik.com/3e90295/postback"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://d32j6o160xr4gf.cloudfront.net/citibet88.apk",
+    "https://d32j6o160xr4gf.cloudfront.net/citibet88-32bit.apk",
+    "https://citibet88.download-playstore.com/"
+  ],
+  "legal_claims": [
+    "Copyright '©2026 CITIBET88. Hak cipta dilindungi | 18+' dan klaim 'Bersertifikasi Dari / Tanggung Jawab Bermain' tanpa badan hukum maupun nomor lisensi resmi",
+    "Pernyataan pendaftaran 18+ dan persetujuan Syarat & Ketentuan CITIBET88, halaman /privacy-policy (HTTP 200), serta kanal Telegram resmi @cb88vvip, @Agencitibet88, @cb88_nxbot"
+  ],
+  "judol_shot_url": "https://citibet88sui.site/home?register",
+  "cluster_shot_url": "https://ampciti88.online/amp/",
+  "ads_shot_url": "https://citibet88.download-playstore.com/",
+  "summary": "Situs citibet88sui.site adalah portal judi daring (slot, live casino, race, togel, sportsbook, sabung ayam) bermerek CITIBET88 di balik Cloudflare CDN (registrar NameSilo, LLC, abuse@namesilo.com). Halaman beranda menampilkan pelacak Google Analytics G-T9MGEMJYS7 serta skrip pelacak afiliasi/konversi condraserdicals.com dan suhuklik.com, distribusi dua berkas Android APK di CloudFront (citibet88.apk ~20,8 MB dan citibet88-32bit.apk ~20,5 MB, HTTP 200) beserta halaman unduhan citibet88.download-playstore.com. Melalui rel='canonical' ke citibet88xpg.online (yang memiliki GA G-T9MGEMJYS7 dan APK CloudFront identik), rel='amphtml' ke ampciti88.online/amp/, tautan ke citibet88c.com, rtp-citibet88.online, vpn88.online/citibet88, dan cb88ku.com/citibet88/, terverifikasi klaster aktif berisi 8 domain eTLD+1 berbeda.",
+  "baseline_notes": "Pada 5 Des 2026 pukul 20:27 WIB: domain seed citibet88sui.site, citibet88xpg.online, ampciti88.online, citibet88c.com, citibet88.download-playstore.com, dan cb88ku.com aktif HTTP 200; berkas citibet88.apk & citibet88-32bit.apk di CloudFront aktif HTTP 200; registrar citibet88sui.site adalah NameSilo, LLC (abuse@namesilo.com)."
+}

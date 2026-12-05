@@ -1,0 +1,51 @@
+{
+  "domain": "xr8804.com",
+  "etld1": "xr8804.com",
+  "source_url": "https://xr8804.com/?pid=2364586008&fromPage=AGENCY_ONE",
+  "checked_at": "2026-12-05T15:58:20+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://xr8804.com/",
+    "final_url": "https://fku478u4r.com/?_ts=%3D%3DgMyUSO1kDO5YTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://xr8804.com/",
+        "status": 302
+      },
+      {
+        "url": "https://fku478u4r.com/?_ts=%3D%3DgMyUSO1kDO5YTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -1115815689,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://fku478u4r.com/upload-buckets/s3/app-icon/6166252/APP.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

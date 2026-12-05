@@ -1,0 +1,167 @@
+{
+  "seed_domain": "thejuicekit.com",
+  "found_at": "2026-12-06T02:20:31+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.29.133",
+      "172.67.149.9"
+    ],
+    "AAAA": [
+      "2606:4700:3030::6815:1d85",
+      "2606:4700:3032::ac43:9509"
+    ],
+    "NS": [
+      "adelaide.ns.cloudflare.com.",
+      "marvin.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": [
+      "google-site-verification=wXGqsjLJoet673N9wBfN-np_aEkyD66bfkP-X8ldaJk"
+    ]
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2016-06-30T14:18:25Z",
+    "updated": "2026-12-05T15:59:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/thejuicekit.com"
+  },
+  "tls_sans": [
+    "*.thejuicekit.com",
+    "thejuicekit.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://thejuicekit.com/",
+    "final_url": "https://thejuicekit.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 15:59:35 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wNAmshmmSjNsVwBeVdZAFWsHsbRWmAyUqUMG3xozZ569oxCu1qdJwnE0HNM%2BreoTouI7yojKRHPdC4GdDGzbAoqAmlWXW721sFmtVBenkCVUVLzRh%2BSaeN4Krenzl1G1uYTbHqdMWCm%2FvFamz8Q%3D\"}]}",
+      "last-modified": "Thu, 20 Aug 2026 04:06:48 GMT",
+      "vary": "Accept-Encoding",
+      "server": "cloudflare",
+      "x-turbo-charged-by": "LiteSpeed",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "content-encoding": "zstd",
+      "CF-RAY": "a65442461e43f8c8-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://thejuicekit.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "a43b9182a6a493a31ddb570d29bb7dd8fcc75a2dc59320cd12a6bfa267de68c6",
+    "favicon_mmh3": -356568515,
+    "signals": {
+      "title": "TAROTOGEL | Referensi Situs Togel Bandar Toto 4D Resmi Terpercaya",
+      "text_length": 6277,
+      "text_excerpt": "[KONTEN JUDOL TAROTOGEL VERBATIM]: erensi Situs Togel Bandar Toto 4D Resmi Terpercaya Delete Rp 10.101 delivery option detail delivery city jakarta delivery date 24/03/2025 delivery time Afternoon | 13:00 - 18:00 delivery option detail RECIPIENT NAME jane doe delivery address Jl. Gatot Subroto No. 25, RT.2/RW.4, Kuningan Barat, Kecamatan Mampang Prapatan, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12710, Indonesia recipient phone number (+62) 812-3456-7890 PROVINCE Jakarta postal code 12710 add-ons (0) View Cart Checkout Continue shopping TAROTOGEL merupakan referensi informasi seputar situs toto online dan permainan angka 4D. Halaman ini membahas berbagai aspek yang perlu diperhatikan sebelum menggunakan platform togel online, seperti transparansi informasi, keamanan akun, kebijakan layanan, serta kemudahan navigasi. Pengguna disarankan memeriksa legalitas dan aturan yang berlaku di wilayah masing-masing sebelum mengakses layanan perjudian online. Show More â FAQ TAROTOGEL 1. Apa itu TAROTOGEL? TAROTOGEL adalah sebuah platform referensi yang menyediakan informasi seputar togel online, pasaran populer, data keluaran, serta berbagai informasi terkait permainan angka 4D, 3D, dan 2D. 2. Mengapa TAROTOGEL menjadi referensi bagi pemain togel online? TAROTOGEL menghadirkan informasi yang lengkap, mulai dari data pengeluaran, jadwal pasaran, hingga panduan umum yang membantu pengguna memperoleh informasi secara lebih mudah. 3. Pasaran apa saja yang tersedia di TAROTOGEL? TAROTOGEL menyediakan referensi untuk berbagai pasaran populer seperti Singapore, Hongkong, Sydney, Japan, Taiwan, Macau, Thailand, dan beberapa pasaran internasional lainnya. 4. Apakah data pengeluaran yang tersedia selalu diperbarui? Ya, informasi yang ditampilkan diperbarui secara berkala untuk membantu pengguna mendapatkan data terbaru sesuai dengan jadwal masing-masing pasaran. 5. Apakah TAROTOGEL mudah diakses melalui perangkat mobile? Tentu. Platform TAROTOGEL dirancang agar dapat diakses melalui smartphone, tablet, maupun komputer dengan tampilan yang responsif. Keranjang Belanja icon-close Your Wishlist is empty! &times; icon-close icon-check Product added to Wishlist View Wishlist Beli Sekarang QTY Select Delivery Location Select a delivery location to see product availability Jabodetabek Outside Jabodetabek close Choose Location Jakarta Bogor Depok Tangerang Bekasi Continue Shopping PROMO LOGIN DAFTAR Live Chat",
+      "trackers": {
+        "google_analytics": [
+          "G-X26HYP4083"
+        ],
+        "google_tag_manager": [
+          "GTM-MF9VVZX"
+        ],
+        "meta_pixel": [
+          "165971065669324"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "togel",
+        "toto 4d",
+        "pasaran",
+        "login",
+        "daftar",
+        "promo"
+      ],
+      "favicon_url": "https://res.cloudinary.com/dxyefbbwu/image/upload/v1784969779/PNG_aredbt.png",
+      "candidate_links": [
+        "https://taromaju.uk.com/",
+        "https://sipendek.com/daftartaro/",
+        "https://sipendek.com/masuktaro/",
+        "https://joiatb00ep.taromewah.com/",
+        "https://apk-00.com/apk/tarotogel.apk",
+        "https://www.2gunsfancybailbonds.com/",
+        "https://ffsynthesis.net/"
+      ],
+      "canonical": "https://thejuicekit.com/"
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\thejuicekit\\thejuicekit.com_20261205_225930\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\thejuicekit\\thejuicekit.com_20261205_225930\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\thejuicekit\\thejuicekit.com_20261205_225930\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\thejuicekit\\thejuicekit.com_20261205_225930\\screenshots\\ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut 'situs toto online dan permainan angka 4D', 'togel online', serta pasaran seperti Singapore, Hongkong, Sydney, Japan, Taiwan, Macau, Thailand; juga ada elemen e-commerce (keranjang, delivery) yang menandakan template toko online.\", \"verbatim_quotes\": [\"TAROTOGEL merupakan referensi informasi seputar situs toto online dan permainan angka 4D.\", \"TAROTOGEL adalah sebuah platform referensi yang menyediakan informasi seputar togel online, pasaran populer, data keluaran, serta berbagai informasi terkait permainan angka 4D, 3D, dan 2D.\", \"TAROTOGEL menyediakan referensi untuk berbagai pasaran populer seperti Singapore, Hongkong, Sydney, Japan, Taiwan, Macau, Thailand, dan beberapa pasaran internasional lainnya.\", \"Pengguna disarankan memeriksa legalitas dan aturan yang berlaku di wilayah masing-masing sebelum mengakses layanan perjudian online.\", \"PROMO LOGIN DAFTAR Live Chat\"], \"judol_elements\": {\"promo_keywords\": [\"PROMO\", \"LOGIN\", \"DAFTAR\"], \"rtp_mentions\": [], \"togel_markets\": [\"Singapore\", \"Hongkong\", \"Sydney\", \"Japan\", \"Taiwan\", \"Macau\", \"Thailand\"], \"deposit_wd_cues\": []}, \"payment_instruments\": [], \"legal_claims\": [\"Pengguna disarankan memeriksa legalitas dan aturan yang berlaku di wilayah masing-masing sebelum mengakses layanan perjudian online.\"], \"dossier_summary_id\": \"TAROTOGEL adalah platform referensi informasi togel online dan permainan angka 4D, 3D, dan 2D yang menyediakan data keluaran serta jadwal pasaran populer seperti Singapore, Hongkong, Sydney, Japan, Taiwan, Macau, dan Thailand. Halaman menekankan transparansi informasi, keamanan akun, kebijakan layanan, dan kemudahan navigasi, serta menyarankan pengguna memeriksa legalitas layanan perjudian online di wilayahnya. Terdapat elemen antarmuka toko online (keranjang belanja, delivery option, wishlist) dan tombol PROMO, LOGIN, DAFTAR, Live Chat. Tidak ditemukan nomor rekening atau metode pembayaran eksplisit pada kutipan teks ini.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut 'situs toto online dan permainan angka 4D', 'togel online', serta pasaran seperti Singapore, Hongkong, Sydney, Japan, Taiwan, Macau, Thailand; juga ada elemen e-commerce (keranjang, delivery) yang menandakan template toko online.",
+      "verbatim_quotes": [
+        "TAROTOGEL merupakan referensi informasi seputar situs toto online dan permainan angka 4D.",
+        "TAROTOGEL adalah sebuah platform referensi yang menyediakan informasi seputar togel online, pasaran populer, data keluaran, serta berbagai informasi terkait permainan angka 4D, 3D, dan 2D.",
+        "TAROTOGEL menyediakan referensi untuk berbagai pasaran populer seperti Singapore, Hongkong, Sydney, Japan, Taiwan, Macau, Thailand, dan beberapa pasaran internasional lainnya.",
+        "Pengguna disarankan memeriksa legalitas dan aturan yang berlaku di wilayah masing-masing sebelum mengakses layanan perjudian online.",
+        "PROMO LOGIN DAFTAR Live Chat"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "PROMO",
+          "LOGIN",
+          "DAFTAR"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "Singapore",
+          "Hongkong",
+          "Sydney",
+          "Japan",
+          "Taiwan",
+          "Macau",
+          "Thailand"
+        ],
+        "deposit_wd_cues": []
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "Pengguna disarankan memeriksa legalitas dan aturan yang berlaku di wilayah masing-masing sebelum mengakses layanan perjudian online."
+      ],
+      "dossier_summary_id": "TAROTOGEL adalah platform referensi informasi togel online dan permainan angka 4D, 3D, dan 2D yang menyediakan data keluaran serta jadwal pasaran populer seperti Singapore, Hongkong, Sydney, Japan, Taiwan, Macau, dan Thailand. Halaman menekankan transparansi informasi, keamanan akun, kebijakan layanan, dan kemudahan navigasi, serta menyarankan pengguna memeriksa legalitas layanan perjudian online di wilayahnya. Terdapat elemen antarmuka toko online (keranjang belanja, delivery option, wishlist) dan tombol PROMO, LOGIN, DAFTAR, Live Chat. Tidak ditemukan nomor rekening atau metode pembayaran eksplisit pada kutipan teks ini."
+    },
+    "usage": {
+      "completion_tokens": 561,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1015,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1576
+    },
+    "timestamp": "2026-12-06T02:21:23+07:00"
+  },
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ]
+}

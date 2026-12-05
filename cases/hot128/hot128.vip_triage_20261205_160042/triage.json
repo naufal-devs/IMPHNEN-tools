@@ -1,0 +1,51 @@
+{
+  "domain": "hot128.vip",
+  "etld1": "hot128.vip",
+  "source_url": "http://www.hot128.vip/?slcode=3CrCxozXgO",
+  "checked_at": "2026-12-05T16:00:42+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://hot128.vip/",
+    "final_url": "https://hot128.vip/",
+    "status_code": 200,
+    "headers": {
+      "server": "Tengine",
+      "x_powered_by": "Next.js"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://hot128.vip/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -612198010,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.hot128.live/android/hot128_official_cm5.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.gfegee.com/image/web_back/landingPage/2026-07-17/1784272214538&YFKCYEBUR3&90.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

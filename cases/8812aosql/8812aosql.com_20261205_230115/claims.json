@@ -1,0 +1,38 @@
+{
+  "submission_id": "SUB-000030",
+  "team": "MEKARA",
+  "seed_domain": "8812aosql.com",
+  "category_claim": "tidak_yakin",
+  "found_at": "2026-12-05T23:01:15+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 6
+    }
+  ],
+  "cluster_claim": [
+    "ru88vip.com"
+  ],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

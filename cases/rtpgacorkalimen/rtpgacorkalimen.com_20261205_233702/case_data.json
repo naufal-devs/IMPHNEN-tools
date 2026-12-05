@@ -1,0 +1,79 @@
+{
+  "seed_domain": "rtpgacorkalimen.com",
+  "found_at": "2026-12-05T23:37:02+07:00",
+  "site_status": {
+    "status": "DIBLOKIR",
+    "reason": "Terdeteksi halaman blokir (akses website diblokir)"
+  },
+  "dns": {
+    "A": [
+      "216.150.1.1",
+      "216.150.16.1"
+    ],
+    "AAAA": [],
+    "NS": [
+      "adelaide.ns.cloudflare.com.",
+      "santino.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": [
+      "google-site-verification=ev_v-drVyfxhA7ANnRsRN81hbAglRNnLLVSREElFtR0"
+    ]
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2026-06-05T05:23:22Z",
+    "updated": "2026-12-05T16:36:58Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/rtpgacorkalimen.com"
+  },
+  "tls_sans": [],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "http://rtpgacorkalimen.com/",
+    "final_url": "http://rtpgacorkalimen.com/",
+    "status_code": 403,
+    "headers": {
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-XSS-Protection": "1; mode=block",
+      "X-Content-Type-Options": "nosniff",
+      "Content-Security-Policy": "frame-ancestors 'self'",
+      "Content-Type": "text/html; charset=\"utf-8\"",
+      "Content-Length": "14876",
+      "Connection": "Close"
+    },
+    "redirect_hops": [
+      {
+        "url": "http://rtpgacorkalimen.com/",
+        "status": 403
+      }
+    ],
+    "content_sha256": "794672492878b39f60d53ff84e17ce22ed9262777c887bbdefcc7a4b7c5d2b10",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "Akses Website Diblokir Diskominfo Tangerang Selatan",
+      "text_length": 383,
+      "text_excerpt": "Akses Website Diblokir Diskominfo Tangerang Selatan Akses Website Diblokir Anda mencoba mengakses halaman web yang melanggar kebijakan penggunaan internet. Kategori Gambling URL http://rtpgacorkalimen.com/ IPv4 Publik Mengecek... IPv6 Publik Mengecek... Untuk mengajukan peninjauan ulang, dapat menghubungi Helpdesk Infrastruktur. © Diskominfo Tangsel — Kebijakan Penggunaan Internet",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "http://rtpgacorkalimen.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {},
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "none"
+  ]
+}

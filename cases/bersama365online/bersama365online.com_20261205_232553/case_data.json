@@ -1,0 +1,108 @@
+{
+  "seed_domain": "bersama365online.com",
+  "found_at": "2026-12-05T23:25:53+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.79.106",
+      "172.67.144.178"
+    ],
+    "AAAA": [
+      "2606:4700:3036::6815:4f6a",
+      "2606:4700:3036::ac43:90b2"
+    ],
+    "NS": [
+      "coen.ns.cloudflare.com.",
+      "lia.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2019-02-01T10:46:37Z",
+    "updated": "2026-12-05T16:25:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/bersama365online.com"
+  },
+  "tls_sans": [
+    "*.bersama365online.com",
+    "bersama365online.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://bersama365online.com/",
+    "final_url": "https://bersama365online.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:25:57 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Bpx-Id": "1796487957738301376-241-22596-140-33",
+      "Cache-Control": "private",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Content-Security-Policy": "object-src  'none';     base-uri    'self';     form-action 'self' https:",
+      "Content-Security-Policy-Report-Only": "default-src 'self'; script-src 'nonce-s6ENooVy2RV/y53B8qAL/w==' 'strict-dynamic' 'unsafe-eval' https: 'unsafe-inline'; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline' https:; font-src 'self' data: https:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' wss: https:; frame-src 'self' https:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'",
+      "Permissions-Policy": "geolocation=(), microphone=(), camera=()",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "Server": "cloudflare",
+      "Set-Cookie": "BPX-STICKY-SESSION=140; Path=/; HttpOnly; Secure; SameSite=Lax, MYSESSIONID=4znaqoww4um1pzot255ht4sj; path=/; HttpOnly; SameSite=Lax",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "X-Xss-Protection": "0",
+      "cf-cache-status": "DYNAMIC",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1aETKCavvAQo20YF4GBEjD8IEaoVNr2dd7VI59YFnUKn08TVpe6wKNQ0isyWZX7EqSrlBmKQegh%2BTmsf11LOxWRPygQ8vOYzVlHUKSX02h9mLMgC%2FzmhEzlmPRsBL3v%2FlxDuSxmxMdG0C3V08lcnJ9av6w%3D%3D\"}]}",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65468e5df4d9e2e-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://bersama365online.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "0ffbe220be463ac9be1041027eb728bae38282a2340b0ddf0d2f9bda9e38b930",
+    "favicon_mmh3": -1094098418,
+    "signals": {
+      "title": "Agen Judi Bola | Betting Bola | Judi Online | Taruhan Bola | Pokerv Terpercaya",
+      "text_length": 1634,
+      "text_excerpt": "Agen Judi Bola | Betting Bola | Judi Online | Taruhan Bola | Pokerv Terpercaya Home {{ getGameMenuDisplayNameByLang(menus[key][0]) }} HASIL SCORE HK TOTO 29/11/2026 JAPAN 29/11/2026 MACAU 29/11/2026 SINGAPORE 30/11/2026 TAIPEI 30/11/2026 Klikbets Situs Betting Bola dan Judi Online Saat ini untuk memainkan betting bola atau taruhan bola tidak susah lagi karena sekarang kalian sudah bisa memainkan judi online yang menyediakan berbagai macam permainan yang bisa kalian mainkan dari taruhan bola online ( sportbooks ), poker online, togel online, casino dan slots game casino. Situs Judi Online Teraman dan Terpercaya di Indonesia Sebagai provider permainan judi online pastinya klikbets akan memberikan pelayanan yang cepat, ramah, terpercaya, aman, dan pasti nya mengutamakan kepuasan para member yang bermain di sini. Customer service tersedia 24 jam online untuk melayani para member dengan cepat dan ramah. Telah disupport banyak bank lokal terpercaya di Indonesia jadi dalam melakukan proses transaksi deposit dan withdraw permainan lebih cepat dan aman pasti nya. Tentu nya juga ada berbagai macam bonus yang bisa didapatkan bermain situs judi online di Klikbets Bonus Taruhan Bola Online, Poker Online, Casino Online, dan Slots Game Klikbets disini untuk memuaskan para member menyediakan bonus untuk setiap permainan yang ada di klikbets seperti taruhan bola online ( sportbooks ) ada bonus cashback 5% terbesar, poker online cash back 0,3%, ada casino online dengan bonus komisi 0,8%, permainan tangkas online dengan bonus 0,3%, dan juga untuk situs togel online ada diskon sampe dengan 66% best live chat Live Chat Register",
+      "trackers": {
+        "google_analytics": [
+          "UA-108351024-1"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "deposit",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://bersama365online.com/Images/favicon.ico?v=2",
+      "candidate_links": [
+        "https://rtpklikbets.xyz/"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bersama365online\\bersama365online.com_20261205_232553\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

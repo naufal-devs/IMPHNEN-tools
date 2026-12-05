@@ -1,0 +1,54 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_ga_G_V3RHCPZTVJ",
+    "pixel_fb_1048294223511789_dan_twitter_tw_nuz30_pb253",
+    "http_301_redirect_stussyclothing_ctminoritybusiness",
+    "wordpress_amp_seo_cloaking_sarang777"
+  ],
+  "cluster_domains": [
+    "shakespearewallawalla.org",
+    "stussyclothing.es",
+    "ctminoritybusiness.com",
+    "nelsonsoncampus.com",
+    "dewiku88.pw",
+    "lp-anakraja777slot-com-04122026.pages.dev",
+    "shopcopper.com"
+  ],
+  "cluster_domain_details": {
+    "shakespearewallawalla.org": "Seed HTTP 200 (cloaked Samsung HTML + halaman /amp/ HTTP 200 SARANG777); GA G-V3RHCPZTVJ, Meta Pixel 1048294223511789, Twitter tw-nuz30-pb253 menunjuk tw_document_href=https://stussyclothing.es/products/; CTA https://arunika.me/sarang777",
+    "stussyclothing.es": "HTTP 301 -> https://shakespearewallawalla.org/ (HTTP 200); membawa GA G-V3RHCPZTVJ, Meta Pixel 1048294223511789, Twitter tw-nuz30-pb253 yang sama serta dirujuk langsung di parameter telemetry seed",
+    "ctminoritybusiness.com": "HTTP 301 -> https://www.nelsonsoncampus.com/about-6 (HTTP 200) dengan Google Analytics identik G-V3RHCPZTVJ",
+    "nelsonsoncampus.com": "HTTP 200 pada /about-6 sebagai tujuan akhir 301 dari ctminoritybusiness.com; judul 'JAGOAN303 : Situs Resmi Raja Slot Gacor Hari Ini'; GA identik G-V3RHCPZTVJ",
+    "dewiku88.pw": "HTTP 200; judul 'DEWIKU88 - Strategi Slot Maxwin Starlight Princess'; berbagi Google Analytics identik G-V3RHCPZTVJ dengan shakespearewallawalla.org",
+    "lp-anakraja777slot-com-04122026.pages.dev": "HTTP 200; judul 'KM777 X SLOT THAILAND : Situs Slot QRIS Dengan RTP Tinggi'; berbagi Google Analytics identik G-V3RHCPZTVJ",
+    "shopcopper.com": "HTTP 200; judul 'BANDOT88: Situs Bandar SLOT88 Link Slot Gacor'; berbagi Google Analytics identik G-V3RHCPZTVJ"
+  },
+  "mirror_domains": [
+    "https://shakespearewallawalla.org/amp/",
+    "https://arunika.me/sarang777",
+    "https://stussyclothing.es/",
+    "https://dewiku88.pw/",
+    "https://www.nelsonsoncampus.com/about-6",
+    "https://lp-anakraja777slot-com-04122026.pages.dev/",
+    "https://shopcopper.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://stussyclothing.es/ -> 301 https://shakespearewallawalla.org/ (HTTP 200)",
+    "https://ctminoritybusiness.com/ -> 301 https://www.nelsonsoncampus.com/about-6 (HTTP 200)"
+  ],
+  "affiliate_trackers": [
+    "G-V3RHCPZTVJ",
+    "Meta Pixel 1048294223511789",
+    "Twitter Pixel tw-nuz30-pb253",
+    "Criteo gum.criteo.com",
+    "arunika.me/sarang777"
+  ],
+  "legal_claims": [
+    "Halaman /amp/ menampilkan klaim 'Copyright 2026 SLOT GACOR . SEO SARANG - All Rights Reserved.' serta keyword 'situs slot berlisensi' & 'situs online pagcor' di HTML tanpa identitas badan hukum, halaman ToS, badge 18+, maupun nomor lisensi resmi"
+  ],
+  "judol_shot_url": "https://shakespearewallawalla.org/amp/",
+  "cluster_shot_url": "https://dewiku88.pw/",
+  "ads_shot_url": "https://www.nelsonsoncampus.com/about-6",
+  "summary": "Situs shakespearewallawalla.org (HTTP 200, GoDaddy, Cloudflare NS aaden/gene, jejak WordPress /wp-content/) menerapkan teknik SEO cloaking: halaman utama menyamarkan HTML toko daring Samsung sembari menyisipkan ribuan tautan kata kunci judol serta halaman AMP aktif https://shakespearewallawalla.org/amp/ berjudul 'SARANG777 Login Link Game Gacor Slot & Togel Online Terpercaya 2026' dengan tombol Login/Daftar/Link Alternatif ke https://arunika.me/sarang777 dan klaim 'Minimal Deposit Rp 10.000,- Sistem Transaksi Bank, E-Wallet & QRIS'. Domain ini terkait ke klaster aktif 7 domain melalui Google Analytics identik G-V3RHCPZTVJ, Meta Pixel 1048294223511789, Twitter Pixel tw-nuz30-pb253, serta rantai redirect 301 nyata stussyclothing.es -> shakespearewallawalla.org dan ctminoritybusiness.com -> www.nelsonsoncampus.com/about-6."
+}

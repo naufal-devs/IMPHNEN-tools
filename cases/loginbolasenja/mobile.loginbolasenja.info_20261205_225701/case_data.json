@@ -1,0 +1,114 @@
+{
+  "seed_domain": "mobile.loginbolasenja.info",
+  "found_at": "2026-12-05T22:57:01+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.12.111",
+      "172.67.152.59"
+    ],
+    "AAAA": [
+      "2606:4700:3033::6815:c6f",
+      "2606:4700:3034::ac43:983b"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/mobile.loginbolasenja.info",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "*.loginbolasenja.info",
+    "loginbolasenja.info"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://mobile.loginbolasenja.info/",
+    "final_url": "https://mobile.loginbolasenja.info/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 15:57:07 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "bpx-id": "1796486226354198782-2-71040-131-33",
+      "Cache-Control": "private",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "content-security-policy": "object-src 'none';       base-uri 'self';       form-action 'self' https:;      frame-ancestors 'self';",
+      "permissions-policy": "geolocation=(), microphone=(), camera=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "Server": "cloudflare",
+      "Set-Cookie": "BPX-STICKY-SESSION=131; Path=/; HttpOnly; Secure; SameSite=Lax, MYSESSIONID=5tymqjdvysjgpz5hetr55cd1; path=/; secure; HttpOnly; SameSite=Lax",
+      "vary": "Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-xss-protection": "0",
+      "cf-cache-status": "DYNAMIC",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FvC1voTmXjK5PFlymNzdjmkK2ujfFOvO5SWgDu7vo5toa2jQMbC70YAXPMhOeH6Z%2FM0IvUrr%2BH0ORTsOGWncvJs7xNJ4hW4DBHL0%2FfKVvlfJnQMoenjqRSCTPdh0w7UspvUKwDQ1%2FvdwdkNRYaDeGztQ4eCCqwdxZQ%3D%3D\"}]}",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6543e9b3b7f449b-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://mobile.loginbolasenja.info/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "344b4842b084dbfaf7e05c501e7951d19216505dce792ec81f18adc5b895b93a",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "Bolasenja Situs Bandar judi Bola & Mix Parlay Bola Terpercaya",
+      "text_length": 9955,
+      "text_excerpt": "Bolasenja Situs Bandar judi Bola & Mix Parlay Bola Terpercaya × Home Hubungi Kami Promosi Buka PC Site Download App Berita Info SELAMAT DATANG DI BOLASENJA ! WHATSAPP AKTIF BOLASENJA Whatsapp : ( Pakai   Bukan 0 ) 6281377413823 & 6282130013068 || TELAH HADIR PERMAINAN BARU : BANDAR REMI | SELAMAT DATANG DI BOLASENJA AGEN BOLA CASINO POKER SLOT ONLINE TERPERCAYA DI SELURUH INDONESIA !!! || MOHON UNTUK DEPOSIT SELALU CEK NOMOR YANG AKTIF ATAU HUBUNGI CS KAMI DI LIVECHAT ATAU WHATSAPP KAMI English English 简体中文 Indonesian Tiếng Việt ภาษาไทย 한국어 Remember me Sign In Register Soccer Tennis Baseball Basketball Cricket Handball Ice Hockey Snooker Table Tennis Streaming Schedule Soccer Live Fulltime Result Full Time First Half v1.0.0 Bola Senja Agen Judi Bola Resmi Mix Parlay Online Terpercaya Dan Terbaik Di Indonesia Bola senja merupakan Agen Judi Bola resmi Terpercaya dan terbaik yang sangat populer di Indonesia. Untuk perkembangan zaman sekarang yang serba Online dan digital, Agen judi Bola resmi Bola senja menjadi salah satu situs yang menyediakan berbagai macam games online yang menggunakan uang asli. Berbagai games terlengkap yang di sediakan antara lain adalah Taruhan bola Sportbook, Bandar QQ, Poker Online, Slot Gacor Online, Live casino, Togel dan masih banyak games lainnya. Hanya dengan 1 user ID saja maka semua games tersebut dapat di mainkan secara nyaman dan aman. Agen Judi Bola resmi selalu memberikan yang terbaik bagi para member dengan memfasilitasi kemudahan para member mengakses atau dapat di mainkan melalui IPHone, Android maupun Pc di manapun. Agen judi Bola Terbaik selalu memberikan  pelayanan maksimal terhadap member setia nya, maka Bola senja memiliki CS atau operator yang akan melayani para member 24 jam tanpa henti untuk memberikan informasi atau kebutuhan lain bagi para member. Semua Operator dan Cs di Bola Senja sudah melewati tahap pelatihan profesional untuk melayani member dengan sopan dan nyaman yang akan membuat bakal betah semua member. Keuntungan Bergabung di Situs Agen Bola Online Bola Senja Dapat Nonton Gratis Live Streaming \"INFORMASI SITUS\" Min. Deposit: 25.000 IDR Permainan: Taruhan Bola, Parlay, Casino, Slot Online Rating: 365,168 User Transaksi: Bank Lokal, E-WALET Dana, Ovo, Gopay & Linkaja! Live Casino: GD88, 855Crown, GameHall, LG88, WM Casino Slot Gacor: Pragmatic, Habenaro, RTG, JDB, MMG Bola Senja bandar Bola Online yang pasti menjunjung tinggi permainan yang fair play yang membuat Bola senja menjadi bandar Bola terbaik dalam proses transaksi baik deposit maupun withdraw yang cepat.  Bola Senja memberikan kemudahan kembali untuk para membernya dengan menyediakan faisilitas transaksi berbagai Bank Indonesia dan juga membantu para member untuk deposit menggunakan E-Payment seperti Ovo, Dana, Go-pay, Dompetku hingga Sakuku. Dan juga bisa menggunakan deposit melalui pulsa Telkomsel dengan rate terbaik. Dengan Era Digital ini maka Bola senja memberikan selalu kemudahan dalam segi pelayanan untuk para member tanpa harus menyianyiakan waktu dan jauh lebih efektif. Minimal deposit dan Withdraw di Bola senja sangat murah meriah sekali hanya dengan Rp 25.000,- maka anda sudah dapat tergabung dalam Bola senja. Dengan bergabungnya anda di Bola Senja maka anda sudah mendapatkan fasilitas Menonton gratis Livestreaming pertandingan bola tanpa harus melakukan Prabayar sama sekali.  Dari semua Liga top di dunia yang di sediakan di Streaming Bola senja hingga pertandingan Liga1 Indonesia pun akan di siarkan. Bandar bola Resmi Online dengan Server kemananan Terbaik di Indonesia No 1 Bandar bola Resmi Online  Terbaik selalu mempertimbangkan kemajuan teknologi yang dapat membuat kewaspadaan terhadap akun member, maka Bola senja menjadi salah satu situs yang berani menjamin kenyamanan dan kemananan akun member. Bandar Bola Online Bola Senja memiliki kemananan terbaik dalam melindungi kebocoran data karena memiliki teknologi server yang canggih anti hack/retas. Dengan membuat firewall yang menjaga keamanan akun bocor maka Bandar Bola Online terbaik memiliki waktu maintance tiap minggu nya demi menjaga keamanan dan kenyamanan para member setia. Maka membuat Bola Senja menjadi situs Agen Bola resmi yang telah mendapatkan izin dari asosiasi perjudian di Asia. MUDAHNYA BERMAIN SITUS JUDI BOLA TERBAIK & SLOT ONLINE TERPERCAYA Bolasenja Mix parlay Bola dan Slot Online Online merupakan unggulan Terbaik di Agen Judi Bola Senja ini karena dengan modal sedikit maka anda sudah dapat meraup keuntungan yang sangat besar. Mix parlay Bola merupakan jenis permainan di Sportsbook yang hampir semua pemain ataupun bettor pasti sudah memahami jenis permainan ini. Karena keuntungan yang di dapatkan dalam saldo anda sangat terasa sekali jika anda menang jenis Taruhan Bola ini. Bagi anda yang pemula tidak perlu khawatir untuk memahami mix parlay bola karena cukup menghubungi livechat atau kontak official Bola Senja maka bagi yang tidak paham akan di berikan panduan untuk bermain Mix Parlay Bola ini hingga pemula menjadi pro. Bola senja juga menyediakan berbagai macam games slot gacor Online dari berbagai server Terbaik dan terlengkap seperti Pragmatic play, PG soft, AFB Gaming, JDB slot, Habanero dan masih banyak lainnya. Dengan grafik 3d slot maka para member di berikan visual yang nyaman untuk bermain dan juga Slot gacor Top dari pragmatic Play yang sangat popular di zaman ini. Dengan Momentum ini Bola senja juga wajib memberikan informasi bagi para pemain bahwa di berbagai kasus banyak pemain atau pun bettor tidak di bayar dalam permainan mix parlay maupun Slot Online. Maka Sangat di butuhkan Situs seperti Bola Senja yang mau Menang berapapun pasti di bayar dalam semua jenis permainan yang ada di Bola Senja. Slogan dari Bola Senja adalah Kenyamanan Pemain adalah prioritas utama kami. Jadi untuk kalian semua silahkan bergabung di Bola Senja Agen Judi Bola Resmi Mix Parlay terbaik dan Buktikan !! Enter a valid username and password. OK Enter the correct validation code. OK OK Sign In Back to Login | Contact Us v1.0.0 Signing In... Back Promosi Back Berita Back Main Menu Hello, ... Outstanding Txn: 0 Minimum Bet: 0 Quick Bet Early Home Deposit Withdraw Bet List Statement Results Settings Announcement Support Logout Back Bet List Today All Early Market ​ Back Statement ALL Sports Date Stake W/L Com Settled Balance Last week summary 0 0 0 0 0 (Thu) 0 0 0 0 0 (Fri) 0 0 0 0 0 (Sat) 0 0 0 0 0 (Sun) 0 0 0 0 0 (Mon) 0 0 0 0 0 (Tue) 0 0 0 0 0 (Wed) 0 0 0 0 0 Back Statement ALL Sports Back Togel Back Tangkas Back Poker Back Slot Back 365Slot Back Casino Back Fish Back Deposit Auto Deposit From Bank To Bank Amount Transfer Date Payment Method Remark Status Your Balance Total Balance IDR 0.00 Sportbook Balance IDR 0.00 Casino Balance IDR 0.00 Deposit Amount Transfer Date From: Bank Name Account Name Account Number To: Bank Name Account Name Account Number Payment Method Promotion - First Deposit Remark * Pastikan data bank anda terisi dengan benar. Setiap transaksi finansial hanya bisa dilakukan dari dan ke data bank tersebut. * Deposit Minimum Rp. 50.000 * Deposit Maximun Rp. 50.000 SUBMIT Back Withdraw Your Balance Total Balance 0.00 Sportbook Balance 0.00 Casino Balance IDR 0.00 Withdraw Amount Dana akan di transfer ke rekening berikut: Bank Name Account Name Account Number Password Withdraw hanya akan diproses ke rekening yang pertama kali didaftarkan. Terima kasih. * Pastikan data bank anda terisi dengan benar. Setiap transaksi finansial hanya bisa dilakukan dari dan ke data bank tersebut. * Withdraw Minimum Rp. 25.000 * Withdraw Maximum Rp. 50.000 SUBMIT Back Results Results Outright\r\n                        Results ... Time Teams HT Score FT Score Time Back Mail Back Referral Referral 1: Your Referral Code Your Referral Code 2: Register YOur Friend Send this URL to Your friend for registration Referral List Referral Bonus Date Bonus Back Settings Odds Type Malay INDO HK Odds Euro Change Language English 简体中文 Indonesian Tiếng Việt ภาษาไทย 한국어 Quick Bet Amount Betting Chip Enable Disable Chip Set Change Password SAVE Back Quick Bet Settings Quick Bet Amount SAVE Back Support Back Change Password Current Password New Password Confirm New Password Password Policy: 8-15 characters Combination of alphabetic characters (uppercase or lowercase letters) and numbers Must not contain your login name, first name or last name. OK Back Back Sports HDP & OU Odds Leagues Mix Parlay Bet List 0 League Mix Parlay 0 × Username TOGEL POKER QQ GAMES Slot VARSLOT Casino Fish Deposit Withdraw Bet List Statement Result Settings Announcement Referral Logout More Sports Badminton Bandy Combat Sports Floorball Handball Netball Squash Surfing Table Tennis Trotting Sports In-Play Hide A-Z League My Bets 0 My Bets 0 0 Mix Parlay 0 A-Z 0 Sports In-Play My Bets Mix Parlay Bet Slip 0 Soccer Tennis Baseball Basketball Cricket Handball Ice Hockey Snooker Table Tennis Streaming Schedule Soccer TOP Live Fulltime Result Full Time First Half More Leagues Back Leagues OK Live TV Live Cast Bet Slip MYR 8 100 200 Accept if better odds Min: Max: Max Payout: Balance 0.00 LIVE BETTING Please Wait a Few Seconds As Your Bet Is Being Processed. BACK Waiting Your Bet Is\r\n                        COMPLETED. Please Check Your Bet List. BACK BET LIST Back Mix Parlay ( 2 ) Remove All Make at least 3 selections from different events to form a mix parlay bet. Mix Parlay 3.308 IDR 25 1500 3000 Min: 10 Max: 3,000 Max Payout: 0.00 Balance: IDR 200.00 Bet Back English Indonesia Register You are required to accomplish the form below for registration. * Indicates required information New Account Username * CHECK AVAILABILITY Password * Verify Password * Full Name * Address Town Postcode Contact Number * Email * Referral Code Your Bank Account Bank Name * Account Name * Account Number * I agree to the Terms & Conditions and the Rules & Regulations of . SUBMIT Back All Games Back Table Added To Parlay. OK × Chat with us , powered by LiveChat",
+      "trackers": {
+        "google_analytics": [
+          "UA-107764440-39"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "dana",
+        "deposit",
+        "gacor",
+        "gopay",
+        "habanero",
+        "ovo",
+        "pg soft",
+        "pragmatic",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://mobile.loginbolasenja.info/img/logo.png",
+      "candidate_links": [
+        "https://mobile.loginbolasenja.info/#pgSignIn"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\loginbolasenja\\mobile.loginbolasenja.info_20261205_225701\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

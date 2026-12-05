@@ -1,0 +1,89 @@
+{
+  "seed_domain": "9n9n7f.com",
+  "found_at": "2026-12-05T23:44:47+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.24.92",
+      "104.18.25.92"
+    ],
+    "AAAA": [
+      "2606:4700::6812:185c",
+      "2606:4700::6812:195c"
+    ],
+    "NS": [
+      "dara.ns.cloudflare.com.",
+      "walt.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2026-05-11T08:26:59Z",
+    "updated": "2026-12-05T16:44:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/9n9n7f.com"
+  },
+  "tls_sans": [
+    "*.9n9n7f.com",
+    "9n9n7f.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://9n9n7f.com/",
+    "final_url": "https://9n9n7f.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:44:51 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Last-Modified": "Fri, 04 Dec 2026 08:52:12 GMT",
+      "set-cookie": "__cf_bm=e9Ii2Lu6UHpkt8HnY_6wq0IwkqU13lvNFX5bXmCI0Jg-1796489091.951321-1.0.1.1-.q79weTbpWfeuKq.z0tzO0OKMhpYAmuE74zXSVUNPCBELXrqB1AbhShGHI0bOvuDMQJp5Zt5NCtstACeQn9xjzG6MxZX5h5xd_Rs4.YliTUTERgTPPyjuZywBdob9Uy2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=9n9n7f.com; Expires=Sat, 05 Dec 2026 17:14:51 GMT",
+      "Vary": "Accept-Encoding",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "gzip",
+      "CF-RAY": "a6548498ae346d21-CGK"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://9n9n7f.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "bebe8178396cd93eb08dabae59d26b0f372873e825d4ac40860620d2bdc85fd9",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://9n9n7f.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\9n9n7f\\9n9n7f.com_20261205_234447\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

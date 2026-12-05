@@ -1,0 +1,105 @@
+{
+  "seed_domain": "222ik.lat",
+  "found_at": "2026-12-05T23:41:51+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.11.196",
+      "172.67.150.59"
+    ],
+    "AAAA": [
+      "2606:4700:3031::6815:bc4",
+      "2606:4700:3031::ac43:963b"
+    ],
+    "NS": [
+      "dina.ns.cloudflare.com.",
+      "jeremy.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": [
+      "google-site-verification=EvQqbtZ7pVJ2PLlp957holgb6yV1Y5TngVUnGOIOIZI",
+      "google-site-verification=Hu-OGOsLaCo3CkqIn9amXvbDgxBBjlqXSPFA2a-KenY"
+    ]
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-12-03T01:25:40.0Z",
+    "updated": "2026-12-03T01:25:44.0Z",
+    "raw_url": "https://rdap.centralnic.com/lat/domain/222ik.lat"
+  },
+  "tls_sans": [
+    "*.222ik.lat",
+    "222ik.lat"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://222ik.lat/",
+    "final_url": "https://222ik.lat/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:41:55 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "last-modified": "Thu, 03 Dec 2026 05:44:17 GMT",
+      "vary": "Accept-Encoding",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=J23GSrD3ExsTSaVGmHIgT48ENCoilWBlLXJX15TTuyoepIljEKSA%2BaE7JN9q23l5jV%2BLkEFMAfjkrsvlx23zjFR0KdKo9FI8E9gWqbIamLcg6W5O0hOA5SDqfHmvQBbUvutDHTK2hlw%3D\"}]}",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "1; mode=block",
+      "x-permitted-cross-domain-policies": "master-only",
+      "referrer-policy": "same-origin",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a654804c3987f890-SIN"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://222ik.lat/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "e25072a9ca4e45525896daf88eed689c4d12b291029aec05094b24b29a3baf78",
+    "favicon_mmh3": -1323992605,
+    "signals": {
+      "title": "222IK: Situs Gacor RTP Live Bantu Pilih Game Sebelum Mulai",
+      "text_length": 710,
+      "text_excerpt": "222IK: Situs Gacor RTP Live Bantu Pilih Game Sebelum Mulai â¦ 222IK Official â¦ Bandar Slot Resmi â¦ Situs Slot Online â¦ Agen Slot Terpercaya â¦ Situs Resmi â¦ Slot Gacor Hari Ini â¦ Link Login Resmi â¦ Slot Resmi 222IK â¦ Situs Online Terpercaya â¦ Situs Slot Gacor â¦ Situs Gacor Terpercaya â¦ 222IK Official â¦ 222IK Official â¦ Bandar Slot Resmi â¦ Situs Slot Online â¦ Agen Slot Terpercaya â¦ Agen Slot Terpercaya â¦ Slot Gacor Hari Ini â¦ Link Login Resmi â¦ Slot Resmi 222IK â¦ Situs Online Terpercaya â¦ Situs Slot Gacor â¦ Situs Gacor Terpercaya â¦ 222IK Official LOGIN DAFTAR DOWNLOAD APK ð Promosi HOT Lihat bonus âº ð¬ Live Chat Online 24 Jam âº Â©2026 222IK â¢ 18+",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "gacor",
+        "rtp",
+        "slot"
+      ],
+      "favicon_url": "https://hildajanda.edgeone.dev/favicon.png",
+      "candidate_links": [
+        "https://pintuhomebe.com/hbhot32702"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\222ik\\222ik.lat_20261205_234151\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

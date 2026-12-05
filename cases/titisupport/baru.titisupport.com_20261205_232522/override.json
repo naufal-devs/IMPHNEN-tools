@@ -1,0 +1,17 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "baru.titisupport.com",
+    "rtppuncaktiti.vip"
+  ],
+  "cluster_domain_details": {
+    "baru.titisupport.com": "Seed aktif HTTP 200 | meta_pixel: 1649852169915283 | favicon mmh3: 1935694484",
+    "rtppuncaktiti.vip": "Tautan domain tersemat langsung di beranda baru.titisupport.com"
+  },
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "seed_domain": "rp4hub.com",
+  "found_at": "2026-12-05T23:36:37+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "43.109.37.201",
+      "43.109.37.202",
+      "43.109.37.203",
+      "43.109.37.204",
+      "43.109.37.205",
+      "43.109.37.206",
+      "43.109.37.207",
+      "43.109.37.208"
+    ],
+    "AAAA": [],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Web Commerce Communications Limited dba WebNic.cc",
+    "abuse_email": "compliance_abuse@webnic.cc",
+    "created": "2026-09-15T15:10:27Z",
+    "updated": "2026-12-05T16:36:28Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/rp4hub.com"
+  },
+  "tls_sans": [
+    "*.rp4hub.com",
+    "rp4hub.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://rp4hub.com/",
+    "final_url": "https://rp4hub.com/",
+    "status_code": 200,
+    "headers": {
+      "Server": "Tengine",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "8705",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:36:42 GMT",
+      "Cache-Control": "no-cache",
+      "domain": "rp4hub.com",
+      "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/rpvip4",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Via": "ens-cache19.l2id4[587,587,200-0,M], ens-cache13.l2id4[588,0], ens-cache41.id77[605,604,200-0,M], ens-cache25.id77[609,0]",
+      "Ali-Swift-Global-Savetime": "1796488602",
+      "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+      "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:36:42 GMT",
+      "X-Swift-CacheTime": "0",
+      "Timing-Allow-Origin": "*",
+      "EagleId": "2b6d25ad17964886021621414e"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rp4hub.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "437f3c29a792ba4a81ab815317ab3e77772a7527d0be214f0c9769e06210bd1d",
+    "favicon_mmh3": 1602887818,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.rp4cloud.com/android/rpvip4_official_ct.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-07-31/1753943957776&X6SW2SCPHY&icon_96.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://rp4hub.com/link-alternatif",
+      "final_url": "https://rp4hub.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "8705",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:36:44 GMT",
+        "Cache-Control": "no-cache",
+        "domain": "rp4hub.com",
+        "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/rpvip4",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Via": "ens-cache13.l2id4[1064,1063,200-0,M], ens-cache4.l2id4[1065,0], ens-cache13.id77[1071,1072,200-0,M], ens-cache30.id77[1073,0]",
+        "Ali-Swift-Global-Savetime": "1796488604",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:36:44 GMT",
+        "X-Swift-CacheTime": "0",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "2b6d25b217964886036632980e"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://rp4hub.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "437f3c29a792ba4a81ab815317ab3e77772a7527d0be214f0c9769e06210bd1d",
+      "favicon_mmh3": 1602887818,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.rp4cloud.com/android/rpvip4_official_ct.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-07-31/1753943957776&X6SW2SCPHY&icon_96.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://rp4hub.com/deposit",
+      "final_url": "https://rp4hub.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "8648",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:36:46 GMT",
+        "Cache-Control": "no-cache",
+        "domain": "rp4hub.com",
+        "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/rpvip4",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Via": "ens-cache21.l2id4[541,540,200-0,M], ens-cache3.l2id4[543,0], ens-cache4.id77[563,562,200-0,M], ens-cache16.id77[565,0]",
+        "Ali-Swift-Global-Savetime": "1796488606",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:36:46 GMT",
+        "X-Swift-CacheTime": "0",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "2b6d25a417964886057272632e"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://rp4hub.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "56ba227084cf806e1ab9cd67af5978a1c92e099f37f01b71931b2476ac5d5648",
+      "favicon_mmh3": 1602887818,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.rp4cloud.com/android/rpvip4_official_ct.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-07-31/1753943957776&X6SW2SCPHY&icon_96.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rp4hub\\rp4hub.com_20261205_233637\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

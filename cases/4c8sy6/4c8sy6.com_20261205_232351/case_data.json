@@ -1,0 +1,207 @@
+{
+  "seed_domain": "4c8sy6.com",
+  "found_at": "2026-12-05T23:23:51+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "43.109.37.201",
+      "43.109.37.202",
+      "43.109.37.203",
+      "43.109.37.204",
+      "43.109.37.205",
+      "43.109.37.206",
+      "43.109.37.207",
+      "43.109.37.208"
+    ],
+    "AAAA": [],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Dynadot Inc",
+    "abuse_email": "abuse@dynadot.com",
+    "created": "2025-06-17T17:49:48Z",
+    "updated": "2026-12-05T16:23:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/4c8sy6.com"
+  },
+  "tls_sans": [
+    "*.4c8sy6.com",
+    "4c8sy6.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://4c8sy6.com/",
+    "final_url": "https://4c8sy6.com/",
+    "status_code": 200,
+    "headers": {
+      "Server": "Tengine",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "8789",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:23:55 GMT",
+      "Cache-Control": "no-cache",
+      "domain": "4c8sy6.com",
+      "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/ind666",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Via": "ens-cache19.l2id4[86,86,200-0,M], ens-cache13.l2id4[87,0], ens-cache41.id77[106,107,200-0,M], ens-cache26.id77[110,0]",
+      "Ali-Swift-Global-Savetime": "1796487835",
+      "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+      "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:23:55 GMT",
+      "X-Swift-CacheTime": "0",
+      "Timing-Allow-Origin": "*",
+      "EagleId": "2b6d25ae17964878355712701e"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://4c8sy6.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "a14ae2b1a41f81f38fc54ac85bfc0ece7cb7295b30f0f43a3119a3d307f767d0",
+    "favicon_mmh3": -853366571,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.ind666.app/android/ind666_official_ct.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-06-22/1750584665975&SL67535TE8&1743413953021&N8C2EQ3XVC.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://4c8sy6.com/link-alternatif",
+      "final_url": "https://4c8sy6.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "8789",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:23:57 GMT",
+        "Cache-Control": "no-cache",
+        "domain": "4c8sy6.com",
+        "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/ind666",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Via": "ens-cache13.l2id4[1066,1069,200-0,M], ens-cache14.l2id4[1071,0], ens-cache13.id77[1088,1090,200-0,M], ens-cache16.id77[1097,0]",
+        "Ali-Swift-Global-Savetime": "1796487837",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:23:57 GMT",
+        "X-Swift-CacheTime": "0",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "2b6d25a417964878367986210e"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://4c8sy6.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "a14ae2b1a41f81f38fc54ac85bfc0ece7cb7295b30f0f43a3119a3d307f767d0",
+      "favicon_mmh3": -853366571,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.ind666.app/android/ind666_official_ct.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-06-22/1750584665975&SL67535TE8&1743413953021&N8C2EQ3XVC.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://4c8sy6.com/deposit",
+      "final_url": "https://4c8sy6.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "8789",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:23:59 GMT",
+        "Cache-Control": "no-cache",
+        "domain": "4c8sy6.com",
+        "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/ind666",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Via": "ens-cache21.l2id4[1050,1050,200-0,M], ens-cache17.l2id4[1052,0], ens-cache4.id77[1067,1068,200-0,M], ens-cache16.id77[1071,0]",
+        "Ali-Swift-Global-Savetime": "1796487839",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:23:59 GMT",
+        "X-Swift-CacheTime": "0",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "2b6d25a417964878388272670e"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://4c8sy6.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "a14ae2b1a41f81f38fc54ac85bfc0ece7cb7295b30f0f43a3119a3d307f767d0",
+      "favicon_mmh3": -853366571,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.ind666.app/android/ind666_official_ct.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-06-22/1750584665975&SL67535TE8&1743413953021&N8C2EQ3XVC.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\4c8sy6\\4c8sy6.com_20261205_232351\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

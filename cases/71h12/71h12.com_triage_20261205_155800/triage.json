@@ -1,0 +1,51 @@
+{
+  "domain": "71h12.com",
+  "etld1": "71h12.com",
+  "source_url": "https://71h12.com/?pid=2022278677&fromPage=ASSIST_CASH_ONE",
+  "checked_at": "2026-12-05T15:58:00+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://71h12.com/",
+    "final_url": "https://gj2lme.com/?_ts=%3D%3DgMyUSO2MTO3YTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://71h12.com/",
+        "status": 302
+      },
+      {
+        "url": "https://gj2lme.com/?_ts=%3D%3DgMyUSO2MTO3YTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 934849895,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://gj2lme.com/upload-buckets/s3/app-icon/5471847/71Hfang.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

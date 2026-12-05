@@ -1,0 +1,111 @@
+{
+  "seed_domain": "bola.bbm88a.makeup",
+  "found_at": "2026-12-05T23:26:49+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.18.153",
+      "172.67.182.161"
+    ],
+    "AAAA": [
+      "2606:4700:3031::6815:1299",
+      "2606:4700:3034::ac43:b6a1"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/bola.bbm88a.makeup",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "*.bbm88a.makeup",
+    "bbm88a.makeup"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://bola.bbm88a.makeup/",
+    "final_url": "https://bola.bbm88a.makeup/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:26:55 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "bpx-id": "1796488015465650733-233-77540-115-32",
+      "Cache-Control": "private",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "content-security-policy": "object-src  'none';     base-uri    'self';     form-action 'self' https:",
+      "content-security-policy-report-only": "default-src 'self'; script-src 'nonce-5bZqlq8cP7bcDVoPvAiqCw==' 'strict-dynamic' 'unsafe-eval' https: 'unsafe-inline'; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline' https:; font-src 'self' data: https:; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' wss: https:; frame-src 'self' https:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'",
+      "permissions-policy": "geolocation=(), microphone=(), camera=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "Server": "cloudflare",
+      "Set-Cookie": "BPX-STICKY-SESSION=115; Path=/; HttpOnly; Secure; SameSite=Lax, MYSESSIONID=bi3exqygcq5j55ixfjeemwjq; path=/; HttpOnly; SameSite=Lax",
+      "vary": "Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "0",
+      "cf-cache-status": "DYNAMIC",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iUkprFl7B%2F6diF5bhntHCNnieN126uA8mmM6vOkztttomg2K9ySkpgClsUX7qEvB5sptISl12Kr3qX%2F4iSp6UkPV7m2AETltt1vo1j1BHqMK1mW5qq3e7k0uGs5%2FHZIwVRK3ojrjFDX844CJHRJCys4%3D\"}]}",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6546a4f39966aec-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://bola.bbm88a.makeup/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "046a5211f160efaec0cb8e073229f76157cdf1dd078f5973ee0d0e26b1674458",
+    "favicon_mmh3": -493636106,
+    "signals": {
+      "title": "BBM88: Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi",
+      "text_length": 3138,
+      "text_excerpt": "BBM88: Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi DAFTAR {{ getGameMenuDisplayNameByLang(menus[key][0]) }} PROMOSI HASIL SKOR INFORMASI SPORTSBOOK Taruhan Sport dengan odds terlengkap dan terpercaya disini! MAIN SEKARANG LIVE CASINO Pengalaman yang tak terlupakan dengan game live kasino terbaik! MAIN SEKARANG TOGEL ONLINE Angka keburuntunganmu bisa membuatmu menjadi seorang jutawan! MAIN SEKARANG NUMBER GAME Number game terbaik saat ini. Mainkan sekarang juga. Live result, Live game! MAIN SEKARANG POKER ONLINE Mainkan 4 game Poker, Domino, Capsa, AduQ. Cukup dengan 1 user id. MAIN SEKARANG Hasil Togel Online ©2015 BBM88. All rights reserved Tanggung Jawab | Panduan | Hubungi Kami | Term Of Use Metode Pembayaran BBM88: Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi BBM88 sebagai agen judi bola resmi yang menyediakan akses login secara online mendapatkan lisensi resmi dari Sbobet88 untuk memasarkan pasaran sportsbook Piala Dunia. BBM88: Agen Resmi Sbobet88 untuk Pengalaman Judi Terpercaya Dalam dunia judi online, kepercayaan adalah fondasi utama. BBM88 memahami hal ini dengan menjadi agen judi bola resmi yang mengantongi lisensi langsung dari Sbobet88. Kerja sama ini bukanlah sekadar label, melainkan jaminan keamanan dan kenyamanan bagi setiap member. Dengan lisensi resmi, semua proses transaksi, mulai dari deposit hingga penarikan dana, dijamin berjalan adil, transparan, dan terenkripsi dengan baik untuk melindungi data pribadi Anda. Sebagai agen resmi, BBM88 menyediakan akses login online yang stabil dan mudah, memungkinkan Anda untuk terhubung ke platform Sbobet88 kapan saja dan di mana saja. Anda tidak perlu khawatir tentang pemblokiran atau link yang tidak dapat diakses, karena BBM88 selalu menyediakan link alternatif terupdate. Memilih BBM88 berarti Anda memilih mit taruhan yang andal, di mana kemenangan Anda pasti dibayar penuh tanpa potongan apapun, menjadikan setiap pengalaman bertaruh Anda aman dan menyenangkan. BBM88: Raih Kemenangan Maksimal dengan Taruhan Bola Parlay Piala Dunia Piala Dunia adalah panggung terbesar dalam sepak bola, dan BBM88 hadir untuk memeriahkannya dengan menawarkan pasaran taruhan paling lengkap, khususnya judi bola parlay. Jenis taruhan ini sangat digemari karena memungkinkan pemain untuk menggabungkan beberapa pertandingan ke dalam satu paket, sehingga potensi kemenangan bisa berlipat ganda dari modal awal. Ini adalah kesempatan emas bagi Anda yang jeli dalam menganalisis pertandingan. Di BBM88, Anda dapat menemukan beragam pasaran parlay untuk setiap laga Piala Dunia, mulai dari pertandingan penyisihan grup hingga partai final. Dengan odds kompetitif langsung dari Sbobet88, peluang Anda untuk meraih keuntungan maksimal menjadi lebih terbuka lebar. Apakah Anda ingin memasang taruhan pada favorit juara atau mencari kejutan dari tim underdog, BBM88 menyediakan semua instrumen yang Anda butuhkan. Jangan lewatkan momen bergengsi ini; wujudkan prediksi Anda menjadi kemenangan nyata hanya bersama BBM88, agen sbobet88 piala dunia resmi andalan Anda. indobet365 LaLiga365 mataqq botakqq bcaqq lapkv lapkv Live Chat Register",
+      "trackers": {
+        "google_analytics": [
+          "G-L1XLZP57Q6"
+        ],
+        "google_tag_manager": [
+          "GTM-N4FBL42"
+        ],
+        "google_adsense": [],
+        "meta_pixel": [
+          "1365934241608097"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "dana",
+        "deposit",
+        "link alternatif",
+        "togel"
+      ],
+      "favicon_url": "https://bola.bbm88a.makeup/Images/favicon.ico",
+      "candidate_links": [
+        "https://bola.bbm88a.makeup/#",
+        "https://rtpbbm88.eurosbobet.lat/"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bbm88a\\bola.bbm88a.makeup_20261205_232649\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

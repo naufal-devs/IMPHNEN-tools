@@ -1,0 +1,51 @@
+{
+  "domain": "go2idr.com",
+  "etld1": "go2idr.com",
+  "source_url": "https://go2idr.com/?slcode=QW7pL8oo6I&utm_medium=social&utm_source=heylink.me",
+  "checked_at": "2026-12-05T15:59:44+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://go2idr.com/",
+    "final_url": "https://go2idr.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "Tengine",
+      "x_powered_by": "Next.js"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://go2idr.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -364392178,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.idrbase.com/android/idrgame_official_ct5.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.jrewes.com/image/web_back/landingPage/2025-11-25/1764041015882&3FNP8E92BJ&55.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

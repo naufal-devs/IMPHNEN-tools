@@ -1,0 +1,47 @@
+{
+  "domain": "99rk123abc.com",
+  "etld1": "99rk123abc.com",
+  "source_url": "https://99rk123abc.com/s/298B5209668",
+  "checked_at": "2026-12-05T15:59:22+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://99rk123abc.com/",
+    "final_url": "https://99rk123abc.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://99rk123abc.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://99rk123abc.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

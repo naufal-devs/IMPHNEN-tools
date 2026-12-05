@@ -1,0 +1,272 @@
+{
+  "seed_domain": "a.acep777.com",
+  "found_at": "2026-12-06T02:00:08+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "16.79.49.221"
+    ],
+    "AAAA": [],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2026-10-27T03:13:47Z",
+    "updated": "2026-12-05T09:18:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/acep777.com"
+  },
+  "tls_sans": [
+    "a.acep777.com",
+    "a.aceparty888.com",
+    "b.aceparty888.com",
+    "c.aceparty888.com",
+    "d.aceparty888.com",
+    "e.aceparty888.com"
+  ],
+  "crtsh_domains": [
+    "acep777.com"
+  ],
+  "home": {
+    "requested_url": "https://a.acep777.com/",
+    "final_url": "https://g.acewin1888.com",
+    "status_code": 200,
+    "headers": {
+      "Transfer-Encoding": "chunked",
+      "Content-Type": "text/html; charset=utf-8",
+      "Server": "Microsoft-IIS/10.0",
+      "Strict-Transport-Security": "max-age=2592000",
+      "X-Powered-By": "ASP.NET",
+      "Date": "Sat, 05 Dec 2026 09:19:13 GMT"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://a.acep777.com/",
+        "status": 302
+      },
+      {
+        "url": "https://g.acewin1888.com",
+        "status": 200
+      }
+    ],
+    "content_sha256": "ad6f33bdb497692482d2840fe81cbce03a1e8e304c55793b799f91b1e990d99a",
+    "favicon_mmh3": -1396750228,
+    "signals": {
+      "title": "Ace Party",
+      "text_length": 103,
+      "text_excerpt": "Ace Party Cara Menginstal? Berhasil mendapatkan Rp 3000 Silakan pergi ke permainan untuk mendapatkannya",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://dl.acepartyapp.com/download/aceparty_V103002.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://g.acewin1888.com/favicon.ico",
+      "candidate_links": [
+        "https://g.acewin1888.com/",
+        "https://d.aceparty888.com/",
+        "https://web.aceparty55.com/",
+        "https://dl.acepartyapp.com/download/aceparty_V103002.apk"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://a.acep777.com/link-alternatif",
+      "final_url": "https://a.acep777.com/link-alternatif",
+      "status_code": 404,
+      "headers": {
+        "Transfer-Encoding": "chunked",
+        "Server": "Microsoft-IIS/10.0",
+        "X-Powered-By": "ASP.NET",
+        "Date": "Sat, 05 Dec 2026 09:19:14 GMT"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://a.acep777.com/link-alternatif",
+          "status": 404
+        }
+      ],
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://a.acep777.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/alternatif-link": {
+      "requested_url": "https://a.acep777.com/alternatif-link",
+      "final_url": "https://a.acep777.com/alternatif-link",
+      "status_code": 404,
+      "headers": {
+        "Transfer-Encoding": "chunked",
+        "Server": "Microsoft-IIS/10.0",
+        "X-Powered-By": "ASP.NET",
+        "Date": "Sat, 05 Dec 2026 09:19:16 GMT"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://a.acep777.com/alternatif-link",
+          "status": 404
+        }
+      ],
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://a.acep777.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/rtp": {
+      "requested_url": "https://a.acep777.com/rtp",
+      "final_url": "https://a.acep777.com/rtp",
+      "status_code": 404,
+      "headers": {
+        "Transfer-Encoding": "chunked",
+        "Server": "Microsoft-IIS/10.0",
+        "X-Powered-By": "ASP.NET",
+        "Date": "Sat, 05 Dec 2026 09:19:17 GMT"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://a.acep777.com/rtp",
+          "status": 404
+        }
+      ],
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://a.acep777.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://a.acep777.com/deposit",
+      "final_url": "https://a.acep777.com/deposit",
+      "status_code": 404,
+      "headers": {
+        "Transfer-Encoding": "chunked",
+        "Server": "Microsoft-IIS/10.0",
+        "X-Powered-By": "ASP.NET",
+        "Date": "Sat, 05 Dec 2026 09:19:17 GMT"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://a.acep777.com/deposit",
+          "status": 404
+        }
+      ],
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://a.acep777.com/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\acep777\\a.acep777.com_20261205_161848\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\acep777\\a.acep777.com_20261205_161848\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\acep777\\a.acep777.com_20261205_161848\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\acep777\\a.acep777.com_20261205_161848\\screenshots\\ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut \\\"permainan\\\" dan klaim bonus \\\"Berhasil mendapatkan Rp 3000\\\", pola khas situs permainan berhadiah uang; tidak ada bukti eksplisit togel atau RTP di kutipan.\", \"verbatim_quotes\": [\"Ace Party Cara Menginstal? Berhasil mendapatkan Rp 3000 Silakan pergi ke permainan untuk mendapatkannya\"], \"judol_elements\": {\"promo_keywords\": [\"Berhasil mendapatkan Rp 3000\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": []}, \"payment_instruments\": [], \"legal_claims\": [], \"dossier_summary_id\": \"Halaman a.acep777.com menampilkan teks promosi \\\"Ace Party\\\" dengan klaim pengguna berhasil mendapatkan Rp 3000. Pengguna diarahkan untuk pergi ke \\\"permainan\\\" agar mendapatkan bonus tersebut. Tidak ada penyebutan RTP, pasar togel, maupun metode pembayaran pada kutipan mentah. Kategori condong ke judol berdasarkan adanya elemen permainan berhadiah uang.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut \"permainan\" dan klaim bonus \"Berhasil mendapatkan Rp 3000\", pola khas situs permainan berhadiah uang; tidak ada bukti eksplisit togel atau RTP di kutipan.",
+      "verbatim_quotes": [
+        "Ace Party Cara Menginstal? Berhasil mendapatkan Rp 3000 Silakan pergi ke permainan untuk mendapatkannya"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Berhasil mendapatkan Rp 3000"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": []
+      },
+      "payment_instruments": [],
+      "legal_claims": [],
+      "dossier_summary_id": "Halaman a.acep777.com menampilkan teks promosi \"Ace Party\" dengan klaim pengguna berhasil mendapatkan Rp 3000. Pengguna diarahkan untuk pergi ke \"permainan\" agar mendapatkan bonus tersebut. Tidak ada penyebutan RTP, pasar togel, maupun metode pembayaran pada kutipan mentah. Kategori condong ke judol berdasarkan adanya elemen permainan berhadiah uang."
+    },
+    "usage": {
+      "completion_tokens": 269,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 384,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 653
+    },
+    "timestamp": "2026-12-06T02:01:56+07:00"
+  },
+  "tools_used": [
+    "crt.sh",
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ]
+}

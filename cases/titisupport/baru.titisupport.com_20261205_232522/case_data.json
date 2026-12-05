@@ -1,0 +1,206 @@
+{
+  "seed_domain": "baru.titisupport.com",
+  "found_at": "2026-12-05T23:25:22+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.60.111",
+      "172.67.195.229"
+    ],
+    "AAAA": [
+      "2606:4700:3031::6815:3c6f",
+      "2606:4700:3033::ac43:c3e5"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/baru.titisupport.com",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "baru.titisupport.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://baru.titisupport.com/",
+    "final_url": "https://baru.titisupport.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:25:27 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "Pragma": "no-cache",
+      "Vary": "Accept-Encoding",
+      "Set-Cookie": "PHPSESSID=8c2b0e114dfefdfeeda2b1bdc74fa07a; path=/; secure; HttpOnly; SameSite=None",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cnuRPIY9U2Fs%2FTYiZnJKrSTZvTsm%2Bg%2BEin3O3Mtcb%2BLcbgPI6xE5gPnCDrVBdaeL8HC9oycu4YopNWrlrhN3RyGNlDhCUKFrRned9ZjjGajHLLPLP2%2FznOvyeAndw5fyDDxbKt6nq6WgmdVhrc7xef58mw%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6546826fb326003-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://baru.titisupport.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "86498dfc8fe964059c4cc5074d9692b3d33d5ce70feb3b7fc68c567516ddaa49",
+    "favicon_mmh3": 1935694484,
+    "signals": {
+      "title": "titi4d.net ? TITI4D: Link Alternatif SBOBET & Situs Judi Bola Mix Parlay Ekslusif Babak Final Hari Ini",
+      "text_length": 8377,
+      "text_excerpt": "titi4d.net ? TITI4D: Link Alternatif SBOBET & Situs Judi Bola Mix Parlay Ekslusif Babak Final Hari Ini TOGEL KUPON PRAGMATIC PLAY PG SOFT JILI MEGAWIN PRIME SIGMA PopOK ATG Games ASKMESLOT SHADY LADY HABANERO SPADEGAMING NOLIMIT CITY FASTSPIN JOKER MICROGAMING 5G GAMES HACKSAW GAMING NEXTSPIN PLAYSTAR PLAYTECH ADVANT PLAY COSMOPLAY CQ9 WOW GAMING LIVE22 SBO SLOT PRAGMATIC PLAY EVOLUTION MICROGAMING PRETTY GAMING ION CASINO SEXY GAMING SA GAMING ALLBET PLAYTECH LIVE OPUS PLUS SBOBET CASINO SABA SBOBET CMD368 TFGAMING JILI SPADE GAMING FASTSPIN ASKMESLOT WS168 SV388 PRAGMATIC PLAY GEMINI JILI JOKER PRIME SIGMA ASKMESLOT MICRO GAMING HACKSAW GAMING PLAYTECH WOW GAMING BERANDA PROMOSI EVENT CHAT LIVECHAT Selamat Datang di Situs Titi4D. Bandar Togel Terpercaya Min Bet 100 Perak Remember Me Masuk Daftar Sekarang Main di Telegram GANTI PASSWORD ⚠️ Password Anda kurang aman! Harap ganti dengan password yang lebih kuat. Persyaratan Password: Minimal 6 karakter Mengandung minimal 1 huruf kecil (a-z), 1 huruf besar (A-Z), angka (0-9) Tidak boleh mengandung pola berurutan (123, abc, qwerty) Hindari password yang mudah ditebak Ganti Password DAFTAR Pilih Bank BCA Mandiri BNI BRI CIMB Danamon Permata OCBC DKI SUMUT BSI NEO JAGO SeaBank Mestika Sinarmas Jenius DANA OVO ShopeePay GOPAY LinkAja BluBCA Superbank Lain-lain Daftar Close HOME TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE PROMOSI EVENT Desktop Wap Selamat Datang di Situs Titi4D. Bandar Togel Terpercaya Min Bet 100 Perak Masuk Daftar TENTANG KAMI BANTUAN PERATURAN INFORMASI BANK HUBUNGI KAMI KEBIJAKAN PRIVASI PERSETUJUAN COOKIES × ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.65 -0.5 -0.71 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.25 0.58 -0.25 -0.66 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 0 BET NOW Ipswich Town 0.00 0.37 0.00 -0.45 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.72 0.00 0.66 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB Bayer Leverkusen 2 : 1 BET NOW Borussia Monchengladbach 0.00 0.42 0.00 -0.50 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 1 BET NOW Hull City 0.25 0.39 -0.25 -0.47 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.71 -1.75 -0.77 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -1 -0.78 1 0.72 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB SC Freiburg 1 : 1 BET NOW TSG Hoffenheim 0.25 -0.20 -0.25 0.12 Previous Next SINGAPORE 5635 5/12/2026 NAGOYA 8585 5/12/2026 SENEGAL 6631 5/12/2026 TOTO WUHAN 9778 5/12/2026 TOTO MACAU 3694 5/12/2026 KENTUCKY MID 5246 5/12/2026 KENTUCKY EVE 0506 5/12/2026 CAROLINADAY 2663 5/12/2026 CAROLINA EVE 7074 5/12/2026 BULLSEYE 5925 5/12/2026 FLORIDA EVE 4152 5/12/2026 NEWYORK MID 1697 5/12/2026 PCSO 6096 5/12/2026 CAMBODIA 6757 5/12/2026 SYDNEY 2461 5/12/2026 CHINA 2276 5/12/2026 JAPAN 0535 5/12/2026 TAIWAN 4992 5/12/2026 HONGKONG 7353 5/12/2026 CALIFORNIA 5305 5/12/2026 MALAYSIA 8223 5/12/2026 HK SIANG 4627 5/12/2026 Togel Result SINGAPORE 5635 05-12-2026 7612 03-12-2026 5705 02-12-2026 6227 30-11-2026 7981 29-11-2026 1487 28-11-2026 1036 26-11-2026 8064 25-11-2026 NAGOYA 8585 05-12-2026 2020 05-12-2026 3320 05-12-2026 8334 04-12-2026 9887 04-12-2026 2998 04-12-2026 2448 03-12-2026 2120 03-12-2026 SENEGAL 6631 05-12-2026 6521 05-12-2026 8666 05-12-2026 8335 04-12-2026 0205 04-12-2026 9960 04-12-2026 2775 03-12-2026 2458 03-12-2026 TOTO WUHAN 9778 05-12-2026 5192 05-12-2026 7829 05-12-2026 6732 05-12-2026 1837 05-12-2026 9936 05-12-2026 5030 04-12-2026 3205 04-12-2026 TOTO MACAU 3694 05-12-2026 0507 05-12-2026 9912 05-12-2026 1466 05-12-2026 0974 05-12-2026 4070 05-12-2026 6481 04-12-2026 3594 04-12-2026 KENTUCKY MID 5246 05-12-2026 0646 04-12-2026 6902 03-12-2026 6331 02-12-2026 3375 01-12-2026 7421 30-11-2026 9482 29-11-2026 0787 28-11-2026 KENTUCKY EVE 0506 05-12-2026 9450 04-12-2026 3126 03-12-2026 8851 02-12-2026 5424 01-12-2026 4304 30-11-2026 4504 29-11-2026 4849 28-11-2026 CAROLINADAY 2663 05-12-2026 9053 04-12-2026 1566 03-12-2026 7486 02-12-2026 0870 01-12-2026 8066 30-11-2026 6950 29-11-2026 8644 28-11-2026 CAROLINA EVE 7074 05-12-2026 3483 04-12-2026 4803 03-12-2026 0654 02-12-2026 0886 01-12-2026 6372 30-11-2026 9608 29-11-2026 6465 28-11-2026 BULLSEYE 5925 05-12-2026 0568 04-12-2026 6128 03-12-2026 7233 02-12-2026 5236 01-12-2026 0114 30-11-2026 9185 29-11-2026 5537 28-11-2026 FLORIDA EVE 4152 05-12-2026 4906 04-12-2026 5741 03-12-2026 7104 02-12-2026 9187 01-12-2026 1074 30-11-2026 0392 29-11-2026 9408 28-11-2026 NEWYORK MID 1697 05-12-2026 0852 04-12-2026 2151 03-12-2026 4567 02-12-2026 6084 01-12-2026 5595 30-11-2026 6812 29-11-2026 0747 28-11-2026 PCSO 6096 05-12-2026 5938 04-12-2026 5370 03-12-2026 1714 02-12-2026 6282 01-12-2026 1287 30-11-2026 0109 28-11-2026 2902 27-11-2026 CAMBODIA 6757 05-12-2026 5538 04-12-2026 2246 03-12-2026 5542 02-12-2026 0709 01-12-2026 3061 30-11-2026 0287 29-11-2026 4252 28-11-2026 SYDNEY 2461 05-12-2026 6774 04-12-2026 8701 03-12-2026 2692 02-12-2026 8587 01-12-2026 8127 30-11-2026 5370 29-11-2026 6395 28-11-2026 CHINA 2276 05-12-2026 7320 04-12-2026 6909 03-12-2026 4431 02-12-2026 1348 01-12-2026 3004 30-11-2026 1746 29-11-2026 2572 28-11-2026 JAPAN 0535 05-12-2026 9898 04-12-2026 7492 03-12-2026 9362 02-12-2026 2605 01-12-2026 1838 30-11-2026 8353 29-11-2026 8806 28-11-2026 TAIWAN 4992 05-12-2026 7367 04-12-2026 2978 03-12-2026 6529 02-12-2026 9442 01-12-2026 5110 30-11-2026 0763 29-11-2026 4355 28-11-2026 HONGKONG 7353 05-12-2026 1924 04-12-2026 0479 03-12-2026 8519 02-12-2026 4291 01-12-2026 5905 30-11-2026 0578 29-11-2026 4877 28-11-2026 CALIFORNIA 5305 05-12-2026 2615 04-12-2026 7276 03-12-2026 4273 02-12-2026 6759 01-12-2026 1740 30-11-2026 7568 29-11-2026 2718 28-11-2026 MALAYSIA 8223 05-12-2026 6265 04-12-2026 0952 03-12-2026 8385 02-12-2026 9320 01-12-2026 1846 30-11-2026 0804 29-11-2026 5008 28-11-2026 HK SIANG 4627 05-12-2026 6443 04-12-2026 6364 03-12-2026 1241 02-12-2026 3711 01-12-2026 4166 30-11-2026 9772 29-11-2026 0753 28-11-2026 ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.65 -0.5 -0.71 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.25 0.58 -0.25 -0.66 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 0 BET NOW Ipswich Town 0.00 0.37 0.00 -0.45 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.72 0.00 0.66 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB Bayer Leverkusen 2 : 1 BET NOW Borussia Monchengladbach 0.00 0.42 0.00 -0.50 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 1 BET NOW Hull City 0.25 0.39 -0.25 -0.47 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.71 -1.75 -0.77 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -1 -0.78 1 0.72 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB SC Freiburg 1 : 1 BET NOW TSG Hoffenheim 0.25 -0.20 -0.25 0.12 Previous Next TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang Bank Lokal BCA Mandiri BNI BRI CIMB Danamon Permata OCBC DKI SUMUT BSI NEO JAGO SeaBank Mestika Sinarmas BluBCA Superbank E Money & Pulsa Jenius DANA OVO ShopeePay GOPAY LinkAja Lain-lain Telkomsel Axiata TENTANG KAMI | BANTUAN | PERATURAN | INFORMASI BANK | HUBUNGI KAMI | KEBIJAKAN PRIVASI | PERSETUJUAN COOKIES © 2015 - 2026 Copyright TITI4D. All Rights Reserved. MOBILE WAP LAPOR PUSAT MEMBER SERVICE Tia (Customer Service) WA Tia (Customer Service) TELE Chat with us , powered by LiveChat Kami menggunakan cookies untuk mengoptimalkan navigasi, fitur serta konten yang lebih Relevan. Untuk informasi lengkap tentang cookies silahkan lihat Persetujuan Cookies . Dengan menggunakan situs ini, Anda menyetujui penggunaan cookies serta data pribadi sesuai Kebijakan Privasi . ×",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": [
+          "1649852169915283"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "bri",
+        "dana",
+        "deposit",
+        "gopay",
+        "habanero",
+        "link alternatif",
+        "mandiri",
+        "ovo",
+        "pg soft",
+        "pragmatic",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://baru.titisupport.com/favicon.png",
+      "candidate_links": [
+        "https://rtppuncaktiti.vip/titirtp/"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://baru.titisupport.com/link-alternatif",
+      "final_url": "https://baru.titisupport.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:25:29 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Vary": "Accept-Encoding",
+        "Set-Cookie": "PHPSESSID=e9d7f2bbdc65f120872b69c6045542ba; path=/; secure; HttpOnly; SameSite=None",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qbh8uiSChdR2Kg9zAQmbEQdu%2FOOK%2BYW7yj%2F%2FdnBtC0729kPABV3DilqMYS4am4U688gQKcaZUPhxPPZ5CFrRTARVdg2IVw%2BN2i26jGdPwJzEBQxKPZD%2BrWdvrOG9hhzPqYUdZplLWJG8aAaPkuy%2BzAq89g%3D%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a654683559685f3f-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://baru.titisupport.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "bdba3c5bdd473c017abc2c855f970fa750191836c10a65cff07aa7a9d5fbc79d",
+      "favicon_mmh3": -136403606,
+      "signals": {
+        "title": "404 PAGE NOT FOUND",
+        "text_length": 157,
+        "text_excerpt": "404 PAGE NOT FOUND 404 PAGE NOT FOUND Halaman tidak ditemukan Halaman tidak ditemukan Silakan kembali ke Halaman Depan © 2015 Copyright. All Rights Reserved.",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://baru.titisupport.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://baru.titisupport.com/deposit",
+      "final_url": "https://baru.titisupport.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:25:31 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Vary": "Accept-Encoding",
+        "Set-Cookie": "PHPSESSID=2832208e0339dbfcf4434e43c611efbd; path=/; secure; HttpOnly; SameSite=None",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HgZBsSQMqd9ug55rBbCwT%2BQ2%2FQ26Hso29k6%2Bng8yyrFPBlqkByIeaKppH%2BTxto22iZkBChiF3uhzGue%2Fb0FVpjSGWY5JWSGgHVyqTfIsF8kb6o0vRQV%2Bw7oxPj0PSDBMZnlP9tDilLdUMk1NuYXbZZwP5g%3D%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a654684148f82f82-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://baru.titisupport.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "bdba3c5bdd473c017abc2c855f970fa750191836c10a65cff07aa7a9d5fbc79d",
+      "favicon_mmh3": -136403606,
+      "signals": {
+        "title": "404 PAGE NOT FOUND",
+        "text_length": 157,
+        "text_excerpt": "404 PAGE NOT FOUND 404 PAGE NOT FOUND Halaman tidak ditemukan Halaman tidak ditemukan Silakan kembali ke Halaman Depan © 2015 Copyright. All Rights Reserved.",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://baru.titisupport.com/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\titisupport\\baru.titisupport.com_20261205_232522\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

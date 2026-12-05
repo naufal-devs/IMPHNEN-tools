@@ -1,0 +1,53 @@
+{
+  "domain": "b.quarkdaa.com",
+  "etld1": "quarkdaa.com",
+  "source_url": "https://b.quarkdaa.com/?sharecode=4751835",
+  "checked_at": "2026-12-05T16:00:55+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://b.quarkdaa.com/",
+    "final_url": "https://g.quarksepda.com?sharecode=0",
+    "status_code": 200,
+    "headers": {
+      "server": "Microsoft-IIS/10.0",
+      "x_powered_by": "ASP.NET"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://b.quarkdaa.com/",
+        "status": 302
+      },
+      {
+        "url": "https://g.quarksepda.com?sharecode=0",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 1048254408,
+    "signals": {
+      "title": "Quark Play",
+      "text_length": 146,
+      "text_excerpt": "Quark Play Quark Play Cara Menginstal? Download:7,600,000+ Berhasil mendapatkan Rp 2000 Silakan pergi ke permainan untuk mendapatkannya X Pergi ke",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://dl.quarkdominos.com/download/QuarkPlay_v1.0.0.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://g.quarksepda.com/images/common/icon.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

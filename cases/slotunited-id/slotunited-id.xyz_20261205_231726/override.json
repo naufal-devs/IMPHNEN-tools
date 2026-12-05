@@ -1,0 +1,54 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "ns_cloudflare_lia_rene",
+    "tracker_gtm_PN3R9ZVT_dan_TDBT8MH9",
+    "rel_canonical_slotunitedgames_dan_tautan_dom",
+    "shared_cdn_databerjalan_dan_apk_catgarong"
+  ],
+  "cluster_domains": [
+    "slotunited-id.xyz",
+    "slotunitedgames.com",
+    "nearshotarts.com",
+    "pencarimaxwin.xyz",
+    "p2q3oirejwqoilands.top",
+    "catgarong.com"
+  ],
+  "cluster_domain_details": {
+    "slotunited-id.xyz": "Seed HTTP 200; NS lia/rene.ns.cloudflare.com; GTM-PN3R9ZVT & GTM-TDBT8MH9; rel=canonical https://slotunitedgames.com; menautkan nearshotarts.com, pencarimaxwin.xyz, p2q3oirejwqoilands.top, serta Slotunited-1.4.0.8.apk di dataset.catgarong.com",
+    "slotunitedgames.com": "HTTP 200; NS identik lia/rene.ns.cloudflare.com; GTM-PN3R9ZVT & GTM-TDBT8MH9 identik; target eksplisit rel=canonical dari HTML seed; menghosting Slotunited-1.4.0.8.apk identik",
+    "nearshotarts.com": "HTTP 200; NS identik lia/rene.ns.cloudflare.com; GTM-PN3R9ZVT & GTM-TDBT8MH9 identik; judul identik SLOTUNITED; menghosting Slotunited-1.4.0.8.apk identik; ditautkan langsung dari HTML seed",
+    "pencarimaxwin.xyz": "HTTP 200; NS identik lia/rene.ns.cloudflare.com; judul identik SLOTUNITED; berbagi aset cdn.databerjalan.com dan rel=canonical slotunitedgames.com; ditautkan langsung dari HTML seed",
+    "p2q3oirejwqoilands.top": "HTTP 200 portal 'Promo Provider' yang ditautkan langsung oleh >=10 URL /promo/<uuid> di DOM seed dan berbagi aset catgarong.com & databerjalan.com",
+    "catgarong.com": "Subdomain dataset.catgarong.com & gamelist.catgarong.com yang menghosting langsung Slotunited-1.4.0.8.apk (HTTP 200, application/vnd.android.package-archive) serta daftar game untuk klaster SLOTUNITED"
+  },
+  "mirror_domains": [
+    "https://slotunited-id.xyz/",
+    "https://slotunitedgames.com/",
+    "https://nearshotarts.com/",
+    "https://pencarimaxwin.xyz/",
+    "https://p2q3oirejwqoilands.top/",
+    "https://cutt.ly/Official24jamSlotUnited"
+  ],
+  "ads_redirect_hops": [
+    "https://cutt.ly/Official24jamSlotUnited -> 301 https://api.whatsapp.com/send (HTTP 200 CS Resmi SlotUnited, ditautkan langsung dari HTML slotunited-id.xyz)"
+  ],
+  "affiliate_trackers": [
+    "GTM-PN3R9ZVT",
+    "GTM-TDBT8MH9",
+    "cutt.ly/Official24jamSlotUnited",
+    "p2q3oirejwqoilands.top/promo/*",
+    "vplusgames.github.io/freespin-campaign/"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://dataset.catgarong.com/assets/files/app/android/slotunited/Slotunited-1.4.0.8.apk"
+  ],
+  "legal_claims": [
+    "Menampilkan logo serta tautan eksternal ke PAGCOR (pagcor.ph), MGA (mga.org.mt), Gambling Commission (gamblingcommission.gov.uk), BMM Testlabs, Gaming Labs, serta halaman khusus Syarat & Ketentuan (/help-center/terms-condition, HTTP 200) dan Telegram resmi @slotunited pada layanan judi daring Rupiah (IDR) tanpa nomor izin regulator yang dapat diverifikasi"
+  ],
+  "judol_shot_url": "https://slotunitedgames.com/",
+  "cluster_shot_url": "https://nearshotarts.com/",
+  "ads_shot_url": "https://slotunited-id.xyz/help-center/terms-condition",
+  "summary": "Situs slotunited-id.xyz (HTTP 200, NameCheap, Cloudflare NS lia/rene) mengoperasikan portal judi daring SLOTUNITED (Togel, Slot, Live Casino, Sportsbook) berbahasa Indonesia dengan saldo IDR, kanal pembayaran Transfer Bank/QRIS/Virtual Account/E-Wallet/Pulsa, serta tautan resmi ke halaman Syarat & Ketentuan (/help-center/terms-condition) dan klaim logo regulator PAGCOR/MGA/UKGC/BMM. Situs ini tertaut langsung ke klaster aktif 6 domain (slotunitedgames.com sebagai target rel=canonical, nearshotarts.com, pencarimaxwin.xyz, p2q3oirejwqoilands.top, dan catgarong.com) yang berbagi GTM-PN3R9ZVT, GTM-TDBT8MH9, NS Cloudflare lia/rene, serta mendistribusikan file APK langsung Slotunited-1.4.0.8.apk."
+}

@@ -1,0 +1,51 @@
+{
+  "domain": "st88001.com",
+  "etld1": "st88001.com",
+  "source_url": "https://st88001.com/?pid=2995352927&fromPage=AGENCY_ONE",
+  "checked_at": "2026-12-05T15:58:22+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://st88001.com/",
+    "final_url": "https://z399vv3g.com/?_ts=%3D%3DgMyUCN3YTMwcTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://st88001.com/",
+        "status": 302
+      },
+      {
+        "url": "https://z399vv3g.com/?_ts=%3D%3DgMyUCN3YTMwcTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -1948969278,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://z399vv3g.com/upload-buckets/s3/app-icon/7156350/APP.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

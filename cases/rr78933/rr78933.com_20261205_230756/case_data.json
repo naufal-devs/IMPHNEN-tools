@@ -1,0 +1,103 @@
+{
+  "seed_domain": "rr78933.com",
+  "found_at": "2026-12-05T23:07:56+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.10.58",
+      "104.18.11.58"
+    ],
+    "AAAA": [
+      "2606:4700::6812:a3a",
+      "2606:4700::6812:b3a"
+    ],
+    "NS": [
+      "dayana.ns.cloudflare.com.",
+      "mario.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Dynadot Inc",
+    "abuse_email": "abuse@dynadot.com",
+    "created": "2026-06-16T07:30:54Z",
+    "updated": "2026-12-05T16:07:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/rr78933.com"
+  },
+  "tls_sans": [
+    "rr78933.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://rr78933.com/",
+    "final_url": "https://s3o1.ncsunmao.com/?_ts=%3D%3DgMyUyNzEDM4QzN4QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:08:00 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a6544e9bbad8aa34-CGK",
+      "CF-Cache-Status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vC5xHc7oxxC7dKF9YFzPVtzoYTgq8V9jsXCpkeGou4R55YBXPMd7gukLoGRTUwHnwzaV7I8JgZjhR%2BZnALoi2wMAH3AfOYRB%2F4zz0zbQn2gB87O4BUXqJ99EvtQYyrcJ4ISx1JZtbousz6rgxLDU0g%3D%3D\"}]}",
+      "Age": "95",
+      "Cache-Control": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+      "Server": "cloudflare",
+      "X-Cache-Date": "Sat, 05 Dec 2026 16:06:24 GMT",
+      "X-Cache-Source": "INDEX-PAGE",
+      "X-Cache-Status": "HIT",
+      "X-Data-Time": "13ms",
+      "X-From": "R2",
+      "X-Original-Cache-Control": "no-cache",
+      "X-R2-Path": "v109/index.html",
+      "X-Version": "v109",
+      "Content-Encoding": "br",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rr78933.com/",
+        "status": 302
+      },
+      {
+        "url": "https://s3o1.ncsunmao.com/?_ts=%3D%3DgMyUyNzEDM4QzN4QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "content_sha256": "0a6a3dc7abee0bd6c65a0f4d216ecb41a4af2f6de920736c257597512b32a1b0",
+    "favicon_mmh3": 884716454,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://s3o1.ncsunmao.com/upload-buckets/s3/app-icon/6760590/17953407882478ec86a67-634b-414c-b3cb-f068aac8119b/RR789.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rr78933\\rr78933.com_20261205_230756\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

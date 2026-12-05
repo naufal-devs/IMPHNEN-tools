@@ -1,0 +1,78 @@
+{
+  "seed_domain": "pisangtotoakses.live",
+  "found_at": "2026-12-05T15:04:24+07:00",
+  "site_status": {
+    "status": "DIBLOKIR",
+    "reason": "Terdeteksi halaman blokir (akses website diblokir)"
+  },
+  "dns": {
+    "A": [
+      "207.89.22.10",
+      "207.89.22.11"
+    ],
+    "AAAA": [],
+    "NS": [
+      "fish.ns.cloudflare.com.",
+      "malcolm.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-10-06T12:30:29.899Z",
+    "updated": "2026-12-05T08:04:27.168Z",
+    "raw_url": "https://rdap.identitydigital.services/rdap/domain/pisangtotoakses.live"
+  },
+  "tls_sans": [],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "http://pisangtotoakses.live/",
+    "final_url": "http://pisangtotoakses.live/",
+    "status_code": 403,
+    "headers": {
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-XSS-Protection": "1; mode=block",
+      "X-Content-Type-Options": "nosniff",
+      "Content-Security-Policy": "frame-ancestors 'self'",
+      "Content-Type": "text/html; charset=\"utf-8\"",
+      "Content-Length": "14877",
+      "Connection": "Close"
+    },
+    "redirect_hops": [
+      {
+        "url": "http://pisangtotoakses.live/",
+        "status": 403
+      }
+    ],
+    "content_sha256": "d80dc6d87f51b5ffb47de4035005f6faddfed1df06f678174a7aeebf9cf51ebb",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "Akses Website Diblokir Diskominfo Tangerang Selatan",
+      "text_length": 384,
+      "text_excerpt": "Akses Website Diblokir Diskominfo Tangerang Selatan Akses Website Diblokir Anda mencoba mengakses halaman web yang melanggar kebijakan penggunaan internet. Kategori Gambling URL http://pisangtotoakses.live/ IPv4 Publik Mengecek... IPv6 Publik Mengecek... Untuk mengajukan peninjauan ulang, dapat menghubungi Helpdesk Infrastruktur. © Diskominfo Tangsel — Kebijakan Penggunaan Internet",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "http://pisangtotoakses.live/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {},
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "none"
+  ]
+}

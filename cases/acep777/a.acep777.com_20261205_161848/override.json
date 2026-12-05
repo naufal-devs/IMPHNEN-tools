@@ -1,0 +1,42 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tls_san_sertifikat_bersama_a_acep777_dan_aceparty888",
+    "shared_origin_ip_aws_16_79_49_221",
+    "http_302_redirect_ke_g_acewin1888_dan_livechat_19291165",
+    "distribusi_apk_aceparty_v103002_dan_portal_web_aceparty55"
+  ],
+  "cluster_domains": [
+    "a.acep777.com",
+    "g.acewin1888.com",
+    "d.aceparty888.com",
+    "web.aceparty55.com",
+    "dl.acepartyapp.com"
+  ],
+  "cluster_domain_details": {
+    "a.acep777.com": "Seed IP AWS 16.79.49.221; HTTP 302 -> https://g.acewin1888.com; sertifikat TLS SAN memuat bersama a.acep777.com serta seri a..e.aceparty888.com",
+    "g.acewin1888.com": "HTTP 200; IP identik 16.79.49.221; tujuan akhir redirect 302 dari a.acep777.com dan a..e.aceparty888.com; memuat LiveChat direct.lc.chat/19291165/, web.aceparty55.com, dan aceparty_V103002.apk",
+    "d.aceparty888.com": "Berada di sertifikat TLS SAN identik bersama a.acep777.com (bersama a/b/c/e.aceparty888.com); IP identik 16.79.49.221; HTTP 302 -> https://g.acewin1888.com dengan LiveChat 19291165 & APK identik",
+    "web.aceparty55.com": "HTTP 200 (AWS CloudFront 18.244.51.92); portal permainan HTML5 'Ace Party' yang ditautkan langsung sebagai 'Silakan pergi ke permainan' pada g.acewin1888.com",
+    "dl.acepartyapp.com": "Host distribusi file APK resmi aplikasi Ace Party (https://dl.acepartyapp.com/download/aceparty_V103002.apk, HTTP 200, 27.023.736 byte, Last-Modified Fri 31 Jul 2026)"
+  },
+  "mirror_domains": [
+    "https://a.acep777.com/",
+    "https://g.acewin1888.com/",
+    "https://d.aceparty888.com/",
+    "https://web.aceparty55.com/",
+    "https://dl.acepartyapp.com/download/aceparty_V103002.apk"
+  ],
+  "ads_redirect_hops": [
+    "https://a.acep777.com/ -> 302 https://g.acewin1888.com (HTTP 200, berbagi IP 16.79.49.221)",
+    "https://d.aceparty888.com/ -> 302 https://g.acewin1888.com (HTTP 200, berbagi TLS SAN & IP 16.79.49.221)"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://dl.acepartyapp.com/download/aceparty_V103002.apk"
+  ],
+  "judol_shot_url": "https://web.aceparty55.com/",
+  "cluster_shot_url": "https://d.aceparty888.com/",
+  "ads_shot_url": "https://g.acewin1888.com/",
+  "summary": "Situs a.acep777.com (GoDaddy, IP AWS 16.79.49.221) melakukan redirect HTTP 302 langsung ke portal aplikasi judi/permainan 'Ace Party' pada https://g.acewin1888.com (HTTP 200) dengan iming-iming bonus 'Berhasil mendapatkan Rp 3000 - Silakan pergi ke permainan untuk mendapatkannya' serta tautan ke kanvas HTML5 https://web.aceparty55.com/ dan unduhan APK langsung https://dl.acepartyapp.com/download/aceparty_V103002.apk (27.023.736 byte). Sertifikat TLS SAN domain ini secara eksplisit menggabungkan a.acep777.com dengan domain seri a..e.aceparty888.com di IP backend identik 16.79.49.221 dan LiveChat direct.lc.chat/19291165/."
+}

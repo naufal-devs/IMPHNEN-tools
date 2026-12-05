@@ -1,0 +1,203 @@
+{
+  "seed_domain": "8812aosql.com",
+  "found_at": "2026-12-05T23:01:15+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.18.229",
+      "104.18.19.229"
+    ],
+    "AAAA": [
+      "2606:4700::6812:12e5",
+      "2606:4700::6812:13e5"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
+    "abuse_email": "abuse@internet.gmo",
+    "created": "2026-11-17T09:29:11Z",
+    "updated": "2026-12-05T16:00:58Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/8812aosql.com"
+  },
+  "tls_sans": [
+    "8812aosql.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://8812aosql.com/",
+    "final_url": "https://8812aosql.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:01:19 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a65444d19cab4ab9-CGK",
+      "CF-Cache-Status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vGFL1L5THgc7XvtbYfKvDhRFqkw6MMTfexZU2NJIvCGXVUJgQQA7MQg%2FcEcFCVv%2Bu3%2F7%2FNd0%2BA67LIXspY1KnWM0l1UWMmfOjpAsqzEcQFw8yndWAWk%2F4vbk6UwF4jO0qQImVphkULvqkQUu\"}]}",
+      "Age": "132",
+      "Cache-Control": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+      "Server": "cloudflare",
+      "X-Cache-Date": "Sat, 05 Dec 2026 15:59:06 GMT",
+      "X-Cache-Source": "INDEX-PAGE",
+      "X-Cache-Status": "HIT",
+      "X-Data-Time": "14ms",
+      "X-From": "R2",
+      "X-Original-Cache-Control": "no-cache",
+      "X-R2-Path": "v109/index.html",
+      "X-Version": "v109",
+      "Content-Encoding": "br",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://8812aosql.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "3a055bfdac7d00b292774bd2f503348f349834f1ed0ed1f7dc20b37a23fb14c9",
+    "favicon_mmh3": -951906770,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://8812aosql.com/upload-buckets/s3/app-icon/1786323/179497767087891d355df-03de-40f3-aeea-fb9dd625de56/ru88comicon5a.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://8812aosql.com/link-alternatif",
+      "final_url": "https://8812aosql.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:01:21 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a65444db6e05b581-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Aqk%2BmQHQDblgMZFoVwa7mNdImCPkcNOO4IStdYDdPt6jWM8XmZsp4gSUj4cYCz%2Fn%2FCYuOEl4AaRlb4e3LN2a9goTKYKRVUk0INTyRMBqKy4J7GV4LiPVisfXEwWe0ENRDRpp4o21VmO2keOW\"}]}",
+        "Age": "134",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 15:59:06 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "16ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://8812aosql.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "3a055bfdac7d00b292774bd2f503348f349834f1ed0ed1f7dc20b37a23fb14c9",
+      "favicon_mmh3": -951906770,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://8812aosql.com/upload-buckets/s3/app-icon/1786323/179497767087891d355df-03de-40f3-aeea-fb9dd625de56/ru88comicon5a.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://8812aosql.com/deposit",
+      "final_url": "https://8812aosql.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:01:22 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a65444e61d59c15c-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=REVDt4%2Bi3UTykisYPi6cZqQxQN0uoxR986nEUC9e5Td77c%2Bnm6VGWeaF2%2Fot1GmiYQHMGtoe93%2BgRjw2kAaY0IklUwjcMW0WXuDaIzgB2PONmPlAr8UjqjK5gu77jFYNhSwcjtOWNDe2AyXP\"}]}",
+        "Age": "136",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 15:59:06 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "13ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://8812aosql.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "3a055bfdac7d00b292774bd2f503348f349834f1ed0ed1f7dc20b37a23fb14c9",
+      "favicon_mmh3": -951906770,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://8812aosql.com/upload-buckets/s3/app-icon/1786323/179497767087891d355df-03de-40f3-aeea-fb9dd625de56/ru88comicon5a.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\8812aosql\\8812aosql.com_20261205_230115\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

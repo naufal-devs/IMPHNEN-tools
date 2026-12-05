@@ -1,0 +1,88 @@
+{
+  "seed_domain": "b.quarkdaa.com",
+  "found_at": "2026-12-05T23:25:01+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "13.213.210.17"
+    ],
+    "AAAA": [],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/b.quarkdaa.com",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "a.quarkdaa.com",
+    "b.quarkdaa.com",
+    "s.quarkdaa.com",
+    "s.quarkdbb.com",
+    "ss.quarkdaa.com",
+    "sss.quarkdaa.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://b.quarkdaa.com/",
+    "final_url": "https://g.quarksepda.com?sharecode=0",
+    "status_code": 200,
+    "headers": {
+      "Transfer-Encoding": "chunked",
+      "Content-Type": "text/html; charset=utf-8",
+      "Server": "Microsoft-IIS/10.0",
+      "Strict-Transport-Security": "max-age=2592000",
+      "X-Powered-By": "ASP.NET",
+      "Date": "Sat, 05 Dec 2026 16:25:06 GMT"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://b.quarkdaa.com/",
+        "status": 302
+      },
+      {
+        "url": "https://g.quarksepda.com?sharecode=0",
+        "status": 200
+      }
+    ],
+    "content_sha256": "15ed363bc027a48e4e9c3c23ed31f81d1efb790d7a613a6ffa26ed5d45f19e6e",
+    "favicon_mmh3": 1048254408,
+    "signals": {
+      "title": "Quark Play",
+      "text_length": 146,
+      "text_excerpt": "Quark Play Quark Play Cara Menginstal? Download:7,600,000+ Berhasil mendapatkan Rp 2000 Silakan pergi ke permainan untuk mendapatkannya X Pergi ke",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://dl.quarkdominos.com/download/QuarkPlay_v1.0.0.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://g.quarksepda.com/images/common/icon.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\quarkdaa\\b.quarkdaa.com_20261205_232501\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

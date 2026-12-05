@@ -1,0 +1,69 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_ga_G_0LSM1YJSPZ_dan_template_plazait",
+    "ns_cloudflare_mimi_yevgen_dan_cdn_robotassets",
+    "shortlink_301_redirect_chain_harta138",
+    "tautan_dom_amp_dan_apk_harta138_mod"
+  ],
+  "cluster_domains": [
+    "harta138alternatif.org",
+    "harta138-alternatif.org",
+    "harta138royal.com",
+    "harta138naga.com",
+    "robotassets.com",
+    "a-meenah.com",
+    "affordableglasssvc-k7m4x91q.pages.dev",
+    "clubsierrasyke.com",
+    "kunimiyasoft-itemcentre.xyz",
+    "pestylaszlo.com",
+    "trancescriptions2020.com"
+  ],
+  "cluster_domain_details": {
+    "harta138alternatif.org": "Seed HTTP 200; NS mimi/yevgen.ns.cloudflare.com; GA G-0LSM1YJSPZ; favicon mmh3 1310896228; cloaking plazait + aset robotassets.com; menautkan ngcrit.harta138-alternatif.org",
+    "harta138-alternatif.org": "Subdomain ngcrit.harta138-alternatif.org HTTP 200; NS identik mimi/yevgen.ns.cloudflare.com; judul identik Harta138 Alternatif Resmi; berbagi aset robotassets.com; memuat 4 shortlink aktif Harta138",
+    "harta138royal.com": "HTTP 200; tujuan akhir rantai redirect 302/301 short-gg.com/amploginharta138 -> clickurl.ink/hrt138 -> harta138royal.com ('Harta138: Raih Maxwin di Slot Gacor Terpilih')",
+    "harta138naga.com": "HTTP 200; judul identik 'Harta138: Raih Maxwin di Slot Gacor Terpilih'; tujuan akhir redirect 301 whooo.sh/hrt138 yang ditautkan dari ngcrit.harta138-alternatif.org",
+    "robotassets.com": "Host CDN aset grafis resmi HARTA138 (harta138-logo.gif, harta138alternatif.webp, favicon-harta138-1.png) yang dipakai bersama oleh harta138alternatif.org & ngcrit.harta138-alternatif.org",
+    "a-meenah.com": "HTTP 301 -> www.a-meenah.com HTTP 200 ('PALU4D Engine Toto Macau'); berbagi Google Analytics G-0LSM1YJSPZ dan template cloaking plazait dengan seed",
+    "affordableglasssvc-k7m4x91q.pages.dev": "HTTP 200 ('TOGEL178 | Affo Link Situs Toto 4D'); berbagi Google Analytics G-0LSM1YJSPZ dan template cloaking plazait dengan seed",
+    "clubsierrasyke.com": "HTTP 200 ('JEBOLTOGEL Situs Togel Toto Macau Terpercaya'); berbagi Google Analytics G-0LSM1YJSPZ dan template cloaking plazait dengan seed",
+    "kunimiyasoft-itemcentre.xyz": "HTTP 200 ('PINTUTOGEL | Daftar Togel Online Resmi'); berbagi Google Analytics G-0LSM1YJSPZ dan template cloaking plazait dengan seed",
+    "pestylaszlo.com": "HTTP 200 ('ULARTOTO : Link Daftar Togel Online'); berbagi Google Analytics G-0LSM1YJSPZ dan template cloaking plazait dengan seed",
+    "trancescriptions2020.com": "HTTP 200 ('MAXBET Situs Judi Bola Mix Parlay'); berbagi Google Analytics G-0LSM1YJSPZ dan template cloaking plazait dengan seed"
+  },
+  "mirror_domains": [
+    "https://harta138alternatif.org/",
+    "https://ngcrit.harta138-alternatif.org/",
+    "https://harta138royal.com/",
+    "https://harta138naga.com/",
+    "https://short-gg.com/amploginharta138",
+    "https://whooo.sh/hrt138",
+    "https://moveurls.com/Harta138-Mod-V1-0"
+  ],
+  "ads_redirect_hops": [
+    "https://short-gg.com/amploginharta138 -> 302 https://clickurl.ink/hrt138 -> 301 https://harta138royal.com (HTTP 200)",
+    "https://whooo.sh/hrt138 -> 301 https://harta138naga.com/ (HTTP 200)",
+    "https://moveurls.com/Harta138-Mod-V1-0 -> 301 https://wave-cdn.com/apk/Harta138-Mod-V1.0.apk (HTTP 200, application/octet-stream)",
+    "https://moveurls.com/harta138livechat -> 301 https://secure.livechatinc.com/licence/13247637/v2/open_chat.cgi (HTTP 200 LiveChat 13247637)"
+  ],
+  "affiliate_trackers": [
+    "G-0LSM1YJSPZ",
+    "short-gg.com/amploginharta138",
+    "clickurl.ink/hrt138",
+    "whooo.sh/hrt138",
+    "moveurls.com/Harta138-Mod-V1-0",
+    "moveurls.com/harta138livechat"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://wave-cdn.com/apk/Harta138-Mod-V1.0.apk"
+  ],
+  "legal_claims": [
+    "Footer beranda mencantumkan 'COPYRIGHT 2026 HARTA138' dan tautan '/syarat-dan-ketentuan' (yang mengembalikan 404 Not Found) tanpa identitas badan hukum, badge 18+, maupun nomor lisensi regulator resmi"
+  ],
+  "judol_shot_url": "https://ngcrit.harta138-alternatif.org/",
+  "cluster_shot_url": "https://harta138royal.com/",
+  "ads_shot_url": "https://harta138naga.com/",
+  "summary": "Situs harta138alternatif.org (HTTP 200, Dynadot, Cloudflare NS mimi/yevgen, favicon mmh3 1310896228) mengoperasikan portal judi slot/togel HARTA138 melalui cloaking etalase elektronik dengan informasi eksplisit 'Minimal Deposit: Rp.20.000,-', 'Metode Pembayaran: Bank, QRIS, E-Wallet, USDT', dan mata uang IDR. Situs menautkan langsung laman AMP ngcrit.harta138-alternatif.org yang menyalurkan 4 rantai redirect shortlink 301/302 menuju harta138royal.com, harta138naga.com, LiveChat 13247637, serta APK Harta138-Mod-V1.0.apk di wave-cdn.com; sekaligus terhubung ke klaster aktif 11 domain (10 anggota + 1 seed) melalui G-0LSM1YJSPZ, template plazait, dan CDN robotassets.com."
+}

@@ -1,0 +1,203 @@
+{
+  "seed_domain": "uhecc08n9.com",
+  "found_at": "2026-12-05T23:10:25+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.0.65",
+      "104.18.1.65"
+    ],
+    "AAAA": [
+      "2606:4700::6812:141",
+      "2606:4700::6812:41"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Realtime Register B.V.",
+    "abuse_email": "rtr-security-threats@realtimeregister.com",
+    "created": "2026-07-07T08:53:45Z",
+    "updated": "2026-12-05T16:10:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/uhecc08n9.com"
+  },
+  "tls_sans": [
+    "uhecc08n9.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://uhecc08n9.com/",
+    "final_url": "https://uhecc08n9.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:10:31 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a654524bda29b5ab-CGK",
+      "CF-Cache-Status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qo06FILTbaoUqH09dNd%2BHu9BJtm%2Fkp2CyrAACksFwAwyjI3sXBwch9WL0xy3cqb20VpKGErQdsb65K8%2BDQXuIearje7C2Wph991d2Zc%2F%2B4dZFoWR1%2Fw5YtUhikKT6elmaAA42RcHEdb7dpLu\"}]}",
+      "Age": "145",
+      "Cache-Control": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+      "Server": "cloudflare",
+      "X-Cache-Date": "Sat, 05 Dec 2026 16:08:06 GMT",
+      "X-Cache-Source": "INDEX-PAGE",
+      "X-Cache-Status": "HIT",
+      "X-Data-Time": "13ms",
+      "X-From": "R2",
+      "X-Original-Cache-Control": "no-cache",
+      "X-R2-Path": "v109/index.html",
+      "X-Version": "v109",
+      "Content-Encoding": "br",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://uhecc08n9.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "0f38d7e49a04b7a82280fd96d699c2f504564cbbe970055f6ff34cca6b7b48e5",
+    "favicon_mmh3": -133811903,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://uhecc08n9.com/upload-buckets/s3/app-icon/5454772/icon.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://uhecc08n9.com/link-alternatif",
+      "final_url": "https://uhecc08n9.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:10:34 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a654525eff0ab5bd-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=z21PGmupdOQMxEXJApMDLDd3gTsI620b5hMA9DCghGiN119sZJ91zkZjvOOsx7KqHmetslYoICQLgxPDOd2PHB9CQkxpGSJkZGvo9gfOpkSDZkPt3wybwkvhc%2FL29PaMujKTQjBG9VekGe%2Fh\"}]}",
+        "Age": "148",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 16:08:06 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "9ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://uhecc08n9.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "0f38d7e49a04b7a82280fd96d699c2f504564cbbe970055f6ff34cca6b7b48e5",
+      "favicon_mmh3": -133811903,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://uhecc08n9.com/upload-buckets/s3/app-icon/5454772/icon.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://uhecc08n9.com/deposit",
+      "final_url": "https://uhecc08n9.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:10:38 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a654527438393541-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0IzNvIXVHHyZrgGAKikYZmBHaLVPwORi5dzB8qbOwtZBNVori%2BTcckDcujQh1GbRDV99%2BEQIVSoqLEyYV%2FjycKgpuKeQIeqhAgMhFS7RYAH8xhRZ05QvlrkNvBRCNBSrA8HpGHb1G33dinCx\"}]}",
+        "Age": "152",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 16:08:06 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "10ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://uhecc08n9.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "0f38d7e49a04b7a82280fd96d699c2f504564cbbe970055f6ff34cca6b7b48e5",
+      "favicon_mmh3": -133811903,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://uhecc08n9.com/upload-buckets/s3/app-icon/5454772/icon.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\uhecc08n9\\uhecc08n9.com_20261205_231025\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

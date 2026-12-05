@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "gateway.macau303.city",
+    "rtpgacor.iasia88.repl.co"
+  ],
+  "cluster_domain_details": {
+    "gateway.macau303.city": "Seed aktif HTTP 200 | google_tag_manager: GTM-NKMSN6F",
+    "rtpgacor.iasia88.repl.co": "Tautan domain tersemat langsung di beranda gateway.macau303.city"
+  }
+}

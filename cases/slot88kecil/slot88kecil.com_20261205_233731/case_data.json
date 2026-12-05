@@ -1,0 +1,109 @@
+{
+  "seed_domain": "slot88kecil.com",
+  "found_at": "2026-12-05T23:37:31+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.76.143",
+      "172.67.196.28"
+    ],
+    "AAAA": [
+      "2606:4700:3033::6815:4c8f",
+      "2606:4700:3033::ac43:c41c"
+    ],
+    "NS": [
+      "destiny.ns.cloudflare.com.",
+      "melnicoff.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-05-05T03:52:58Z",
+    "updated": "2026-12-05T16:37:28Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/slot88kecil.com"
+  },
+  "tls_sans": [
+    "*.slot88kecil.com",
+    "slot88kecil.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://slot88kecil.com/",
+    "final_url": "https://slot88kecil.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:37:35 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "last-modified": "Tue, 13 Oct 2026 18:42:01 GMT",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pBECXlYjOP47jl5TFXQRtuYdKFqjuWHzAufVUjc9986wgIKhu%2Fhdb%2F2h3%2BdRLgol3lZP8QTXYC2JSuZtmG41hwQBwQYlQu2MaQhalA%2FZP4mdCIBH86D34ju%2FA9yQsuX9i%2Bxb1S70irjbtUfonpc%3D\"}]}",
+      "Cache-Control": "max-age=0, s-maxage=3600, must-revalidate",
+      "expires": "Sat, 05 Dec 2026 17:27:18 GMT",
+      "vary": "Accept-Encoding",
+      "Age": "617",
+      "cf-cache-status": "HIT",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65479f32b973fa6-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://slot88kecil.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "66defed83ab373dc855c879e41199a797da9fefc955179e8d78a894002e58176",
+    "favicon_mmh3": -265756710,
+    "signals": {
+      "title": "MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya",
+      "text_length": 8084,
+      "text_excerpt": "MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya Otomatis Mode Gelap Mode Terang Login Gabung MAWARSLOT Konten yang disimpan Konten yang disukai Atur Minat Berikan Masukanmu SUBSCRIBE MAWARSLOT News Nasional Global Megapolitan Regional Pemilu Hype Konsultasi Hukum Cek Fakta Surat Pembaca Indeks Kilas Daerah Kilas Korporasi Kilas Kementerian Sorot Politik Kilas Badan Negara Kelana Indonesia Kalbe Health Corner Kilas Parlemen Kilas BUMN Nusaraya Sumatera Utara Sumatera Selatan Sumatera Barat Riau Lampung Banten Yogyakarta Jawa Barat Jawa Tengah Jawa Timur Kalimantan Barat Kalimantan Timur Sulawesi Selatan Bali Indeks Jagat Literasi Artikel Video Rolls Donasi Cahaya Aktual Doa dan Niat Tekno Apps & OS Gadget Internet Hardware Business Game Galeri Indeks Tech Innovation Kilas Internet Otomotif Motor Mobil Sport Niaga Komunitas Otopedia Merapah EV Leadership Elektrifikasi Pameran Bola Timnas Indonesia Liga Indonesia Liga Italia Liga Champions Liga Lain Liga Inggris Liga Spanyol Judi Bola Piala Dunia Internasional Bundesliga Motogp Badminton Sports Indeks Lifestyle Wellness Fashion Relationship Parenting Beauty & Grooming Buku Indeks Sadar Stunting Kilas Lifestyle Tren Lestari Health Penyakit A-Z Kilas Kesehatan Money Ekbis Keuangan Syariah Industri Energi Karier Cuan Belanja Tanya Pajak Indeks Kilas Badan Kilas Transportasi Kilas Fintech Kilas Perbankan Kilas Investasi Transaksi Digital Jejak UMKM Properti News Listing Properti Arsitektur Konstruksi Tips Properti IKN Homey Indeks Sorot Properti Edukasi Sekolah Edu News Perguruan Tinggi Pendidikan Khusus Beasiswa Literasi Skola Kilas Pendidikan IdeAksi Travel Travel News Travel Ideas Hotel Story Travelpedia Food Ohayo Jepang Indeks Video Parapuan Kolom Sains JEO Foto VIK Kata Netizen Membership Mawarslot Pemerintah Swasta LSM/Figur BUMN UMKM Nusatirta Kesehatan Kehidupan sehat dan sejahtera Air bersih dan sanitasi layak Pendidikan Pendidikan Berkualitas Lingkungan Energi Bersih dan Terjangkau Penanganan Perubahan Iklim Ekosistem Lautan Ekosistem Daratan Ekonomi dan UMKM Tanpa Kemiskinan Tanpa Kelaparan Kesetaraan Gender Pekerjaan Layak dan Pertumbuhan ekonomi Industri, Inovasi & Infrastruktur Berkurangnya Kesenjangan Kota & Pemukiman yang Berkelanjutan Konsumsi & Produksi yang bertanggungjawab PROGRAM LESTARI Lihat semua Bagikan: MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya Komentar: MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya SITUS JUDI BOLA LOGIN DAFTAR Terkait 1 Piala Dunia 2026 sudah di depan mata! Pastikan Anda sudah memiliki akses login Mawarslot untuk mendukung tim favorit dengan pasaran bola terlengkap. 2 Mainkan Judi Bola bersama provider SBOBET Terpercaya melalui link alternatif Mawarslot yang aman dan terverifikasi untuk kenyamanan taruhan Anda. 3 Pusat Informasi Mawarslot menyediakan layanan bantuan 24 jam nonstop bagi Anda yang membutuhkan panduan daftar situs judi bola SBOBET resmi. 4 MAWARSLOT menyediakan siaran live bola yang bisa kalian tonton secara langsung tanpa di kutip biaya apa pun, cukup daftarkan akun terlebih dahulu. 5 MAWARSLOT juga menyediakan beberapa provider bola yang bisa kalian pilih sesuai dengan kenyamanan kalian bet bola. MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya LIVE Selamat datang di pusat informasi MAWARSLOT yang kini hadir sebagai portal resmi Situs Judi Bola Piala Dunia paling terpercaya di Indonesia. Sebagai platform yang telah terverifikasi, kami berkomitmen menyediakan akses login terbaru bagi seluruh penggemar olahraga sepak bola yang ingin merayakan kemeriahan turnamen besar antar negara tahun 2026. Melalui panduan daftar situs aman yang kami sediakan, Anda dapat dengan mudah menemukan tautan alternatif resmi guna menghindari hambatan blokir nawala saat ingin melakukan taruhan pada tim nasional favorit Anda. MAWARSLOT bekerja sama secara eksklusif dengan provider SBOBET terpercaya untuk menyajikan pasaran bola terlengkap dan sistem permainan yang sangat transparan bagi semua member. Kami memahami bahwa keamanan data privasi adalah prioritas utama, oleh karena itu setiap proses pendaftaran akun baru telah dilengkapi dengan fitur Protection+ yang menjamin akun Anda aman terverifikasi. Dengan dukungan teknologi enkripsi terbaru, Anda bisa melakukan login serta menikmati berbagai fasilitas taruhan olahraga tanpa perlu khawatir mengenai kebocoran data pribadi di jagat maya saat ini. Keunggulan utama bergabung di portal MAWARSLOT adalah tersedianya pasaran bola yang sangat lengkap untuk setiap pertandingan besar di kancah internasional. Kami menyajikan berbagai jenis taruhan mulai dari Handicap, Over Under, hingga Mix Parlay dengan odds yang sangat kompetitif bagi seluruh member setia. Tim layanan pelanggan profesional kami juga bersiaga selama 24 jam nonstop untuk memastikan proses transaksi Anda berjalan lancar tanpa hambatan. Segera rasakan sensasi kemenangan besar bersama komunitas kami dan nikmati pengalaman terbaik bermain judi bola SBOBET dengan proses penarikan dana yang sangat cepat dan terpercaya setiap harinya. ENCRYPTED DATA // V.4.3.0 FAQ SEPUTARAN JUDI BOLA JUDI BOLA SYSTEM FAQ Apa keunggulan pasaran judi bola di MAWARSLOT? + MAWARSLOT menyediakan pasaran bola terlengkap dengan odds yang sangat kompetitif. Kami menyajikan berbagai jenis taruhan mulai dari Handicap, Over Under, hingga Mix Parlay untuk seluruh pertandingan liga besar dunia dan turnamen internasional. Bagaimana cara akses link login SBOBET yang aman? + Anda bisa mendapatkan akses link login terbaru yang aman dan terverifikasi melalui portal resmi MAWARSLOT. Kami selalu memperbarui tautan alternatif untuk memastikan member dapat mengakses panel SBOBET tanpa kendala blokir nawala. Apakah MAWARSLOT menyediakan taruhan untuk Piala Dunia? + Tentu saja. Sebagai portal resmi, MAWARSLOT menyediakan jadwal pertandingan, pasaran taruhan, dan fitur taruhan langsung (live betting) untuk seluruh rangkaian pertandingan Piala Dunia dengan sistem yang transparan dan aman. Bagaimana cara daftar akun judi bola SBOBET di sini? + Cara daftar situs aman terverifikasi di MAWARSLOT sangat praktis. Anda cukup mengisi formulir pendaftaran dengan data diri yang valid, kemudian tim kami akan segera memverifikasi akun Anda agar bisa langsung digunakan untuk bertaruh di provider SBOBET. Apakah ada layanan bantuan jika saya kesulitan saat memasang taruhan? + Kami menyediakan layanan Customer Service profesional yang bersiaga selama 24 jam nonstop. Tim bantuan kami siap membimbing Anda, mulai dari cara membaca pasaran bola hingga bantuan teknis saat melakukan proses withdraw atau penarikan dana. SEO ASTA // V.0.1 Tebak Negara Juara Piala Dunia 2026 Pilih prediksi tim favoritmu dan menangkan bersama dengan MAWARSLOT BRAZIL Favorit Juara FINAL Juli 2026 PRANCIS Juara Bertahan Vote Brazil Vote Prancis Hitung Mundur Piala Dunia 2026 00 HARI 00 JAM 00 MENIT 00 DETIK Penghargaan dan sertifikat: Dapatkan Sensasi Bermain Judi Bola Di MAWARSLOT DAFTAR Kanal News Nasional Global Megapolitan Regional Pemilu IKN Bola Tekno Otomotif Entertainment Sains Health Money Tren Properti Lifestyle Hype Travel Homey Food UMKM Edukasi Parapuan Foto Video Kolom VIK JEO Lestari Ohayo Jepang Pesona Indonesia Play Artikel Terpopuler Artikel Terkini Topik Pilihan Artikel Headline Network MAWARSLOT Situs Bola Judi Bola SBOBET Piala Dunia KGNow! Pasangiklan.com Kontan Sonora Grid.ID GridOto.com BolaSport.com Parapuan Tribunnews Gramedia.com Gramedia Digital Kabar Palmerah About Us Advertise Ketentuan Penggunaan Kebijakan Data Pribadi Pedoman Media Siber Career Contact Us Copyright 2026 MAWARSLOT. All Rights Reserved. Bagikan artikel ini melalui Facebook X Whatsapp Line Telegram Copy Link Oke Gabung Sekarang Juga Untuk Info Lebih Lanjut Hanya Di MAWARSLOT Continue with Google Continue with Google atau Gunakan metode lain Dengan login, kamu menyetujui Kebijakan Data Pribadi LOGIN DAFTAR MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya © COPYRIGHT 2026 MAWARSLOT SEO ASTA",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [
+          "GTM-PT7PC4"
+        ],
+        "google_adsense": [],
+        "meta_pixel": [
+          "423063207362401"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "dana",
+        "link alternatif",
+        "withdraw"
+      ],
+      "favicon_url": "https://slot88kecil.com/assets/images/favicon.png",
+      "candidate_links": [
+        "https://account.kompas.com/login/a29tcGFz/aHR0cHM6Ly93d3cua29tcGFzLmNvbS9qYXdhLWJhcmF0L3JlYWQvMjAyNS8wOS8wNC8xNzIwMDAzODgva29tcG9sLWNvc21hcy1kaXBlY2F0LXRpZGFrLWhvcm1hdC1wZXJuYWgtdGVyc2VyZXQta2FzdXMtcGVueWlyYW1hbg==",
+        "https://slot88kecil.com/#",
+        "https://slot88kecil.com/win-solution.html"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slot88kecil\\slot88kecil.com_20261205_233731\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

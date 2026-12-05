@@ -1,0 +1,51 @@
+{
+  "domain": "34r44.com",
+  "etld1": "34r44.com",
+  "source_url": "https://34r44.com/?pid=2148425421&fromPage=AGENCY_ONE",
+  "checked_at": "2026-12-05T15:58:42+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://34r44.com/",
+    "final_url": "https://d6j7.zjtangka.com/?_ts=%3D%3DgMyUSMwQTMycTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://34r44.com/",
+        "status": 302
+      },
+      {
+        "url": "https://d6j7.zjtangka.com/?_ts=%3D%3DgMyUSMwQTMycTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 1486990168,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://d6j7.zjtangka.com/upload-buckets/s3/app-icon/4554756/1789711495433e3251572-80ac-418f-afe2-e43dc30dc8fc/33.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

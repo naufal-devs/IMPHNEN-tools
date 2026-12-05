@@ -1,0 +1,42 @@
+{
+  "submission_id": "SUB-000063",
+  "team": "MEKARA",
+  "seed_domain": "baru.titisupport.com",
+  "category_claim": "tidak_yakin",
+  "found_at": "2026-12-05T23:25:22+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 7
+    }
+  ],
+  "cluster_claim": [
+    "rtppuncaktiti.vip"
+  ],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

@@ -1,0 +1,51 @@
+{
+  "domain": "71h17.com",
+  "etld1": "71h17.com",
+  "source_url": "https://71h17.com/?pid=2118879044&fromPage=ASSIST_CASH_ONE",
+  "checked_at": "2026-12-05T15:59:12+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://71h17.com/",
+    "final_url": "https://iw49g7uq.com/?_ts=%3D%3DgMyUCO0cTM1cTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://71h17.com/",
+        "status": 302
+      },
+      {
+        "url": "https://iw49g7uq.com/?_ts=%3D%3DgMyUCO0cTM1cTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 934849895,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://iw49g7uq.com/upload-buckets/s3/app-icon/5471847/71Hfang.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

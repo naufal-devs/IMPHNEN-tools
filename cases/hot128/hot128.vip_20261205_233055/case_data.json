@@ -1,0 +1,207 @@
+{
+  "seed_domain": "hot128.vip",
+  "found_at": "2026-12-05T23:30:55+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "163.181.18.176",
+      "163.181.18.177",
+      "163.181.18.178",
+      "163.181.18.179",
+      "163.181.18.180",
+      "163.181.18.181",
+      "163.181.18.182",
+      "163.181.18.184"
+    ],
+    "AAAA": [],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2026-07-16T01:14:02Z",
+    "updated": "2026-12-05T16:30:59Z",
+    "raw_url": "https://rdap.nic.vip/domain/hot128.vip"
+  },
+  "tls_sans": [
+    "*.hot128.vip",
+    "hot128.vip"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://hot128.vip/",
+    "final_url": "https://hot128.vip/",
+    "status_code": 200,
+    "headers": {
+      "Server": "Tengine",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "9073",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:31:00 GMT",
+      "Cache-Control": "no-cache",
+      "domain": "hot128.vip",
+      "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/hot128",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Via": "ens-cache19.l2id4[577,576,200-0,M], ens-cache14.l2id4[578,0], ens-cache3.id62[594,594,200-0,M], ens-cache2.id62[599,0]",
+      "Ali-Swift-Global-Savetime": "1796488260",
+      "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+      "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:31:00 GMT",
+      "X-Swift-CacheTime": "0",
+      "Timing-Allow-Origin": "*",
+      "EagleId": "a3b5128b17964882602945281e"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://hot128.vip/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "b5fd2af49e3182a5bc4d1cbe740c5b2bbc16a9f0c6e86603f8025af002185595",
+    "favicon_mmh3": -612198010,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.hot128.live/android/hot128_official_cm5.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.gfegee.com/image/web_back/landingPage/2026-07-17/1784272214538&YFKCYEBUR3&90.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://hot128.vip/link-alternatif",
+      "final_url": "https://hot128.vip/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "9255",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:31:03 GMT",
+        "Cache-Control": "no-cache",
+        "domain": "hot128.vip",
+        "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/hot128",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Via": "ens-cache13.l2id4[1061,1060,200-0,M], ens-cache21.l2id4[1063,0], ens-cache1.id62[1080,1080,200-0,M], ens-cache1.id62[1083,0]",
+        "Ali-Swift-Global-Savetime": "1796488263",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:31:03 GMT",
+        "X-Swift-CacheTime": "0",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "a3b5128a17964882624617365e"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://hot128.vip/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "07cc4e7e512ab824e15cdc172971c6a353524f724323b64046c1b0d4dfecd611",
+      "favicon_mmh3": -612198010,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.hot128.live/android/hot128_official_cm5.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.gfegee.com/image/web_back/landingPage/2026-07-17/1784272214538&YFKCYEBUR3&90.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://hot128.vip/deposit",
+      "final_url": "https://hot128.vip/deposit",
+      "status_code": 200,
+      "headers": {
+        "Server": "Tengine",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "9198",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:31:05 GMT",
+        "Cache-Control": "no-cache",
+        "domain": "hot128.vip",
+        "set-cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/hot128",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Via": "ens-cache21.l2id4[546,545,200-0,M], ens-cache4.l2id4[546,0], ens-cache9.id62[562,564,200-0,M], ens-cache6.id62[565,0]",
+        "Ali-Swift-Global-Savetime": "1796488265",
+        "X-Cache": "MISS TCP_MISS dirn:-2:-2",
+        "X-Swift-SaveTime": "Sat, 05 Dec 2026 16:31:05 GMT",
+        "X-Swift-CacheTime": "0",
+        "Timing-Allow-Origin": "*",
+        "EagleId": "a3b5128f17964882649621996e"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://hot128.vip/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "e298eac70b041b8627554f3f7fb4495966e35056ec457681c5b2f5bd41afad37",
+      "favicon_mmh3": -612198010,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.hot128.live/android/hot128_official_cm5.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.gfegee.com/image/web_back/landingPage/2026-07-17/1784272214538&YFKCYEBUR3&90.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\hot128\\hot128.vip_20261205_233055\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

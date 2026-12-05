@@ -1,0 +1,51 @@
+{
+  "domain": "ee333pg2.com",
+  "etld1": "ee333pg2.com",
+  "source_url": "https://ee333pg2.com/?pid=2279959878&fromPage=AGENCY_ONE",
+  "checked_at": "2026-12-05T15:58:25+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://ee333pg2.com/",
+    "final_url": "https://q9o5.v0n2f4b.com/?_ts=%3D%3DgMyUyN3QDNwcTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://ee333pg2.com/",
+        "status": 302
+      },
+      {
+        "url": "https://q9o5.v0n2f4b.com/?_ts=%3D%3DgMyUyN3QDNwcTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -794854073,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://q9o5.v0n2f4b.com/upload-buckets/s3/app-icon/1299580/17944946440561219fcc2-8afa-4942-b4f8-388e6cc38165/512APP5.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

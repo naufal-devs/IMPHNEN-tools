@@ -1,0 +1,17 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "wisslot.com",
+    "wisslot.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "wisslot.com": "Seed aktif HTTP 200 | google_tag_manager: GTM-KFBPZ6R | favicon mmh3: -787180814",
+    "wisslot.pages.dev": "Tautan domain tersemat langsung di beranda wisslot.com"
+  },
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

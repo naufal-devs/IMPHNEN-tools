@@ -1,0 +1,104 @@
+{
+  "seed_domain": "lymediseasesupportnetwork.org",
+  "found_at": "2026-12-05T22:56:24+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.15.200",
+      "172.67.163.211"
+    ],
+    "AAAA": [
+      "2606:4700:3031::6815:fc8",
+      "2606:4700:3031::ac43:a3d3"
+    ],
+    "NS": [
+      "becky.ns.cloudflare.com.",
+      "kaiser.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2012-09-16T15:14:16.905Z",
+    "updated": "2026-12-05T15:56:28.041Z",
+    "raw_url": "https://rdap.publicinterestregistry.org/rdap/domain/lymediseasesupportnetwork.org"
+  },
+  "tls_sans": [
+    "*.lymediseasesupportnetwork.org",
+    "lymediseasesupportnetwork.org"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://lymediseasesupportnetwork.org/",
+    "final_url": "https://lymediseasesupportnetwork.org/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 15:56:29 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "Pragma": "no-cache",
+      "Set-Cookie": "PHPSESSID=e030d1a3c5dd0134ab1bf468d794cb7f; path=/",
+      "Vary": "Accept-Encoding",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=KV6AO5uEj5bXJj1euK21OKwzJM7yr8U%2FcO0mD3AnThYnq1uVXAP5NP61vKJltFA2AQfkq3Sp6lL2%2FfWzs9ZTVTHbu4aMuNbv6rVepm29QaFbaHx%2BJfFyNQfqMaAAYzGuDWwsASu3dAZg9kl8qPzSgDu8oDfEumaYVeBHVQ%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6543db8f88e4993-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://lymediseasesupportnetwork.org/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "eab1dbc4c7c77628513ff6242096ea08f58d99b1d862bf09378363b9b6725615",
+    "favicon_mmh3": 1915526844,
+    "signals": {
+      "title": "JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan",
+      "text_length": 2153,
+      "text_excerpt": "JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan TUTUP Bahasa Indonesia (IDR) Daftar Lupa Password? Home Casino NEW GAMES Slots JACKPOT Sports Arcade Poker Other Promo × Harap login terlebih dahulu! Tutup × Login gagal! Username atau password salah. Tutup × Harap hubungi Customer Service Kami! Atau klik tombol dibawah ini. Live Chat Tutup × Selamat Datang Di Judi388 Nikmati Bonus Yang Ada Dan Raih Kemenangannya Tutup Harap Berhati Hati Untuk Oknum Yang Mengatas Namakan JUDI388 ! Kami Tidak Pernah Memberikan Nomor Rekening Berbeda Dengan Yang Tertera Di Menu Depost ! USD Pragmatic Play Tampilkan Semua PG Soft Tampilkan Semua Spade Gaming Tampilkan Semua JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan JUDI388 adala situs raja judi yang juga menyediakan permainan slot88 dengan link alternatif judol yang menjamin kemudahan akses kapan saja. Tidak hanya itu, transaksi di jaman modern ini juga kian mudah dengan menggunakan sistem instan yang tidak perlu melakukan antrian pada proses deposit maupun withdraw. Dengan beragam kemudahan, solusi dan juga penawaran yang di berikan JUDI388 berharap bisa menjadi salah satu pilihan website taruhan online terbaik untuk semua orang. Our Partners Tentang Kami | Tanggung Jawab Bermain | Pusat Bantuan | Syarat Dan Ketentuan © 2021 JUDI388. All rights reserved | 18+ Supported By: ^ × MASUK DAFTAR UNDUH PROMO HUB. KAMI TENTANG KAMI TG. JAWAB BERMAIN PUSAT BANTUAN SYARAT & KETENTUAN Daftar Harap Berhati Hati Untuk Oknum Yang Mengatas Namakan JUDI388 ! Kami Tidak Pernah Memberikan Nomor Rekening Berbeda Dengan Yang Tertera Di Menu Depost ! CASINO SLOTS SPORTS ARCADE POKER OTHER PROMO USD Pragmatic Play Tampilkan Semua PG Soft Tampilkan Semua Spade Gaming Tampilkan Semua © 2021 JUDI388. All rights reserved | 18+ Home Unduh Masuk Promo Hub. Kami × Harap login terlebih dahulu! Tutup × Login gagal! Username atau password salah. Tutup × Lupa password? Daftar Tutup × Harap hubungi Customer Service Kami! Atau klik tombol dibawah ini. Live Chat Tutup × Selamat Datang Di Judi388 Nikmati Bonus Yang Ada Dan Raih Kemenangannya Tutup",
+      "trackers": {
+        "google_analytics": [
+          "G-140Q259PC9"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "deposit",
+        "link alternatif",
+        "pg soft",
+        "pragmatic",
+        "withdraw"
+      ],
+      "favicon_url": "https://lymediseasesupportnetwork.org/img/favicon.png",
+      "candidate_links": [
+        "https://lymediseasesupportnetwork.org/daftar"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\lymediseasesupportnetwork\\lymediseasesupportnetwork.org_20261205_225624\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

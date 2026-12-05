@@ -1,0 +1,34 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "mainb88.xyz",
+    "mainbolaasia.cam",
+    "sgpbola88.org",
+    "bola88bonanza.com"
+  ],
+  "cluster_domain_details": {
+    "mainb88.xyz": "Seed aktif HTTP 200 | GA G-3ESFK20884, G-9QYQZN014N, UA-63170951-1, GTM-MG92G86K, Pixel 2112416772865141 | canonical https://bola88bonanza.com/ | APK apk_bola88.apk (5.05 MB)",
+    "mainbolaasia.cam": "HTTP 200; seluruh 3 GA + GTM-MG92G86K + Pixel 2112416772865141 + canonical https://bola88bonanza.com/ + APK apk_bola88.apk identik",
+    "sgpbola88.org": "HTTP 200; seluruh 3 GA + GTM-MG92G86K + Pixel 2112416772865141 + canonical https://bola88bonanza.com/ + APK apk_bola88.apk identik",
+    "bola88bonanza.com": "Target rel=canonical identik yang ditunjuk oleh mainb88.xyz, mainbolaasia.cam, dan sgpbola88.org"
+  },
+  "mirror_domains": [
+    "https://mainb88.xyz/",
+    "https://mainbolaasia.cam/",
+    "https://sgpbola88.org/",
+    "https://bola88bonanza.com/"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://apk.spvbo.com/apk_bola88.apk"
+  ],
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan BOLA88 tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ],
+  "judol_shot_url": "https://mainb88.xyz/slots",
+  "cluster_shot_url": "https://sgpbola88.org/",
+  "ads_shot_url": "https://mainbolaasia.cam/"
+}

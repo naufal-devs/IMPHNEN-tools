@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "jonathanscottlavine.com",
+    "jonathanscot-link.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "jonathanscottlavine.com": "Seed aktif HTTP 200 | favicon mmh3: -335941121",
+    "jonathanscot-link.pages.dev": "judul_identik == jonathanscottlavine.com"
+  }
+}

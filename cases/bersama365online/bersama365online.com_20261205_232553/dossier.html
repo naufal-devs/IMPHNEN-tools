@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<title>Dossier bersama365online.com</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10pt; color: #1a202c; line-height: 1.45; }
+  h1 { font-size: 16pt; margin: 0 0 6px 0; border-bottom: 2px solid #1a202c; padding-bottom: 6px; }
+  h2 { font-size: 12pt; margin: 14px 0 6px 0; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 8px; }
+  .meta, table { width: 100%; border-collapse: collapse; margin: 8px 0 12px 0; font-size: 9pt; }
+  th, td { border: 1px solid #cbd5e1; padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; font-weight: 600; }
+  pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
+  .page-break { break-before: page; page-break-before: always; }
+  .marker { font-size: 7pt; color: #64748b; float: right; }
+  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
+</style>
+</head>
+<body>
+  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000064 | Tim MEKARA</div>
+  <h1>Dossier Temuan: bersama365online.com</h1>
+  <table class="meta">
+    <tr><th style="width:24%">Submission ID</th><td>SUB-000064</td></tr>
+    <tr><th>Tim</th><td>MEKARA</td></tr>
+    <tr><th>Seed Domain</th><td><code>bersama365online.com</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Waktu Temuan</th><td>2026-12-05T23:25:53+07:00</td></tr>
+    <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
+  </table>
+
+  <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
+  <p>Situs bersama365online.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:25:53+07:00.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+
+  <h2>Daftar Klaim Item</h2>
+  <table>
+    <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr></tbody>
+    <tfoot>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">6</th><th>Cap klaster: 6/20</th></tr>
+    </tfoot>
+  </table>
+
+  <div class="box">
+    <strong>Pernyataan Integritas:</strong> Seluruh bukti diambil langsung dari halaman publik apa adanya tanpa memodifikasi DOM atau memalsukan nomor tiket. Tidak ada data pribadi korban (NIK/HP/kredensial bocor) di luar informasi yang memang terpampang publik.
+  </div>
+
+  <div class="page-break"></div>
+  <h2>1. Blok Terstruktur (claims.json) <span class="marker">[SEC:CLAIMS]</span></h2>
+  <pre>{
+  &quot;submission_id&quot;: &quot;SUB-000064&quot;,
+  &quot;team&quot;: &quot;MEKARA&quot;,
+  &quot;seed_domain&quot;: &quot;bersama365online.com&quot;,
+  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;found_at&quot;: &quot;2026-12-05T23:25:53+07:00&quot;,
+  &quot;claims&quot;: [
+    {
+      &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 6
+    }
+  ],
+  &quot;cluster_claim&quot;: [
+    &quot;rtpklikbets.xyz&quot;
+  ],
+  &quot;tools_used&quot;: [
+    &quot;dnspython&quot;,
+    &quot;headless-chromium&quot;,
+    &quot;python-requests&quot;,
+    &quot;rdap.org&quot;
+  ],
+  &quot;ai_used&quot;: [
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+  ],
+  &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
+}</pre>
+
+  <div class="page-break"></div>
+  <h2>2. Bukti Situs Aktif & Infrastruktur <span class="marker">[SEC:ACTIVE]</span></h2>
+  <table>
+    <tr><th style="width:25%">URL Final & Status</th><td><code>https://bersama365online.com/</code> (HTTP 200)</td></tr>
+    <tr><th>SHA-256 Body</th><td><code>0ffbe220be463ac9be1041027eb728bae38282a2340b0ddf0d2f9bda9e38b930</code></td></tr>
+    <tr><th>DNS A / NS</th><td>A: 104.21.79.106, 172.67.144.178<br/>NS: coen.ns.cloudflare.com., lia.ns.cloudflare.com.</td></tr>
+    <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
+    <tr><th>Favicon mmh3</th><td><code>-1094098418</code></td></tr>
+  </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/bersama365online/bersama365online.com_20261205_232553/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://bersama365online.com/ | Captured: 2026-12-05T23:25:53+07:00</p></div>
+  <pre>{
+  &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:25:57 GMT&quot;,
+  &quot;Content-Type&quot;: &quot;text/html; charset=utf-8&quot;,
+  &quot;Transfer-Encoding&quot;: &quot;chunked&quot;,
+  &quot;Connection&quot;: &quot;keep-alive&quot;,
+  &quot;Bpx-Id&quot;: &quot;1796487957738301376-241-22596-140-33&quot;,
+  &quot;Cache-Control&quot;: &quot;private&quot;,
+  &quot;Nel&quot;: &quot;{\&quot;report_to\&quot;:\&quot;cf-nel\&quot;,\&quot;success_fraction\&quot;:0.0,\&quot;max_age\&quot;:604800}&quot;,
+  &quot;Content-Security-Policy&quot;: &quot;object-src  &#x27;none&#x27;;     base-uri    &#x27;self&#x27;;     form-action &#x27;self&#x27; https:&quot;,
+  &quot;Content-Security-Policy-Report-Only&quot;: &quot;default-src &#x27;self&#x27;; script-src &#x27;nonce-s6ENooVy2RV/y53B8qAL/w==&#x27; &#x27;strict-dynamic&#x27; &#x27;unsafe-eval&#x27; https: &#x27;unsafe-inline&#x27;; script-src-attr &#x27;unsafe-inline&#x27;; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https:; font-src &#x27;self&#x27; data: https:; img-src &#x27;self&#x27; data: blob: https:; media-src &#x27;self&#x27; data: blob: https:; connect-src &#x27;self&#x27; wss: https:; frame-src &#x27;self&#x27; https:; worker-src &#x27;self&#x27; blob:; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;&quot;,
+  &quot;Permissions-Policy&quot;: &quot;geolocation=(), microphone=(), camera=()&quot;,
+  &quot;Referrer-Policy&quot;: &quot;strict-origin-when-cross-origin&quot;,
+  &quot;Server&quot;: &quot;cloudflare&quot;,
+  &quot;Set-Cookie&quot;: &quot;BPX-STICKY-SESSION=140; Path=/; HttpOnly; Secure; SameSite=Lax, MYSESSIONID=4znaqoww4um1pzot255ht4sj; path=/; HttpOnly; SameSite=Lax&quot;,
+  &quot;Vary&quot;: &quot;Accept-Encoding&quot;,
+  &quot;X-Content-Type-Options&quot;: &quot;nosniff&quot;,
+  &quot;X-Xss-Protection&quot;: &quot;0&quot;,
+  &quot;cf-cache-status&quot;: &quot;DYNAMIC&quot;,
+  &quot;Strict-Transport-Security&quot;: &quot;max-age=31536000; includeSubDomains; preload&quot;,
+  &quot;Report-To&quot;: &quot;{\&quot;group\&quot;:\&quot;cf-nel\&quot;,\&quot;max_age\&quot;:604800,\&quot;endpoints\&quot;:[{\&quot;url\&quot;:\&quot;https://a.nel.cloudflare.com/report/v4?s=1aETKCavvAQo20YF4GBEjD8IEaoVNr2dd7VI59YFnUKn08TVpe6wKNQ0isyWZX7EqSrlBmKQegh%2BTmsf11LOxWRPygQ8vOYzVlHUKSX02h9mLMgC%2FzmhEzlmPRsBL3v%2FlxDuSxmxMdG0C3V08lcnJ9av6w%3D%3D\&quot;}]}&quot;,
+  &quot;Content-Encoding&quot;: &quot;zstd&quot;,
+  &quot;CF-RAY&quot;: &quot;a65468e5df4d9e2e-SIN&quot;,
+  &quot;alt-svc&quot;: &quot;h3=\&quot;:443\&quot;; ma=86400&quot;
+}</pre>
+
+  <div class="page-break"></div>
+  <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
+  <table>
+    <tr><th style="width:25%">Judul Halaman</th><td>Agen Judi Bola | Betting Bola | Judi Online | Taruhan Bola | Pokerv Terpercaya</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>deposit, togel, withdraw</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>Agen Judi Bola | Betting Bola | Judi Online | Taruhan Bola | Pokerv Terpercaya Home {{ getGameMenuDisplayNameByLang(menus[key][0]) }} HASIL SCORE HK TOTO 29/11/2026 JAPAN 29/11/2026 MACAU 29/11/2026 SINGAPORE 30/11/2026 TAIPEI 30/11/2026 Klikbets Situs Betting Bola dan Judi Online Saat ini untuk memainkan betting bola atau taruhan bola tidak susah lagi karena sekarang kalian sudah bisa memainkan judi online yang menyediakan berbagai macam permainan yang bisa kalian mainkan dari taruhan bola online ( sportbooks ), poker online, togel online, casino dan slots game casino. Situs Judi Online Teram</td></tr>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <p><strong>TLS SAN:</strong> *.bersama365online.com, bersama365online.com</p>
+  <p><strong>crt.sh:</strong> </p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://rtpklikbets.xyz/</p>
+  <table>
+    <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
+    <tbody><tr><td>bersama365online.com</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>Seed aktif HTTP 200 | google_analytics: UA-108351024-1 | favicon mmh3: -1094098418</td></tr>
+<tr><td>rtpklikbets.xyz</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>Tautan domain tersemat langsung di beranda bersama365online.com</td></tr></tbody>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
+  <table>
+    <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
+    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+  </table>
+  
+
+  <div class="page-break"></div>
+  <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <table>
+    <tr><th style="width:25%">Google Analytics / GTM</th><td>GA: UA-108351024-1 | GTM: </td></tr>
+    <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
+    
+    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://bersama365online.com/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>APK / App Store</th><td>-</td></tr>
+    <tr><th>Klaim Legal</th><td></td></tr>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>7. Laporan Tindakan, Baseline Efek & Penutup <span class="marker">[SEC:ACTION]</span></h2>
+  <table>
+    <thead><tr><th>Jalur</th><th>Tujuan</th><th>Ref ID / Tiket</th><th>Status</th></tr></thead>
+    <tbody><tr><td colspan='4'>Belum ada tindakan/tiket abuse yang dicatat.</td></tr></tbody>
+  </table>
+  <p><strong>Baseline saat submit:</strong> DNS aktif, domain mengembalikan HTTP 200 saat pengambilan awal.</p>
+</body>
+</html>

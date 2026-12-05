@@ -1,0 +1,16 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "g0hiqlt.com",
+    "8hhh5.com",
+    "8hhh6.com"
+  ],
+  "cluster_domain_details": {
+    "g0hiqlt.com": "Seed aktif HTTP 200 | favicon mmh3: 721516314",
+    "8hhh5.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json",
+    "8hhh6.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  }
+}

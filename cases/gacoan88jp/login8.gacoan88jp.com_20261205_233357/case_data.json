@@ -1,0 +1,210 @@
+{
+  "seed_domain": "login8.gacoan88jp.com",
+  "found_at": "2026-12-05T23:33:57+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.61.254",
+      "172.67.217.119"
+    ],
+    "AAAA": [
+      "2606:4700:3031::ac43:d977",
+      "2606:4700:3032::6815:3dfe"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/login8.gacoan88jp.com",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "login8.gacoan88jp.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://login8.gacoan88jp.com/",
+    "final_url": "https://login8.gacoan88jp.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:34:09 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "Pragma": "no-cache",
+      "Vary": "Accept-Encoding",
+      "Set-Cookie": "PHPSESSID=ca70419a3de69b547f3c7c0c1a54b741; path=/; secure; HttpOnly; SameSite=None",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2QwEwcIRf7w3goNtpYj5V0QGwNoHS8rnol61wORhc%2Fa4ZI0F%2B0WvVUA6KmCix9KGvhj%2Bw6ucn00xGGbF2R44rp6nOCi39bDafXGvJUSReuJkgMLTw3s5FqksRC16P8x5qoT7eL%2FrMIW6qUwDa4CeRaiSKsg%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65474e38b0cfd74-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://login8.gacoan88jp.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "412c944b3e5d2ca59363ffa0661805a316eba181694296a15c650de283b2fd23",
+    "favicon_mmh3": 73894390,
+    "signals": {
+      "title": "Gacoan88 | Situs Permainan Online Terpercaya & Dengan Tingkat Maxwin Terbesar",
+      "text_length": 6223,
+      "text_excerpt": "Gacoan88 | Situs Permainan Online Terpercaya & Dengan Tingkat Maxwin Terbesar TOGEL KUPON PRAGMATIC PLAY PG SOFT JILI MEGAWIN PRIME SIGMA PopOK ATG Games ASKMESLOT SHADY LADY HABANERO SPADEGAMING NOLIMIT CITY FASTSPIN JOKER MICROGAMING 5G GAMES HACKSAW GAMING NEXTSPIN PLAYSTAR PLAYTECH ADVANT PLAY COSMOPLAY CQ9 WOW GAMING LIVE22 SBO SLOT PRAGMATIC PLAY EVOLUTION MICROGAMING PRETTY GAMING ION CASINO SEXY GAMING SA GAMING ALLBET PLAYTECH LIVE OPUS PLUS SBOBET CASINO SABA SBOBET CMD368 TFGAMING JILI SPADE GAMING FASTSPIN ASKMESLOT WS168 SV388 PRAGMATIC PLAY GEMINI JILI JOKER PRIME SIGMA ASKMESLOT MICRO GAMING HACKSAW GAMING PLAYTECH WOW GAMING BERANDA PROMOSI EVENT WHATSAPP LIVECHAT Selamat datang di GACOAN88 Togel dan Slot Online Terpercaya, Dengan Jackpot Terbesar,Di Jamin MAXWIN,  Proses Transaksi Aman dan Cepat. Tersedia deposit pulsa online 24jam TANPA POTONGAN. Remember Me Masuk Daftar Sekarang Main di Telegram GANTI PASSWORD ⚠️ Password Anda kurang aman! Harap ganti dengan password yang lebih kuat. Persyaratan Password: Minimal 6 karakter Mengandung minimal 1 huruf kecil (a-z), 1 huruf besar (A-Z), angka (0-9) Tidak boleh mengandung pola berurutan (123, abc, qwerty) Hindari password yang mudah ditebak Ganti Password DAFTAR Pilih Bank BCA Mandiri BNI BRI CIMB Danamon Permata BJB PANIN OCBC DKI SUMUT BSI NEO JAGO SeaBank Maybank Jenius DANA OVO ShopeePay GOPAY LinkAja Sakuku AstraPay BluBCA Superbank Allobank Lain-lain Daftar Close HOME TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE PROMOSI EVENT Desktop Wap Selamat datang di GACOAN88 Togel dan Slot Online Terpercaya, Dengan Jackpot Terbesar,Di Jamin MAXWIN,  Proses Transaksi Aman dan Cepat. Tersedia deposit pulsa online 24jam TANPA POTONGAN. Masuk Daftar TENTANG KAMI BANTUAN PERATURAN INFORMASI BANK HUBUNGI KAMI KEBIJAKAN PRIVASI PERSETUJUAN COOKIES × ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.65 -0.5 -0.71 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.00 0.26 0.00 -0.34 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 1 BET NOW Ipswich Town 0.00 0.27 0.00 -0.35 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.73 0.00 0.67 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 2 BET NOW Hull City 0.00 0.24 0.00 -0.32 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.71 -1.75 -0.77 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -1 -0.79 1 0.73 SPAIN LA LIGA December 6, 2026 — 00:30 WIB Villarreal 0 : 0 BET NOW Real Sociedad 0.00 0.50 0.00 -0.56 ITALY SERIE A December 6, 2026 — 02:45 WIB Napoli 0 : 0 BET NOW Lecce 1 0.53 -1 -0.59 Previous Next TOTO WUHAN 9778 5/12/2026 HK SIANG 4627 5/12/2026 SG METRO 6023 5/12/2026 SYDNEY 2461 5/12/2026 SINGAPORE 5635 5/12/2026 QATAR 0116 5/12/2026 HONGKONG 7353 5/12/2026 MALAYSIA 8223 5/12/2026 Togel Result TOTO WUHAN 9778 05-12-2026 5192 05-12-2026 7829 05-12-2026 6732 05-12-2026 1837 05-12-2026 9936 05-12-2026 5030 04-12-2026 3205 04-12-2026 HK SIANG 4627 05-12-2026 6443 04-12-2026 6364 03-12-2026 1241 02-12-2026 3711 01-12-2026 4166 30-11-2026 9772 29-11-2026 0753 28-11-2026 SG METRO 6023 05-12-2026 7057 04-12-2026 8530 03-12-2026 7318 02-12-2026 2795 01-12-2026 5239 30-11-2026 8031 29-11-2026 9493 28-11-2026 SYDNEY 2461 05-12-2026 6774 04-12-2026 8701 03-12-2026 2692 02-12-2026 8587 01-12-2026 8127 30-11-2026 5370 29-11-2026 6395 28-11-2026 SINGAPORE 5635 05-12-2026 7612 03-12-2026 5705 02-12-2026 6227 30-11-2026 7981 29-11-2026 1487 28-11-2026 1036 26-11-2026 8064 25-11-2026 QATAR 0116 05-12-2026 1492 04-12-2026 3485 03-12-2026 1654 02-12-2026 0349 01-12-2026 7214 30-11-2026 9441 29-11-2026 0989 28-11-2026 HONGKONG 7353 05-12-2026 1924 04-12-2026 0479 03-12-2026 8519 02-12-2026 4291 01-12-2026 5905 30-11-2026 0578 29-11-2026 4877 28-11-2026 MALAYSIA 8223 05-12-2026 6265 04-12-2026 0952 03-12-2026 8385 02-12-2026 9320 01-12-2026 1846 30-11-2026 0804 29-11-2026 5008 28-11-2026 ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.65 -0.5 -0.71 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.00 0.26 0.00 -0.34 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 1 BET NOW Ipswich Town 0.00 0.27 0.00 -0.35 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.73 0.00 0.67 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 2 BET NOW Hull City 0.00 0.24 0.00 -0.32 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.71 -1.75 -0.77 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -1 -0.79 1 0.73 SPAIN LA LIGA December 6, 2026 — 00:30 WIB Villarreal 0 : 0 BET NOW Real Sociedad 0.00 0.50 0.00 -0.56 ITALY SERIE A December 6, 2026 — 02:45 WIB Napoli 0 : 0 BET NOW Lecce 1 0.53 -1 -0.59 Previous Next TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang Bank Lokal BCA Mandiri BNI BRI CIMB Danamon Permata BJB PANIN OCBC DKI SUMUT BSI NEO JAGO SeaBank Maybank BluBCA Superbank Allobank E Money & Pulsa Jenius DANA OVO ShopeePay GOPAY LinkAja Sakuku AstraPay Lain-lain AntarBank Telkomsel Axiata Crypto Currency USDT TENTANG KAMI | BANTUAN | PERATURAN | INFORMASI BANK | HUBUNGI KAMI | KEBIJAKAN PRIVASI | PERSETUJUAN COOKIES © 2015 - 2026 Copyright GACOAN88. All Rights Reserved. MOBILE WAP LAPOR PUSAT MEMBER SERVICE Whatsapp CS Gacoan88 Kami menggunakan cookies untuk mengoptimalkan navigasi, fitur serta konten yang lebih Relevan. Untuk informasi lengkap tentang cookies silahkan lihat Persetujuan Cookies . Dengan menggunakan situs ini, Anda menyetujui penggunaan cookies serta data pribadi sesuai Kebijakan Privasi . ×",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": [
+          "1514713043440798",
+          "1794712508405623",
+          "1937019670330560",
+          "2555315181629025",
+          "947386928401371"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "bri",
+        "dana",
+        "deposit",
+        "gopay",
+        "habanero",
+        "mandiri",
+        "maxwin",
+        "ovo",
+        "pg soft",
+        "pragmatic",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://login8.gacoan88jp.com/favicon.png",
+      "candidate_links": [
+        "https://gacoan88mantap.com/RtpGacoan88"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://login8.gacoan88jp.com/link-alternatif",
+      "final_url": "https://login8.gacoan88jp.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:34:11 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Vary": "Accept-Encoding",
+        "Set-Cookie": "PHPSESSID=d88d78bf8e32c5879139c6d2d9025ada; path=/; secure; HttpOnly; SameSite=None",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YIkY8cC%2FWi7DNc9vrCSeykhrTqe%2BoeEf2ROmINTP7dlC0VU9U%2FKhsAiwJuXqhIvAQoj3y1XgQq6vcbYWou2NYIzimkVFq49BhhhMRyZ66kyOHcocVYEzMktdcpQlvZKmNvy9ZKAWoJNDBXlgv4SRvzIUeZc%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a65474efde4f3e4a-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://login8.gacoan88jp.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "6dbfad50efff93b992307ff28b067788dbff0a80259ca59c8bc8a7e4e4c4889f",
+      "favicon_mmh3": 1357438686,
+      "signals": {
+        "title": "404 PAGE NOT FOUND",
+        "text_length": 157,
+        "text_excerpt": "404 PAGE NOT FOUND 404 PAGE NOT FOUND Halaman tidak ditemukan Halaman tidak ditemukan Silakan kembali ke Halaman Depan © 2015 Copyright. All Rights Reserved.",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://login8.gacoan88jp.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://login8.gacoan88jp.com/deposit",
+      "final_url": "https://login8.gacoan88jp.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:34:12 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Vary": "Accept-Encoding",
+        "Set-Cookie": "PHPSESSID=af76c275fdb13eeb51583413703e1ac6; path=/; secure; HttpOnly; SameSite=None",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nxJs0%2BEDEr1B8bizVkzbXuKuRXl4KPMQUY%2BQ1piEuuKO52ldT2M7V5ijlPO3h9URwFB5CXSbeKjVQ3I72M9ILjqAfBaR2rIqUOPjO%2B%2F42%2FnZiur89QK8qFmLHIWdxwxTu35IVc0yUSW3vPa9P9Ie2CXO9jQ%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a65474fb7bb16be7-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://login8.gacoan88jp.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "6dbfad50efff93b992307ff28b067788dbff0a80259ca59c8bc8a7e4e4c4889f",
+      "favicon_mmh3": 1357438686,
+      "signals": {
+        "title": "404 PAGE NOT FOUND",
+        "text_length": 157,
+        "text_excerpt": "404 PAGE NOT FOUND 404 PAGE NOT FOUND Halaman tidak ditemukan Halaman tidak ditemukan Silakan kembali ke Halaman Depan © 2015 Copyright. All Rights Reserved.",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://login8.gacoan88jp.com/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gacoan88jp\\login8.gacoan88jp.com_20261205_233357\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

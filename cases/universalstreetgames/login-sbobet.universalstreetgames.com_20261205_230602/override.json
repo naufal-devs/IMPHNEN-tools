@@ -1,0 +1,17 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "login-sbobet.universalstreetgames.com",
+    "login-sbobet-universalstreetgaming.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "login-sbobet.universalstreetgames.com": "Seed aktif HTTP 200 | favicon mmh3: 1763325660",
+    "login-sbobet-universalstreetgaming.pages.dev": "judul_identik == login-sbobet.universalstreetgames.com"
+  },
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

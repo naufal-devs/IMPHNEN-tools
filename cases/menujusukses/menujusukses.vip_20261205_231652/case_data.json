@@ -1,0 +1,106 @@
+{
+  "seed_domain": "menujusukses.vip",
+  "found_at": "2026-12-05T23:16:52+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.52.11",
+      "172.67.193.234"
+    ],
+    "AAAA": [
+      "2606:4700:3033::6815:340b",
+      "2606:4700:3035::ac43:c1ea"
+    ],
+    "NS": [
+      "ethan.ns.cloudflare.com.",
+      "treasure.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Dynadot Inc",
+    "abuse_email": "abuse@dynadot.com",
+    "created": "2025-02-11T08:04:06Z",
+    "updated": "2026-12-05T16:16:56Z",
+    "raw_url": "https://rdap.nic.vip/domain/menujusukses.vip"
+  },
+  "tls_sans": [
+    "*.menujusukses.vip",
+    "menujusukses.vip"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://menujusukses.vip/",
+    "final_url": "https://menujusukses.vip/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:16:57 GMT",
+      "Content-Type": "text/html;charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Access-Control-Allow-Origin": "menujusukses.vip",
+      "Access-Control-Max-Age": "2592000",
+      "Access-Control-Allow-Headers": "Content-Type",
+      "Cache-Control": "no-cache, no-store, must-revalidate, post-check=0, pre-check=0",
+      "Set-Cookie": "lang=id; Max-Age=31536000; Expires=Sun, 05-Dec-2027 16:16:57 GMT; Domain=menujusukses.vip; Path=/, SESSION=NDg3MDNlYjUtNGUwNC00ZDE3LWI0NjAtZGYyOTQ2NDFkZmU4; Domain=menujusukses.vip; Path=/; HttpOnly; SameSite=Lax",
+      "vary": "accept-encoding",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wo5aJUF9ELmDWxixiDMY2onSQZY9T5J7DHjRk%2BF59P3GJwPV7Febk%2FJ0hhtp0YPQhqIHArD9PFjBbzL4dGIAkhnLNTpRtM%2BJFVOCmsxeMjTiTD%2FN%2B7cuAXiN5Uj3gs9Oa1gSq7NNiV2pkM2ioeWE\"}]}",
+      "Content-Language": "en",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6545bb46db9a054-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://menujusukses.vip/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "02031245a368fda33c0e94a8ce5686c0e5f239e22f5ec9641ccd32b0f0a3ad0d",
+    "favicon_mmh3": 182426972,
+    "signals": {
+      "title": "SLOT69: Panduan Bermain Situs Slot Gacor & Akses Masuk Utama Slot 69 Terbaru",
+      "text_length": 2331,
+      "text_excerpt": "SLOT69: Panduan Bermain Situs Slot Gacor & Akses Masuk Utama Slot 69 Terbaru Memuat... Temukan panduan SLOT69 tentang cara mengakses Slot 69 terbaru, mengenal kategori game slot gacor, memahami fitur permainan, dan menjaga keamanan akun. Butuh bantuan? Masuk Daftar atau masuk dengan Beranda Sports Main Sekarang Main Sekarang Main Sekarang Main Sekarang Casino Promo Main Sekarang Baru Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang GOO 2500 Slot Promo Main Sekarang Baru Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Togel Main Sekarang Main Sekarang Main Sekarang Poker Main Sekarang Sabung Ayam Main Sekarang Main Sekarang Games Main Sekarang Baru Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Tembak Ikan Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Main Sekarang Promosi Referral Hasil Keluaran × Hari Tanggal Periode Hasil Progressive Jackpot 17.964.874.170,95 Lisensi Tanggung Jawab Bermain Kategori Permainan Sports Casino Slot Togel Poker Sabung Ayam Games Tembak Ikan Informasi Tentang Kami Hubungi Kami Hak Cipta © 2026 Slot69 . Semua hak dilindungi. Tutup Masuk × Nama Pengguna * Kata Sandi * Masuk Masuk × Captcha Masuk Sekarang Transfer Saldo × Terkunci Akun anda saat ini tidak diperbolehkan untuk membuka permainan ini. Silahkan hubungi Customer Service untuk informasi lebih lanjut. Saldo Dompet Saldo pada Jumlah Masukan semua Coba lihat dulu Transfer saldo & main Transfer Saldo Saldo Dompet: Saldo yang tersedia di wallet utama Anda. Saldo pada: Saldo yang tersedia di provider game. Jumlah: Masukkan jumlah yang ingin ditransfer dari wallet ke provider game. : Centang untuk mentransfer seluruh saldo wallet ke provider game.",
+      "trackers": {
+        "google_analytics": [
+          "G-VE7SZXGJ21"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://linkapk.org/2025/Slot69.apk"
+      ],
+      "keywords_found": [
+        "gacor",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://cdn.robotaset.com/assets/tpl/ad47a513da/images/favicon.ico",
+      "candidate_links": [
+        "https://menujusukses.vip/account/register"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\menujusukses\\menujusukses.vip_20261205_231652\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

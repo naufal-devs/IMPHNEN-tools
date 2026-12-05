@@ -1,0 +1,63 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_ga_gtm_pixel",
+    "canonical_link_alternatif_dan_redirect"
+  ],
+  "cluster_domains": [
+    "kofitoto88mm.site",
+    "kofitoto.work",
+    "kofitoto88.org",
+    "kofitoto.cam",
+    "kofitoto.website",
+    "kofitotowins.online",
+    "kofitoto.blog",
+    "kofitoto.quest",
+    "kofitoto88.it.com",
+    "mockingbird.id",
+    "togel.software",
+    "rumah-togel.com"
+  ],
+  "cluster_domain_details": {
+    "kofitoto88mm.site": "Seed aktif HTTP 200; GA G-35DXTXEQR7, GTM-PLC5SWTQ, Pixel 910701985285613; rel=canonical https://kofitoto.work/",
+    "kofitoto.work": "HTTP 200; GA G-35DXTXEQR7, GTM-PLC5SWTQ, Pixel 910701985285613; target rel=canonical seluruh mirror inti",
+    "kofitoto88.org": "HTTP 200; GA G-35DXTXEQR7, GTM-PLC5SWTQ, Pixel 910701985285613; rel=canonical https://kofitoto.work/; taplink.asia/kofitoto-go -> 302",
+    "kofitoto.cam": "HTTP 200; GA G-35DXTXEQR7, GTM-PLC5SWTQ, Pixel 910701985285613; rel=canonical https://kofitoto.work/; taplink.asia/kofitoto-vip -> 302",
+    "kofitoto.website": "HTTP 200; GA G-35DXTXEQR7, GTM-PLC5SWTQ, Pixel 910701985285613; rel=canonical https://kofitoto.work/; taplink.asia/kofitoto -> 302",
+    "kofitotowins.online": "HTTP 200; GA G-35DXTXEQR7, GTM-PLC5SWTQ, Pixel 910701985285613; rel=canonical https://kofitoto.work/",
+    "kofitoto.blog": "HTTP 301 -> https://kofitoto.quest/ (rantai redirect mirror resmi KOFITOTO)",
+    "kofitoto.quest": "HTTP 200 target langsung HTTP 301 dari kofitoto.blog/; tercantum di halaman link alternatif KOFITOTO",
+    "kofitoto88.it.com": "HTTP 302 rotasi domain link alternatif (mengarah ke mockingbird.id / clickclinic.id)",
+    "mockingbird.id": "HTTP 200 (nvkjb4bmvd.mockingbird.id); rel=canonical menunjuk https://kofitoto88.it.com/",
+    "togel.software": "HTTP 200 halaman link alternatif KOFITOTO (kofitotolink.togel.software)",
+    "rumah-togel.com": "HTTP 200 halaman partner & bukti JP KOFITOTO (prediksi.rumah-togel.com/bukti-jp)"
+  },
+  "mirror_domains": [
+    "https://kofitoto88mm.site",
+    "https://kofitoto.work/",
+    "https://kofitoto88.org/register?referral_code=csnvip",
+    "https://kofitoto.cam/register?referral_code=csnvip",
+    "https://kofitoto.website/register?referral_code=csnvip",
+    "https://kofitotowins.online/",
+    "https://kofitoto.quest/",
+    "https://nvkjb4bmvd.mockingbird.id/",
+    "https://kofitotolink.togel.software/",
+    "https://prediksi.rumah-togel.com/bukti-jp"
+  ],
+  "ads_redirect_hops": [
+    "https://taplink.asia/kofitoto-go -> 302 -> https://kofitoto88.org/register?referral_code=csnvip",
+    "https://taplink.asia/kofitoto-vip -> 302 -> https://kofitoto.cam/register?referral_code=csnvip",
+    "https://taplink.asia/kofitoto -> 302 -> https://kofitoto.website/register?referral_code=csnvip",
+    "https://kofitoto.blog/ -> 301 -> https://kofitoto.quest/",
+    "https://kofitoto88.it.com/ -> 302 -> https://nvkjb4bmvd.mockingbird.id/"
+  ],
+  "legal_claims": [
+    "Copyright '2014 - 2026 KOFITOTO. All Rights Reserved'",
+    "Mengklaim 'Bandar Togel dan Slot Terbaik / Partner Toto 4D Resmi' tanpa identitas badan hukum maupun nomor lisensi regulator"
+  ],
+  "judol_shot_url": "https://kofitoto88mm.site/rtp",
+  "cluster_shot_url": "https://kofitoto88mm.site/link-alternatif",
+  "ads_shot_url": "https://kofitotolink.togel.software/",
+  "summary": "Situs kofitoto88mm.site mengoperasikan portal judi togel dan slot daring bermerek KOFITOTO berbasis Laravel di balik Cloudflare CDN (registrar NameCheap, Inc., abuse@namecheap.com). Halaman utama memuat pasaran Toto 4D (SGP, HK, SDY, Macau), riwayat deposit/withdraw, minimal deposit Rp10.000 via Virtual Account, E-Wallet, dan QRIS. Melalui pelacak identik (GA G-35DXTXEQR7, GTM-PLC5SWTQ, Meta Pixel 910701985285613), tag canonical (kofitoto.work), halaman /link-alternatif, serta rantai redirect taplink.asia dan csnlink.bio/kofitoto, terverifikasi klaster aktif berisi 12 domain eTLD+1 berbeda.",
+  "baseline_notes": "Pada 6 Des 2026: seluruh 12 domain klaster terpantau aktif HTTP 200/301/302; registrar kofitoto88mm.site adalah NameCheap, Inc. (abuse@namecheap.com). Revisi bukti bergambar disinkronkan pada seluruh seksi (ACTIVE, JUDOL, CLUSTER, PAY, ADS)."
+}

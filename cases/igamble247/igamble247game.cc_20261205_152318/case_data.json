@@ -1,0 +1,309 @@
+{
+  "seed_domain": "igamble247game.cc",
+  "found_at": "2026-12-05T15:23:18+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.30.26",
+      "172.67.150.111"
+    ],
+    "AAAA": [
+      "2606:4700:3033::ac43:966f",
+      "2606:4700:3034::6815:1e1a"
+    ],
+    "NS": [
+      "candy.ns.cloudflare.com.",
+      "henry.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-09-04T03:47:57Z",
+    "updated": "2026-12-05T08:23:15Z",
+    "raw_url": "https://tld-rdap.verisign.com/cc/v1/domain/igamble247game.cc"
+  },
+  "tls_sans": [
+    "*.igamble247game.cc",
+    "igamble247game.cc"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://igamble247game.cc/",
+    "final_url": "https://igamble247game.cc/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 08:23:39 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=91zYB0FSmfMLFQ%2FQ%2F34hBAnf46tFY6X7aVn2WONnXtTIEMbANioo1NP8xlzqm6tAOpT5usNbcD%2F4U3a5N7%2FsCU1V7RIhJzJx%2B%2B%2B5vK%2F5P92%2BB%2B8QP27ZDNPn906aaSf0n53ouJ5dMI0rvl7ArUBP7w%3D%3D\"}]}",
+      "Vary": "Accept-Encoding",
+      "Cache-Control": "no-cache, private",
+      "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+      "Access-Control-Allow-Headers": "Origin, Content-Type, Accept, Authorization",
+      "Access-Control-Allow-Credentials": "true",
+      "Access-Control-Max-Age": "86400",
+      "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+      "X-Content-Type-Options": "nosniff",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.opera.com https://connect.facebook.net https://cdn.livechatinc.com https://api.livechatinc.com https://*.cdn.mozilla.net https://*.conversionsapigateway.com https://*.a.run.app https://www.googletagmanager.com https://cdnjs.cloudflare.com https://static.cloudflareinsights.com https://s3-ap-southeast-1.amazonaws.com https://*.amazonaws.com https://*.s3-ap-southeast-1.amazonaws.com https://*.chaport.com https://*.ap4r.com https://*.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.cdn.mozilla.net https://s3-ap-southeast-1.amazonaws.com https://*.s3-ap-southeast-1.amazonaws.com https://*.9mbr.com https://*.chaport.com https://*.tailwindcss.com; img-src 'self' data: https: blob:; font-src 'self' https://fonts.gstatic.com https://*.cdn.mozilla.net https://cdnjs.cloudflare.com; connect-src 'self' https://*.a.run.app https://*.conversionsapigateway.com wss://*.dewasyscrm.com https://notification889.com https://*.dewasyscrm.com https://*.9mbr.com https://*.chaport.com https://www.google-analytics.com https://*.kwai-pro.com https://*.stape.id https://*.mythad.com wss://*.9mbr.com; frame-src 'self' https:; frame-ancestors 'self'; form-action 'self' https://www.facebook.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+      "Set-Cookie": "XSRF-TOKEN=eyJpdiI6InFhNm8xdDFOODdBWjBFZkg1cnU2dFE9PSIsInZhbHVlIjoidWE0aXZFU0RERU9rOFdTNjNHRWZqblU3WmJ6czRZcndBYWdIeTBwVVUyYXNGTGJ1TkZ4VlNGaVlGVklubUpFSEFmeXdJUkVHVlR3bTQydFVSNGhMYTJPTXUvSUlJOTlCa3ViM29IbllHYmFPVHIwTjZPV0w0Mng2V2NLb2tWdjJtMDVTeW9wamtFcGVZckpzOEc1MG1YWHQ5V1AvYm56UW9COFZIdmxVY28rZGZ6YjF1SjF0dk9JL3FxYzErZEd1SFVicDJVM1daVGM3TEE0bWJhTEdXL0d2L0FzbnFhRDE5K1pnYXY4Qnl2TkJiSXdtSVpIK0NLL0dBc1ZkUHFMM0dzMExBc0xYSE9sa2Rzc2pTckEvZkZDK1VmODJCVWhsYWFRTDd5ajVxRUtkZ2dpUHEzSDJTNmxrYkZnTjkzUnhORnBGdDdzMDYvL1pFL0NTaVFNOEMwSW1VaktMWVh3TDNSb3E3ZmdZeXVqWjVNK01VZFNwZmR3Z25iMnIxN25MOTJoUzFpeTIvN3RtWlVyT040RjBJQ3l1WklqcTRna0Zwc3BWc3VEUlFhcjk0OXJzRHhnaEtsWGJQZkFHeUdId2ZNSEZDK3lWbkVkbm03NncvS1JCVUNHdUxaQTBIenE2c2VhY3kwS1JtVUJOSTNTM0NCL0NqdDlDbHVFSE1abUEiLCJtYWMiOiIyZDBiNDA1ODFkZTc4NWQwNGQyMWQ2ZDkxN2U4MWU2OTU0YzJkYjk5MzVjNTYxYzFjN2Q3MGYyMDBmNjAyYzdiIiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 10:23:39 GMT; Max-Age=7200; path=/; secure; samesite=lax, igamble247-session=eyJpdiI6IjVWemdsbFgrdkhMRVpDV3Bzb3JJaFE9PSIsInZhbHVlIjoiM2t1M3hLUUZCWHNlMGhWRllpamtLN3hRNFExZzlSTVZ5a1JHNyt1TGpWNFpYdWs3YUN5T1A1OFhvQlFuNTFNUUNSejk1QjRvTzNUUDczZG5oeXE2a2dnMW1vZ2YrV2FQSm9zZ29UZXdLck94cXl1MTI3YkZ0dFJYMldMTWd5MmhoVVdkVHlmZllJYjlkU2Nwc0lkZ1gwVHdSQlB0a1ozeUdxaHovNHZTcHQvdDNuRm5tTGpFZFZUZVlMNGhxeThPMEpjSXoxcXIxWmRxclpub25wRDJhbExJUWlVTWdpZkxFeFd3Rm1NOWFFY01CaXhyVmQ3U3ZwTDM4VWNVNll4VC9ncGlPL0dUUlVnTzN2Q0QrbmV6MVJnVFRmTjF1N3FSUlduREZkNnZOU3NSWUt6OEo3Uk15MzZzbjJGTUhTRlFEMzhxcGs1OW5jVklpR0d4V3B0RTFSUnlyQ3hlVklmZEVwQzlnb3JwVXc1V1ZQbmhpeVFqU3RnV1FkV2RYc3grYWY0V2xuTzk3dWRmODM4emNWQXZlemN1TzNvNFRINFBvK2NqVXRFMjJzN1dkSGE4Ny9Va3BvRUxtSGpaZUoyRzNnK1ozc0ZtSHpTa1JtSENzZTBmVmlqeUExSXF0VUJ3dlhpS2xvQTdQVFJZdC92dHRLK244akEyaWlYOEo5azMiLCJtYWMiOiJkNTczOTQ1MTIzYWJiNWZmMzM3NTlhYTkyZWRiNGQyZWFhNWQxNzg5OWVlNDk0MWYwYTQ2YTFjNjc4MjJjZGFiIiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 10:23:39 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a651a6679946a604-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://igamble247game.cc/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "5173cc34f6731791797fb8ca8a944018b615a8cd12fd966bfdd9557f130f80c8",
+    "favicon_mmh3": 879236851,
+    "signals": {
+      "title": "Igamble247.com | Live Casino Online - Agen Casino - Casino Online",
+      "text_length": 8971,
+      "text_excerpt": "Igamble247.com | Live Casino Online - Agen Casino - Casino Online Masuk Daftar Masuk Ingat Saya Lupa Kata Sandi? Masuk Atau Daftar Live Chat | Penarikan | Hubungi Kami | Lupa Kata Sandi? Beranda Live Casino Slots ARCADE Togel E-sports Bolatangkas Sportsbook POKER Deposit Promosi Referral Info Terikini : (05/12/2026) BCA ONLINE<>BNI ONLINE<>MANDIRI ONLINE<>BRI ONLINE<>CIMB NIAGA ONLINE<>PERMATA ONLINE<>MAYBANK ONLINE<>PANIN ONLINE<>MEGA ONLINE<>JENIUS ONLINE<>SINARMAS ONLINE<>BSI ONLINE<>JAGO ONLINE<>SEABANK ONLINE\n                     .. (05/12/2026) PEMBERITAHUAN PENTING ! UNTUK PEMBAYARAN QRIS  ONLINE 24JAM SETIAP HARINYA !\n                     .. (05/12/2026) Link Alternatif Resmi : https://shortku.id/igamble247-gg\n                     .. (05/12/2026) Informasi untuk member setia iGamble247 saat ini anda bisa mendownload aplikasi dari mobile, terima kasih\n                     .. MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR MAINKAN DAFTAR Hot Match Sepakbola Basket E-Sport INDONESIA SUPER LE... 05/12 - 3:30 PM PROMO PROMO SBO SPORT H Persijap Jepara VS Arema FC A FT.Handicap Home 0.50 Away -0.50 Over/Under Di Atas 2.75 -1.12 Di Bawah 2.75 -1.07 MAINKAN LA LIGA SPANYOL 06/12 - 3:00 AM PROMO PROMO SBO SPORT H Barcelona VS Celta Vigo A FT.Handicap Home -2.25 Away 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 MAINKAN INDONESIA SUPER LE... 05/12 - 7:00 PM H Java United FC VS PSIM Yogyakarta A FT.Handicap Home -0.75 Away 0.75 Over/Under Di Atas 2.75 -1.21 Di Bawah 2.75 1.00 MAINKAN INDONESIA SUPER LE... 05/12 - 7:00 PM H Garudayaksa FC VS Borneo FC Samarinda A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 2.75 1.03 Di Bawah 2.75 -1.26 MAINKAN LIGA UTAMA INGGRIS 05/12 - 7:30 PM H Chelsea VS Liverpool A FT.Handicap Home 0.50 Away -0.50 Over/Under Di Atas 3.25 -1.25 Di Bawah 3.25 1.11 MAINKAN LA LIGA SPANYOL 05/12 - 8:00 PM H Racing Santander VS Deportivo La Coruna A FT.Handicap Home -0.25 Away 0.25 Over/Under Di Atas 3.00 1.07 Di Bawah 3.00 -1.20 MAINKAN LIGA SERIE A ITALI... 05/12 - 9:00 PM H Monza VS Como A FT.Handicap Home 1.25 Away -1.25 Over/Under Di Atas 3.00 -1.04 Di Bawah 3.00 -1.06 MAINKAN BUNDESLIGA JERMAN 05/12 - 9:30 PM H RB Leipzig VS FSV Mainz 05 A FT.Handicap Home -1.00 Away 1.00 Over/Under Di Atas 3.75 -1.12 Di Bawah 3.75 1.01 MAINKAN BUNDESLIGA JERMAN 05/12 - 9:30 PM H Bayer Leverkusen VS Borussia Monchengladbach A FT.Handicap Home -0.50 Away 0.50 Over/Under Di Atas 3.25 1.03 Di Bawah 3.25 -1.14 MAINKAN LIGA UTAMA INGGRIS 05/12 - 10:00 PM H Aston Villa VS Crystal Palace A FT.Handicap Home -0.75 Away 0.75 Over/Under Di Atas 3.00 -1.20 Di Bawah 3.00 1.07 MAINKAN NBA 06/12 - 7:30 AM H Detroit Pistons VS Boston Celtics A FT.Handicap Home 4.50 Away -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 MAINKAN NBA 06/12 - 10:00 AM H Portland Trail Blazers VS Memphis Grizzlies A FT.Handicap Home -5.50 Away 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 MAINKAN NBA 26/12 - 12:00 AM H New York Knicks VS San Antonio Spurs A FT.Handicap Home 1.50 Away -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 MAINKAN NBA 26/12 - 3:00 AM H Boston Celtics VS Miami Heat A FT.Handicap Home -5.50 Away 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 MAINKAN NBA 26/12 - 5:00 AM H LA Lakers VS Philadelphia 76ers A FT.Handicap Home -1.50 Away 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 MAINKAN NBA 26/12 - 8:00 AM H Minnesota Timberwolves VS Oklahoma City Thunder A FT.Handicap Home 4.50 Away -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 MAINKAN NBA 26/12 - 10:30 AM H Golden State Warriors VS Denver Nuggets A FT.Handicap Home 2.50 Away -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 MAINKAN PGL Major Singapor... 05/12 - 3:30 PM H The One VS MOUZ A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 4.31 Di Bawah 0.00 1.20 MAINKAN PGL Major Singapor... 05/12 - 3:30 PM H Natus Vincere VS BB Team A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 1.44 Di Bawah 0.00 2.70 MAINKAN PGL Major Singapor... 05/12 - 6:00 PM H Aurora Gaming VS Team Falcons A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 2.34 Di Bawah 0.00 1.56 MAINKAN PGL Major Singapor... 05/12 - 6:00 PM H G2 Esports VS Team Spirit A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 3.33 Di Bawah 0.00 1.32 MAINKAN ROG Journey Winter 05/12 - 6:00 PM H Fnatic VS Berlin International Gaming A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 1.83 Di Bawah 0.00 1.89 MAINKAN DreamLeague 05/12 - 6:00 PM H Team OG VS Aurora A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 2.31 Di Bawah 0.00 1.60 MAINKAN DreamLeague 05/12 - 6:00 PM H Liquid VS Legion A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 1.08 Di Bawah 0.00 6.68 MAINKAN DreamLeague 05/12 - 6:00 PM H RISE VS HULIGANI A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 1.55 Di Bawah 0.00 2.44 MAINKAN ROG Journey Winter 05/12 - 9:00 PM H SAW VS B8 A FT.Handicap Home 0.00 Away 0.00 Over/Under Di Atas 0.00 2.66 Di Bawah 0.00 1.44 MAINKAN Power Of Odin Power Of Odin MAINKAN EKSKLUSIF The Curse Of Medusa The Curse Of Medusa MAINKAN EKSKLUSIF Dragon Gold Dragon Gold MAINKAN EKSKLUSIF Poker Mania Poker Mania MAINKAN EKSKLUSIF John Hunter And The Aztec Treasure John Hunter And The Aztec Treasure MAINKAN Frogn Flies Frogn Flies MAINKAN Lost Temple Lost Temple MAINKAN Mad Monkey Mad Monkey MAINKAN Thundering Zeus Thundering Zeus MAINKAN Lihat Semua Koi Gate Koi Gate MAINKAN 777 Playstar 777 Playstar MAINKAN Almighty Zeus Empire Almighty Zeus Empire MAINKAN Mental Mental MAINKAN Koi Gate Level UP Koi Gate Level UP MAINKAN SPESIAL MAHJONG WAYS 3 MAHJONG WAYS 3 MAINKAN Zeus Spin Royal Zeus Spin Royal MAINKAN SPESIAL The Crypt The Crypt MAINKAN Wu Jin Cai Yuan Wu Jin Cai Yuan MAINKAN Mystic Fortune Deluxe Mystic Fortune Deluxe MAINKAN New IDNLIVE Lobby New IDNLIVE Lobby MAINKAN Roulette 2 Fast Table IDNLIVE Roulette 2 Fast Table IDNLIVE MAINKAN Dragon Tiger IDNLIVE Dragon Tiger IDNLIVE MAINKAN Baccarat IDNLIVE Baccarat IDNLIVE MAINKAN Lihat Semua PP Roulette Lobby PP Roulette Lobby MAINKAN PP Baccarat Lobby PP Baccarat Lobby MAINKAN PP Dragon Tiger Lobby PP Dragon Tiger Lobby MAINKAN PP Sicbo Lobby PP Sicbo Lobby MAINKAN Lihat Semua MAINKAN DAFTAR DAFTAR Alternatif Link MAINKAN JADWAL OFFLINE BANK SENIN-MINGGU : ONLINE * NOTED : Kecuali saat maintenance dari bank SENIN - MINGGU: 23.00 - 04.00 WIB SENIN - MINGGU: 01.30- 03.30 WIB SENIN - MINGGU : TIDAK ADA OFFLINE TIDAK ADA OFFLINE Tidak ada OFFLINE SENIN - MINGGU: 23.00 - 00.00 WIB TIDAK ADA OFFLINE TIDAK ADA OFFLINE TIDAK ADA OFFLINE SENIN - SABTU: 23.00 - 03.30 WIB MINGGU: 23.00 - 05.00 WIB SENIN - MINGGU: 23.00 - 00.00 WIB SENIN - MINGGU: 22.00 - 00.00 WIB Senin - Minggu : 22.00 - 00.00 WIB SENIN - MINGGU TIDAK ADA OFFLINE SENIN - MINGGU TIDAK ADA OFFLINE SENIN-MINGGU : ONLINE * NOTED : Kecuali saat maintenance dari bank SENIN - MINGGU: 23.00 - 04.00 WIB SENIN - MINGGU: 01.30- 03.30 WIB SENIN - MINGGU : TIDAK ADA OFFLINE TIDAK ADA OFFLINE Tidak ada OFFLINE SENIN - MINGGU: 23.00 - 00.00 WIB TIDAK ADA OFFLINE TIDAK ADA OFFLINE TIDAK ADA OFFLINE SENIN - SABTU: 23.00 - 03.30 WIB MINGGU: 23.00 - 05.00 WIB SENIN - MINGGU: 23.00 - 00.00 WIB SENIN - MINGGU: 22.00 - 00.00 WIB Senin - Minggu : 22.00 - 00.00 WIB SENIN - MINGGU TIDAK ADA OFFLINE SENIN - MINGGU TIDAK ADA OFFLINE IGAMBLE247 : Pilihan Utama Casino Online Inovatif dan Terpercaya Igamble247 merupakan website judi casino online yang berkomitmen melayani 24 jam selama 7 hari tanpa offline terlengkap di Indonesia. Menyediakan game casino seru dengan banyak pilihan seperti Baccarat, Blackjack, Roulette, Sic Bo dan live game dengan live dealer cantik yang akan menemani kemenangan anda. Semua permainan yang tersedia tidak hanya bisa dimainkan melalui PC/Desktop, Namun support juga di gadget seperti smartphone dan tablet baik  dengan operating system android ataupun Iphone. Pelayanan maksimal akan anda dapatkan dari customer service IGamble247 yang akan memberikan pengalaman berupa keramahan dan profesionalitas, dengan banyak dukungan bank seperti BCA, MANDIRI, BNI, BRI, CIMB NIAGA, PERMATA , KOSPIN JASA , MAYBANK , MEGA, PANIN, JENIUS, SINARMAS. BSI, E-WALLET dan VOUCHER88. Igamble247 menyediakan hadiah dan bonus menarik berupa free lucky spin, special mystery box. Uji Keberuntungan anda dan raih Kemenangan setiap waktu. “ Igamble247 teman game anda 24/7” Peraturan | Kebijakan Privasi | Permainan Fair | Cara Bermain | Tutorial Video | Hubungi Kami | Mobile | Link Alternatif | Anti-Blokir Cara Pembayaran : Partner Kami : Keamanan Terjamin : Dukungan Perangkat : © 2014 - 2026\n            KASINO ONLINE OLEH IGAMBLE247.COM -\n            SEMUA HAK DILINDUNGI Applikasi Mobile Android",
+      "trackers": {
+        "google_analytics": [
+          "G-7TZBKCJMJQ"
+        ],
+        "google_tag_manager": [
+          "GTM-M2Q3J6GK"
+        ],
+        "google_adsense": [],
+        "meta_pixel": [
+          "893514473113616"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://igamble247live.org//apk/igamble247-v2.apk"
+      ],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "bri",
+        "deposit",
+        "link alternatif",
+        "mandiri",
+        "qris",
+        "togel"
+      ],
+      "favicon_url": "https://igamble247game.cc/assets/mobile/img/icon-16x16.png?v=3",
+      "candidate_links": [
+        "https://igamble247game.cc/alternatif-link",
+        "https://igamble247game.cc/register",
+        "https://igamble247game.cc/rtp-slot"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://igamble247game.cc/link-alternatif",
+      "final_url": "https://igamble247game.cc/link-alternatif",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 08:23:41 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=am1tOohElD3J5VIMuWeKPv4kxb0PvVMX1vu39KEXphazSmDBBc%2Bt1mfxkcSwUlRVIBZTWTn7U2pvLWyZHgtsPuxzbqMlpCfLz9A21ywZppySTRTHtRJ6Zpu5pcbcfHVJFj%2FewOKKhN3%2BmaF28gi02A%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "Cache-Control": "no-cache, private",
+        "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+        "Access-Control-Allow-Headers": "Origin, Content-Type, Accept, Authorization",
+        "Access-Control-Allow-Credentials": "true",
+        "Access-Control-Max-Age": "86400",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.opera.com https://connect.facebook.net https://cdn.livechatinc.com https://api.livechatinc.com https://*.cdn.mozilla.net https://*.conversionsapigateway.com https://*.a.run.app https://www.googletagmanager.com https://cdnjs.cloudflare.com https://static.cloudflareinsights.com https://s3-ap-southeast-1.amazonaws.com https://*.amazonaws.com https://*.s3-ap-southeast-1.amazonaws.com https://*.chaport.com https://*.ap4r.com https://*.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.cdn.mozilla.net https://s3-ap-southeast-1.amazonaws.com https://*.s3-ap-southeast-1.amazonaws.com https://*.9mbr.com https://*.chaport.com https://*.tailwindcss.com; img-src 'self' data: https: blob:; font-src 'self' https://fonts.gstatic.com https://*.cdn.mozilla.net https://cdnjs.cloudflare.com; connect-src 'self' https://*.a.run.app https://*.conversionsapigateway.com wss://*.dewasyscrm.com https://notification889.com https://*.dewasyscrm.com https://*.9mbr.com https://*.chaport.com https://www.google-analytics.com https://*.kwai-pro.com https://*.stape.id https://*.mythad.com wss://*.9mbr.com; frame-src 'self' https:; frame-ancestors 'self'; form-action 'self' https://www.facebook.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+        "Set-Cookie": "XSRF-TOKEN=eyJpdiI6IkhZWDA1MjRBbVRWeEp4cEEvTU9TZkE9PSIsInZhbHVlIjoiaW5OV3I4WFpCRndwb000MjAyRUJVc3BUU0lnTWwydThSbkpRejV4QnNxbUFJdTl5Ry9QenhLT1cwOHMxUGtqd2pWRUZUYXpRNkhRZ0pub0I2UW9QSTRhRGtUYUI5ZlZrdWhtOUR3VnpXM3p1cXRRMnJtKzFzREM5WmhEelBEYnBhYjRlRWJiUW1mQXpab2ozdm5oVXR1YXY4MW5pUEovb0duVTdLbGxBc3lkemNaakxRVG8vMXVHU2RHUWlYblNqTE1JcWRDNDA4SFh5OGs0bGtSendsU29rOWJOenphRDFOcUwxWkZJUWd3Q3FNNzJMQTNRWjZ6anF6SG1PRUZhWmllZWFCYUZjRE40ZFUzRk1IZDJ4bGt5VVVET2E2SXpGckJpeFk2OTB2MEdZUWo1RExENXRQT0xaTWtTTlR0eGpMY0VsR2g5Ymp6TE45SVZYS1NPMVhOL0Q2WU4rV2tqNGhWM0RDYWVQazl1NkgyMzJnOCtVRUNDalZiRUs0U2JZdUw0WW1yWCtDdzFBZG1iS3RsZENHQk5jR0N0aHpsMit4NnlmMUxJUnhzdVNhMENjZnBPSitlZjV3UjVVRUJOMzloOWRXcEJKNGZsWFlwYXdGSWZ1eFhCVzg2akVOL3lzU3ByU00xYytXWGhiOEhnempqMmwrK1g2T0RORHp0SnIiLCJtYWMiOiJiZDE3N2ZkZGI3MWZmMTg4NDdkODZlZTlhNTU2MTg1ZjU4Mjg0ODY1NjU2NDliMDYxZDdiNDY0Mzc5MWJiZjRiIiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 10:23:41 GMT; Max-Age=7200; path=/; secure; samesite=lax, igamble247-session=eyJpdiI6IlZHaXkvU1NLNjg3dkIyQUJHbVJWRkE9PSIsInZhbHVlIjoicjBpeXhFc3ZnbEx3bms2MkFoMjhQMGVld2l6ak81TnRHbGtMYTVnbjRZSHRXUWJWRUFzL1VQdFJ5cHhKeGVxelNyZTVPeWpMWDNvcThPS2RmZlduc1YyaDBKSDBuZW80aUw5ZlZCK3BHVUY2V25yai9VYW55aWh3cnZycUdzaXRPMjNjYmU2dXA1RUEvdUYvSjlkSE5reU81dFRtaGZpUXdya1Jua0p1M2xtZE5QdXFweTY1V3JQYVd6MkNOSTRhVUxBQ0wrQUg0amtGaXRmR1BObEFUdFRUU0hTMUkyS1NiVU4wcFdrc1BIalZKMzA2RlZDay9lWnRkYnBUcE9qVFhKZEkxM0wzdjg0aHk4Z2EyVmk3a0FBWmFwajVxcWFkcURuNXZ0ZGFPUkIzWS9mNnUvLzdZWE4zRlJ5ejZ5NTZaZU90c0xlNDYzWHpITythMHdmWjZ3dSs1b203eU15VzdGZHNQMkxyNWl0d25QMXJMT3FNdDUxaThpaXlJcmlINGo0WVpDQXYycG5ONkNSYmZEc0lYOGRKK09Vd3YrQW1SWEpKbjVjQktiUHJwb1RmK21DV1p1MFNLY1pDQU5SdE5DUENxRVQwRC9MT3pEUjI0TUIvUE9oeXhudGJFZ0Jxcm5JaU9oaEllL25YQ3k0czZEblllRk1KWUFRUzUxSVMiLCJtYWMiOiJiMTdhMGM3YmZkZjU2YzUyMDU1N2U3MzgxMjI1MDI5YmU2YzNlMjhjNDQ5Njk5OWY2ZmU5ZjhlY2FiMDQyZDNjIiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 10:23:41 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651a671feccfd30-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://igamble247game.cc/link-alternatif",
+          "status": 404
+        }
+      ],
+      "content_sha256": "0d3ebdd623e10a2fe8d80cf43aa6c88263a815d6bb31ddddc1edda581e445906",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "Sedang Dalam Perawatan",
+        "text_length": 69,
+        "text_excerpt": "Sedang Dalam Perawatan 404 halaman tidak ditemukan Kembali ke Beranda",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://igamble247game.cc/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/rtp": {
+      "requested_url": "https://igamble247game.cc/rtp",
+      "final_url": "https://igamble247game.cc/rtp",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 08:23:42 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=X9w7DW5KlWmHjuRAnEKBfWLBoS%2FXBLYeyGZnb%2FpR%2Bsa%2FDRER9XpZZ03CEzLdwAs4F5nivoOG3SJecQKIvKLtQQHAMcP1nawE4weE7Xt0R2bHSH2TMHA47TtA4E2zwp44pnPVmDtc1TTtK50E07%2Fjjw%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "Cache-Control": "no-cache, private",
+        "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+        "Access-Control-Allow-Headers": "Origin, Content-Type, Accept, Authorization",
+        "Access-Control-Allow-Credentials": "true",
+        "Access-Control-Max-Age": "86400",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.opera.com https://connect.facebook.net https://cdn.livechatinc.com https://api.livechatinc.com https://*.cdn.mozilla.net https://*.conversionsapigateway.com https://*.a.run.app https://www.googletagmanager.com https://cdnjs.cloudflare.com https://static.cloudflareinsights.com https://s3-ap-southeast-1.amazonaws.com https://*.amazonaws.com https://*.s3-ap-southeast-1.amazonaws.com https://*.chaport.com https://*.ap4r.com https://*.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.cdn.mozilla.net https://s3-ap-southeast-1.amazonaws.com https://*.s3-ap-southeast-1.amazonaws.com https://*.9mbr.com https://*.chaport.com https://*.tailwindcss.com; img-src 'self' data: https: blob:; font-src 'self' https://fonts.gstatic.com https://*.cdn.mozilla.net https://cdnjs.cloudflare.com; connect-src 'self' https://*.a.run.app https://*.conversionsapigateway.com wss://*.dewasyscrm.com https://notification889.com https://*.dewasyscrm.com https://*.9mbr.com https://*.chaport.com https://www.google-analytics.com https://*.kwai-pro.com https://*.stape.id https://*.mythad.com wss://*.9mbr.com; frame-src 'self' https:; frame-ancestors 'self'; form-action 'self' https://www.facebook.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+        "Set-Cookie": "XSRF-TOKEN=eyJpdiI6IklENTVqaFRrckFTT2h1VWowQXR3Qnc9PSIsInZhbHVlIjoiLzVXY2UxSEI4NDcrSWRUcmpGV09KNWJJWi81OTE3Nnd0ckNEVStmZiswd085ZGpJc3VlYnZVT2RmSlgvVE1UbWg0ZWNDNzY2eFA4cGtLbkF4ZFhOdGsyMXNrM0tkL3c4T1M1a05uMkVFb1lVR0c0MUhpQjJzcm5BZ0lrOW5LTVBKcnhPQXdTT2FjNFZGSlZTL2NvOENhM2lnN1c0MUpaZmRoRC8reXphUnVIM1RudmV6am5RTkQzWFdGU1NJSjdxSzVTREhYRWpDTmZaeWdvQjNGZ3R0L0VKVDVSejdHMnJVV2VGNUZOcnAycmxLc2tmbDNSU05uM0crbENPK01HeldxYU5lS2N3VEpJb2lYS0xkK2FzZm80bUp5U1lwNytiNFV2aWo3cG5jYzdPVGhrOVdRbDM3TnNJbFJ0cUtoaUZWOE9yb1I0MHY0TWs4V0VkdDJwN1F5Z21hZGhrcHQxRElucVpqc2FhSFlzSXVYTXBDYlM5LzB0QnhZVlJzUG1aakdOcCtPYUU5RU4wbWZTZFppaDRjL2tMVjhzY3J0VXh4QXFSRnRUWVJ5Z2JDNGF2b0F0Ui9TZjBXZExoV0dSalFRR3ZxaHRZZjhJQUZyR1gyOFlwWWpxMGo0RXM4eC92N1IwbERRK2tCRTlnTWZRS2tGbU5RN05tZjMwRHNtckoiLCJtYWMiOiJhZjJkNGRlZjhkM2Y5ODhlNmFiOWNkMTczNzk3MTBjNDc1OGJlYTVjNjg2YWRjMmJmNTlhZGVmZTk3ZjBmMDA5IiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 10:23:42 GMT; Max-Age=7200; path=/; secure; samesite=lax, igamble247-session=eyJpdiI6Ikxpd3J5dVVpNmwzck12THdTY3Nmd1E9PSIsInZhbHVlIjoiTzFPUWVFVTRCSk82MncxcDFPWmlUMzQwbitXc3dKUk1mclEyVGs5VzFzRmNqVnB2ajhvcTJjK0NSR0VIY0dTdUtqcmZFZUE4S3hVS1d2QnpJVUVDem9aeDFQcTFpN3N6b0R5U3VLUElpeWtYam05c0duT25LdDFkejQxUGtId3d5dzNKc3J1Mk8vRHdNS1ozTmpwcEo4bHpINlNLTzhDRlpTNlRyZjh2RitrNEZGNFVtR3RuR0VNVHhRREkyd0gxd3hsV1VHYUYwVzU0SUlSTVlxeWh4T1NCUk9DM1hSZ0UyMlFZd1ZUVGIzcU5zWXo0dVBSeHdFTVIydXQyUU9ReWhFMExkUzFkazl3OWkrdEVSVGVBQTNyRmFWdmZzT3pvRXpsQ1VhYXpwYWs4YzFxSmdSZUlKdGNEU1ZPMkVsQ0xNRWFRM2JHdlFvTk43cjEzYlpBRlV6WlhLUFptL2Jhb0NDRG9lVzl0MzdBUWViVkpSVE5Hbm9oYkVkYnk2bHp0Mmx3ZW50OHU4ZjMvS0xRdktPbU5RbldRd2ZNd2lad1NtRFQveE5OM0xQMHVjLzVMQWMvV2ZTZUhNbGsrWkhDSHlWb1pkMDdDb3pFZVhSM0g5RkxNU3BxdlVCNDNzay96VU9MNUp0RlN1VjBjSzJEY2Z1OFpMeXBxMGFsdW9FOHciLCJtYWMiOiI1Zjk3MWFjYTcyNDk5NjlmMzJiNTYwMjQ5Njk3MDM3YzhlOTZmYjE4OTFhZDcyMmY3NDJiOWZhM2Y4ZDU5MWU5IiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 10:23:42 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651a6794fec3f8f-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://igamble247game.cc/rtp",
+          "status": 404
+        }
+      ],
+      "content_sha256": "0d3ebdd623e10a2fe8d80cf43aa6c88263a815d6bb31ddddc1edda581e445906",
+      "favicon_mmh3": null,
+      "signals": {
+        "title": "Sedang Dalam Perawatan",
+        "text_length": 69,
+        "text_excerpt": "Sedang Dalam Perawatan 404 halaman tidak ditemukan Kembali ke Beranda",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://igamble247game.cc/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://igamble247game.cc/deposit",
+      "final_url": "https://igamble247game.cc/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 08:23:43 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wHYg1nskyKIu52h4sMTbpfKJkoHJYQ6r6mWHzti8jPxBXb6tLmKbRTpaLvJUM1NrVwQunx7i1MZAmzWMAKuOTh2Jhwe%2BoHJ%2F2jaq7VwKmosJXmZbJViNI2Cv5hn37v7cBGQ4vh7PCvhAsJ5JNCe0iA%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "Cache-Control": "no-cache, private",
+        "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+        "Access-Control-Allow-Headers": "Origin, Content-Type, Accept, Authorization",
+        "Access-Control-Allow-Credentials": "true",
+        "Access-Control-Max-Age": "86400",
+        "X-Frame-Options": "SAMEORIGIN, SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.opera.com https://connect.facebook.net https://cdn.livechatinc.com https://api.livechatinc.com https://*.cdn.mozilla.net https://*.conversionsapigateway.com https://*.a.run.app https://www.googletagmanager.com https://cdnjs.cloudflare.com https://static.cloudflareinsights.com https://s3-ap-southeast-1.amazonaws.com https://*.amazonaws.com https://*.s3-ap-southeast-1.amazonaws.com https://*.chaport.com https://*.ap4r.com https://*.tailwindcss.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://*.cdn.mozilla.net https://s3-ap-southeast-1.amazonaws.com https://*.s3-ap-southeast-1.amazonaws.com https://*.9mbr.com https://*.chaport.com https://*.tailwindcss.com; img-src 'self' data: https: blob:; font-src 'self' https://fonts.gstatic.com https://*.cdn.mozilla.net https://cdnjs.cloudflare.com; connect-src 'self' https://*.a.run.app https://*.conversionsapigateway.com wss://*.dewasyscrm.com https://notification889.com https://*.dewasyscrm.com https://*.9mbr.com https://*.chaport.com https://www.google-analytics.com https://*.kwai-pro.com https://*.stape.id https://*.mythad.com wss://*.9mbr.com; frame-src 'self' https:; frame-ancestors 'self'; form-action 'self' https://www.facebook.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+        "Set-Cookie": "XSRF-TOKEN=eyJpdiI6Ik83VUE4a1I0N3lpN0krYlZlVTlBMWc9PSIsInZhbHVlIjoiSG5EVCtvZ05teXU1eGZZQmZkWjBuUWg4VkI1VlZvUHl3RUdjVXFYTTRlV3ZOdGNzc2s1TTd3cnlmVnd0YnJ4REZsOVlFTEhwVnVkVlZnQmhFcXA5MjAzUkNkYTFUbkg4NEYvVm85U2k0UUdwd1RWcHY4NXhiYWlNdVlFUTlUWUluaktyRmUraUtBczJWUVhKL1I2T2dOeVJ2Tld0M1dmTUhGeEk3c2VkOEJmVHBPMmJldVhFZXVRZmRUOCtmQW9uRjE4ZkRhdkh3TGFEVm1BRWZkZjI3Z1hKbnFsSngxcFdzM3JKU2Z1UEFBNFJzaUF1a2xhZGZnZTJYZlJMOWxTb0xWWkkyL01LdzIyRkhGQjhWSHhyRmNqMEZkMU1qdXcwZ3EyaXZ4RnE5eExqZnlndmpHZjdNMUZGanpKVWgwTFpxRE5LZmpCdVJVMkp4ZTdQYTlTVGwxTzFpT2ZmVXpjTkRIRHBNc3k1ZTAwTThJRVZhcHZoMEpJSDBKNCt2WUx2Rnh4VFlmdFQ4NUl2M0lMRHlBQmQ0VFArYW9pQUFTRHpqazZHZW8zRVFZRzVoZFgrRmZQUGNOYk9IcnhpQ1g4T09OZDRzV0VYdFBPaXNkS0ZXR0UxWUpNeThhbUF4ZElzZkNQRkZRc0dUZHBmYUNsOStiZ3JvOVhkSy9ZZ01qdXIiLCJtYWMiOiJjN2JkNzdhYzg0ZmE4Mjg2MTU1NzVjYWRhODE1YWYyOGE5OGI1ZTMxZWUzYWE2NTRlNjM0MDcxNDMwMjM5MDRiIiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 10:23:43 GMT; Max-Age=7200; path=/; secure; samesite=lax, igamble247-session=eyJpdiI6InVhRFNMWFJsZGRzc3lOSE4za01JWGc9PSIsInZhbHVlIjoicHZPaWRqWkc4UDVPOEJUbkViMGp0QVB4SElJR0NFa29jY1FmT04vRnhaMnFmV0g0Ry8zL1FMckt4ci9IdDI4ajUwYnRKQlVJWlNzRmlTSkdTNlpESzRlQVdsank2eFlNZHNZYXFldFU2S2drTzlQQVd2ejBhVlh6UlovbzM1RDcrZkdUM3YxZy9ncHRmZFR0cXA4SG5lZDZOS3JrczJjMEE4QmtrSUdrdjl5dDU4R1FBTWxxRmtVemc0T0djbzVBSmlITVU4aW0zdGJGZzY0MWdFMWdwd3o3a3dTWjdZOWphN1lZUENjUjFoTmdyWEljL3VCazQ2Skl5TUJhbUNoc3JIaWU2MTZFV0gvakpsOGJ6UVdIdlZrQW5manFGRmFaRTVQZU1sRTc2czJiS2MzMTJZSFltVWhZNVFjWlMwQU1DMGFEcnFkRHkyS1ZRaXUrVnFEUDBFN2Z1V1BXK3FpVTR4Y3h4SkpUZTU5MDVtNCsrQkZ3SUs5WVFZdVI0RnlnMWlwczdoSlRWRWhNYXZLUFdjSnV6MWxMTGhHd1dQQTB2RHVYeHZPTEtDRnJJdlB6bXhtc0JoNzhBZjFYME9aczBvaHlKT1hUTFZtZG9nNHFMdXRZZ1pqSytERVJCVVNxM2wwV2wvUG1Nb2FnQWVYTUcyQTVZQzRTMi9xRG5FTU0iLCJtYWMiOiJjYWQ3YmJjZmUxMzRkYWZjZGQ0MGY3Zjg4YzU3ZTJmOWRhYTEyMTY5ZmQxNDljYTM5OGY2NzgxMDNkMDU2NDc2IiwidGFnIjoiIn0%3D; expires=Sat, 05 Dec 2026 10:23:43 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651a6810cab29f3-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://igamble247game.cc/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "167a3964e49ca6515b42addd2b1341293f7260e4901e1f5de6c1f8937bc42cc5",
+      "favicon_mmh3": 879236851,
+      "signals": {
+        "title": "Deposit | Live Casino Online - Agen Casino - Casino Online",
+        "text_length": 4578,
+        "text_excerpt": "Deposit | Live Casino Online - Agen Casino - Casino Online Masuk Daftar Masuk Ingat Saya Lupa Kata Sandi? Masuk Atau Daftar Live Chat | Penarikan | Hubungi Kami | Lupa Kata Sandi? Beranda Live Casino Slots ARCADE Togel E-sports Bolatangkas Sportsbook POKER Deposit Promosi Referral Info Terikini : (05/12/2026) BCA ONLINE<>BNI ONLINE<>MANDIRI ONLINE<>BRI ONLINE<>CIMB NIAGA ONLINE<>PERMATA ONLINE<>MAYBANK ONLINE<>PANIN ONLINE<>MEGA ONLINE<>JENIUS ONLINE<>SINARMAS ONLINE<>BSI ONLINE<>JAGO ONLINE<>SEABANK ONLINE\n                     .. (05/12/2026) PEMBERITAHUAN PENTING ! UNTUK PEMBAYARAN QRIS  ONLINE 24JAM SETIAP HARINYA !\n                     .. (05/12/2026) Link Alternatif Resmi : https://shortku.id/igamble247-gg\n                     .. (05/12/2026) Informasi untuk member setia iGamble247 saat ini anda bisa mendownload aplikasi dari mobile, terima kasih\n                     .. Permintaan Deposit Setoran Bank SEBELUM TRANSFER DANA, SILAHKAN MASUK DAN VERIFIKASI NOMER REKENING AKTIF KAMI! JADWAL BANK OFFLINE MASUK E-BANKING SENIN-MINGGU : ONLINE * NOTED : Kecuali saat maintenance dari bank MASUK E-BANKING SENIN - MINGGU: 23.00 - 04.00 WIB MASUK E-BANKING SENIN - MINGGU: 01.30- 03.30 WIB MASUK E-BANKING SENIN - MINGGU : TIDAK ADA OFFLINE MASUK E-BANKING TIDAK ADA OFFLINE Tidak ada OFFLINE MASUK E-BANKING SENIN - MINGGU: 23.00 - 00.00 WIB MASUK E-BANKING TIDAK ADA OFFLINE MASUK E-BANKING TIDAK ADA OFFLINE DOWNLOAD APK TIDAK ADA OFFLINE MASUK E-BANK SENIN - SABTU: 23.00 - 03.30 WIB MINGGU: 23.00 - 05.00 WIB MASUK E-BANKING SENIN - MINGGU: 23.00 - 00.00 WIB MASUK E-BANK SENIN - MINGGU: 22.00 - 00.00 WIB MASUK E-BANKING Senin - Minggu : 22.00 - 00.00 WIB MASUK E-BANK SENIN - MINGGU TIDAK ADA OFFLINE MASUK E-BANK SENIN - MINGGU TIDAK ADA OFFLINE Setoran Voucher88 BELI SEKARANG Selengkapnya iGamble247 KETENTUAN DEPOSIT Deposit adalah penukaran chips dari transfer uang asli untuk bermain dalam game dengan melakukan pengiriman deposit melalui account bank anda. Minimal Deposit = 50.000 IDR Maximal untuk 1 kali melakukan deposit Rp 500.000.000 dan dapat deposit berkali-kali tanpa batas setiap harinya. Deposit hanya dapat diproses selama BANK ONLINE. Pastikan nomor e-wallet benar. Kesalahan bukan tanggung jawab kami Jika BANK SEDANG OFFLINE atau BANK SEDANG GANGGUAN semua proses deposit tidak dapat diproses untuk sementara waktu sampai BANK KEMBALI NORMAL. Proses deposit kami sangat cepat 1-3 menit. Jika deposit anda telah diproses tapi chip anda belum bertambah harap menghubungi Customer Service kami melalui LIVE CHAT Harap selalu melihat/memperhatikan rekening tujuan yang aktif / tertera dimenu deposit sebelum akan melakukan transfer deposit. Perhatikan rekening yang aktif dimenu deposit. Harap selalu melihat rekening tujuan terlebih dahulu sebelum akan melakukan transfer deposit. Jika deposit anda telah diproses maka chips anda otomatis akan masuk ke user id anda uang bisa dilihat di profile balance anda. BAGI ANDA YANG MEMILIKI NAMA TUNGGAL ATAU KEBANYAKAN NAMA YANG SAMA, CONTOH : BUDI, AGUS, SALEH, SULAIMAN, AGUS SETIAWAN, RAHMAT DLL. DIWAJIBKAN MENGGUNAKAN NOMINAL UNIK DALAM PENGIRIMAN TRANSFER DEPOSIT, MISALNYA : Rp 25.854, Rp 58.356, Rp 465.607 IGAMBLE247 : Pilihan Utama Casino Online Inovatif dan Terpercaya Igamble247 merupakan website judi casino online yang berkomitmen melayani 24 jam selama 7 hari tanpa offline terlengkap di Indonesia. Menyediakan game casino seru dengan banyak pilihan seperti Baccarat, Blackjack, Roulette, Sic Bo dan live game dengan live dealer cantik yang akan menemani kemenangan anda. Semua permainan yang tersedia tidak hanya bisa dimainkan melalui PC/Desktop, Namun support juga di gadget seperti smartphone dan tablet baik  dengan operating system android ataupun Iphone. Pelayanan maksimal akan anda dapatkan dari customer service IGamble247 yang akan memberikan pengalaman berupa keramahan dan profesionalitas, dengan banyak dukungan bank seperti BCA, MANDIRI, BNI, BRI, CIMB NIAGA, PERMATA , KOSPIN JASA , MAYBANK , MEGA, PANIN, JENIUS, SINARMAS. BSI, E-WALLET dan VOUCHER88. Igamble247 menyediakan hadiah dan bonus menarik berupa free lucky spin, special mystery box. Uji Keberuntungan anda dan raih Kemenangan setiap waktu. “ Igamble247 teman game anda 24/7” Peraturan | Kebijakan Privasi | Permainan Fair | Cara Bermain | Tutorial Video | Hubungi Kami | Mobile | Link Alternatif | Anti-Blokir Cara Pembayaran : Partner Kami : Keamanan Terjamin : Dukungan Perangkat : © 2014 - 2026\n            KASINO ONLINE OLEH IGAMBLE247.COM -\n            SEMUA HAK DILINDUNGI Applikasi Mobile Android",
+        "trackers": {
+          "google_analytics": [
+            "G-7TZBKCJMJQ"
+          ],
+          "google_tag_manager": [
+            "GTM-M2Q3J6GK"
+          ],
+          "google_adsense": [],
+          "meta_pixel": [
+            "893514473113616"
+          ]
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://igamble247live.org//apk/igamble247-v2.apk"
+        ],
+        "keywords_found": [
+          "bca",
+          "bni",
+          "bri",
+          "dana",
+          "deposit",
+          "link alternatif",
+          "mandiri",
+          "qris",
+          "togel"
+        ],
+        "favicon_url": "https://igamble247game.cc/assets/mobile/img/icon-16x16.png?v=3",
+        "candidate_links": [
+          "https://ibank.bankmega.com/business/common2/login.do?action=loginPopupRequest",
+          "https://igamble247game.cc/alternatif-link",
+          "https://igamble247game.cc/register",
+          "https://igamble247game.cc/rtp-slot",
+          "https://m2u.maybank.co.id/common/Login.do",
+          "https://www.banksinarmas.com/PersonalBanking/loginCustomer.do",
+          "https://www.internetpanin.com/PaninWeb/core/login.aspx"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\igamble247\\igamble247game.cc_20261205_152318\\screenshots\\home_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\igamble247\\igamble247game.cc_20261205_152318\\screenshots\\deposit_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

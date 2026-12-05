@@ -1,0 +1,48 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "ns_cloudflare_fish_pranab",
+    "rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084",
+    "pola_penamaan_seri_spoof_dukcapil"
+  ],
+  "cluster_domains": [
+    "dukcapilagam.org",
+    "dukcapilkabsolok.org",
+    "dukcapillimapuluhkota.org",
+    "dukcapilpadang.org",
+    "dukcapilpadangpariaman.org",
+    "dukcapilpasaman.org",
+    "dukcapilpasamanbarat.org",
+    "dukcapilpesisirselatan.org",
+    "dukcapilsijunjung.org",
+    "dukcapiltanahdatar.org",
+    "astoreisgood.com"
+  ],
+  "cluster_domain_details": {
+    "dukcapilagam.org": "Seed HTTP 200; NS fish.ns.cloudflare.com & pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapilkabsolok.org": "HTTP 200; NS fish/pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapillimapuluhkota.org": "HTTP 200; NS fish/pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapilpadang.org": "HTTP 200; NS fish/pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapilpadangpariaman.org": "HTTP 200; NS fish.ns.cloudflare.com & pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapilpasaman.org": "HTTP 200; NS fish.ns.cloudflare.com & pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapilpasamanbarat.org": "HTTP 200; NS fish.ns.cloudflare.com & pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapilpesisirselatan.org": "HTTP 200; NS fish.ns.cloudflare.com & pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapilsijunjung.org": "HTTP 200; NS fish.ns.cloudflare.com & pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "dukcapiltanahdatar.org": "HTTP 200; NS fish.ns.cloudflare.com & pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 & direct.lc.chat/13518084/",
+    "astoreisgood.com": "HTTP 200; NS angela/thaddeus.ns.cloudflare.com; situs HONDA80 * Astoreisgood yang menjadi target rel=canonical seluruh domain seri dukcapil*.org"
+  },
+  "mirror_domains": [
+    "https://dukcapilagam.org/",
+    "https://dukcapilkabsolok.org/",
+    "https://dukcapillimapuluhkota.org/",
+    "https://dukcapilpadang.org/",
+    "https://astoreisgood.com/"
+  ],
+  "legal_claims": [
+    "Klaim situs judi 'Situs Judi Bola Sbobet Resmi Terpercaya 2022' dengan saluran kontak Whatsapp & LiveChat (direct.lc.chat/13518084/); tidak ditemukan badge 18+, halaman ToS, maupun nomor lisensi/badan hukum regulator"
+  ],
+  "judol_shot_url": "https://dukcapilpadang.org/",
+  "cluster_shot_url": "https://dukcapilkabsolok.org/",
+  "ads_shot_url": "https://astoreisgood.com/",
+  "summary": "Situs dukcapilagam.org (domain .org spoofing nama daerah, bukan domain resmi .go.id) mengoperasikan laman judi bola SBOBET berbahasa Indonesia dengan metode deposit Bank Transfer, Ovo, Dana, Gopay, dan Pulsa. Domain ini merupakan bagian dari klaster terukur berisi 11 domain aktif (10 domain seri dukcapil<kabupaten>.org pada NS Cloudflare identik fish/pranab + seed canonical ke https://astoreisgood.com + 14x tautan backend 192.46.227.108 + LiveChat 13518084)."
+}

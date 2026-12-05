@@ -1,0 +1,65 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_ga_gtm_pixel",
+    "canonical_amphtml_dan_redirect",
+    "apk_dan_playstore"
+  ],
+  "cluster_domains": [
+    "igamble247game.cc",
+    "igamble247.com",
+    "igamble247live.org",
+    "igamble247live.website",
+    "igamble247live.blog",
+    "igmslotss247go.online",
+    "igm247king.link",
+    "igamble.top",
+    "igamble247allinzona.sbs",
+    "gamingzonaarea.online"
+  ],
+  "cluster_domain_details": {
+    "igamble247game.cc": "Seed HTTP 200; GA G-7TZBKCJMJQ, GTM-M2Q3J6GK, Pixel 893514473113616; canonical https://igamble.top; APK igamble247-v2.apk",
+    "igamble247.com": "HTTP 200; GA G-7TZBKCJMJQ, GTM-M2Q3J6GK, Pixel 893514473113616; canonical https://igamble.top; APK igamble247-v2.apk",
+    "igamble247live.org": "HTTP 200 & host APK https://igamble247live.org//apk/igamble247-v2.apk; GA G-7TZBKCJMJQ, GTM-M2Q3J6GK, Pixel 893514473113616",
+    "igamble247live.website": "HTTP 200; GA G-7TZBKCJMJQ, GTM-M2Q3J6GK, Pixel 893514473113616; canonical https://igamble.top; shortku.id/igamble247-go -> 302",
+    "igamble247live.blog": "HTTP 200; GA G-7TZBKCJMJQ, GTM-M2Q3J6GK, Pixel 893514473113616; canonical https://igamble.top; APK igamble247-v2.apk",
+    "igmslotss247go.online": "HTTP 200; GA G-7TZBKCJMJQ, GTM-M2Q3J6GK, Pixel 893514473113616; shortku.id/igamble247-gg -> 302; APK igamble247-v2.apk",
+    "igm247king.link": "HTTP 200 (grpew12345/jchxw12345.igm247king.link); target 302 dari igamble.top/; GA G-7TZBKCJMJQ, GTM-M2Q3J6GK",
+    "igamble.top": "HTTP 302 -> igm247king.link; target rel=canonical seluruh mirror inti; GA G-7TZBKCJMJQ, GTM-M2Q3J6GK, Pixel 893514473113616",
+    "igamble247allinzona.sbs": "HTTP 200 portal link resmi IGAMBLE247; target 302 dari shortku.id/zona-igamble247",
+    "gamingzonaarea.online": "HTTP 200 (/igamble247); rel=canonical https://igamble.top & rujukan resmi IGAMBLE247"
+  },
+  "mirror_domains": [
+    "https://igamble247game.cc",
+    "https://igamble247.com",
+    "https://igamble247live.org",
+    "https://igamble247live.website/?ref=csnvip",
+    "https://igamble247live.blog/?ref=prm2026",
+    "https://igmslotss247go.online/?ref=csnvip",
+    "https://grpew12345.igm247king.link/",
+    "https://igamble.top/",
+    "https://igamble247allinzona.sbs/",
+    "https://gamingzonaarea.online/igamble247"
+  ],
+  "ads_redirect_hops": [
+    "https://shortku.id/igamble247-gg -> 302 -> https://igmslotss247go.online/?ref=csnvip",
+    "https://igamble.top/ -> 302 -> https://grpew12345.igm247king.link/",
+    "https://shortku.id/igamble247-go -> 302 -> https://igamble247live.website/",
+    "https://shortku.id/zona-igamble247 -> 302 -> https://igamble247allinzona.sbs/",
+    "https://shortku.id/igamble247-vind -> 302 -> https://play.google.com/store/apps/details?id=com.vind.app"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://igamble247live.org//apk/igamble247-v2.apk",
+    "https://play.google.com/store/apps/details?id=com.vind.app"
+  ],
+  "legal_claims": [
+    "Copyright '2014 - 2026 KASINO ONLINE OLEH IGAMBLE247.COM - SEMUA HAK DILINDUNGI'",
+    "Tautan Peraturan (/rules), Kebijakan Privasi (/privacy-policy), Permainan Fair (/fair-gaming) tanpa identitas badan hukum maupun nomor lisensi regulator"
+  ],
+  "judol_shot_url": "https://igamble247game.cc/promotion",
+  "cluster_shot_url": "https://igamble247game.cc/alternatif-link",
+  "ads_shot_url": "https://igamble247live.org/",
+  "summary": "Situs igamble247game.cc adalah portal judi daring (live casino, slot, togel, sportsbook, bolatangkas, poker) bermerek IGAMBLE247 berbasis Laravel + Vite + Alpine.js di balik Cloudflare CDN (registrar NameCheap, Inc., abuse@namecheap.com). Halaman publik /deposit menampilkan batas transaksi (min Rp50.000, maks Rp500.000.000), dukungan QRIS 24 jam, Voucher88, e-wallet, serta jadwal offline 14 bank Indonesia. Melalui pelacak identik (GA G-7TZBKCJMJQ, GTM-M2Q3J6GK, Meta Pixel 893514473113616), tag canonical/amphtml, rantai redirect /alternatif-link (shortku.id, igamble.top), serta APK igamble247-v2.apk & Play Store com.vind.app, terverifikasi klaster aktif berisi 10 domain eTLD+1 berbeda.",
+  "baseline_notes": "Pada 6 Des 2026: domain seed igamble247game.cc serta klaster 10 domain eTLD+1 aktif (HTTP 200/302); aplikasi Play Store com.vind.app dan APK igamble247-v2.apk terobservasi aktif; registrar NameCheap, Inc. (abuse@namecheap.com). Revisi bukti bergambar disinkronkan untuk seluruh 12 item klaim."
+}

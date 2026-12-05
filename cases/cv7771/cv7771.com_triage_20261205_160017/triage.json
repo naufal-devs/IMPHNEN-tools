@@ -1,0 +1,51 @@
+{
+  "domain": "cv7771.com",
+  "etld1": "cv7771.com",
+  "source_url": "https://cv7771.com/?slcode=3KKGmwxCTJ",
+  "checked_at": "2026-12-05T16:00:17+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://cv7771.com/",
+    "final_url": "https://cv7771.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "",
+      "x_powered_by": "Next.js"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://cv7771.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 1668520402,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.cv789app.com/android/cv789_official_ct2.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.cnbjwe.com/image/web_back/landingPage/2026-03-10/1773159549488&R5BRRFQWQP&1.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

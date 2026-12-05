@@ -1,0 +1,17 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "iamhumanfilm.com",
+    "iamhumanbandot.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "iamhumanfilm.com": "Seed aktif HTTP 200 | favicon mmh3: -1534848946",
+    "iamhumanbandot.pages.dev": "judul_identik == iamhumanfilm.com"
+  },
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

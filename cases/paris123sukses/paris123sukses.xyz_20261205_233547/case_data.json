@@ -1,0 +1,116 @@
+{
+  "seed_domain": "paris123sukses.xyz",
+  "found_at": "2026-12-05T23:35:47+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.82.56",
+      "172.67.196.20"
+    ],
+    "AAAA": [
+      "2606:4700:3034::6815:5238",
+      "2606:4700:3035::ac43:c414"
+    ],
+    "NS": [
+      "darl.ns.cloudflare.com.",
+      "rosa.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-11-07T09:16:26.0Z",
+    "updated": "2026-11-07T09:16:31.0Z",
+    "raw_url": "https://rdap.centralnic.com/xyz/domain/paris123sukses.xyz"
+  },
+  "tls_sans": [
+    "paris123sukses.xyz"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://paris123sukses.xyz/",
+    "final_url": "https://paris123sukses.xyz/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:35:53 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "Pragma": "no-cache",
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-Content-Type-Options": "nosniff",
+      "Content-Security-Policy": "frame-ancestors 'self'",
+      "Vary": "Accept-Encoding",
+      "Set-Cookie": "PHPSESSID=0bd065bb883ad562cec260fccb5b21df; path=/; secure; HttpOnly; SameSite=None",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=It4iCjLYFQ0lQIlrcjmO4xrZlSN3CB7Wz0b56fG2IGORIilKtLyDFC%2FXoL6y5Lj5wuFuaV0c8idO4nP5vI6dEuHh6%2F899DTy9UHVpMXzHNRao9TqY3tzT5zVHwflht2zxc3GFRNd6E6RMyFs2EFCqY0%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a654776fbdc8fd61-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://paris123sukses.xyz/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "2bcf0c9c028b88165d3e8982756eab1762a648dba1257e9af7c50b0ceb3fd8c4",
+    "favicon_mmh3": -150588712,
+    "signals": {
+      "title": "Paris123 - Agen Togel Online Juga Situs Slot Online Terbaik Di Indonesia",
+      "text_length": 2382,
+      "text_excerpt": "Paris123 - Agen Togel Online Juga Situs Slot Online Terbaik Di Indonesia Kontak Kami MEMBER SERVICE Masuk Daftar Home Togel Slot Casino Sport Sabung Arcade Interactive Promosi Event Selamat datang di PARIS123 Togel Home Togel Slot Casino Sport Sabung Arcade Interactive Remember Me Masuk Daftar Sekarang Main di Telegram WAP Pasaran Togel Hot Slot Games HOT HOT HOT HOT HOT HOT HOT Hot Casino Games Sport Matches ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.65 -0.5 -0.71 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.00 0.26 0.00 -0.34 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 1 BET NOW Ipswich Town 0.00 0.26 0.00 -0.34 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.74 0.00 0.68 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 2 BET NOW Hull City 0.00 0.24 0.00 -0.32 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.67 -1.75 -0.73 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -1 -0.79 1 0.73 SPAIN LA LIGA December 6, 2026 — 00:30 WIB Villarreal 0 : 0 BET NOW Real Sociedad 0.25 0.72 -0.25 -0.78 ITALY SERIE A December 6, 2026 — 02:45 WIB Napoli 0 : 0 BET NOW Lecce 1 0.53 -1 -0.59 - No. Tanggal Hari Periode Result Bank Lokal BCA Mandiri BNI BRI CIMB Danamon Permata BJB PANIN OCBC DKI SUMUT BSI NEO JAGO SeaBank DBS NOBU Maybank Sinarmas Mega UOB BluBCA Superbank Allobank E Money & Pulsa QRIS AntarBank Telkomsel Axiata Jenius DANA OVO ShopeePay GOPAY LinkAja Sakuku AstraPay Lain-lain Crypto Currency USDT TENTANG KAMI | BANTUAN | PERATURAN | INFORMASI BANK | HUBUNGI KAMI | KEBIJAKAN PRIVASI | PERSETUJUAN COOKIES Service Status Bar KLIK INI ! Deposit Rata-Rata 1 Menit Withdraw Rata-Rata 3 Menit Member Online 34.522 Member Ketik Di Google PARIS123 © 2015 – 2026                Copyright                PARIS123.\n                All Rights Reserved. WAP Home Promosi Event Chat Statement History Memo Referral Ubah Password Rekening Download App Bet Via Telegram Logout Statement History Memo Referral Ubah Password Rekening Download App Bet Via Telegram Logout",
+      "trackers": {
+        "google_analytics": [
+          "G-GOOGLE"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": [
+          "1106891328632694",
+          "3171583343030648"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "bri",
+        "dana",
+        "deposit",
+        "gopay",
+        "mandiri",
+        "ovo",
+        "qris",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://paris123sukses.xyz/favicon.png",
+      "candidate_links": [
+        "https://opung.link/rtpparis123"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\paris123sukses\\paris123sukses.xyz_20261205_233547\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

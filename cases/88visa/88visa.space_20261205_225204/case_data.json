@@ -1,0 +1,328 @@
+{
+  "seed_domain": "88visa.space",
+  "found_at": "2026-12-06T00:43:18+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.61.212",
+      "172.67.215.101"
+    ],
+    "AAAA": [
+      "2606:4700:3031::ac43:d765",
+      "2606:4700:3036::6815:3dd4"
+    ],
+    "NS": [
+      "candy.ns.cloudflare.com.",
+      "henry.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-09-30T03:45:37.429Z",
+    "updated": "2026-12-05T15:52:08.687Z",
+    "raw_url": "https://rdap.radix.host/rdap/domain/88visa.space"
+  },
+  "tls_sans": [
+    "*.88visa.space",
+    "88visa.space"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://88visa.space/",
+    "final_url": "https://88visa.space/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 17:20:22 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "vary": "Accept-Encoding",
+      "cache-control": "public, s-maxage=86400",
+      "x-cacheable": "1",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "age": "681",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=n%2BD%2BMh8xv9hjVQgCKSqUT6rdcOEz%2FN7je%2F%2F8rZHYPFWDQJFgtxLWEY%2Fv4VJM12ag5Xsy0ktYDxWzEDAiRS%2F9CJwoNLSOjCc7fTpNEunLLLTm5qAc3oid%2FnOZwKtleiSpul3Vhd7Y2ImB3q8%3D\"}]}",
+      "x-cache": "HIT",
+      "x-cache-hits": "1",
+      "set-cookie": "SRVNAME=222; path=/",
+      "cf-cache-status": "DYNAMIC",
+      "content-encoding": "zstd",
+      "Server": "cloudflare",
+      "CF-RAY": "a654b89a6eadf640-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://88visa.space/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "6c263210a1366238f52d772b9abac2f3c5ab9d6c4ccaad001ae85b47d986d9ec",
+    "favicon_mmh3": -1070556023,
+    "signals": {
+      "title": "Situs Judi Online Terpercaya | Bandar Toto Macau | Slot Gacor Sportbook IDNLive - Visabet88",
+      "text_length": 8897,
+      "text_excerpt": "Situs Judi Online Terpercaya | Bandar Toto Macau | Slot Gacor Sportbook IDNLive - Visabet88 Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE Promo arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : Selamat Datang Di Visabet88 agen game online resmi di Indonesia, menawarkan banyak jenis permainan judi seperti sportbook, esport, togel, slots, live casino, tembak ikan, dan minigames terbaru GameCuan Eksklusif hanya di VISABET88, 100% gratis! Buruan main dan menangkan hadiahnya! JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : 22.00 - 00.00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE * noted : Kecuali saat maintenance rutin dari bank Senin - Minggu : OFFLINE JAM 23:00 WIB - 02:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 06:00 WIB Senin - Minggu : OFFLINE JAM 01:30 WIB - 03:30 WIB Senin - Minggu : OFFLINE JAM 23:00 WIB - 01:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 01:00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - sabtu : OFFLINE JAM 23:00 WIB - 03:00 WIB Minggu : OFFLINE JAM 23:00 WIB - 05:00 WIB Online Offline Gangguan Game Kami 804,294,833 06 Dec 2026 Rp.61.000.000 View Hot Match Sepakbola Basket E-Sport LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM PROMO SBO SPORT Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY Game Lainnya IDNLIVE Live Casino Slot Games Golden Ox Dragon Kingdom Eyes of Fire Wild Booster Joker King Temujin Treasures Fishin Reels Juicy Fruits Mysterious Egypt Congo Cash Eye Of The Storm Hot Fiesta Voodoo Magic Emerald King Rainbow Road Hot To Burn Hold And Spin The Hand Of Midas Big Bass Bonanza Jungle Gorilla The Dog House Megaways The Tiger Warrior Street Racer Fu Fu Fu Drago-Jewels of Fortune Pyramid King Money Money Money Starz Megawayz The Book of Tut Three Star Fortune Hot To Burn Dance Party Mysterious Super 7s Release the Kraken Jadwal bank Kalkulator Mix Parlay Link Alternatif Visabet88 Lisensi VISABET88 AGEN SLOT ONLINE TERPERCAYA DI INDONESIA VISABET88 SLOTS | VISABET88 ESPORT | VISABET88 LIVE CASINO | VISABET88 POKER | VISABET88 SPORTSBOOK | VISABET88 TANGKAS | VISABET88 TOGEL | VISABET88 IDNTRADE | VISABET88 IDNRNG | VISABET88 PROMOSI | VISABET88 REFERRAL | Agen Taruhan Online & Situs Judi Online terpercaya resmi aman dengan partner Provider Terbesar & Terkenal di indonesia. Dengan hanya mempunyai 1 Username ID anda sudah bisa memainkan semua permainan taruhan judi online tergacor mulai dari Slot, live casino, game tangkas, idnlive, togel, tembak ikan, taruhan esport dan judi sportbook yang pastinya seru dan menyenangkan. Maka anda tidak perlu ragu lagi untuk bergabung dan bermain bersama kami situs bandar online terpercaya yang akan 100% membayar berapapun kemenangan anda. Visabet88 berkomitmen memberikan kenyamanan dan keamanan sebagai prioritas utama yang di unggulkan kepada member kami. Visabet88 menggunakan server gacor terbaru dengan sistem enkripsi terbaik sehingga kerahasiaan data setiap member akan dijamin aman 100% . Customer service Visabet88 ramah dan interaktif tersedia melayani selama 24/7 hadir menemani dengan solusi permasalahan seputar akses permainan. Slot Gacor Terpercaya Visabet88 dengan RTP Tertinggi Visabet88 juga merupakan situs bandar online sudah terbukti dengan menghadirkan berbagai macam games slot dari berbagai provider ternama di dunia yang sudah dikenal luas oleh pemain indonesia tentunya. Visabet88 menyediakan berbagai game menarik ada lebih dari ratusan jenis permainan slot online sensasional yang tidak akan membuat anda bosan bermain dengan Slot Gacor Terbaru dengan tingkat RTP Slot Gacor Visabet88 tertinggi di indonesia. Bahkan ada beberapa pilihan jenis slot yang mencapai RTP Slot Gacor tertinggi hingga 97.7%, untuk partner exclusive provider. IDNSlot Merupakan provider partner terbaik yang sudah menghadirkan ratusan games slot online Indonesia yang mampu memberikan kemenangan terbesar kepada player. dan juga Idnslot mampu menghadirkan berbagai macam games Slot Gacor Terpercaya yang fokus pada tampilan grafis yang sangat menarik dan interaktif dimana memiliki nilai RTP Slot Terbaru tertinggi 96.28 - 98,80%, di mana semua permainan yang ada di provider ini di berikan nama permainan yang berasal dari Indonesia Banget! permainan yang sensasional adalah : Power of Odin, Sugar Mania, Kutukan Medusa, Naga Emas, Medusa Multiplier, Poker Mania. Pragmatic Play merupakan permainan slot ternama yang sudah menghadirkan sekian banyaknya permainan Agen Slot Gacor Online terbaik yang mampu memberikan kemenangan terbesar kepada player yang dimana memiliki nilai RTP Slot yang cukup tinggi di rata - rata 96.12 - 98.90%. berikut game slot RTP tertinggi di antaranya adalah : Gates Of Olympus, Starlight Princess, Sweet Bonanza, Sugar Rush, Sweet Bonanza, Power Of Thor, 5 Lions Megaways, Aztec Gems. PGsoft merupakan permainan slot perbedaan yang membuat perbedaan ini menampilkan grafis permainan yang baik, efek suara unik, dan tampilan animasi yang tidak kalah menariknya dari permainan yang lain dan tidak pernah berhenti memberikan kemenangan sensasional yang dimana juga memiliki nilai RTP Slot Gacor Terupdate yang juga tinggi di rata rata 96.60 - 98.89%. Berikut games slot yang popular oleh masyarakat indonesia adalah : Mahjong Ways, Mahjong Ways 2, Treasures of Aztec, Queen of Bounty, Captain's Bounty, Lucky Neko, Wild Bandito. Harbanero menciptakan permainan slot yang populer di semua pasar game slot. dimana permainan slots ini yang mudah untuk di akses dan dimenangkan dengan nilai pasangan yang sangat rendah. Permainan Slot Gacor Terkini habanero ini juga memiliki tingkat kemenangan Jackpot Maxwin dengan RTP yang cukup tinggi di rata - rata 95.65 - 98.30%, dengan begitu permainan slots ini juga menjadi incaran para permain : Dragon Tiger Gate, Soju Bomb, Tuk Tuk Thailand, Taiko Beats, Totem Towers. Dan masih banyak Permainan di Slot Gacor Terupdate Sensasional lainnya dengan RTP Slot terpercaya yang tinggi dan juga tidak kalah gacor sensasional seperti Microgaming, CQ9, Playtech, RTG, Spadegaming, Booming, Betsoft, Red Tiger, JDB, TTG, Play n GO, Gameplay. Big Gaming, AllWaySpin, Playson, GameART, Joker123, Skywind. KLIK DISINI! RTP Visabet88 Zona Visabet88 Whatsapp Visabet88 Telegram Visabet88 Copyright © - VISABET. Seluruh hak cipta dilindungi Login Anggota Username Kata Sandi Lupa Kata Sandi? Daftar Chat with us , powered by LiveChat",
+      "trackers": {
+        "google_analytics": [
+          "G-V3KF10HVTP"
+        ],
+        "google_tag_manager": [
+          "GTM-M3K8CV3N"
+        ],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://apk.spvbo.com/visabet88.apk"
+      ],
+      "keywords_found": [
+        "gacor",
+        "habanero",
+        "link alternatif",
+        "maxwin",
+        "pragmatic",
+        "rtp",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/visabet88/img/logo/favicon.webp?v=1.0",
+      "candidate_links": [
+        "https://88visa.space/page/link-alternatif",
+        "https://88visa.space/register",
+        "https://visabet88indo.net"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://88visa.space/link-alternatif",
+      "final_url": "https://88visa.space/home",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 15:52:11 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cnmL1fgFz0zH46khWwHlk8vQi0%2FrM6%2BiSQWmko7VRJsDe%2Bh5m0cE3eH8HBOVFXsDcWjkSETDlWyUmEUnwO92QC1u1zpUfoADd%2Bso%2FDa7%2Fqe29EMooE6TJ0zqM%2BgCusPg1hxOHqgo%2BWZ6tQ8%3D\"}]}",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "cf-cache-status": "DYNAMIC",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a654376d6f60fdc1-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://88visa.space/link-alternatif",
+          "status": 302
+        },
+        {
+          "url": "https://88visa.space/home",
+          "status": 200
+        }
+      ],
+      "content_sha256": "75bd981fe3069dd0c3476da3d553cbbfd6fd8eb9a526d75bb6081d3e0c4e9f51",
+      "favicon_mmh3": -1070556023,
+      "signals": {
+        "title": "Situs Judi Online Terpercaya | Bandar Toto Macau | Slot Gacor Sportbook IDNLive - Visabet88",
+        "text_length": 9037,
+        "text_excerpt": "Situs Judi Online Terpercaya | Bandar Toto Macau | Slot Gacor Sportbook IDNLive - Visabet88 Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE Promo arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : Selamat Datang Di Visabet88 agen game online resmi di Indonesia, menawarkan banyak jenis permainan judi seperti sportbook, esport, togel, slots, live casino, tembak ikan, dan minigames terbaru GameCuan Eksklusif hanya di VISABET88, 100% gratis! Buruan main dan menangkan hadiahnya! JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : 22.00 - 00.00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE * noted : Kecuali saat maintenance rutin dari bank Senin - Minggu : OFFLINE JAM 23:00 WIB - 02:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 06:00 WIB Senin - Minggu : OFFLINE JAM 01:30 WIB - 03:30 WIB Senin - Minggu : OFFLINE JAM 23:00 WIB - 01:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 01:00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - sabtu : OFFLINE JAM 23:00 WIB - 03:00 WIB Minggu : OFFLINE JAM 23:00 WIB - 05:00 WIB Online Offline Gangguan Game Kami 800,920,441 05 Dec 2026 Rp.66.000.000 View Hot Match Sepakbola Basket E-Sport LIGUE 1 PRANCIS 05/12, 11:15 PM Lille VS Auxerre FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 2.50 1.02 Di Bawah 2.50 -1.13 PLAY LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM PROMO SBO SPORT Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY Game Lainnya IDNLIVE Live Casino Slot Games Golden Ox Dragon Kingdom Eyes of Fire Wild Booster Joker King Temujin Treasures Fishin Reels Juicy Fruits Mysterious Egypt Congo Cash Eye Of The Storm Hot Fiesta Voodoo Magic Emerald King Rainbow Road Hot To Burn Hold And Spin The Hand Of Midas Big Bass Bonanza Jungle Gorilla The Dog House Megaways The Tiger Warrior Street Racer Fu Fu Fu Drago-Jewels of Fortune Pyramid King Money Money Money Starz Megawayz The Book of Tut Three Star Fortune Hot To Burn Dance Party Mysterious Super 7s Release the Kraken Jadwal bank Kalkulator Mix Parlay Link Alternatif Visabet88 Lisensi VISABET88 AGEN SLOT ONLINE TERPERCAYA DI INDONESIA VISABET88 SLOTS | VISABET88 ESPORT | VISABET88 LIVE CASINO | VISABET88 POKER | VISABET88 SPORTSBOOK | VISABET88 TANGKAS | VISABET88 TOGEL | VISABET88 IDNTRADE | VISABET88 IDNRNG | VISABET88 PROMOSI | VISABET88 REFERRAL | Agen Taruhan Online & Situs Judi Online terpercaya resmi aman dengan partner Provider Terbesar & Terkenal di indonesia. Dengan hanya mempunyai 1 Username ID anda sudah bisa memainkan semua permainan taruhan judi online tergacor mulai dari Slot, live casino, game tangkas, idnlive, togel, tembak ikan, taruhan esport dan judi sportbook yang pastinya seru dan menyenangkan. Maka anda tidak perlu ragu lagi untuk bergabung dan bermain bersama kami situs bandar online terpercaya yang akan 100% membayar berapapun kemenangan anda. Visabet88 berkomitmen memberikan kenyamanan dan keamanan sebagai prioritas utama yang di unggulkan kepada member kami. Visabet88 menggunakan server gacor terbaru dengan sistem enkripsi terbaik sehingga kerahasiaan data setiap member akan dijamin aman 100% . Customer service Visabet88 ramah dan interaktif tersedia melayani selama 24/7 hadir menemani dengan solusi permasalahan seputar akses permainan. Slot Gacor Terpercaya Visabet88 dengan RTP Tertinggi Visabet88 juga merupakan situs bandar online sudah terbukti dengan menghadirkan berbagai macam games slot dari berbagai provider ternama di dunia yang sudah dikenal luas oleh pemain indonesia tentunya. Visabet88 menyediakan berbagai game menarik ada lebih dari ratusan jenis permainan slot online sensasional yang tidak akan membuat anda bosan bermain dengan Slot Gacor Terbaru dengan tingkat RTP Slot Gacor Visabet88 tertinggi di indonesia. Bahkan ada beberapa pilihan jenis slot yang mencapai RTP Slot Gacor tertinggi hingga 97.7%, untuk partner exclusive provider. IDNSlot Merupakan provider partner terbaik yang sudah menghadirkan ratusan games slot online Indonesia yang mampu memberikan kemenangan terbesar kepada player. dan juga Idnslot mampu menghadirkan berbagai macam games Slot Gacor Terpercaya yang fokus pada tampilan grafis yang sangat menarik dan interaktif dimana memiliki nilai RTP Slot Terbaru tertinggi 96.28 - 98,80%, di mana semua permainan yang ada di provider ini di berikan nama permainan yang berasal dari Indonesia Banget! permainan yang sensasional adalah : Power of Odin, Sugar Mania, Kutukan Medusa, Naga Emas, Medusa Multiplier, Poker Mania. Pragmatic Play merupakan permainan slot ternama yang sudah menghadirkan sekian banyaknya permainan Agen Slot Gacor Online terbaik yang mampu memberikan kemenangan terbesar kepada player yang dimana memiliki nilai RTP Slot yang cukup tinggi di rata - rata 96.12 - 98.90%. berikut game slot RTP tertinggi di antaranya adalah : Gates Of Olympus, Starlight Princess, Sweet Bonanza, Sugar Rush, Sweet Bonanza, Power Of Thor, 5 Lions Megaways, Aztec Gems. PGsoft merupakan permainan slot perbedaan yang membuat perbedaan ini menampilkan grafis permainan yang baik, efek suara unik, dan tampilan animasi yang tidak kalah menariknya dari permainan yang lain dan tidak pernah berhenti memberikan kemenangan sensasional yang dimana juga memiliki nilai RTP Slot Gacor Terupdate yang juga tinggi di rata rata 96.60 - 98.89%. Berikut games slot yang popular oleh masyarakat indonesia adalah : Mahjong Ways, Mahjong Ways 2, Treasures of Aztec, Queen of Bounty, Captain's Bounty, Lucky Neko, Wild Bandito. Harbanero menciptakan permainan slot yang populer di semua pasar game slot. dimana permainan slots ini yang mudah untuk di akses dan dimenangkan dengan nilai pasangan yang sangat rendah. Permainan Slot Gacor Terkini habanero ini juga memiliki tingkat kemenangan Jackpot Maxwin dengan RTP yang cukup tinggi di rata - rata 95.65 - 98.30%, dengan begitu permainan slots ini juga menjadi incaran para permain : Dragon Tiger Gate, Soju Bomb, Tuk Tuk Thailand, Taiko Beats, Totem Towers. Dan masih banyak Permainan di Slot Gacor Terupdate Sensasional lainnya dengan RTP Slot terpercaya yang tinggi dan juga tidak kalah gacor sensasional seperti Microgaming, CQ9, Playtech, RTG, Spadegaming, Booming, Betsoft, Red Tiger, JDB, TTG, Play n GO, Gameplay. Big Gaming, AllWaySpin, Playson, GameART, Joker123, Skywind. KLIK DISINI! RTP Visabet88 Zona Visabet88 Whatsapp Visabet88 Telegram Visabet88 Copyright © - VISABET. Seluruh hak cipta dilindungi Login Anggota Username Kata Sandi Lupa Kata Sandi? Daftar Chat with us , powered by LiveChat",
+        "trackers": {
+          "google_analytics": [
+            "G-V3KF10HVTP"
+          ],
+          "google_tag_manager": [
+            "GTM-M3K8CV3N"
+          ],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://apk.spvbo.com/visabet88.apk"
+        ],
+        "keywords_found": [
+          "gacor",
+          "habanero",
+          "link alternatif",
+          "maxwin",
+          "pragmatic",
+          "rtp",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/visabet88/img/logo/favicon.webp?v=1.0",
+        "candidate_links": [
+          "https://88visa.space/page/link-alternatif",
+          "https://88visa.space/register",
+          "https://visabet88indo.net"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://88visa.space/deposit",
+      "final_url": "https://88visa.space/home",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 15:52:16 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=weEuYzgpXdhOWiK6aZyQJYBR83XZ5IkS0QQ26osWDf8gzXLQuGlH0gEnPdtcmpTxx95PxKCOZDN6EdFAn7RCwITGNGKg8%2FcWOt%2BOCoD9o5xnkMgSYscRBPVHdP%2FYs7vkNmq3JjRyVpc22FA%3D\"}]}",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "cf-cache-status": "DYNAMIC",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a65437899bd25f70-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://88visa.space/deposit",
+          "status": 302
+        },
+        {
+          "url": "https://88visa.space/home",
+          "status": 200
+        }
+      ],
+      "content_sha256": "1331392894a49774485176b61d6967fdde48ea1f2716f6b7e90e1b611288fbfa",
+      "favicon_mmh3": -1070556023,
+      "signals": {
+        "title": "Situs Judi Online Terpercaya | Bandar Toto Macau | Slot Gacor Sportbook IDNLive - Visabet88",
+        "text_length": 9037,
+        "text_excerpt": "Situs Judi Online Terpercaya | Bandar Toto Macau | Slot Gacor Sportbook IDNLive - Visabet88 Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE Promo arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : Selamat Datang Di Visabet88 agen game online resmi di Indonesia, menawarkan banyak jenis permainan judi seperti sportbook, esport, togel, slots, live casino, tembak ikan, dan minigames terbaru GameCuan Eksklusif hanya di VISABET88, 100% gratis! Buruan main dan menangkan hadiahnya! JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : 22.00 - 00.00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE * noted : Kecuali saat maintenance rutin dari bank Senin - Minggu : OFFLINE JAM 23:00 WIB - 02:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 06:00 WIB Senin - Minggu : OFFLINE JAM 01:30 WIB - 03:30 WIB Senin - Minggu : OFFLINE JAM 23:00 WIB - 01:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 01:00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - sabtu : OFFLINE JAM 23:00 WIB - 03:00 WIB Minggu : OFFLINE JAM 23:00 WIB - 05:00 WIB Online Offline Gangguan Game Kami 800,920,441 05 Dec 2026 Rp.66.000.000 View Hot Match Sepakbola Basket E-Sport LIGUE 1 PRANCIS 05/12, 11:15 PM Lille VS Auxerre FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 2.50 1.02 Di Bawah 2.50 -1.13 PLAY LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM PROMO SBO SPORT Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY Game Lainnya IDNLIVE Live Casino Slot Games Golden Ox Dragon Kingdom Eyes of Fire Wild Booster Joker King Temujin Treasures Fishin Reels Juicy Fruits Mysterious Egypt Congo Cash Eye Of The Storm Hot Fiesta Voodoo Magic Emerald King Rainbow Road Hot To Burn Hold And Spin The Hand Of Midas Big Bass Bonanza Jungle Gorilla The Dog House Megaways The Tiger Warrior Street Racer Fu Fu Fu Drago-Jewels of Fortune Pyramid King Money Money Money Starz Megawayz The Book of Tut Three Star Fortune Hot To Burn Dance Party Mysterious Super 7s Release the Kraken Jadwal bank Kalkulator Mix Parlay Link Alternatif Visabet88 Lisensi VISABET88 AGEN SLOT ONLINE TERPERCAYA DI INDONESIA VISABET88 SLOTS | VISABET88 ESPORT | VISABET88 LIVE CASINO | VISABET88 POKER | VISABET88 SPORTSBOOK | VISABET88 TANGKAS | VISABET88 TOGEL | VISABET88 IDNTRADE | VISABET88 IDNRNG | VISABET88 PROMOSI | VISABET88 REFERRAL | Agen Taruhan Online & Situs Judi Online terpercaya resmi aman dengan partner Provider Terbesar & Terkenal di indonesia. Dengan hanya mempunyai 1 Username ID anda sudah bisa memainkan semua permainan taruhan judi online tergacor mulai dari Slot, live casino, game tangkas, idnlive, togel, tembak ikan, taruhan esport dan judi sportbook yang pastinya seru dan menyenangkan. Maka anda tidak perlu ragu lagi untuk bergabung dan bermain bersama kami situs bandar online terpercaya yang akan 100% membayar berapapun kemenangan anda. Visabet88 berkomitmen memberikan kenyamanan dan keamanan sebagai prioritas utama yang di unggulkan kepada member kami. Visabet88 menggunakan server gacor terbaru dengan sistem enkripsi terbaik sehingga kerahasiaan data setiap member akan dijamin aman 100% . Customer service Visabet88 ramah dan interaktif tersedia melayani selama 24/7 hadir menemani dengan solusi permasalahan seputar akses permainan. Slot Gacor Terpercaya Visabet88 dengan RTP Tertinggi Visabet88 juga merupakan situs bandar online sudah terbukti dengan menghadirkan berbagai macam games slot dari berbagai provider ternama di dunia yang sudah dikenal luas oleh pemain indonesia tentunya. Visabet88 menyediakan berbagai game menarik ada lebih dari ratusan jenis permainan slot online sensasional yang tidak akan membuat anda bosan bermain dengan Slot Gacor Terbaru dengan tingkat RTP Slot Gacor Visabet88 tertinggi di indonesia. Bahkan ada beberapa pilihan jenis slot yang mencapai RTP Slot Gacor tertinggi hingga 97.7%, untuk partner exclusive provider. IDNSlot Merupakan provider partner terbaik yang sudah menghadirkan ratusan games slot online Indonesia yang mampu memberikan kemenangan terbesar kepada player. dan juga Idnslot mampu menghadirkan berbagai macam games Slot Gacor Terpercaya yang fokus pada tampilan grafis yang sangat menarik dan interaktif dimana memiliki nilai RTP Slot Terbaru tertinggi 96.28 - 98,80%, di mana semua permainan yang ada di provider ini di berikan nama permainan yang berasal dari Indonesia Banget! permainan yang sensasional adalah : Power of Odin, Sugar Mania, Kutukan Medusa, Naga Emas, Medusa Multiplier, Poker Mania. Pragmatic Play merupakan permainan slot ternama yang sudah menghadirkan sekian banyaknya permainan Agen Slot Gacor Online terbaik yang mampu memberikan kemenangan terbesar kepada player yang dimana memiliki nilai RTP Slot yang cukup tinggi di rata - rata 96.12 - 98.90%. berikut game slot RTP tertinggi di antaranya adalah : Gates Of Olympus, Starlight Princess, Sweet Bonanza, Sugar Rush, Sweet Bonanza, Power Of Thor, 5 Lions Megaways, Aztec Gems. PGsoft merupakan permainan slot perbedaan yang membuat perbedaan ini menampilkan grafis permainan yang baik, efek suara unik, dan tampilan animasi yang tidak kalah menariknya dari permainan yang lain dan tidak pernah berhenti memberikan kemenangan sensasional yang dimana juga memiliki nilai RTP Slot Gacor Terupdate yang juga tinggi di rata rata 96.60 - 98.89%. Berikut games slot yang popular oleh masyarakat indonesia adalah : Mahjong Ways, Mahjong Ways 2, Treasures of Aztec, Queen of Bounty, Captain's Bounty, Lucky Neko, Wild Bandito. Harbanero menciptakan permainan slot yang populer di semua pasar game slot. dimana permainan slots ini yang mudah untuk di akses dan dimenangkan dengan nilai pasangan yang sangat rendah. Permainan Slot Gacor Terkini habanero ini juga memiliki tingkat kemenangan Jackpot Maxwin dengan RTP yang cukup tinggi di rata - rata 95.65 - 98.30%, dengan begitu permainan slots ini juga menjadi incaran para permain : Dragon Tiger Gate, Soju Bomb, Tuk Tuk Thailand, Taiko Beats, Totem Towers. Dan masih banyak Permainan di Slot Gacor Terupdate Sensasional lainnya dengan RTP Slot terpercaya yang tinggi dan juga tidak kalah gacor sensasional seperti Microgaming, CQ9, Playtech, RTG, Spadegaming, Booming, Betsoft, Red Tiger, JDB, TTG, Play n GO, Gameplay. Big Gaming, AllWaySpin, Playson, GameART, Joker123, Skywind. KLIK DISINI! RTP Visabet88 Zona Visabet88 Whatsapp Visabet88 Telegram Visabet88 Copyright © - VISABET. Seluruh hak cipta dilindungi Login Anggota Username Kata Sandi Lupa Kata Sandi? Daftar Chat with us , powered by LiveChat",
+        "trackers": {
+          "google_analytics": [
+            "G-V3KF10HVTP"
+          ],
+          "google_tag_manager": [
+            "GTM-M3K8CV3N"
+          ],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://apk.spvbo.com/visabet88.apk"
+        ],
+        "keywords_found": [
+          "gacor",
+          "habanero",
+          "link alternatif",
+          "maxwin",
+          "pragmatic",
+          "rtp",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/visabet88/img/logo/favicon.webp?v=1.0",
+        "candidate_links": [
+          "https://88visa.space/page/link-alternatif",
+          "https://88visa.space/register",
+          "https://visabet88indo.net"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\88visa\\88visa.space_20261205_225204\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\88visa\\88visa.space_20261205_225204\\screenshots\\slots_judol_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\88visa\\88visa.space_20261205_225204\\screenshots\\link_alternatif_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\88visa\\88visa.space_20261205_225204\\screenshots\\deposit_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\88visa\\88visa.space_20261205_225204\\screenshots\\mirror_visa88zeus_ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut 'Situs Judi Online Terpercaya', 'Bandar Toto Macau', 'Slot Gacor', dan daftar permainan taruhan seperti sportbook, togel, live casino, tembak ikan, serta menyebut RTP slot hingga 97.7%.\", \"verbatim_quotes\": [\"Situs Judi Online Terpercaya | Bandar Toto Macau | Slot Gacor Sportbook IDNLive - Visabet88\", \"Selamat Datang Di Visabet88 agen game online resmi di Indonesia, menawarkan banyak jenis permainan judi seperti sportbook, esport, togel, slots, live casino, tembak ikan, dan minigames terbaru\", \"Slot Gacor Terpercaya Visabet88 dengan RTP Tertinggi\", \"Bahkan ada beberapa pilihan jenis slot yang mencapai RTP Slot Gacor tertinggi hingga 97.7%, untuk partner exclusive provider.\", \"situs bandar online terpercaya yang akan 100% membayar berapapun kemenangan anda\"], \"judol_elements\": {\"promo_keywords\": [\"Slot Gacor\", \"link alternatif\", \"maxwin\", \"pragmatic\", \"rtp\", \"togel\", \"habanero\"], \"rtp_mentions\": [\"RTP Slot Gacor tertinggi hingga 97.7%\", \"RTP Slot Terbaru tertinggi 96.28 - 98,80%\", \"RTP Slot yang cukup tinggi di rata - rata 96.12 - 98.90%\", \"RTP Slot Gacor Terupdate yang juga tinggi di rata rata 96.60 - 98.89%\", \"RTP yang cukup tinggi di rata - rata 95.65 - 98.30%\"], \"togel_markets\": [\"Toto Macau\"], \"deposit_wd_cues\": [\"JADWAL BANK OFFLINE\", \"Kalkulator Mix Parlay\", \"Jadwal bank\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"Jadwal bank offline Senin - Minggu dengan jam offline bervariasi (mis. 22.00 - 00.00 WIB, 23:00 WIB - 02:00 WIB)\", \"account_name\": \"\", \"notes\": \"Tidak ada nomor rekening spesifik yang disebutkan di teks\"}], \"legal_claims\": [\"agen game online resmi di Indonesia\", \"situs bandar online terpercaya\", \"Lisensi VISABET88\"], \"dossier_summary_id\": \"Visabet88 (88visa.space) memposisikan diri sebagai situs judi online terpercaya dan bandar Toto Macau dengan slot gacor. Situs menawarkan sportbook, esport, togel, slots, live casino, tembak ikan, dan minigames, serta mengklaim RTP slot hingga 97.7%. Tersedia jadwal bank offline dan tautan unduh APK di https://apk.spvbo.com/visabet88.apk. Situs mengklaim sebagai agen resmi di Indonesia dan menjamin pembayaran 100% kemenangan.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut 'Situs Judi Online Terpercaya', 'Bandar Toto Macau', 'Slot Gacor', dan daftar permainan taruhan seperti sportbook, togel, live casino, tembak ikan, serta menyebut RTP slot hingga 97.7%.",
+      "verbatim_quotes": [
+        "Situs Judi Online Terpercaya | Bandar Toto Macau | Slot Gacor Sportbook IDNLive - Visabet88",
+        "Selamat Datang Di Visabet88 agen game online resmi di Indonesia, menawarkan banyak jenis permainan judi seperti sportbook, esport, togel, slots, live casino, tembak ikan, dan minigames terbaru",
+        "Slot Gacor Terpercaya Visabet88 dengan RTP Tertinggi",
+        "Bahkan ada beberapa pilihan jenis slot yang mencapai RTP Slot Gacor tertinggi hingga 97.7%, untuk partner exclusive provider.",
+        "situs bandar online terpercaya yang akan 100% membayar berapapun kemenangan anda"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Slot Gacor",
+          "link alternatif",
+          "maxwin",
+          "pragmatic",
+          "rtp",
+          "togel",
+          "habanero"
+        ],
+        "rtp_mentions": [
+          "RTP Slot Gacor tertinggi hingga 97.7%",
+          "RTP Slot Terbaru tertinggi 96.28 - 98,80%",
+          "RTP Slot yang cukup tinggi di rata - rata 96.12 - 98.90%",
+          "RTP Slot Gacor Terupdate yang juga tinggi di rata rata 96.60 - 98.89%",
+          "RTP yang cukup tinggi di rata - rata 95.65 - 98.30%"
+        ],
+        "togel_markets": [
+          "Toto Macau"
+        ],
+        "deposit_wd_cues": [
+          "JADWAL BANK OFFLINE",
+          "Kalkulator Mix Parlay",
+          "Jadwal bank"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "Jadwal bank offline Senin - Minggu dengan jam offline bervariasi (mis. 22.00 - 00.00 WIB, 23:00 WIB - 02:00 WIB)",
+          "account_name": "",
+          "notes": "Tidak ada nomor rekening spesifik yang disebutkan di teks"
+        }
+      ],
+      "legal_claims": [
+        "agen game online resmi di Indonesia",
+        "situs bandar online terpercaya",
+        "Lisensi VISABET88"
+      ],
+      "dossier_summary_id": "Visabet88 (88visa.space) memposisikan diri sebagai situs judi online terpercaya dan bandar Toto Macau dengan slot gacor. Situs menawarkan sportbook, esport, togel, slots, live casino, tembak ikan, dan minigames, serta mengklaim RTP slot hingga 97.7%. Tersedia jadwal bank offline dan tautan unduh APK di https://apk.spvbo.com/visabet88.apk. Situs mengklaim sebagai agen resmi di Indonesia dan menjamin pembayaran 100% kemenangan."
+    },
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3338,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 4052
+    },
+    "timestamp": "2026-12-06T00:21:08+07:00"
+  },
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

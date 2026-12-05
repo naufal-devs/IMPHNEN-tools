@@ -1,0 +1,91 @@
+{
+  "seed_domain": "663id.com",
+  "found_at": "2026-12-05T23:42:33+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.12.2",
+      "104.18.13.2"
+    ],
+    "AAAA": [
+      "2606:4700::6812:c02",
+      "2606:4700::6812:d02"
+    ],
+    "NS": [
+      "adele.ns.cloudflare.com.",
+      "walt.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Realtime Register B.V.",
+    "abuse_email": "rtr-security-threats@realtimeregister.com",
+    "created": "2026-08-09T06:48:04Z",
+    "updated": "2026-12-05T16:42:28Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/663id.com"
+  },
+  "tls_sans": [
+    "663id.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://663id.com/",
+    "final_url": "https://663id.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:42:41 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Last-Modified": "Thu, 13 Aug 2026 16:08:50 GMT",
+      "vary": "accept-encoding",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+      "Access-Control-Allow-Headers": "DNT,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range",
+      "Access-Control-Expose-Headers": "Content-Length,Content-Range",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "gzip",
+      "CF-RAY": "a654816bf839a458-CGK"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://663id.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "a396fc32a9be755e585be767bf69c5744486c0b1ee51dbfaf28d9c8101e490eb",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "663ID.COM",
+      "text_length": 9,
+      "text_excerpt": "663ID.COM",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://663id.com/static/image/logo-loading.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\663id\\663id.com_20261205_234233\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

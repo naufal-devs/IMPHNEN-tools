@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "arenadebatalla.com",
+    "arenadebatalla-com.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "arenadebatalla.com": "Seed aktif HTTP 200 | favicon mmh3: 210580900",
+    "arenadebatalla-com.pages.dev": "judul_identik == arenadebatalla.com"
+  }
+}

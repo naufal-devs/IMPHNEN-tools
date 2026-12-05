@@ -1,0 +1,18 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "topbola16.site",
+    "login.topbola17.com"
+  ],
+  "cluster_domain_details": {
+    "topbola16.site": "Seed aktif HTTP 200 | google_analytics: G-VS784E6NH3; meta_pixel: 2045433276281851 | favicon mmh3: -929131577",
+    "login.topbola17.com": "Tautan domain tersemat langsung di beranda topbola16.site"
+  },
+  "legal_claims": [
+    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

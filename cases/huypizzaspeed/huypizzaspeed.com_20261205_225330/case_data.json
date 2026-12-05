@@ -1,0 +1,187 @@
+{
+  "seed_domain": "huypizzaspeed.com",
+  "found_at": "2026-12-06T01:04:06+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.36.158",
+      "172.67.196.123"
+    ],
+    "AAAA": [
+      "2606:4700:3031::ac43:c47b",
+      "2606:4700:3037::6815:249e"
+    ],
+    "NS": [
+      "beau.ns.cloudflare.com.",
+      "selah.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2024-10-01T20:08:08Z",
+    "updated": "2026-12-05T15:53:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/huypizzaspeed.com"
+  },
+  "tls_sans": [
+    "*.huypizzaspeed.com",
+    "huypizzaspeed.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://huypizzaspeed.com/",
+    "final_url": "http://www.huypizzaspeed.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 18:04:56 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Last-Modified": "Sat, 28 Nov 2026 05:10:44 GMT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HOwjj2brjWzsLcVOAuEY9FqwoQD7aDSLtaOi6gCdut9A53jOyehkfg7Bqo94m1J07HJvrhwD%2BIRfpZlNCTDZ6Si7a1vdzAw9d%2Bj%2Bv8q%2FVmgY8oN%2B%2FxywbMDVnjLtUlVd3U9MLDuYeDrQfcM2xArhp%2FV3Yms%3D\"}]}",
+      "Vary": "Accept-Encoding",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a654f9e56906a8d9-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://huypizzaspeed.com/",
+        "status": 301
+      },
+      {
+        "url": "http://www.huypizzaspeed.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "8141aabfbc02b51c5572df5f4bd02a702c62f007e680f5cc4d39ac92c38438a3",
+    "favicon_mmh3": 1300569071,
+    "signals": {
+      "title": "GACOR66: Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin Hari Ini",
+      "text_length": 6970,
+      "text_excerpt": "GACOR66: Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin Hari Ini ENGLISH ENGLISH BHS INDONESIA INDONESIAN íêµ­ì´ KOREAN ä¸­æ CHINESE æ¥æ¬èª JAPANESE à¹à¸à¸¢ THAI áá¼ááºáá¬áá¬ BURMESE áááááá¶áá¶ KHMER à¤¹à¤¿à¤¨à¥à¤¦à¥ HINDI à®¤à®®à®¿à®´à¯ TAMIL à°¤à±à°²à±à°à± TELUGU Tiáº¿ng Viá»t VIETNAMESE à¦¬à¦¾à¦à¦²à¦¾à¦¦à§à¦¶à§ BENGALI PortuguÃªs PORTUGESE Masuk Daftar Ã Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . Ã MASUK Nama Pengguna Kata Sandi Lupa Kata Sandi? Lupa Kata Sandi? Belum punya akun? Daftar Sekarang Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker E-Sports Sabung Ayam Promosi 1 2 3 4 5 1 2 1 2 3 4 5 6 7 1 2 1 2 3 1 2 3 4 5 1 2 1 2 3 4 5 6 7 1 2 1 2 3 1 2 3 4 5 1 2 3 4 5 6 7 Pemberitahuan Welcome to Gacor66 Situs Judi Slot Online Terpercaya Pemeliharaan Terjadwal: AdvantPlay Mini Game pada \n17-Agt-2025 dari 20.01.34 sampai 09-Agt-2026 10.59.59. Selama waktu ini,\n AdvantPlay Mini Game permainan tidak akan tersedia. Kami memohon maaf \natas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: Fairbet pada 14-Jan-2025 \ndari 12.00.00 sampai 01-Jan-2026 00.00.00. Selama waktu ini, Fairbet \npermainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan \nyang mungkin ditimbulkan. Pemeliharaan Terjadwal: 9Gaming pada 28-Jul-2024 \ndari 00.00.00 sampai 28-Jul-2030 00.00.00. Selama waktu ini, 9Gaming \npermainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan \nyang mungkin ditimbulkan. Welcome to Gacor66 Situs Judi Slot Online Terpercaya Pemeliharaan\n Terjadwal: AdvantPlay Mini Game pada 17-Agt-2025 dari 20.01.34 sampai \n09-Agt-2026 10.59.59. Selama waktu ini, AdvantPlay Mini Game permainan \ntidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin\n ditimbulkan. Pemeliharaan Terjadwal: \nFairbet pada 14-Jan-2025 dari 12.00.00 sampai 01-Jan-2026 00.00.00. \nSelama waktu ini, Fairbet permainan tidak akan tersedia. Kami memohon \nmaaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan\n Terjadwal: 9Gaming pada 28-Jul-2024 dari 00.00.00 sampai 28-Jul-2030 \n00.00.00. Selama waktu ini, 9Gaming permainan tidak akan tersedia. Kami \nmemohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sel, 09-Des-2025 13.22.56 Jackpot Play IDR 9.554.418.156 Game Populer MAIN Gates of Olympus Super Scatter MAIN Mahjong Ways MAIN Mahjong Wins 3 â Black Scatter MAIN Wukong - Black Scatter MAIN Wild Beans MAIN Bang Gacor 1000 MAIN Poker Win MAIN Fortune Gems MAIN Mahjong Ways 2 MAIN Gates of Gatot Kaca Super Scatter MAIN Tokyo Drift Nitro MAIN Lucky Twins Nexus MAIN Laughing Buddha Nexus MAIN Nexus The Crypt MAIN Candy Rush Wilds MAIN Nexus Blood & Shadow MAIN DJ Neko MAIN Lucky Lucky Nexus MAIN LE COWBOY MAIN Wild Bounty Showdown Video Slots Popular PEMENANG MESIN SLOT dila1****1 IDR 6,857,650.00 Wild West Gold m****n IDR 5,022,300.00 Starlight Princessâ¢ 1000 dila1****1 IDR 3,896,200.00 Sugar Rush 1000 d****y IDR 3,834,000.00 Gates of Olympus 1000 din****0 IDR 3,619,000.00 Wild West Gold din****0 IDR 3,596,000.00 Wild West Gold din****0 IDR 2,913,750.00 Wild West Gold dila1****1 IDR 2,688,000.00 Sugar Rush 1000 sangk****8 IDR 2,345,850.00 Gates of Olympus Super Scatter d****y IDR 74,142,000.00 Gates of Olympus 1000 COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis Gacor66 App Nikmati berbagai permainan dalam satu genggaman Gacor66 App Panduan instalasi Pindai kode QR untuk Unduh Android APK Ã Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh Gacor66 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. Tentang Gacor66 Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Â©2026 Gacor66. Hak cipta dilindungi | 18+ y GACOR66: Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin Hari Ini Gacor66 adalah \n platform slot gacor terpercaya yang menghadirkan berbagai pilihan permainan slot777 dari provider ternama dengan sistem yang stabil, aman, dan mudah diakses melalui APK ringan. \n Dengan fitur lengkap serta tampilan yang user-friendly, pemain dapat menikmati pengalaman bermain yang nyaman di berbagai perangkat, didukung peluang kemenangan yang kompetitif \n setiap harinya. SLOT88 juga menawarkan layanan profesional seperti transaksi cepat, keamanan data terjamin, serta dukungan customer service 24 jam, sehingga menjadi pilihan utama \n bagi pemain yang mencari link slot gacor dengan peluang maxwin lebih optimal dan pengalaman bermain yang lebih menyenangkan.. PELAYANAN Keunggulan Pelayanan DEPOSIT Rata-Rata Waktu 1 Min PENARIKAN Rata-Rata Waktu 3 Min PRODUK Keunggulan Produk TARUHAN SLOT Penyedia slot online dengan beragam \npilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN TOGEL Platform togel yang menarik dari \nperusahan terbaik di dunia yang menawarkan hadiah kemenangan besar TARUHAN LIVE KASINO Platform Pilihan bagi \nperusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game \nterbanyak TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik \nmenawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan \npilihan yang lebih banyak untuk pemain. BANTUAN & DUKUNGAN Servis Lainnya TERHUBUNG DENGAN KAMI Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung Platform Penyedia Layanan Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker E-Sports Sabung Ayam Ã OK Tidak Ya DAFTAR LOGIN GACOR66: Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin Hari Ini | CIO ANOMALI GOOGLE | gacor66 x SLOT GACOR",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://apk-bank.s3.ap-southeast-1.amazonaws.com/Gacor66-32bit.apk",
+        "https://apk-bank.s3.ap-southeast-1.amazonaws.com/Gacor66.apk"
+      ],
+      "keywords_found": [
+        "deposit",
+        "gacor",
+        "maxwin",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "http://www.huypizzaspeed.com/data/favicon-gc66.png",
+      "candidate_links": [
+        "https://g66moon.me/login",
+        "https://g66moon.me/login/",
+        "https://g66moon.me/login/#",
+        "https://g66moon.me/login/contact-us",
+        "https://g66moon.me/login/desktop/about-us",
+        "https://g66moon.me/login/desktop/arcade",
+        "https://g66moon.me/login/desktop/casino",
+        "https://g66moon.me/login/desktop/casino/asia-gaming",
+        "https://g66moon.me/login/desktop/casino/evo-gaming",
+        "https://g66moon.me/login/desktop/casino/pragmatic",
+        "https://g66moon.me/login/desktop/crash-game",
+        "https://g66moon.me/login/desktop/faq",
+        "https://g66moon.me/login/desktop/hot-games",
+        "https://g66moon.me/login/desktop/others",
+        "https://g66moon.me/login/desktop/race",
+        "https://g66moon.me/login/desktop/race/marblex",
+        "https://g66moon.me/login/desktop/responsible-gaming",
+        "https://g66moon.me/login/desktop/slots",
+        "https://g66moon.me/login/desktop/slots/advantplay",
+        "https://g66moon.me/login/desktop/slots/amb-slot",
+        "https://g66moon.me/login/desktop/slots/bigpot",
+        "https://g66moon.me/login/desktop/slots/btgaming",
+        "https://g66moon.me/login/desktop/slots/cq9",
+        "https://g66moon.me/login/desktop/slots/crowd-play",
+        "https://g66moon.me/login/desktop/slots/dragoonsoft"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\huypizzaspeed\\huypizzaspeed.com_20261205_225330\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\huypizzaspeed\\huypizzaspeed.com_20261205_225330\\screenshots\\gacor66t_judol_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\huypizzaspeed\\huypizzaspeed.com_20261205_225330\\screenshots\\amp_rank1_cluster_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\huypizzaspeed\\huypizzaspeed.com_20261205_225330\\screenshots\\mirror_shopposhe_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\huypizzaspeed\\huypizzaspeed.com_20261205_225330\\screenshots\\amp_ilmu_ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Judul dan deskripsi menyebut 'Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin', terdapat menu 'Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker E-Sports Sabung Ayam', serta bagian 'DEPOSIT' dan 'PENARIKAN' dengan rata-rata waktu.\", \"verbatim_quotes\": [\"GACOR66: Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin Hari Ini\", \"Gacor66 adalah \\n platform slot gacor terpercaya yang menghadirkan berbagai pilihan permainan slot777 dari provider ternama\", \"Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker E-Sports Sabung Ayam\", \"DEPOSIT Rata-Rata Waktu 1 Min PENARIKAN Rata-Rata Waktu 3 Min\", \"TARUHAN TOGEL Platform togel yang menarik dari \\nperusahan terbaik di dunia yang menawarkan hadiah kemenangan besar\", \"Jackpot Play IDR 9.554.418.156\", \"Unduh aplikasi gratis Gacor66 App\", \"Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal.\", \"©2026 Gacor66. Hak cipta dilindungi | 18+ y\"], \"judol_elements\": {\"promo_keywords\": [\"gacor\", \"maxwin\", \"jackpot\", \"slot777\", \"slot88\", \"link slot gacor\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"DEPOSIT Rata-Rata Waktu 1 Min\", \"PENARIKAN Rata-Rata Waktu 3 Min\", \"transaksi cepat\"]}, \"payment_instruments\": [], \"legal_claims\": [\"©2026 Gacor66. Hak cipta dilindungi | 18+ y\", \"Bersertifikasi Dari Tanggung Jawab Bermain\"], \"dossier_summary_id\": \"Gacor66 (huypizzaspeed.com) memposisikan diri sebagai 'Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin Hari Ini' dengan permainan slot777 dari berbagai provider. Situs menyediakan menu Slots, Live Casino, Race Togel, Olahraga, Crash Game, Arcade, Poker, E-Sports, dan Sabung Ayam. Halaman mencantumkan layanan DEPOSIT rata-rata 1 menit dan PENARIKAN rata-rata 3 menit, serta menampilkan Jackpot Play IDR 9.554.418.156. Tersedia aplikasi Android (Gacor66 App) dengan opsi versi 32-bit, dan footer menyatakan hak cipta ©2026 serta batas usia 18+.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Judul dan deskripsi menyebut 'Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin', terdapat menu 'Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker E-Sports Sabung Ayam', serta bagian 'DEPOSIT' dan 'PENARIKAN' dengan rata-rata waktu.",
+      "verbatim_quotes": [
+        "GACOR66: Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin Hari Ini",
+        "Gacor66 adalah \n platform slot gacor terpercaya yang menghadirkan berbagai pilihan permainan slot777 dari provider ternama",
+        "Hot Games Slots Live Casino Race Togel Olahraga Crash Game Arcade Poker E-Sports Sabung Ayam",
+        "DEPOSIT Rata-Rata Waktu 1 Min PENARIKAN Rata-Rata Waktu 3 Min",
+        "TARUHAN TOGEL Platform togel yang menarik dari \nperusahan terbaik di dunia yang menawarkan hadiah kemenangan besar",
+        "Jackpot Play IDR 9.554.418.156",
+        "Unduh aplikasi gratis Gacor66 App",
+        "Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal.",
+        "©2026 Gacor66. Hak cipta dilindungi | 18+ y"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "gacor",
+          "maxwin",
+          "jackpot",
+          "slot777",
+          "slot88",
+          "link slot gacor"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "DEPOSIT Rata-Rata Waktu 1 Min",
+          "PENARIKAN Rata-Rata Waktu 3 Min",
+          "transaksi cepat"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "©2026 Gacor66. Hak cipta dilindungi | 18+ y",
+        "Bersertifikasi Dari Tanggung Jawab Bermain"
+      ],
+      "dossier_summary_id": "Gacor66 (huypizzaspeed.com) memposisikan diri sebagai 'Situs Slot Gacor Online Jackpot Link Slot88 Gampang Maxwin Hari Ini' dengan permainan slot777 dari berbagai provider. Situs menyediakan menu Slots, Live Casino, Race Togel, Olahraga, Crash Game, Arcade, Poker, E-Sports, dan Sabung Ayam. Halaman mencantumkan layanan DEPOSIT rata-rata 1 menit dan PENARIKAN rata-rata 3 menit, serta menampilkan Jackpot Play IDR 9.554.418.156. Tersedia aplikasi Android (Gacor66 App) dengan opsi versi 32-bit, dan footer menyatakan hak cipta ©2026 serta batas usia 18+."
+    },
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 2786,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 3434
+    },
+    "timestamp": "2026-12-06T01:06:21+07:00"
+  },
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

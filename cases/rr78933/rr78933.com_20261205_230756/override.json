@@ -1,0 +1,19 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "rr78933.com",
+    "rr78922.com",
+    "rr78944.com"
+  ],
+  "cluster_domain_details": {
+    "rr78933.com": "Seed aktif HTTP 200 | favicon mmh3: 884716454",
+    "rr78922.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json",
+    "rr78944.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  },
+  "ads_redirect_hops": [
+    "https://rr78933.com/ (302) -> https://s3o1.ncsunmao.com/?_ts=%3D%3DgMyUyNzEDM4QzN4QjN5cTMyITJ (200)"
+  ]
+}

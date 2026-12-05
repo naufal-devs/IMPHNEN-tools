@@ -1,0 +1,47 @@
+{
+  "domain": "663id.com",
+  "etld1": "663id.com",
+  "source_url": "https://663id.com/?pid=63744500&frompage=agent_one/&utm_medium=social&utm_source=heylink.me",
+  "checked_at": "2026-12-05T15:59:31+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://663id.com/",
+    "final_url": "https://663id.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://663id.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "663ID.COM",
+      "text_length": 9,
+      "text_excerpt": "663ID.COM",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://663id.com/static/image/logo-loading.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

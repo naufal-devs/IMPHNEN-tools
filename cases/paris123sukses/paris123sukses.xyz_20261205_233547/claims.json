@@ -1,0 +1,44 @@
+{
+  "submission_id": "SUB-000083",
+  "team": "MEKARA",
+  "seed_domain": "paris123sukses.xyz",
+  "category_claim": "tidak_yakin",
+  "found_at": "2026-12-05T23:35:47+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 8
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 8
+    }
+  ],
+  "cluster_claim": [],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

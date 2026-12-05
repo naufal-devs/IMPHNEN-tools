@@ -1,0 +1,16 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "uhecc08n9.com",
+    "bw888x21.com",
+    "bw888xc9.com"
+  ],
+  "cluster_domain_details": {
+    "uhecc08n9.com": "Seed aktif HTTP 200 | favicon mmh3: -133811903",
+    "bw888x21.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json",
+    "bw888xc9.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  }
+}

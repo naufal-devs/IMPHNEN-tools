@@ -1,0 +1,51 @@
+{
+  "domain": "666ff22.com",
+  "etld1": "666ff22.com",
+  "source_url": "https://666ff22.com/?pid=2398172587&fromPage=AGENCY_CENTER%F0%9F%91%88%E2%9C%85%E2%9C%85",
+  "checked_at": "2026-12-05T15:59:04+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://666ff22.com/",
+    "final_url": "https://y5k3.m8a8n1c9.com/?_ts=%3D%3DgMyUSM1gjM0cTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://666ff22.com/",
+        "status": 302
+      },
+      {
+        "url": "https://y5k3.m8a8n1c9.com/?_ts=%3D%3DgMyUSM1gjM0cTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -77954613,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://y5k3.m8a8n1c9.com/upload-buckets/s3/app-icon/4915273/1789712335210e65643ec-111c-4246-af34-38a9d565b023/APPicon.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

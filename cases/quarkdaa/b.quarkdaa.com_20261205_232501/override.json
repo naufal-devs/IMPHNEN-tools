@@ -1,0 +1,9 @@
+{
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://dl.quarkdominos.com/download/QuarkPlay_v1.0.0.apk"
+  ],
+  "ads_redirect_hops": [
+    "https://b.quarkdaa.com/ (302) -> https://g.quarksepda.com?sharecode=0 (200)"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "amphtml_dan_redirect_g66moon",
+    "apk_dan_identitas_konten_gacor66"
+  ],
+  "cluster_domains": [
+    "huypizzaspeed.com",
+    "shopposhe.com",
+    "g66moon.me",
+    "gacor66t.lol",
+    "ilmu-saktidisini.online"
+  ],
+  "cluster_domain_details": {
+    "huypizzaspeed.com": "Seed aktif HTTP 301->200 (www.huypizzaspeed.com); AMP /rank1/; APK Gacor66.apk; menautkan g66moon.me/login",
+    "shopposhe.com": "HTTP 200; judul identik GACOR66; AMP /products/; APK Gacor66.apk identik; aset m-g.io/istanacasino.com/ & g66moon.me/login identik",
+    "g66moon.me": "Redirector resmi GACOR66 (/login -> 301 -> gacor66t.lol/home?login; /apkg66 -> 301 -> CloudFront gacor66.apk HTTP 200)",
+    "gacor66t.lol": "HTTP 200 portal login resmi GACOR66 (target 301 dari g66moon.me/login); rel=amphtml ilmu-saktidisini.online; CloudFront APK gacor66.apk",
+    "ilmu-saktidisini.online": "HTTP 200 target rel=amphtml langsung dari portal gacor66t.lol"
+  },
+  "mirror_domains": [
+    "https://huypizzaspeed.com/",
+    "https://www.huypizzaspeed.com/rank1",
+    "https://shopposhe.com/",
+    "https://www.shopposhe.com/products/",
+    "https://g66moon.me/login",
+    "https://gacor66t.lol/home?login",
+    "https://ilmu-saktidisini.online/"
+  ],
+  "ads_redirect_hops": [
+    "https://g66moon.me/login -> 301 -> https://gacor66t.lol/login -> 302 -> https://gacor66t.lol/home?login",
+    "https://g66moon.me/apkg66 -> 301 -> https://d32j6o160xr4gf.cloudfront.net/gacor66.apk",
+    "https://huypizzaspeed.com/ -> 301 -> http://www.huypizzaspeed.com/"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://dk4jo88env94i.cloudfront.net/gacor66.apk",
+    "https://d32j6o160xr4gf.cloudfront.net/gacor66.apk",
+    "https://apk-bank.s3.ap-southeast-1.amazonaws.com/Gacor66.apk"
+  ],
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan GACOR66 tanpa identitas badan hukum maupun nomor lisensi resmi; kanal Telegram resmi @gacor66official"
+  ],
+  "judol_shot_url": "https://gacor66t.lol/home?login",
+  "cluster_shot_url": "http://www.huypizzaspeed.com/rank1",
+  "ads_shot_url": "https://ilmu-saktidisini.online/",
+  "summary": "Situs huypizzaspeed.com adalah laman pendaratan (AMP /rank1/) portal judi slot GACOR66 yang berbagi templat, aset (m-g.io/istanacasino.com), tautan APK, serta gateway login g66moon.me/login identik dengan shopposhe.com. Penelusuran rantai redirect 301/302 pada g66moon.me/login membuktikan arah langsung ke portal aktif gacor66t.lol/home?login (dengan AMP ilmu-saktidisini.online) dan g66moon.me/apkg66 ke APK Android aktif gacor66.apk di CloudFront (HTTP 200, ~20,4 MB)."
+}

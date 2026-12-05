@@ -1,0 +1,51 @@
+{
+  "domain": "pandoratt.com",
+  "etld1": "pandoratt.com",
+  "source_url": "https://www.pandoratt.com/?slcode=KsPnv5aoZe",
+  "checked_at": "2026-12-05T16:00:36+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://pandoratt.com/",
+    "final_url": "https://pandoratt.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "",
+      "x_powered_by": "Next.js"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://pandoratt.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -689334619,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.pandoradm.com/android/pandora99_official_ct2.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.beuih.com/image/web_back/landingPage/2025-09-15/1757919352392&DBDJ2ATBSE&333.jpg",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

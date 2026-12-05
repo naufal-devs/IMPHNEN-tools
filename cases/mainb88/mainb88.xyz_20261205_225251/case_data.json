@@ -1,0 +1,370 @@
+{
+  "seed_domain": "mainb88.xyz",
+  "found_at": "2026-12-06T00:53:42+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.54.6",
+      "172.67.221.237"
+    ],
+    "AAAA": [
+      "2606:4700:3035::6815:3606",
+      "2606:4700:3036::ac43:dded"
+    ],
+    "NS": [
+      "candy.ns.cloudflare.com.",
+      "henry.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2024-04-24T07:05:27.0Z",
+    "updated": "2026-04-01T14:24:35.0Z",
+    "raw_url": "https://rdap.centralnic.com/xyz/domain/mainb88.xyz"
+  },
+  "tls_sans": [
+    "*.mainb88.xyz",
+    "mainb88.xyz"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://mainb88.xyz/",
+    "final_url": "https://mainb88.xyz/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 17:49:53 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "vary": "Accept-Encoding",
+      "cache-control": "public, s-maxage=86400",
+      "x-cacheable": "1",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "age": "0",
+      "x-cache": "MISS",
+      "x-cache-hits": "0",
+      "set-cookie": "SRVNAME=21; path=/",
+      "cf-cache-status": "DYNAMIC",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bWg6vRZ64cCRWJC5XBjAsNqEYb2LrR68zIrmH8NbtdEnp%2B%2BvRc4hsUzAy5OGqLZOvus47ufvmvzKgKOqY5YxpPIyZ6Uw3fDpSahUX8jXMxEgQW%2FHeH2Q6LPi%2F0JYRdkh7wDUsXzPB7er9g%3D%3D\"}]}",
+      "content-encoding": "zstd",
+      "Server": "cloudflare",
+      "CF-RAY": "a654e3d0cf2f0b5f-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://mainb88.xyz/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "6e7a9594c4848ef862b78ceb485e826f8214b56f3e3be59b3803262401eded1a",
+    "favicon_mmh3": -2018981480,
+    "signals": {
+      "title": "BOLA88 | Agen Judi Bola nomor 1 di indonesia",
+      "text_length": 8808,
+      "text_excerpt": "BOLA88 | Agen Judi Bola nomor 1 di indonesia Download APK | Live Chat | Hubungi Kami | Lupa Password ? | Daftar English Indonesia PROMO SPORTBOOK PROMO E-sports PROMO SLOTs IDN Live NEW arcade PROMO Live Casino togel Poker tangkas PROMO Tembak Ikan referral Promosi New : SELAMAT DATANG DI BOLA88 ^^ MINIMAL DEPOSIT HANYA 10 RIBU ! QRIS GRATIS BIAYA ADMIN! DOWNLOAD APLIKASI WARP DI PLAY STORE UNTUK ANTI BLOKIR LINK | MERCHANDISE EXCLUSIVE LUCKY DRAW | BONUS FREE CHIPS BACCARAT LIVE PROXY 500K | VIND.ID | BONUS POINT REWARD BOLA88 | PROMO REFERRAL | DEPOSIT TANPA BIAYA TAMBAHAN | NEW GAME SPORTGG | BONUS MINI GAMES BIG OR SMALL | 1MILLION LOTTERY JOWOPOOLS | LOTTERY 5 LUCKY BALL | FREE LUCKY SPIN | BONUS MYSTERY BOX | BONUS EXTRA CHIPS TURNOVER SLOT | BONUS ROLLINGAN LUCKY SAFE 1% | BONUS CASHBACK LUCKY SAFE 3% | BONUS REFERRAL LUCKY SAFE 0,3% | BONUS ROLLINGAN SLOT GAMES 0,1% | BONUS CASHBACK IDNLIVE & SLOTS GAMES 3% | STICKER EXCLUSIVE | TOP AWARD UEFA NATIONAL 2026 | MENANG PARLAY TAMBAH CUAN DI BOLA88 | BONUS CASHBACK SPORTGG 5% | CASHBACK 100% MIXPARLAY | QUIZ CORNER SPECIAL LIGA | EVENT 1 MILIAR SPORTGG | EXTRA BONUS PARLAY 100% | BONUS ROLLINGAN SPORTGG | NEW GAME BACCARAT LIVE PROXY | BONUS CASHBACK BACCARAT LIVE PROXY | BONUS ROLLINGAN BACCARAT LIVE PROXY | MG LIVE CASINO | NEW GAME LIVE CASINO PRAGMATIC PLAY | BIG GAMING CASINO | BET AND WIN CASH DROP | GOLDEN CROWN SHOWDOWN | LIVE MANIA TURNAMEN | JOKERCASH | JOKERSPIN | CASH TOURNAMENT | RAKE RACE POKER, BANDAR CEME DAN DOMINO | TOGEL 12 ZODIAC | HADIAH HIBURAN TOTO MACAU | DISKON TOGEL TERBESAR HANYA DI BOLA88!! 66% DISKON POTONGAN GILA-GILAAN!! | BONUS CASHBACK IDNTRADE 5% | BONUS REFERRAL IDNTRADE 0,2% | BOLA88 OLYMPUS SUPER SCATTER | BONUS FREESPIN FA CHAI 50X! | BONUS MAHJONG WINS 3 BLACK SCATTER | EVENT KOI GATE HABANERO EXTRA BONUS | TERBANG TINGGI BERSAMA SPACEMAN | EVENT PRAGMATIC PLAY JOKER JEWELS EXTRA BONUS HINGGA 100% | EXTRA BONUS DOUBLE PERKALIAN DAN MAXWIN | LUCKY TWINS RUSH LINK & MERGE TURNAMEN | TURNAMEN SUPER GACOR NOVEMBER 2026 | CASH DROP GAME EKSKLUSIF | THE ROYAL NOVEMBER DROP | DAILY WINS MEGA GACOR 2026 - SLOT | CARNIVAL MENTAL 2 CASH DROP | BAD SEED RP 500 JUTA REWARDS | JURASSIC TREASURE HUNT | SIX FEET UNDER CASH DROP | KALENDER BONUSZILA | PLAY & WIN TOURNAMENT | FISHING FRENZY TOURNAMENT | HOT STAKE | KEBANGKITAN NAGA: PERANG ES DAN API | TURNAMEN AND CASHDROP SPIN ROYAL | SLOT MANIA KALENDER | VIP SLOT MANIA | SLOT MANIA TURNAMEN HARIAN | SLOT MANIA CASH DROP | LEVEL UP GAME REWARDS | LEVEL UP TURNAMEN | Link Alternatif : https://sundul.in/bola88 | RTP: https://sundul.in/rtpbola88 | Hubungi Kami Telegram : https://t.me/Admnb88 Daftar Gratis Sudah punya akun? Login Disini Jadwal bank offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Senin - Minggu : 22.00 - 00.00 WIB Senin : 23:00 - 02:00 WIB Selasa - Jumat : 23:00 - 00:30 WIB Sabtu : Tidak ada Offline Minggu : 00:00 - 05:00 WIB Senin - Minggu : 23.00 - 05.00 WIB Senin - Minggu : 01:30 - 03:30 WIB Senin - Minggu : 22:00 - 05:00 WIB Senin - Minggu : 23.00 - 00.00 WIB Senin - Minggu : 22.00 - 01.00 WIB Tidak ada offline Senin - Minggu : 23.00 - 05.00 WIB Online Offline Gangguan RP. 799,270,883 Tournament Poker Prizes 06 Dec 2026 Rp 61.000.000 VIEW Our Games Main Sekarang Ilustre Main Sekarang Bolatangkas Main Sekarang Ubo Hot Match Sepakbola Basket E-Sport LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY IDNLIVE Lihat Semua Main Sekarang New Spin Soccer Main Sekarang Soccer Roulette Main Sekarang Roulette Lobby Main Sekarang Europe Roulette Live Casino Lihat Semua Main Sekarang Promo Live Mania Main Sekarang OG Plus Main Sekarang Promo Evolution Main Sekarang Hogaming poker Lihat Semua Main Sekarang Joker Cash Main Sekarang Texas Poker Main Sekarang Ceme Main Sekarang Ceme Keliling IDNRNG Lihat Semua Main Sekarang CLASH OF COLOSSEUM: HORSE RACING Main Sekarang DREAM BLACKJACK Main Sekarang DREAM BACCARAT Main Sekarang COIN PUSHER Togel Lihat Semua Main Sekarang 4D TOTO MACAU POOLS Main Sekarang 5D TOTO MACAU POOLS Main Sekarang 4D TOTO SINGAPORE POOLS Main Sekarang 4D TOTO JOWO POOLS Slot Games Lihat Semua Main Sekarang New Power of Odin Ultra Scatter Main Sekarang New Wonder Wheel Main Sekarang New Tiger Cops II Main Sekarang New Crazy Carnival Main Sekarang New Mahjong Ways I Main Sekarang Promo Bola88 Olympus Super Scatter Main Sekarang Wild West Wanted Main Sekarang New Chinchirorin Main Sekarang New Valhalla's Dice Main Sekarang Poker Mania Main Sekarang Promo Roulette Trinity Main Sekarang Power of Odin Main Sekarang Promo Davinci Roller Main Sekarang Kutukan Piramida Main Sekarang DRAGON 5D Main Sekarang Kutukan Medusa Main Sekarang Mahjong Ways III Main Sekarang Crypto Profits Main Sekarang Bola88 Mahjong Black Scatter Main Sekarang Sugar Bola88 1000 Main Sekarang Bola88 Xmas 1000 Main Sekarang Starlight Bola88 1000 Main Sekarang Sweet Bola88 1000 Main Sekarang Bola88 1000 Main Sekarang Winzo Wheels 9 Main Sekarang Gates of Olympus 1000 Main Sekarang Long Hu Clash Main Sekarang Gates of Olympus Super Scatter Main Sekarang Naga Emas Main Sekarang SICBO 6 Main Sekarang Mahjong Wins 3 - Black Scatter Main Sekarang Gates of Olympus Super Scatter Dice And Many More Play Now Belum Punya Akun! Daftar Gratis! Tentang kami | Cara Betting | Link Bola88 | mobile | Kalkulator Mix Parlay | Zona Bola88 | Anti Blokir | Lisensi BOLA88 AGEN JUDI BOLA NOMOR 1 DI INDONESIA Bola88 dikenal sebagai situs yang pertama kali mengenalkan game taruhan\n        sportbook online di Indonesia. Sebagai situs yang mempopulerkan taruhan game sport online, Bola88 berkomitmen\n        memberikan pelayanan maksimal berkualitas untuk setiap member. Bola88 tidak hanya menyajikan permainan\n        sportbook, ada juga game Poker, Live Casino, Idnlive, Slots, E-sports, Bolatangkas, Togel, Tembak ikan. Bola88\n        merupakan situs resmi taruhan online terpercaya yang telah memiliki lisensi resmi dari PAGCOR. SITUS DENGAN PELAYANAN TERBAIK Untuk meningkatkan kenyamanan permainan, Bola88 memberikan fasilitas berupa layanan livechat interaktif dengan\n        customer service profesional selama 24 jam penuh. Daftar Bola88 gratis tidak dipungut biaya, langsung bisa\n        memainkan semua game terbaik pilihan paling populer di Indonesia. Berbagai metode pembayaran hadir untuk\n        kemudahan proses deposit dan withdraw lebih cepat. Raih kemenangan bersama Bola88 dan nikmati kesempatan\n        mendapatkan bonus dari setiap game yang dimainkan. Copyright © - Bola88. Hak cipta dilindungi. Masuk × Masuk Lupa Password ? Daftar success Congratulation,your account has been successfully created OK Chat with us , powered by LiveChat",
+      "trackers": {
+        "google_analytics": [
+          "G-3ESFK20884",
+          "G-9QYQZN014N",
+          "UA-63170951-1"
+        ],
+        "google_tag_manager": [
+          "GTM-MG92G86K"
+        ],
+        "google_adsense": [],
+        "meta_pixel": [
+          "2112416772865141"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://apk.spvbo.com/apk_bola88.apk"
+      ],
+      "keywords_found": [
+        "deposit",
+        "gacor",
+        "habanero",
+        "link alternatif",
+        "maxwin",
+        "pragmatic",
+        "qris",
+        "rtp",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://mainb88.xyz/themes/templatebola88/assets/general/img/icon/favicon.ico",
+      "candidate_links": [
+        "https://mainb88.xyz/#/",
+        "https://mainb88.xyz/register",
+        "https://mainb88.xyz/rtp-slot"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://mainb88.xyz/link-alternatif",
+      "final_url": "https://mainb88.xyz",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 15:52:59 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "cf-cache-status": "DYNAMIC",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BkjG4NC51KbbtZdONoKphVlUnYmSMQnljYCadENPCWpmiaq%2B8zk7gNgFniz5Irjs3S8cpPp8EiQKiR2DDcUp4fVtHYbbHBcOiohbVTaooPXLIgBFEbpbbc7rzm7MGYvZLpu2W3VInSbDoA%3D%3D\"}]}",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a65438953abffd17-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://mainb88.xyz/link-alternatif",
+          "status": 302
+        },
+        {
+          "url": "https://mainb88.xyz",
+          "status": 200
+        }
+      ],
+      "content_sha256": "45dbe49c3d3209b2ae93edb264ae0296cda0500078c5c657733be440a6964df5",
+      "favicon_mmh3": -2018981480,
+      "signals": {
+        "title": "BOLA88 | Agen Judi Bola nomor 1 di indonesia",
+        "text_length": 9101,
+        "text_excerpt": "BOLA88 | Agen Judi Bola nomor 1 di indonesia Download APK | Live Chat | Hubungi Kami | Lupa Password ? | Daftar English Indonesia PROMO SPORTBOOK PROMO E-sports PROMO SLOTs IDN Live NEW arcade PROMO Live Casino togel Poker tangkas PROMO Tembak Ikan referral Promosi New : SELAMAT DATANG DI BOLA88 ^^ MINIMAL DEPOSIT HANYA 10 RIBU ! QRIS GRATIS BIAYA ADMIN! DOWNLOAD APLIKASI WARP DI PLAY STORE UNTUK ANTI BLOKIR LINK | MERCHANDISE EXCLUSIVE LUCKY DRAW | BONUS FREE CHIPS BACCARAT LIVE PROXY 500K | VIND.ID | BONUS POINT REWARD BOLA88 | PROMO REFERRAL | DEPOSIT TANPA BIAYA TAMBAHAN | NEW GAME SPORTGG | BONUS MINI GAMES BIG OR SMALL | 1MILLION LOTTERY JOWOPOOLS | LOTTERY 5 LUCKY BALL | FREE LUCKY SPIN | BONUS MYSTERY BOX | BONUS EXTRA CHIPS TURNOVER SLOT | BONUS ROLLINGAN LUCKY SAFE 1% | BONUS CASHBACK LUCKY SAFE 3% | BONUS REFERRAL LUCKY SAFE 0,3% | BONUS ROLLINGAN SLOT GAMES 0,1% | BONUS CASHBACK IDNLIVE & SLOTS GAMES 3% | STICKER EXCLUSIVE | TOP AWARD UEFA NATIONAL 2026 | MENANG PARLAY TAMBAH CUAN DI BOLA88 | BONUS CASHBACK SPORTGG 5% | CASHBACK 100% MIXPARLAY | QUIZ CORNER SPECIAL LIGA | EVENT 1 MILIAR SPORTGG | EXTRA BONUS PARLAY 100% | BONUS ROLLINGAN SPORTGG | NEW GAME BACCARAT LIVE PROXY | BONUS CASHBACK BACCARAT LIVE PROXY | BONUS ROLLINGAN BACCARAT LIVE PROXY | MG LIVE CASINO | NEW GAME LIVE CASINO PRAGMATIC PLAY | BIG GAMING CASINO | BET AND WIN CASH DROP | GOLDEN CROWN SHOWDOWN | LIVE MANIA TURNAMEN | JOKERCASH | JOKERSPIN | CASH TOURNAMENT | RAKE RACE POKER, BANDAR CEME DAN DOMINO | TOGEL 12 ZODIAC | HADIAH HIBURAN TOTO MACAU | DISKON TOGEL TERBESAR HANYA DI BOLA88!! 66% DISKON POTONGAN GILA-GILAAN!! | BONUS CASHBACK IDNTRADE 5% | BONUS REFERRAL IDNTRADE 0,2% | BOLA88 OLYMPUS SUPER SCATTER | BONUS FREESPIN FA CHAI 50X! | BONUS MAHJONG WINS 3 BLACK SCATTER | EVENT KOI GATE HABANERO EXTRA BONUS | TERBANG TINGGI BERSAMA SPACEMAN | EVENT PRAGMATIC PLAY JOKER JEWELS EXTRA BONUS HINGGA 100% | EXTRA BONUS DOUBLE PERKALIAN DAN MAXWIN | LUCKY TWINS RUSH LINK & MERGE TURNAMEN | TURNAMEN SUPER GACOR NOVEMBER 2026 | CASH DROP GAME EKSKLUSIF | THE ROYAL NOVEMBER DROP | DAILY WINS MEGA GACOR 2026 - SLOT | CARNIVAL MENTAL 2 CASH DROP | BAD SEED RP 500 JUTA REWARDS | JURASSIC TREASURE HUNT | SIX FEET UNDER CASH DROP | KALENDER BONUSZILA | PLAY & WIN TOURNAMENT | FISHING FRENZY TOURNAMENT | HOT STAKE | KEBANGKITAN NAGA: PERANG ES DAN API | TURNAMEN AND CASHDROP SPIN ROYAL | SLOT MANIA KALENDER | VIP SLOT MANIA | SLOT MANIA TURNAMEN HARIAN | SLOT MANIA CASH DROP | LEVEL UP GAME REWARDS | LEVEL UP TURNAMEN | Link Alternatif : https://sundul.in/bola88 | RTP: https://sundul.in/rtpbola88 | Hubungi Kami Telegram : https://t.me/Admnb88 Daftar Gratis Sudah punya akun? Login Disini Jadwal bank offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Senin - Minggu : 22.00 - 00.00 WIB Senin : 23:00 - 02:00 WIB Selasa - Jumat : 23:00 - 00:30 WIB Sabtu : Tidak ada Offline Minggu : 00:00 - 05:00 WIB Senin - Minggu : 23.00 - 05.00 WIB Senin - Minggu : 01:30 - 03:30 WIB Senin - Minggu : 22:00 - 05:00 WIB Senin - Minggu : 23.00 - 00.00 WIB Senin - Minggu : 22.00 - 01.00 WIB Tidak ada offline Senin - Minggu : 23.00 - 05.00 WIB Online Offline Gangguan RP. 799,321,416 Tournament Poker Prizes 05 Dec 2026 Rp 66.000.000 VIEW Our Games Main Sekarang Ilustre Main Sekarang Bolatangkas Main Sekarang Ubo Hot Match Sepakbola Basket E-Sport LIGUE 1 PRANCIS 05/12, 11:15 PM Lille VS Auxerre FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 2.50 1.02 Di Bawah 2.50 -1.13 PLAY LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY IDNLIVE Lihat Semua Main Sekarang New Spin Soccer Main Sekarang Soccer Roulette Main Sekarang Roulette Lobby Main Sekarang Europe Roulette Live Casino Lihat Semua Main Sekarang Promo Live Mania Main Sekarang OG Plus Main Sekarang Promo Evolution Main Sekarang Hogaming poker Lihat Semua Main Sekarang Joker Cash Main Sekarang Texas Poker Main Sekarang Ceme Main Sekarang Ceme Keliling IDNRNG Lihat Semua Main Sekarang CLASH OF COLOSSEUM: HORSE RACING Main Sekarang DREAM BLACKJACK Main Sekarang DREAM BACCARAT Main Sekarang COIN PUSHER Togel Lihat Semua Main Sekarang 4D TOTO MACAU POOLS Main Sekarang 5D TOTO MACAU POOLS Main Sekarang 4D TOTO SINGAPORE POOLS Main Sekarang 4D TOTO JOWO POOLS Slot Games Lihat Semua Main Sekarang New Power of Odin Ultra Scatter Main Sekarang New Wonder Wheel Main Sekarang New Tiger Cops II Main Sekarang New Crazy Carnival Main Sekarang New Mahjong Ways I Main Sekarang Promo Bola88 Olympus Super Scatter Main Sekarang Wild West Wanted Main Sekarang New Chinchirorin Main Sekarang New Valhalla's Dice Main Sekarang Poker Mania Main Sekarang Promo Roulette Trinity Main Sekarang Power of Odin Main Sekarang Promo Davinci Roller Main Sekarang Kutukan Piramida Main Sekarang DRAGON 5D Main Sekarang Kutukan Medusa Main Sekarang Mahjong Ways III Main Sekarang Crypto Profits Main Sekarang Bola88 Mahjong Black Scatter Main Sekarang Sugar Bola88 1000 Main Sekarang Bola88 Xmas 1000 Main Sekarang Starlight Bola88 1000 Main Sekarang Sweet Bola88 1000 Main Sekarang Bola88 1000 Main Sekarang Winzo Wheels 9 Main Sekarang Gates of Olympus 1000 Main Sekarang Long Hu Clash Main Sekarang Gates of Olympus Super Scatter Main Sekarang Naga Emas Main Sekarang SICBO 6 Main Sekarang Mahjong Wins 3 - Black Scatter Main Sekarang Gates of Olympus Super Scatter Dice And Many More Play Now Belum Punya Akun! Daftar Gratis! Tentang kami | Cara Betting | Link Bola88 | mobile | Kalkulator Mix Parlay | Zona Bola88 | Anti Blokir | Lisensi BOLA88 AGEN JUDI BOLA NOMOR 1 DI INDONESIA Bola88 dikenal sebagai situs yang pertama kali mengenalkan game taruhan\n        sportbook online di Indonesia. Sebagai situs yang mempopulerkan taruhan game sport online, Bola88 berkomitmen\n        memberikan pelayanan maksimal berkualitas untuk setiap member. Bola88 tidak hanya menyajikan permainan\n        sportbook, ada juga game Poker, Live Casino, Idnlive, Slots, E-sports, Bolatangkas, Togel, Tembak ikan. Bola88\n        merupakan situs resmi taruhan online terpercaya yang telah memiliki lisensi resmi dari PAGCOR. SITUS DENGAN PELAYANAN TERBAIK Untuk meningkatkan kenyamanan permainan, Bola88 memberikan fasilitas berupa layanan livechat interaktif dengan\n        customer service profesional selama 24 jam penuh. Daftar Bola88 gratis tidak dipungut biaya, langsung bisa\n        memainkan semua game terbaik pilihan paling populer di Indonesia. Berbagai metode pembayaran hadir untuk\n        kemudahan proses deposit dan withdraw lebih cepat. Raih kemenangan bersama Bola88 dan nikmati kesempatan\n        mendapatkan bonus dari setiap game yang dimainkan. Copyright © - Bola88. Hak cipta dilindungi. Masuk × Masuk Lupa Password ? Daftar success Congratulation,your account has been successfully created OK Chat with us , powered by LiveChat",
+        "trackers": {
+          "google_analytics": [
+            "G-3ESFK20884",
+            "G-9QYQZN014N",
+            "UA-63170951-1"
+          ],
+          "google_tag_manager": [
+            "GTM-MG92G86K"
+          ],
+          "google_adsense": [],
+          "meta_pixel": [
+            "2112416772865141"
+          ]
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://apk.spvbo.com/apk_bola88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "habanero",
+          "link alternatif",
+          "maxwin",
+          "pragmatic",
+          "qris",
+          "rtp",
+          "slot",
+          "togel",
+          "withdraw"
+        ],
+        "favicon_url": "https://mainb88.xyz/themes/templatebola88/assets/general/img/icon/favicon.ico",
+        "candidate_links": [
+          "https://mainb88.xyz#/",
+          "https://mainb88.xyz/register",
+          "https://mainb88.xyz/rtp-slot"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://mainb88.xyz/deposit",
+      "final_url": "https://mainb88.xyz",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 15:53:01 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "cf-cache-status": "DYNAMIC",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=V99KMPm10twaYpJaqFmqe6nA2lZaERDtLrfbUvs0v4gPlBkjtP5ihBOl9kNVauQq3aQeODNbDr5S8bDAhu0DSu4YYj7oml71a91iBruRn%2FNg5TZa7kN7SglNI1tbPf%2FIRK%2BvR9HMSmh5jA%3D%3D\"}]}",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a65438a21929fe07-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://mainb88.xyz/deposit",
+          "status": 302
+        },
+        {
+          "url": "https://mainb88.xyz",
+          "status": 200
+        }
+      ],
+      "content_sha256": "9a5fe17b7cc748ca2f9ae6b17f6c074849a53e322d3becfd049907d1b36ad123",
+      "favicon_mmh3": -2018981480,
+      "signals": {
+        "title": "BOLA88 | Agen Judi Bola nomor 1 di indonesia",
+        "text_length": 9101,
+        "text_excerpt": "BOLA88 | Agen Judi Bola nomor 1 di indonesia Download APK | Live Chat | Hubungi Kami | Lupa Password ? | Daftar English Indonesia PROMO SPORTBOOK PROMO E-sports PROMO SLOTs IDN Live NEW arcade PROMO Live Casino togel Poker tangkas PROMO Tembak Ikan referral Promosi New : SELAMAT DATANG DI BOLA88 ^^ MINIMAL DEPOSIT HANYA 10 RIBU ! QRIS GRATIS BIAYA ADMIN! DOWNLOAD APLIKASI WARP DI PLAY STORE UNTUK ANTI BLOKIR LINK | MERCHANDISE EXCLUSIVE LUCKY DRAW | BONUS FREE CHIPS BACCARAT LIVE PROXY 500K | VIND.ID | BONUS POINT REWARD BOLA88 | PROMO REFERRAL | DEPOSIT TANPA BIAYA TAMBAHAN | NEW GAME SPORTGG | BONUS MINI GAMES BIG OR SMALL | 1MILLION LOTTERY JOWOPOOLS | LOTTERY 5 LUCKY BALL | FREE LUCKY SPIN | BONUS MYSTERY BOX | BONUS EXTRA CHIPS TURNOVER SLOT | BONUS ROLLINGAN LUCKY SAFE 1% | BONUS CASHBACK LUCKY SAFE 3% | BONUS REFERRAL LUCKY SAFE 0,3% | BONUS ROLLINGAN SLOT GAMES 0,1% | BONUS CASHBACK IDNLIVE & SLOTS GAMES 3% | STICKER EXCLUSIVE | TOP AWARD UEFA NATIONAL 2026 | MENANG PARLAY TAMBAH CUAN DI BOLA88 | BONUS CASHBACK SPORTGG 5% | CASHBACK 100% MIXPARLAY | QUIZ CORNER SPECIAL LIGA | EVENT 1 MILIAR SPORTGG | EXTRA BONUS PARLAY 100% | BONUS ROLLINGAN SPORTGG | NEW GAME BACCARAT LIVE PROXY | BONUS CASHBACK BACCARAT LIVE PROXY | BONUS ROLLINGAN BACCARAT LIVE PROXY | MG LIVE CASINO | NEW GAME LIVE CASINO PRAGMATIC PLAY | BIG GAMING CASINO | BET AND WIN CASH DROP | GOLDEN CROWN SHOWDOWN | LIVE MANIA TURNAMEN | JOKERCASH | JOKERSPIN | CASH TOURNAMENT | RAKE RACE POKER, BANDAR CEME DAN DOMINO | TOGEL 12 ZODIAC | HADIAH HIBURAN TOTO MACAU | DISKON TOGEL TERBESAR HANYA DI BOLA88!! 66% DISKON POTONGAN GILA-GILAAN!! | BONUS CASHBACK IDNTRADE 5% | BONUS REFERRAL IDNTRADE 0,2% | BOLA88 OLYMPUS SUPER SCATTER | BONUS FREESPIN FA CHAI 50X! | BONUS MAHJONG WINS 3 BLACK SCATTER | EVENT KOI GATE HABANERO EXTRA BONUS | TERBANG TINGGI BERSAMA SPACEMAN | EVENT PRAGMATIC PLAY JOKER JEWELS EXTRA BONUS HINGGA 100% | EXTRA BONUS DOUBLE PERKALIAN DAN MAXWIN | LUCKY TWINS RUSH LINK & MERGE TURNAMEN | TURNAMEN SUPER GACOR NOVEMBER 2026 | CASH DROP GAME EKSKLUSIF | THE ROYAL NOVEMBER DROP | DAILY WINS MEGA GACOR 2026 - SLOT | CARNIVAL MENTAL 2 CASH DROP | BAD SEED RP 500 JUTA REWARDS | JURASSIC TREASURE HUNT | SIX FEET UNDER CASH DROP | KALENDER BONUSZILA | PLAY & WIN TOURNAMENT | FISHING FRENZY TOURNAMENT | HOT STAKE | KEBANGKITAN NAGA: PERANG ES DAN API | TURNAMEN AND CASHDROP SPIN ROYAL | SLOT MANIA KALENDER | VIP SLOT MANIA | SLOT MANIA TURNAMEN HARIAN | SLOT MANIA CASH DROP | LEVEL UP GAME REWARDS | LEVEL UP TURNAMEN | Link Alternatif : https://sundul.in/bola88 | RTP: https://sundul.in/rtpbola88 | Hubungi Kami Telegram : https://t.me/Admnb88 Daftar Gratis Sudah punya akun? Login Disini Jadwal bank offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Tidak ada offline Senin - Minggu : 22.00 - 00.00 WIB Senin : 23:00 - 02:00 WIB Selasa - Jumat : 23:00 - 00:30 WIB Sabtu : Tidak ada Offline Minggu : 00:00 - 05:00 WIB Senin - Minggu : 23.00 - 05.00 WIB Senin - Minggu : 01:30 - 03:30 WIB Senin - Minggu : 22:00 - 05:00 WIB Senin - Minggu : 23.00 - 00.00 WIB Senin - Minggu : 22.00 - 01.00 WIB Tidak ada offline Senin - Minggu : 23.00 - 05.00 WIB Online Offline Gangguan RP. 800,015,869 Tournament Poker Prizes 05 Dec 2026 Rp 66.000.000 VIEW Our Games Main Sekarang Ilustre Main Sekarang Bolatangkas Main Sekarang Ubo Hot Match Sepakbola Basket E-Sport LIGUE 1 PRANCIS 05/12, 11:15 PM Lille VS Auxerre FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 2.50 1.02 Di Bawah 2.50 -1.13 PLAY LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY IDNLIVE Lihat Semua Main Sekarang New Spin Soccer Main Sekarang Soccer Roulette Main Sekarang Roulette Lobby Main Sekarang Europe Roulette Live Casino Lihat Semua Main Sekarang Promo Live Mania Main Sekarang OG Plus Main Sekarang Promo Evolution Main Sekarang Hogaming poker Lihat Semua Main Sekarang Joker Cash Main Sekarang Texas Poker Main Sekarang Ceme Main Sekarang Ceme Keliling IDNRNG Lihat Semua Main Sekarang CLASH OF COLOSSEUM: HORSE RACING Main Sekarang DREAM BLACKJACK Main Sekarang DREAM BACCARAT Main Sekarang COIN PUSHER Togel Lihat Semua Main Sekarang 4D TOTO MACAU POOLS Main Sekarang 5D TOTO MACAU POOLS Main Sekarang 4D TOTO SINGAPORE POOLS Main Sekarang 4D TOTO JOWO POOLS Slot Games Lihat Semua Main Sekarang New Power of Odin Ultra Scatter Main Sekarang New Wonder Wheel Main Sekarang New Tiger Cops II Main Sekarang New Crazy Carnival Main Sekarang New Mahjong Ways I Main Sekarang Promo Bola88 Olympus Super Scatter Main Sekarang Wild West Wanted Main Sekarang New Chinchirorin Main Sekarang New Valhalla's Dice Main Sekarang Poker Mania Main Sekarang Promo Roulette Trinity Main Sekarang Power of Odin Main Sekarang Promo Davinci Roller Main Sekarang Kutukan Piramida Main Sekarang DRAGON 5D Main Sekarang Kutukan Medusa Main Sekarang Mahjong Ways III Main Sekarang Crypto Profits Main Sekarang Bola88 Mahjong Black Scatter Main Sekarang Sugar Bola88 1000 Main Sekarang Bola88 Xmas 1000 Main Sekarang Starlight Bola88 1000 Main Sekarang Sweet Bola88 1000 Main Sekarang Bola88 1000 Main Sekarang Winzo Wheels 9 Main Sekarang Gates of Olympus 1000 Main Sekarang Long Hu Clash Main Sekarang Gates of Olympus Super Scatter Main Sekarang Naga Emas Main Sekarang SICBO 6 Main Sekarang Mahjong Wins 3 - Black Scatter Main Sekarang Gates of Olympus Super Scatter Dice And Many More Play Now Belum Punya Akun! Daftar Gratis! Tentang kami | Cara Betting | Link Bola88 | mobile | Kalkulator Mix Parlay | Zona Bola88 | Anti Blokir | Lisensi BOLA88 AGEN JUDI BOLA NOMOR 1 DI INDONESIA Bola88 dikenal sebagai situs yang pertama kali mengenalkan game taruhan\n        sportbook online di Indonesia. Sebagai situs yang mempopulerkan taruhan game sport online, Bola88 berkomitmen\n        memberikan pelayanan maksimal berkualitas untuk setiap member. Bola88 tidak hanya menyajikan permainan\n        sportbook, ada juga game Poker, Live Casino, Idnlive, Slots, E-sports, Bolatangkas, Togel, Tembak ikan. Bola88\n        merupakan situs resmi taruhan online terpercaya yang telah memiliki lisensi resmi dari PAGCOR. SITUS DENGAN PELAYANAN TERBAIK Untuk meningkatkan kenyamanan permainan, Bola88 memberikan fasilitas berupa layanan livechat interaktif dengan\n        customer service profesional selama 24 jam penuh. Daftar Bola88 gratis tidak dipungut biaya, langsung bisa\n        memainkan semua game terbaik pilihan paling populer di Indonesia. Berbagai metode pembayaran hadir untuk\n        kemudahan proses deposit dan withdraw lebih cepat. Raih kemenangan bersama Bola88 dan nikmati kesempatan\n        mendapatkan bonus dari setiap game yang dimainkan. Copyright © - Bola88. Hak cipta dilindungi. Masuk × Masuk Lupa Password ? Daftar success Congratulation,your account has been successfully created OK Chat with us , powered by LiveChat",
+        "trackers": {
+          "google_analytics": [
+            "G-3ESFK20884",
+            "G-9QYQZN014N",
+            "UA-63170951-1"
+          ],
+          "google_tag_manager": [
+            "GTM-MG92G86K"
+          ],
+          "google_adsense": [],
+          "meta_pixel": [
+            "2112416772865141"
+          ]
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://apk.spvbo.com/apk_bola88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "habanero",
+          "link alternatif",
+          "maxwin",
+          "pragmatic",
+          "qris",
+          "rtp",
+          "slot",
+          "togel",
+          "withdraw"
+        ],
+        "favicon_url": "https://mainb88.xyz/themes/templatebola88/assets/general/img/icon/favicon.ico",
+        "candidate_links": [
+          "https://mainb88.xyz#/",
+          "https://mainb88.xyz/register",
+          "https://mainb88.xyz/rtp-slot"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\mainb88\\mainb88.xyz_20261205_225251\\screenshots\\home_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\mainb88\\mainb88.xyz_20261205_225251\\screenshots\\deposit_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\mainb88\\mainb88.xyz_20261205_225251\\screenshots\\mirror_mainbolaasia_ads_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\mainb88\\mainb88.xyz_20261205_225251\\screenshots\\slots_judol_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\mainb88\\mainb88.xyz_20261205_225251\\screenshots\\sgpbola88_cluster_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut 'MINIMAL DEPOSIT HANYA 10 RIBU', 'QRIS GRATIS BIAYA ADMIN', 'Link Alternatif', 'RTP', 'TOGEL 12 ZODIAC', dan 'BOLA88 AGEN JUDI BOLA NOMOR 1 DI INDONESIA' — semua penanda situs judi online.\", \"verbatim_quotes\": [\"BOLA88 | Agen Judi Bola nomor 1 di indonesia\", \"MINIMAL DEPOSIT HANYA 10 RIBU ! QRIS GRATIS BIAYA ADMIN!\", \"Link Alternatif : https://sundul.in/bola88 | RTP: https://sundul.in/rtpbola88\", \"TOGEL 12 ZODIAC\", \"BOLA88 dikenal sebagai situs yang pertama kali mengenalkan game taruhan sportbook online di Indonesia.\", \"Bola88 merupakan situs resmi taruhan online terpercaya yang telah memiliki lisensi resmi dari PAGCOR.\", \"Berbagai metode pembayaran hadir untuk kemudahan proses deposit dan withdraw lebih cepat.\"], \"judol_elements\": {\"promo_keywords\": [\"PROMO SPORTBOOK\", \"PROMO E-sports\", \"PROMO SLOTs\", \"PROMO Live Casino\", \"PROMO Tembak Ikan\", \"PROMO REFERRAL\", \"BONUS FREE CHIPS BACCARAT LIVE PROXY 500K\", \"BONUS POINT REWARD BOLA88\", \"BONUS MINI GAMES BIG OR SMALL\", \"FREE LUCKY SPIN\", \"BONUS MYSTERY BOX\", \"BONUS EXTRA CHIPS TURNOVER SLOT\", \"BONUS ROLLINGAN LUCKY SAFE 1%\", \"BONUS CASHBACK LUCKY SAFE 3%\", \"BONUS REFERRAL LUCKY SAFE 0,3%\", \"BONUS ROLLINGAN SLOT GAMES 0,1%\", \"BONUS CASHBACK IDNLIVE & SLOTS GAMES 3%\", \"BONUS CASHBACK SPORTGG 5%\", \"CASHBACK 100% MIXPARLAY\", \"EXTRA BONUS PARLAY 100%\", \"BONUS FREESPIN FA CHAI 50X!\", \"EVENT PRAGMATIC PLAY JOKER JEWELS EXTRA BONUS HINGGA 100%\", \"EXTRA BONUS DOUBLE PERKALIAN DAN MAXWIN\", \"TURNAMEN SUPER GACOR NOVEMBER 2026\", \"DAILY WINS MEGA GACOR 2026 - SLOT\", \"DISKON TOGEL TERBESAR HANYA DI BOLA88!! 66% DISKON POTONGAN GILA-GILAAN!!\"], \"rtp_mentions\": [\"RTP: https://sundul.in/rtpbola88\"], \"togel_markets\": [\"TOGEL 12 ZODIAC\", \"4D TOTO MACAU POOLS\", \"5D TOTO MACAU POOLS\", \"4D TOTO SINGAPORE POOLS\", \"4D TOTO JOWO POOLS\", \"HADIAH HIBURAN TOTO MACAU\"], \"deposit_wd_cues\": [\"MINIMAL DEPOSIT HANYA 10 RIBU ! QRIS GRATIS BIAYA ADMIN!\", \"DEPOSIT TANPA BIAYA TAMBAHAN\", \"Berbagai metode pembayaran hadir untuk kemudahan proses deposit dan withdraw lebih cepat.\"]}, \"payment_instruments\": [{\"method\": \"QRIS\", \"detail\": \"QRIS GRATIS BIAYA ADMIN!\", \"account_name\": \"\", \"notes\": \"Tidak ada nomor rekening atau nama pemilik yang dicantumkan di teks.\"}], \"legal_claims\": [\"Bola88 merupakan situs resmi taruhan online terpercaya yang telah memiliki lisensi resmi dari PAGCOR.\", \"Copyright © - Bola88. Hak cipta dilindungi.\"], \"dossier_summary_id\": \"mainb88.xyz menampilkan merek BOLA88 yang menyebut dirinya 'Agen Judi Bola nomor 1 di indonesia' dan mengklaim lisensi resmi dari PAGCOR. Situs menawarkan sportbook, Live Casino, Slots, Togel, dan Tembak Ikan dengan promo deposit 'MINIMAL DEPOSIT HANYA 10 RIBU' serta 'QRIS GRATIS BIAYA ADMIN'. Tersedia tautan alternatif https://sundul.in/bola88 dan halaman RTP https://sundul.in/rtpbola88, plus kanal Telegram https://t.me/Admnb88. Tidak ada nomor rekening bank yang tercantum pada teks ini.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut 'MINIMAL DEPOSIT HANYA 10 RIBU', 'QRIS GRATIS BIAYA ADMIN', 'Link Alternatif', 'RTP', 'TOGEL 12 ZODIAC', dan 'BOLA88 AGEN JUDI BOLA NOMOR 1 DI INDONESIA' — semua penanda situs judi online.",
+      "verbatim_quotes": [
+        "BOLA88 | Agen Judi Bola nomor 1 di indonesia",
+        "MINIMAL DEPOSIT HANYA 10 RIBU ! QRIS GRATIS BIAYA ADMIN!",
+        "Link Alternatif : https://sundul.in/bola88 | RTP: https://sundul.in/rtpbola88",
+        "TOGEL 12 ZODIAC",
+        "BOLA88 dikenal sebagai situs yang pertama kali mengenalkan game taruhan sportbook online di Indonesia.",
+        "Bola88 merupakan situs resmi taruhan online terpercaya yang telah memiliki lisensi resmi dari PAGCOR.",
+        "Berbagai metode pembayaran hadir untuk kemudahan proses deposit dan withdraw lebih cepat."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "PROMO SPORTBOOK",
+          "PROMO E-sports",
+          "PROMO SLOTs",
+          "PROMO Live Casino",
+          "PROMO Tembak Ikan",
+          "PROMO REFERRAL",
+          "BONUS FREE CHIPS BACCARAT LIVE PROXY 500K",
+          "BONUS POINT REWARD BOLA88",
+          "BONUS MINI GAMES BIG OR SMALL",
+          "FREE LUCKY SPIN",
+          "BONUS MYSTERY BOX",
+          "BONUS EXTRA CHIPS TURNOVER SLOT",
+          "BONUS ROLLINGAN LUCKY SAFE 1%",
+          "BONUS CASHBACK LUCKY SAFE 3%",
+          "BONUS REFERRAL LUCKY SAFE 0,3%",
+          "BONUS ROLLINGAN SLOT GAMES 0,1%",
+          "BONUS CASHBACK IDNLIVE & SLOTS GAMES 3%",
+          "BONUS CASHBACK SPORTGG 5%",
+          "CASHBACK 100% MIXPARLAY",
+          "EXTRA BONUS PARLAY 100%",
+          "BONUS FREESPIN FA CHAI 50X!",
+          "EVENT PRAGMATIC PLAY JOKER JEWELS EXTRA BONUS HINGGA 100%",
+          "EXTRA BONUS DOUBLE PERKALIAN DAN MAXWIN",
+          "TURNAMEN SUPER GACOR NOVEMBER 2026",
+          "DAILY WINS MEGA GACOR 2026 - SLOT",
+          "DISKON TOGEL TERBESAR HANYA DI BOLA88!! 66% DISKON POTONGAN GILA-GILAAN!!"
+        ],
+        "rtp_mentions": [
+          "RTP: https://sundul.in/rtpbola88"
+        ],
+        "togel_markets": [
+          "TOGEL 12 ZODIAC",
+          "4D TOTO MACAU POOLS",
+          "5D TOTO MACAU POOLS",
+          "4D TOTO SINGAPORE POOLS",
+          "4D TOTO JOWO POOLS",
+          "HADIAH HIBURAN TOTO MACAU"
+        ],
+        "deposit_wd_cues": [
+          "MINIMAL DEPOSIT HANYA 10 RIBU ! QRIS GRATIS BIAYA ADMIN!",
+          "DEPOSIT TANPA BIAYA TAMBAHAN",
+          "Berbagai metode pembayaran hadir untuk kemudahan proses deposit dan withdraw lebih cepat."
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "QRIS",
+          "detail": "QRIS GRATIS BIAYA ADMIN!",
+          "account_name": "",
+          "notes": "Tidak ada nomor rekening atau nama pemilik yang dicantumkan di teks."
+        }
+      ],
+      "legal_claims": [
+        "Bola88 merupakan situs resmi taruhan online terpercaya yang telah memiliki lisensi resmi dari PAGCOR.",
+        "Copyright © - Bola88. Hak cipta dilindungi."
+      ],
+      "dossier_summary_id": "mainb88.xyz menampilkan merek BOLA88 yang menyebut dirinya 'Agen Judi Bola nomor 1 di indonesia' dan mengklaim lisensi resmi dari PAGCOR. Situs menawarkan sportbook, Live Casino, Slots, Togel, dan Tembak Ikan dengan promo deposit 'MINIMAL DEPOSIT HANYA 10 RIBU' serta 'QRIS GRATIS BIAYA ADMIN'. Tersedia tautan alternatif https://sundul.in/bola88 dan halaman RTP https://sundul.in/rtpbola88, plus kanal Telegram https://t.me/Admnb88. Tidak ada nomor rekening bank yang tercantum pada teks ini."
+    },
+    "usage": {
+      "completion_tokens": 1093,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3612,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 4705
+    },
+    "timestamp": "2026-12-06T00:52:51+07:00"
+  },
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "seed_domain": "neuebel.com",
+  "found_at": "2026-12-05T23:34:35+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "209.74.77.77"
+    ],
+    "AAAA": [],
+    "NS": [
+      "ns1.lautanhoki.site.",
+      "ns2.lautanhoki.site."
+    ],
+    "MX": [
+      "0 neuebel.com."
+    ],
+    "TXT": [
+      "v=spf1 +a +mx +ip4:209.74.77.77 ~all"
+    ]
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2019-09-17T06:42:55Z",
+    "updated": "2026-12-05T16:34:28Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/neuebel.com"
+  },
+  "tls_sans": [
+    "cpanel.neuebel.com",
+    "cpcalendars.neuebel.com",
+    "cpcontacts.neuebel.com",
+    "mail.neuebel.com",
+    "neuebel.com",
+    "webdisk.neuebel.com",
+    "webmail.neuebel.com",
+    "www.neuebel.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://neuebel.com/",
+    "final_url": "https://neuebel.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:34:42 GMT",
+      "Server": "Apache",
+      "Last-Modified": "Sat, 05 Dec 2026 15:05:16 GMT",
+      "Accept-Ranges": "bytes",
+      "Vary": "Accept-Encoding",
+      "Content-Encoding": "br",
+      "Keep-Alive": "timeout=5, max=100",
+      "Connection": "Keep-Alive",
+      "Transfer-Encoding": "chunked",
+      "Content-Type": "text/html"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://neuebel.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "fdf834485128386db2a88f1cdfcaa6359af00ec0893b5dcc84ce3872d292a361",
+    "favicon_mmh3": 1126779619,
+    "signals": {
+      "title": "VISITORMEGA: Link Situs Slot Dana Online Agen Slot777 Maxwin Depo 5000",
+      "text_length": 12830,
+      "text_excerpt": "VISITORMEGA: Link Situs Slot Dana Online Agen Slot777 Maxwin Depo 5000 sepertinya JavaScript tidak aktif pada browser anda Untuk pengalaman terbaik di situs kami, pastikan untuk mengaktifkan Javascript di browser Anda. lewati ke Konten download apps download app  from: gift registry Bahasa ID LOGIN DAFTAR Contact Us Toggle Nav about Kanmo Circle gift registry store finder contact us VISITORMEGA A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 0-9 Addo Adidas Airfree Alamii Amara Aqua Scale Asics Aveeno Awan Azetabio Baabaasheepz Babiators Baby Dove Baby Jogger Baby Rovega Babybee Banana Boat Banz Barbie Beaba Beauty Barn Bio Oil Biolane Bite Fighters Bizzi Growin Blackmores Blooming Marvellous Bonnels Bravado Bruder Brush Baby Buds Organics Bugaboo Buggygear Bumkins Cetaphil Chicco Childlife Clevamama Cocolatte Cottonseeds Cozy N Safe Crane Cybex Dae Organics Docare Doona Down To Earth Drew Dr. Brown's ELC Ergobaby Expert Care Ezyroller Felt So Sweet Fisher Price Flipper Friends Of Sally Gb Geko Graco Gund Habbie Haenim Happy Horse Happy Tummy Hauck Havaianas Hegen Hot Wheels Hybrid Inlacta DHA Interlac Ivenet Jack N Jill Joie Joolz Jujube Kiddycuts Kumon Leapfrog Leclerc Lee Vierra Lillebaby Little Bird Told Me Little Miss Janis London Taxi Love To Dream Magformers Mama's Choice Mamas&Papas Mamaway Maxi Cosi Megabloks Micro MiDeer Mimi & Lula Mini Monkey Moby Momami Mothercare Mustela My Buddy Tag My K Naif Nike Nordic Natural Nuby Nuna Oh Ma Grain Okiedog Peachy Phil & Ted's Philips Avent Pigeon Playgro Poled Global Ponycycle Puma Pureats QV Baby Real Shades Red Castle Ribbon Madness Sebamed Silver Cross Simply Idea Skip Hop Spectra Squishmallows Starbooks Stick-O Stokke Sudocrem Sumimo Sunnylife Sun-Staches Swimava Tommee Tippee Trunki Tutti Bambini Twistshake TY Toys Veja Vitaflow Vtech Waterland Wellness Xootz Yamatoya Zaxy Zoggs 4Moms 59S Brand A-Z A Addo Adidas Airfree Alamii Amara Aqua Scale Asics Aveeno Awan Azetabio B Baabaasheepz Babiators Baby Dove Baby Jogger Baby Rovega Babybee Banana Boat Banz Barbie Beaba Beauty Barn Bio Oil Biolane Bite Fighters Bizzi Growin Blackmores Blooming Marvellous Bonnels Bravado Bruder Brush Baby Buds Organics Bugaboo Buggygear Bumkins C Cetaphil Chicco Childlife Clevamama Cocolatte Cottonseeds Cozy N Safe Crane Cybex D Dae Organics Docare Doona Down To Earth Drew Dr. Brown's E ELC Ergobaby Expert Care Ezyroller F Felt So Sweet Fisher Price Flipper Friends Of Sally G Gb Geko Graco Gund H Habbie Haenim Happy Horse Happy Tummy Hauck Havaianas Hegen Hot Wheels Hybrid I Inlacta DHA Interlac Ivenet J Jack N Jill Joie Joolz Jujube K Kiddycuts Kumon L Leapfrog Leclerc Lee Vierra Lillebaby Little Bird Told Me Little Miss Janis London Taxi Love To Dream M Magformers Mama's Choice Mamas&Papas Mamaway Maxi Cosi Megabloks Micro MiDeer Mimi & Lula Mini Monkey Moby Momami Mothercare Mustela My Buddy Tag My K N Naif Nike Nordic Natural Nuby Nuna O Oh Ma Grain Okiedog P Peachy Phil & Ted's Philips Avent Pigeon Playgro Poled Global Ponycycle Puma Pureats Q QV Baby R Real Shades Red Castle Ribbon Madness S Sebamed Silver Cross Simply Idea Skip Hop Spectra Squishmallows Starbooks Stick-O Stokke Sudocrem Sumimo Sunnylife Sun-Staches Swimava T Tommee Tippee Trunki Tutti Bambini Twistshake TY Toys U V Veja Vitaflow Vtech W Waterland Wellness X Xootz Y Yamatoya Z Zaxy Zoggs 0-9 4Moms 59S SITUS SLOT DANA produk terbaru aksesoris tas kacamata aksesoris rambut kebutuhan bayi pakaian tidur set & terusan piyama bodysuits sepatu & kaus kaki sepatu bayi sepatu anak sandal kaus kaki fashion bayi (0bln-3thn) atasan bawahan gaun setelan jaket & kardigan aksesoris pakaian renang anak laki-laki (18bln-8thn) atasan bawahan setelan jaket pakaian dalam pakaian ibu hamil anak perempuan (18bln-8thn) atasan bawahan gaun setelan jaket pakaian dalam pakaian tidur AGEN SLOT DANA kereta dorong bayi baru lahir usia 6 bulan+ koper anak kursi mobil 0-13 Kg 0-36 Kg gendongan travel cots diaper bags aksesoris LINK SLOT DANA selimut bantal & sprei ranjang bayi & balita perabotan matras SLOT DANA ONLINE botol sterilizer & warmers soothers & teethers celemek alat makan cangkir piring & mangkuk sendok & garpu pengolah makanan makanan & multivitamin alat menyusui pompa asi penyimpanan asi cooler bags kursi makan SLOT DANA 5000 perawatan bayi perawatan kulit Sunscreen Shampo & Sabun perawatan rambut perawatan mulut perawatan diri perawatan ibu kesehatan & kebersihan Tissue basah Laundry & Cleaning Medical Air Purifier & Humidifier potty bak mandi handuk SLOT777 MAXWIN ayunan dan walker bayi alas bermain anak bayi mainan anak bayi mothercare toys elc toys SLOT DANA Akun Saya Masuk lewati ke Konten download apps download app  from: gift registry Bahasa ID LOGIN DAFTAR Contact Us Cari Pencarian Lanjutan cancel Cari cancel Akun Saya Masuk / buat akun buat akun Bantuan Daftar Keinginan Keranjang Saya VISITORMEGA: Link Situs Slot Dana Online Agen Slot777 Maxwin Depo 5000 Serendah Rp 5.000 Earn 1.800.000 - 7.000.000 Bonus Use Installment Options from . Laarn more Available for : home delivery store pickup VISITORMEGA kini hadir sebagai penyedia daftar situs SLOT DANA , 200, 300, 500, dan 800 perak beserta game slot dana gampang menang dengan RTP tertinggi di Indonesia. Tidak heran jika banyak member yang bergabung di slot bet receh, karena para member dapat menikmati variasi bermain slot online dengan bet murah misalnya 100 dan 200 cuma di situs slot bet 300, 500 dan 800 rupiah gacor. VISITORMEGA pada halaman ini mengacu pada layanan LINK SLOT DANA , yaitu platform permainan slot yang menerima pengisian saldo melalui dompet digital DANA. Istilah SLOT DANA sendiri banyak dipakai pengguna Indonesia ketika mencari situs slot yang mendukung pembayaran lewat DANA. Karena itu, pembahasan di sini disusun seputar akses permainan, pilihan provider, metode depositâtermasuk nominal 5000âserta fitur akun yang berkaitan erat dengan kebutuhan tersebut. Nama SITUS SLOT DANA kerap muncul bersamaan dengan sebutan Visitormega. Keduanya merujuk pada layanan yang sama, bukan dua platform berbeda. Dalam hasil pencarian Google, variasi penulisan Visitormega dapat menampilkan halaman yang mengarah ke SLOT DANA, sementara penulisan utama yang dipakai tetap SLOT DANA. Visitormega SLOT DANA Permainan slot menjadi fokus halaman ini, dengan DANA sebagai salah satu metode pengisian saldo yang praktis bagi pengguna Indonesia. Deposit DANA & E-Wallet DANA menjadi metode yang paling disorot, namun transaksi tetap terbuka untuk pilihan dompet digital lain. Provider Slot Visitormega Katalog game slot dapat ditelusuri berdasarkan provider agar pengguna lebih mudah menemukan permainan yang diinginkan. Kategori Lain di SLOT DANA Di luar permainan slot, tersedia pula kategori tambahan sebagai pelengkap layanan. Login, Daftar & Link Alternatif Fitur akun meliputi login, pendaftaran, lupa password, dan link alternatif. Sebelum memasukkan informasi akun, pastikan alamat halaman sudah benar. Fitur Visitormega Fitur pendukung mencakup SLOT, Leaderboard, Referral, LiveChat, Deposit, dan Withdraw. DANA menjadi pilihan utama untuk transaksi di halaman ini. Selain itu, tersedia SLOT DANA, SLOT DANA ONLINE, SLOT, LINK SLOT DANA, dompet digital lain, maupun transfer bank sesuai metode yang aktif pada halaman transaksi. Halaman ini membahas Visitormega SLOT DANA sebagai layanan dengan fokus utama permainan slot. Istilah SLOT DANA dipakai untuk menjelaskan akses permainan slot yang menerima deposit melalui DANA. Pengguna Indonesia juga sering memakai kata kunci tersebut ketika mencari situs slot dengan pembayaran e-wallet. SLOT DANA dan Visitormega adalah identitas yang sama. SLOT DANA menjadi penulisan utama, sedangkan Visitormega adalah nama yang juga muncul dalam pencarian. Karena variasi kata kunci pengguna berbeda-beda, informasi mengenai SLOT DANA bisa ditemukan ketika orang mengetik Visitormega di Google. Deposit DANA menjadi metode yang paling ditonjolkan pada halaman ini. Nominal deposit bisa dimulai dari jumlah kecil, termasuk 5000, pada metode yang mendukung. Selain DANA, tersedia opsi seperti SLOT DANA, SLOT DANA ONLINE, SLOT, LINK SLOT DANA, dompet digital lain, dan transfer bank sesuai pilihan transaksi yang sedang aktif. Katalog game slot mencakup SLOT DANA, SLOT DANA ONLINE, Slot Terbaru, dan Stream n' Spin. Provider yang ditampilkan antara lain PG Soft, Pragmatic Play, IDNSLOT, Habanero, Microgaming, Playtech, Spadegaming, dan JILI. Selain permainan slot, tersedia kategori tambahan seperti LINK SLOT DANA, VISITORMEGA, Poker, Sports+, Lotto, Fishing, dan Arcade . Kategori tersebut melengkapi layanan, namun fokus utama halaman tetap pada SLOT DANA dan Visitormega. Fitur platform mencakup Login, Daftar, Lupa Password, Link Alternatif, SLOT, Leaderboard, Referral, LiveChat, Deposit, dan Withdraw . Sebaiknya periksa alamat halaman dan metode pembayaran sebelum memasukkan data akun atau melakukan transaksi. choose qty 1 2 3 4 5 6 7 8 9 10 LOGIN DAFTAR CLAIM BONUS Share product: Share product: Top Reviews - Slot Dana Depo 5000 VISITORMEGA Rizky Nggak pakai ribet! Begitu buka link VISITORMEGA dan coba setoran lewat Dana 5000, prosesnya langsung terasa simpel. Buat yang cari slot dana online dengan nominal kecil, tersedia pilihan depo 5000 lewat Dana, plus akses ke katalog Slot777 yang lumayan lengkap. Ada juga keterangan soal fitur maxwin dan panduan transaksi yang bisa dibaca dulu sebelum mulai. Ini baru platform yang punya alur setoran fleksibel buat pemain yang mencari agen Slot777 dengan depo ringan! Dimas Gue udah coba beberapa tempat, tapi VISITORMEGA yang paling menarik perhatian buat kamu yang lagi cari situs slot Dana online. Pilihan setoran 5000 via Dana tersedia buat yang suka transaksi ringan, ditambah akses ke katalog Slot777 resmi dengan beragam judul. Buat penggemar permainan bertema maxwin, tersedia juga keterangan fiturnya, sementara panduan transaksi membantu saat ingin mencoba nominal berbeda. Dengan pilihan permainan yang beragam, VISITORMEGA cocok buat pemain yang mencari agen Slot777 depo 5000. Nadia Yang gue suka dari VISITORMEGA, pilihan setoran Dana 5000-nya fleksibel dan cocok buat yang cari transaksi ringan. Mulai dari panduan depo kecil, keterangan metode pembayaran Dana, sampai akses katalog Slot777, semuanya tersedia dengan pilihan judul yang lumayan beragam. Fajar Buat yang nyari akses praktis dengan pilihan depo Dana 5000, VISITORMEGA bisa jadi salah satu pilihan menarik. Tersedia juga keterangan soal agen Slot777, panduan transaksi lewat Dana, dan katalog permainan dengan tema maxwin buat yang suka slot online dengan nominal ringan. Hendra Kalau kamu lebih nyaman bermain dengan nominal ringan, VISITORMEGA punya pilihan setoran Dana 5000 yang bisa disesuaikan dengan budget. Ada juga opsi panduan transaksi lewat Dana dan akses katalog Slot777 untuk pemain yang mencari slot dana online, dengan pilihan permainan yang cukup beragam. Frequently Asked Questions - VISITORMEGA Apa yang dimaksud slot Dana online di VISITORMEGA? Slot Dana online merujuk pada permainan slot yang menerima setoran lewat dompet digital Dana. VISITORMEGA menyediakan akses ke katalog permainan dengan panduan transaksi Dana, termasuk opsi nominal ringan seperti depo 5000. Apakah benar ada LINK SLOT DANA dengan depo 5000? VISITORMEGA menampilkan informasi soal akses LINK SLOT DANA dengan opsi setoran mulai dari 5000 melalui Dana. Nominal minimum bisa berbeda tergantung metode yang aktif, jadi sebaiknya periksa dulu keterangan di halaman transaksi sebelum konfirmasi. Bagaimana cara setor Dana 5000 untuk main slot? Masuk ke akun, buka menu setor dana, lalu pilih Dana. Sistem akan menampilkan nominal dan tujuan pembayaran. Setelah dikonfirmasi lewat aplikasi di ponsel, saldo biasanya langsung tercatat. Simpan bukti transaksi sampai saldo benar-benar masuk. Apakah ada permainan bertema maxwin di VISITORMEGA? Ada beberapa judul yang menonjolkan fitur bonus dan potensi pengganda, sering disebut-sebut dalam konteks maxwin. Namun istilah itu hanya sebutan untuk hasil terbesar yang mungkin munculâbukan jaminan hasil pada sesi tertentu. Apakah setoran Dana bisa dilakukan kapan saja? Bisa. Dana berjalan lewat aplikasi, jadi transaksi tidak terikat jam operasional bank. Selama aplikasi aktif dan koneksi stabil, setoran dapat dilakukan kapan pun, termasuk di luar jam kerja. Back to top VISITORMEGA Situs Slot Dana Slot Dana Link Slot Dana Slot Dana Online Slot Slot Dana 5000 Situs Slot Dana Online Slot777 Maxwin Link Slot Dana Online LINK SLOT DANA 5000 Slot Slot Online Visitormega 24 Hours ikuti kami di media sosial unduh aplikasi VISITORMEGA ikuti kami di media sosial we accept Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga Kementerian Perdagangan RI WhatsApp: +62 123 8888 8989 © Copyright VISITORMEGA x SEO EL CASINO. All Rights Reserved.",
+      "trackers": {
+        "google_analytics": [
+          "G-404GXE7LR3"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "dana",
+        "deposit",
+        "gacor",
+        "habanero",
+        "link alternatif",
+        "maxwin",
+        "pg soft",
+        "pragmatic",
+        "rtp",
+        "slot",
+        "withdraw"
+      ],
+      "favicon_url": "https://www.digimap.co.id/cdn/shop/files/favicon-32x32.png",
+      "candidate_links": [
+        "https://www.neuebel.com/",
+        "https://www.neuebel.com/mobile"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\neuebel\\neuebel.com_20261205_233435\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

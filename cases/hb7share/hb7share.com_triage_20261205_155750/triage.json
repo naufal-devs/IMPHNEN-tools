@@ -1,0 +1,49 @@
+{
+  "domain": "hb7share.com",
+  "etld1": "hb7share.com",
+  "source_url": "https://hb7share.com/home?c=X6RPU3BG&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH2gRWixMENvoOw59I4gn7UB3uOg-OsPPlE1CtbamQKVbCP3aCiZuo5uiA3qM_aem_xTLluUq6bI1CCqPbuaGScQ",
+  "checked_at": "2026-12-05T15:57:50+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://hb7share.com/",
+    "final_url": "https://hb7share.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://hb7share.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 1634954215,
+    "signals": {
+      "title": "HB7",
+      "text_length": 3,
+      "text_excerpt": "HB7",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://hb7share.com/fserver/files/images/621019/2026/11/13/0d98cca81e2a4d1f9bdfe4dba63d6779.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

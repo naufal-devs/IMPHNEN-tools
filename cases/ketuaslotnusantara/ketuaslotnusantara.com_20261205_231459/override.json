@@ -1,0 +1,72 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "ns_cloudflare_hayes_lana_dan_favicon_b5a63d8a9daa",
+    "tracker_ga_G_P0M9KZCBD8_gtm_MG9CTMKL",
+    "livechat_19408984_dan_apk_fffiiillleee",
+    "rantai_301_mirror_ketuaslot_ke_ketuaslotsultan"
+  ],
+  "cluster_domains": [
+    "ketuaslotnusantara.com",
+    "ketuaslotsultan.com",
+    "ketuaslotcuantajir.com",
+    "ketuaslotjawara.com",
+    "ketuaslothokiselalu.com",
+    "ketuaslotsakti.com",
+    "ketuaslotcuanraya.com",
+    "ketuaslotasikbanget.com",
+    "ketuaslotnyengir.com",
+    "ketuaslotketawaterus.com",
+    "ketuaslotpecahlagi.com",
+    "ketuaslotcuansakti.com",
+    "ketuaslotultimate88.com",
+    "ketuaslotlegend.com",
+    "ketuaslotteman.com"
+  ],
+  "cluster_domain_details": {
+    "ketuaslotnusantara.com": "Seed HTTP 200 NXT Engine; NS hayes/lana.ns.cloudflare.com; favicon sha256 b5a63d8a9daa; GA G-P0M9KZCBD8 & GTM-MG9CTMKL; LiveChat 19408984; rel=canonical https://ketuaslotsultan.com/; APK ketuaslot1.apk",
+    "ketuaslotsultan.com": "HTTP 200 + /amp HTTP 200; NS identik hayes/lana.ns.cloudflare.com; favicon b5a63d8a9daa identik; GA/GTM identik; LiveChat 19408984 identik; target rel=canonical dan tujuan akhir 13 domain 301",
+    "ketuaslotcuantajir.com": "HTTP 301 -> rantai mirror -> https://ketuaslotsultan.com/ (HTTP 200 identik); ditautkan langsung dari HTML beranda seed ketuaslotnusantara.com",
+    "ketuaslotjawara.com": "HTTP 301 -> langsung ke https://ketuaslotsultan.com/ (2 hop, HTTP 200 dengan GA/GTM, NS, favicon b5a63d8a9daa, LiveChat 19408984 identik)",
+    "ketuaslothokiselalu.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotsakti.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotcuanraya.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotasikbanget.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotnyengir.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotketawaterus.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotpecahlagi.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotcuansakti.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotultimate88.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotlegend.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)",
+    "ketuaslotteman.com": "Hop aktif HTTP 301 dalam rantai mirror ketuaslot menuju ketuaslotsultan.com (berujung HTTP 200 NXT Engine & GA/GTM identik)"
+  },
+  "mirror_domains": [
+    "https://ketuaslotnusantara.com/",
+    "https://ketuaslotsultan.com/",
+    "https://ketuaslotsultan.com/amp",
+    "https://ketuaslotcuantajir.com/",
+    "https://ketuaslotjawara.com/",
+    "https://fffiiillleee.com/apk/ketuaslot1.apk"
+  ],
+  "ads_redirect_hops": [
+    "https://ketuaslotjawara.com/ -> 301 https://ketuaslotsultan.com/ (HTTP 200, 2 hop ke mirror utama)",
+    "https://joiboy.ink/TelegramKetuaslot -> 301 https://t.me/csketuaslot (HTTP 200 CS Telegram Ketuaslot)",
+    "https://joiboy.ink/GroupTelegramKetuaslot -> 301 https://t.me/nakamagrupofficial (HTTP 200 Grup Telegram resmi)",
+    "https://ketuaslotnusantara.com/deposit -> 302 /deposit-qris -> 302 /login (HTTP 200, bukti rute QRIS aktif)"
+  ],
+  "affiliate_trackers": [
+    "G-P0M9KZCBD8",
+    "GTM-MG9CTMKL",
+    "joiboy.ink/TelegramKetuaslot",
+    "joiboy.ink/GroupTelegramKetuaslot",
+    "joiboy.ink/WhatsappKetuaslot"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://fffiiillleee.com/apk/ketuaslot1.apk"
+  ],
+  "judol_shot_url": "https://ketuaslotsultan.com/amp",
+  "cluster_shot_url": "https://ketuaslotnusantara.com/login",
+  "ads_shot_url": "https://ketuaslotnusantara.com/login",
+  "summary": "Situs ketuaslotnusantara.com (HTTP 200, NameCheap, Cloudflare NS hayes/lana, favicon sha256 b5a63d8a9daa) mengoperasikan portal judi slot & togel online 'Ketuaslot - Situs Slot NXT Terpercaya 2026' dengan rincian Minimal Deposit Rp 10.000, Minimal WD Rp 50.000, pasaran togel Singapore/Hongkong/Sydney, serta rute deposit QRIS (/deposit-qris). Domain ini terhubung ke klaster aktif berisi 15 domain merek ketuaslot*.com (14 domain anggota + 1 seed) melalui rel=canonical & kembaran identik ketuaslotsultan.com (NS, favicon, GA G-P0M9KZCBD8, GTM-MG9CTMKL, LiveChat 19408984) serta rantai redirect 301 dari ketuaslotcuantajir.com dan ketuaslotjawara.com. Situs juga menyalurkan tautan Telegram melalui joiboy.ink dan mengedarkan APK langsung ketuaslot1.apk (8.103.194 byte) pada fffiiillleee.com."
+}

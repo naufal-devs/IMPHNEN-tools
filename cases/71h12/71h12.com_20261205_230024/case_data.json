@@ -1,0 +1,100 @@
+{
+  "seed_domain": "71h12.com",
+  "found_at": "2026-12-05T23:00:24+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.26.182",
+      "104.18.27.182"
+    ],
+    "AAAA": [
+      "2606:4700::6812:1ab6",
+      "2606:4700::6812:1bb6"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Gransy, s.r.o.",
+    "abuse_email": "abuse@regtons.com",
+    "created": "2026-06-21T10:10:03Z",
+    "updated": "2026-12-05T16:00:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/71h12.com"
+  },
+  "tls_sans": [
+    "71h12.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://71h12.com/",
+    "final_url": "https://gj2lme.com/?_ts=%3D%3DgMyUCN1UDOyAzN4QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:00:29 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a65443954930e782-CGK",
+      "CF-Cache-Status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Ksa9gLUyrSmt5FvR9JhZgmonBgrguOd%2BJRI1NPLmbTcRX0CStd2h8WhUe4sHj%2FXuuyT4meE3KC2qy3GBDPhbtpNYx4W2NmyE1apuxtDwVhpa9eLmrhV3jWGqS2jzPb2fRuhOwBVDvIp5\"}]}",
+      "Age": "293",
+      "Cache-Control": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+      "Server": "cloudflare",
+      "X-Cache-Date": "Sat, 05 Dec 2026 15:55:35 GMT",
+      "X-Cache-Source": "INDEX-PAGE",
+      "X-Cache-Status": "HIT",
+      "X-Data-Time": "9ms",
+      "X-From": "R2",
+      "X-Original-Cache-Control": "no-cache",
+      "X-R2-Path": "v109/index.html",
+      "X-Version": "v109",
+      "Content-Encoding": "br",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://71h12.com/",
+        "status": 302
+      },
+      {
+        "url": "https://gj2lme.com/?_ts=%3D%3DgMyUCN1UDOyAzN4QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "content_sha256": "4e03af189a6b65be41f6ec7cd072df98d6af00e94967a4f30c33ac643ed34f09",
+    "favicon_mmh3": 934849895,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://gj2lme.com/upload-buckets/s3/app-icon/5471847/71Hfang.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\71h12\\71h12.com_20261205_230024\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

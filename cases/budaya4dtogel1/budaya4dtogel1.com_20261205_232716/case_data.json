@@ -1,0 +1,188 @@
+{
+  "seed_domain": "budaya4dtogel1.com",
+  "found_at": "2026-12-05T23:27:16+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.64.165",
+      "172.67.152.243"
+    ],
+    "AAAA": [
+      "2606:4700:3034::6815:40a5",
+      "2606:4700:3037::ac43:98f3"
+    ],
+    "NS": [
+      "guy.ns.cloudflare.com.",
+      "iris.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2026-07-11T17:17:24Z",
+    "updated": "2026-12-05T16:27:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/budaya4dtogel1.com"
+  },
+  "tls_sans": [
+    "*.budaya4dtogel1.com",
+    "budaya4dtogel1.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://budaya4dtogel1.com/",
+    "final_url": "https://www.budaya4dtogel1.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:27:22 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Set-Cookie": "csrf=edc96c91a4be3ea7336219675d9d18a6; expires=Sat, 05 Dec 2026 16:37:21 GMT; Max-Age=600; path=/, budaya=ea5214b2a32a1e32d4c5633ff5eb7cd226a9e071; expires=Sat, 05 Dec 2026 18:27:21 GMT; Max-Age=7200; path=/; HttpOnly",
+      "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "Pragma": "no-cache",
+      "X-Content-Type-Options": "nosniff",
+      "X-XSS-Protection": "1; mode=block",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lVXLBIY8Wu30l5YCORVwvPbytYo0xxizxorBAVogNE9FULrQX3h4TPfkPOh1VuwOtk2rz0W9JeLbqtlKQtkfDQEL08fhtUrh9HoBCJbh9ePXfA6O8x%2FUK%2B1kBEDRU9GBEro1ULyohPQqo7Ladj8K243%2FEN3J\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "vary": "accept-encoding",
+      "Strict-Transport-Security": "max-age=86400; includeSubDomains",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6546af5ddd407a0-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://budaya4dtogel1.com/",
+        "status": 301
+      },
+      {
+        "url": "https://www.budaya4dtogel1.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "d9ab1add787d1e550c650cfa405073f9e869d79cd665982e83dd552bec8a281b",
+    "favicon_mmh3": 674965513,
+    "signals": {
+      "title": "BUDAYA4D | Portal Togel Online Terpercaya #1 Indonesia 2026",
+      "text_length": 6594,
+      "text_excerpt": "BUDAYA4D | Portal Togel Online Terpercaya #1 Indonesia 2026 Selamat Datang di BUDAYA4D | Situs Taruhan Judi Slot Togel Online Indonesia | Tersedia Pasaran HK, SGP, dan SDY Terlengkap | Deposit & Withdraw Cepat | Customer Service Online 24 Jam PREDIKSI +6285945847483 +6281325236352 JOIN GROUP FB budaya4d.alternatif.fun budaya4da.alternatif.fun budaya4db.alternatif.fun Home Daftar Cara Bermain Bantuan BUKU MIMPI BUKU MIMPI 2D BUKU MIMPI 2D BY ABJAD BUKU MIMPI 3D BUKU MIMPI 4D Info Lomba Kontak Promotion MEMBER LOGIN AREA LOGIN LAST DEPOSIT Ikexxx 29,000 Approved MAWxxx 30,000 Approved Aguxxx 100,706 Approved Erzxxx 99,202 Approved Ttaxxx 500,335 Approved Mbaxxx 226,937 Approved bosxxx 100,686 Approved Tinxxx 50,258 Approved Sapxxx 30,638 Approved wonxxx 149,467 Approved LAST WITHDRAW Woaxxx 50,000 Approved Sunxxx 50,000 Approved Vioxxx 64,705 Approved Rajxxx 200,000 Approved manxxx 80,000 Approved murxxx 255,000 Approved Monxxx 270,000 Approved manxxx 50,000 Approved Ganxxx 50,000 Approved Judxxx 100,000 Approved SLOT GAME LIVE CASINO TEMBAK IKAN SEPAK BOLA SABUNG AYAM GAME MEJA MACAU 00:01 WIB Sabtu, 05-12-2026 PERIODE MCU12-1216 B: 00:10 WIB | T: 00:01 WIB 4 0 7 0 Live Draw - Last Result GEORGIA MIDDAY Jumat, 04-12-2026 PERIODE GGM-1215 B: 00:29 WIB | T: 00:19 WIB 6 3 3 4 Live Draw - Last Result MOROCCO QUATRO 01:00 WIB (Tiap hari) Sabtu, 05-12-2026 PERIODE MQMN-1187 B: 01:00 WIB | T: 00:50 WIB 1 6 2 0 Live Draw - Last Result GERMANY PLUS5 Sabtu, 05-12-2026 PERIODE GM5-1216 B: 01:10 WIB | T: 01:01 WIB 9 7 4 4 Live Draw - Last Result MASSACHUSETTS MIDDAY Jumat, 04-12-2026 PERIODE MCSM-1216 B: 01:55 WIB | T: 01:40 WIB 2 1 4 7 Live Draw - Last Result VIRGINIA DAY Sabtu, 05-12-2026 PERIODE VD-1216 B: 02:00 WIB | T: 01:50 WIB 1 8 0 6 Live Draw - Last Result NORTH CAROLINA DAY Sabtu, 05-12-2026 PERIODE NCD-1216 B: 03:00 WIB | T: 02:50 WIB 2 6 6 3 Live Draw - Last Result OREGON 03:00 WIB Sabtu, 05-12-2026 PERIODE OG1-1216 B: 04:00 WIB | T: 03:50 WIB 8 5 8 9 Live Draw - Last Result MOROCCO QUATRO 04:00 WIB (Tiap hari) Sabtu, 05-12-2026 PERIODE MQN-1187 B: 04:00 WIB | T: 03:50 WIB 2 7 9 0 Live Draw - Last Result OREGON 06:00 WIB Sabtu, 05-12-2026 PERIODE OG4-1216 B: 07:00 WIB | T: 06:50 WIB 8 5 4 8 Live Draw - Last Result MASSACHUSETTS EVENING Sabtu, 05-12-2026 PERIODE MCSE-1216 B: 08:50 WIB | T: 08:40 WIB 9 4 7 3 Live Draw - Last Result OREGON 09:00 WIB Sabtu, 05-12-2026 PERIODE OG7-1216 B: 10:00 WIB | T: 09:50 WIB 4 0 7 7 Live Draw - Last Result VIRGINIA NIGHT Sabtu, 05-12-2026 PERIODE VN-1216 B: 11:00 WIB | T: 10:50 WIB 3 5 6 9 Live Draw - Last Result NORTH CAROLINA EVENING Sabtu, 05-12-2026 PERIODE NCE-1216 B: 11:22 WIB | T: 11:12 WIB 7 0 7 4 Live Draw - Last Result GEORGIA NIGHT Sabtu, 05-12-2026 PERIODE GGN-1216 B: 11:35 WIB | T: 11:25 WIB 8 4 4 0 Live Draw - Last Result CAMBODIA Sabtu, 05-12-2026 PERIODE CMD-1216 B: 11:50 WIB | T: 11:30 WIB 6 7 5 7 Live Draw - Last Result BULLSEYE Sabtu, 05-12-2026 PERIODE BE-1216 B: 12:15 WIB | T: 11:55 WIB 5 9 2 5 Live Draw - Last Result OREGON 12:00 WIB Sabtu, 05-12-2026 PERIODE OG10-1216 B: 13:00 WIB | T: 12:50 WIB 3 1 7 8 Live Draw - Last Result MACAU 13:00 WIB Sabtu, 05-12-2026 PERIODE MCU1-1216 B: 13:10 WIB | T: 13:00 WIB 0 9 7 4 Live Draw - Last Result SYDNEYPOOLS FULL Sabtu, 05-12-2026 PERIODE SD-1216 B: 13:55 WIB | T: 13:30 WIB 2 4 6 1 Live Draw - Last Result SYDNEYPOOLS DISCOUNT Sabtu, 05-12-2026 PERIODE SDDC-1216 B: 13:55 WIB | T: 13:30 WIB 2 4 6 1 Live Draw - Last Result SYDNEY LOTTO Sabtu, 05-12-2026 PERIODE SDLT-0696 B: 13:59 WIB | T: 13:30 WIB 9 7 2 7 Live Draw - Last Result MALAYSIA LOTTERY Sabtu, 05-12-2026 PERIODE MLY-0372 B: 14:30 WIB | T: 14:20 WIB 2 8 0 6 Live Draw - Last Result CHINA Sabtu, 05-12-2026 PERIODE CHN-1216 B: 15:30 WIB | T: 15:10 WIB 2 2 7 6 Live Draw - Last Result MACAU 16:00 WIB Sabtu, 05-12-2026 PERIODE MCU4-1216 B: 16:10 WIB | T: 16:00 WIB 1 4 6 6 Live Draw - Last Result SINGAPORE (SELASA & JUMAT OFF) Sabtu, 05-12-2026 PERIODE SGP-0868 B: 17:40 WIB | T: 17:30 WIB 5 6 3 5 Live Draw - Last Result SINGAPORE DISCOUNT Sabtu, 05-12-2026 PERIODE SGPDC-0868 B: 17:40 WIB | T: 17:30 WIB 5 6 3 5 Live Draw - Last Result MOROCCO QUATRO 19:00 WIB (Tiap hari) Sabtu, 05-12-2026 PERIODE MQD-1187 B: 19:00 WIB | T: 18:50 WIB 7 3 6 5 Live Draw - Last Result MACAU 19:00 WIB Sabtu, 05-12-2026 PERIODE MCU7-1216 B: 19:10 WIB | T: 19:00 WIB 9 9 1 2 Live Draw - Last Result PCSO (MINGGU OFF) Sabtu, 05-12-2026 PERIODE PS-1032 B: 20:10 WIB | T: 19:50 WIB 6 0 9 6 Live Draw - Last Result TAIWAN Sabtu, 05-12-2026 PERIODE TWN-1216 B: 20:45 WIB | T: 20:25 WIB 4 9 9 2 Live Draw - Last Result TIANJIN LOTTERY Sabtu, 05-12-2026 PERIODE TJN-1216 B: 21:30 WIB | T: 21:20 WIB 6 5 2 4 Live Draw - Last Result MOROCCO QUATRO 22:00 WIB (Tiap hari) Sabtu, 05-12-2026 PERIODE MQE-1188 B: 22:00 WIB | T: 21:50 WIB 9 0 1 7 Live Draw - Last Result MACAU 22:00 WIB Sabtu, 05-12-2026 PERIODE MCU10-1216 B: 22:10 WIB | T: 22:00 WIB 0 5 0 7 Live Draw - Last Result HONGKONGPOOLS FULL Sabtu, 05-12-2026 PERIODE HK-1216 B: 23:00 WIB | T: 22:30 WIB 7 3 5 3 Live Draw - Last Result HONGKONGPOOLS DISCOUNT Sabtu, 05-12-2026 PERIODE HKDC-1216 B: 23:00 WIB | T: 22:30 WIB 7 3 5 3 Live Draw - Last Result HONGKONG LOTTO Sabtu, 05-12-2026 PERIODE HKLT-0696 B: 23:10 WIB | T: 22:30 WIB 1 4 6 3 Live Draw - Last Result Bank Account ONLINE ONLINE ONLINE ONLINE OFFLINE BUDAYA4D | Portal Togel Online Terpercaya #1 Indonesia 2026 BUDAYA4D hadir sebagai portal togel online yang mengutamakan kemudahan akses, kecepatan layanan, serta kenyamanan pengguna di Indonesia. Dengan tampilan yang sederhana dan responsif, BUDAYA4D dirancang agar dapat diakses dengan mudah melalui berbagai perangkat, baik smartphone, tablet, maupun desktop. Mengenal BUDAYA4D BUDAYA4D merupakan portal togel online yang menyediakan informasi dan akses layanan dalam satu platform. Sistem yang responsif membantu pengguna menjelajahi setiap halaman dengan lebih cepat tanpa proses yang rumit. Memasuki tahun 2026, BUDAYA4D terus melakukan pengembangan pada sisi teknologi, tampilan, dan kualitas layanan untuk memberikan pengalaman penggunaan yang lebih praktis. Akses BUDAYA4D Lebih Mudah BUDAYA4D menggunakan desain yang menyesuaikan berbagai ukuran layar. Pengguna dapat membuka portal melalui browser smartphone ataupun komputer tanpa harus memasang aplikasi tambahan. Struktur halaman juga dibuat ringan agar proses navigasi dari satu menu menuju menu lainnya terasa lebih praktis. Hal ini menjadi bagian dari komitmen BUDAYA4D dalam memberikan pengalaman akses yang nyaman sepanjang 2026. © BUDAYA4D — Semua hak dilindungi.",
+      "trackers": {
+        "google_analytics": [
+          "G-7D4YMBZGCX"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "deposit",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://www.budaya4dtogel1.com/assets/themes/budaya/images/logo.png",
+      "candidate_links": [
+        "https://budaya4d.alternatif.fun",
+        "https://budaya4da.alternatif.fun",
+        "https://budaya4db.alternatif.fun",
+        "https://vpn78.org/find/?rtp",
+        "https://www.budaya4dtogel1.com/#",
+        "https://www.budaya4dtogel1.com/user/register.html"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://budaya4dtogel1.com/link-alternatif",
+      "final_url": "https://www.budaya4dtogel1.com/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:27:23 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "csrf=160ca7105aeac72ee74f87c890d0901f; expires=Sat, 05 Dec 2026 16:37:23 GMT; Max-Age=600; path=/",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "X-Content-Type-Options": "nosniff",
+        "X-XSS-Protection": "1; mode=block",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=93czSP%2Ff3CyFMO%2BFJZLe5RHBbQ33ifonFo6LrMPE9KeRYcSFf11SHOCwtj0sumxhvy8tBUtZzuxUTWrmbDfv3BVzYPXkXDMucb8EAU5G1Ue89OV2q3fMWfza92FXF9D0cH%2BS5CxxmKBQ3P4J6XbO8IncSaw1\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "vary": "accept-encoding",
+        "Strict-Transport-Security": "max-age=86400; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a6546b00ea47fd69-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://budaya4dtogel1.com/link-alternatif",
+          "status": 301
+        },
+        {
+          "url": "https://www.budaya4dtogel1.com/link-alternatif",
+          "status": 303
+        },
+        {
+          "url": "https://www.budaya4dtogel1.com/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "7dbd1fe8ac86ab130d9788b116d9fd08e3029d0404e20823f2e11e3f978e1c45",
+      "favicon_mmh3": 674965513,
+      "signals": {
+        "title": "BUDAYA4D | Portal Togel Online Terpercaya #1 Indonesia 2026",
+        "text_length": 6594,
+        "text_excerpt": "BUDAYA4D | Portal Togel Online Terpercaya #1 Indonesia 2026 Selamat Datang di BUDAYA4D | Situs Taruhan Judi Slot Togel Online Indonesia | Tersedia Pasaran HK, SGP, dan SDY Terlengkap | Deposit & Withdraw Cepat | Customer Service Online 24 Jam PREDIKSI +6285945847483 +6281325236352 JOIN GROUP FB budaya4d.alternatif.fun budaya4da.alternatif.fun budaya4db.alternatif.fun Home Daftar Cara Bermain Bantuan BUKU MIMPI BUKU MIMPI 2D BUKU MIMPI 2D BY ABJAD BUKU MIMPI 3D BUKU MIMPI 4D Info Lomba Kontak Promotion MEMBER LOGIN AREA LOGIN LAST DEPOSIT Ikexxx 29,000 Approved MAWxxx 30,000 Approved Aguxxx 100,706 Approved Erzxxx 99,202 Approved Ttaxxx 500,335 Approved Mbaxxx 226,937 Approved bosxxx 100,686 Approved Tinxxx 50,258 Approved Sapxxx 30,638 Approved wonxxx 149,467 Approved LAST WITHDRAW Woaxxx 50,000 Approved Sunxxx 50,000 Approved Vioxxx 64,705 Approved Rajxxx 200,000 Approved manxxx 80,000 Approved murxxx 255,000 Approved Monxxx 270,000 Approved manxxx 50,000 Approved Ganxxx 50,000 Approved Judxxx 100,000 Approved SLOT GAME LIVE CASINO TEMBAK IKAN SEPAK BOLA SABUNG AYAM GAME MEJA MACAU 00:01 WIB Sabtu, 05-12-2026 PERIODE MCU12-1216 B: 00:10 WIB | T: 00:01 WIB 4 0 7 0 Live Draw - Last Result GEORGIA MIDDAY Jumat, 04-12-2026 PERIODE GGM-1215 B: 00:29 WIB | T: 00:19 WIB 6 3 3 4 Live Draw - Last Result MOROCCO QUATRO 01:00 WIB (Tiap hari) Sabtu, 05-12-2026 PERIODE MQMN-1187 B: 01:00 WIB | T: 00:50 WIB 1 6 2 0 Live Draw - Last Result GERMANY PLUS5 Sabtu, 05-12-2026 PERIODE GM5-1216 B: 01:10 WIB | T: 01:01 WIB 9 7 4 4 Live Draw - Last Result MASSACHUSETTS MIDDAY Jumat, 04-12-2026 PERIODE MCSM-1216 B: 01:55 WIB | T: 01:40 WIB 2 1 4 7 Live Draw - Last Result VIRGINIA DAY Sabtu, 05-12-2026 PERIODE VD-1216 B: 02:00 WIB | T: 01:50 WIB 1 8 0 6 Live Draw - Last Result NORTH CAROLINA DAY Sabtu, 05-12-2026 PERIODE NCD-1216 B: 03:00 WIB | T: 02:50 WIB 2 6 6 3 Live Draw - Last Result OREGON 03:00 WIB Sabtu, 05-12-2026 PERIODE OG1-1216 B: 04:00 WIB | T: 03:50 WIB 8 5 8 9 Live Draw - Last Result MOROCCO QUATRO 04:00 WIB (Tiap hari) Sabtu, 05-12-2026 PERIODE MQN-1187 B: 04:00 WIB | T: 03:50 WIB 2 7 9 0 Live Draw - Last Result OREGON 06:00 WIB Sabtu, 05-12-2026 PERIODE OG4-1216 B: 07:00 WIB | T: 06:50 WIB 8 5 4 8 Live Draw - Last Result MASSACHUSETTS EVENING Sabtu, 05-12-2026 PERIODE MCSE-1216 B: 08:50 WIB | T: 08:40 WIB 9 4 7 3 Live Draw - Last Result OREGON 09:00 WIB Sabtu, 05-12-2026 PERIODE OG7-1216 B: 10:00 WIB | T: 09:50 WIB 4 0 7 7 Live Draw - Last Result VIRGINIA NIGHT Sabtu, 05-12-2026 PERIODE VN-1216 B: 11:00 WIB | T: 10:50 WIB 3 5 6 9 Live Draw - Last Result NORTH CAROLINA EVENING Sabtu, 05-12-2026 PERIODE NCE-1216 B: 11:22 WIB | T: 11:12 WIB 7 0 7 4 Live Draw - Last Result GEORGIA NIGHT Sabtu, 05-12-2026 PERIODE GGN-1216 B: 11:35 WIB | T: 11:25 WIB 8 4 4 0 Live Draw - Last Result CAMBODIA Sabtu, 05-12-2026 PERIODE CMD-1216 B: 11:50 WIB | T: 11:30 WIB 6 7 5 7 Live Draw - Last Result BULLSEYE Sabtu, 05-12-2026 PERIODE BE-1216 B: 12:15 WIB | T: 11:55 WIB 5 9 2 5 Live Draw - Last Result OREGON 12:00 WIB Sabtu, 05-12-2026 PERIODE OG10-1216 B: 13:00 WIB | T: 12:50 WIB 3 1 7 8 Live Draw - Last Result MACAU 13:00 WIB Sabtu, 05-12-2026 PERIODE MCU1-1216 B: 13:10 WIB | T: 13:00 WIB 0 9 7 4 Live Draw - Last Result SYDNEYPOOLS FULL Sabtu, 05-12-2026 PERIODE SD-1216 B: 13:55 WIB | T: 13:30 WIB 2 4 6 1 Live Draw - Last Result SYDNEYPOOLS DISCOUNT Sabtu, 05-12-2026 PERIODE SDDC-1216 B: 13:55 WIB | T: 13:30 WIB 2 4 6 1 Live Draw - Last Result SYDNEY LOTTO Sabtu, 05-12-2026 PERIODE SDLT-0696 B: 13:59 WIB | T: 13:30 WIB 9 7 2 7 Live Draw - Last Result MALAYSIA LOTTERY Sabtu, 05-12-2026 PERIODE MLY-0372 B: 14:30 WIB | T: 14:20 WIB 2 8 0 6 Live Draw - Last Result CHINA Sabtu, 05-12-2026 PERIODE CHN-1216 B: 15:30 WIB | T: 15:10 WIB 2 2 7 6 Live Draw - Last Result MACAU 16:00 WIB Sabtu, 05-12-2026 PERIODE MCU4-1216 B: 16:10 WIB | T: 16:00 WIB 1 4 6 6 Live Draw - Last Result SINGAPORE (SELASA & JUMAT OFF) Sabtu, 05-12-2026 PERIODE SGP-0868 B: 17:40 WIB | T: 17:30 WIB 5 6 3 5 Live Draw - Last Result SINGAPORE DISCOUNT Sabtu, 05-12-2026 PERIODE SGPDC-0868 B: 17:40 WIB | T: 17:30 WIB 5 6 3 5 Live Draw - Last Result MOROCCO QUATRO 19:00 WIB (Tiap hari) Sabtu, 05-12-2026 PERIODE MQD-1187 B: 19:00 WIB | T: 18:50 WIB 7 3 6 5 Live Draw - Last Result MACAU 19:00 WIB Sabtu, 05-12-2026 PERIODE MCU7-1216 B: 19:10 WIB | T: 19:00 WIB 9 9 1 2 Live Draw - Last Result PCSO (MINGGU OFF) Sabtu, 05-12-2026 PERIODE PS-1032 B: 20:10 WIB | T: 19:50 WIB 6 0 9 6 Live Draw - Last Result TAIWAN Sabtu, 05-12-2026 PERIODE TWN-1216 B: 20:45 WIB | T: 20:25 WIB 4 9 9 2 Live Draw - Last Result TIANJIN LOTTERY Sabtu, 05-12-2026 PERIODE TJN-1216 B: 21:30 WIB | T: 21:20 WIB 6 5 2 4 Live Draw - Last Result MOROCCO QUATRO 22:00 WIB (Tiap hari) Sabtu, 05-12-2026 PERIODE MQE-1188 B: 22:00 WIB | T: 21:50 WIB 9 0 1 7 Live Draw - Last Result MACAU 22:00 WIB Sabtu, 05-12-2026 PERIODE MCU10-1216 B: 22:10 WIB | T: 22:00 WIB 0 5 0 7 Live Draw - Last Result HONGKONGPOOLS FULL Sabtu, 05-12-2026 PERIODE HK-1216 B: 23:00 WIB | T: 22:30 WIB 7 3 5 3 Live Draw - Last Result HONGKONGPOOLS DISCOUNT Sabtu, 05-12-2026 PERIODE HKDC-1216 B: 23:00 WIB | T: 22:30 WIB 7 3 5 3 Live Draw - Last Result HONGKONG LOTTO Sabtu, 05-12-2026 PERIODE HKLT-0696 B: 23:10 WIB | T: 22:30 WIB 1 4 6 3 Live Draw - Last Result Bank Account ONLINE ONLINE ONLINE ONLINE OFFLINE BUDAYA4D | Portal Togel Online Terpercaya #1 Indonesia 2026 BUDAYA4D hadir sebagai portal togel online yang mengutamakan kemudahan akses, kecepatan layanan, serta kenyamanan pengguna di Indonesia. Dengan tampilan yang sederhana dan responsif, BUDAYA4D dirancang agar dapat diakses dengan mudah melalui berbagai perangkat, baik smartphone, tablet, maupun desktop. Mengenal BUDAYA4D BUDAYA4D merupakan portal togel online yang menyediakan informasi dan akses layanan dalam satu platform. Sistem yang responsif membantu pengguna menjelajahi setiap halaman dengan lebih cepat tanpa proses yang rumit. Memasuki tahun 2026, BUDAYA4D terus melakukan pengembangan pada sisi teknologi, tampilan, dan kualitas layanan untuk memberikan pengalaman penggunaan yang lebih praktis. Akses BUDAYA4D Lebih Mudah BUDAYA4D menggunakan desain yang menyesuaikan berbagai ukuran layar. Pengguna dapat membuka portal melalui browser smartphone ataupun komputer tanpa harus memasang aplikasi tambahan. Struktur halaman juga dibuat ringan agar proses navigasi dari satu menu menuju menu lainnya terasa lebih praktis. Hal ini menjadi bagian dari komitmen BUDAYA4D dalam memberikan pengalaman akses yang nyaman sepanjang 2026. © BUDAYA4D — Semua hak dilindungi.",
+        "trackers": {
+          "google_analytics": [
+            "G-7D4YMBZGCX"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [
+          "deposit",
+          "slot",
+          "togel",
+          "withdraw"
+        ],
+        "favicon_url": "https://www.budaya4dtogel1.com/assets/themes/budaya/images/logo.png",
+        "candidate_links": [
+          "https://budaya4d.alternatif.fun",
+          "https://budaya4da.alternatif.fun",
+          "https://budaya4db.alternatif.fun",
+          "https://vpn78.org/find/?rtp",
+          "https://www.budaya4dtogel1.com/#",
+          "https://www.budaya4dtogel1.com/user/register.html"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\budaya4dtogel1\\budaya4dtogel1.com_20261205_232716\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

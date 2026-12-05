@@ -1,0 +1,47 @@
+{
+  "domain": "tr735.xyz",
+  "etld1": "tr735.xyz",
+  "source_url": "https://tr735.xyz/?pid=64127614&fromPage=AGENT_ONE",
+  "checked_at": "2026-12-05T15:58:55+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://tr735.xyz/",
+    "final_url": "https://tr735.xyz/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://tr735.xyz/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "TR735",
+      "text_length": 5,
+      "text_excerpt": "TR735",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://tr735.xyz/static/image/logo-loading.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

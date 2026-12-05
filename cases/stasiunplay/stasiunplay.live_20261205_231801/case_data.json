@@ -1,0 +1,276 @@
+{
+  "seed_domain": "stasiunplay.live",
+  "found_at": "2026-12-05T23:18:01+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.39.81",
+      "172.67.170.20"
+    ],
+    "AAAA": [
+      "2606:4700:3030::6815:2751",
+      "2606:4700:3030::ac43:aa14"
+    ],
+    "NS": [
+      "candy.ns.cloudflare.com.",
+      "henry.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2023-11-03T08:35:51.582Z",
+    "updated": "2026-12-05T16:18:04.311Z",
+    "raw_url": "https://rdap.identitydigital.services/rdap/domain/stasiunplay.live"
+  },
+  "tls_sans": [
+    "*.stasiunplay.live",
+    "stasiunplay.live"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://stasiunplay.live/",
+    "final_url": "https://stasiunplay.live/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:18:05 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "vary": "Accept-Encoding",
+      "cache-control": "public, s-maxage=86400",
+      "x-cacheable": "1",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "age": "0",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BC9HojKmmIu%2Bad5Q8LKRZ31T6I4s2KxNkdf85Q1W%2B1RFqMNAkTh1W%2BSn8PWh1uO8O6HyyZJ5bTEBlgfo7ROyn7%2BnXgBlIS7BjDShDqLY4m86gL4V8huYhreD1NZWxZLGtei2QUL96xIV1%2BVJinZR\"}]}",
+      "x-cache": "MISS",
+      "x-cache-hits": "0",
+      "set-cookie": "SRVNAME=246; path=/",
+      "cf-cache-status": "DYNAMIC",
+      "content-encoding": "zstd",
+      "Server": "cloudflare",
+      "CF-RAY": "a6545d5d7e30ce82-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://stasiunplay.live/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "9bb99eb5784c802586e90a1335cef60eeab418ee58fff2f969bcee9ee920cc41",
+    "favicon_mmh3": -245859221,
+    "signals": {
+      "title": "Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya",
+      "text_length": 16286,
+      "text_excerpt": "Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE Promo arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : Selamat datang di Stasiunplay - Situs game Online Uang Asli Terlengkap & Terpercaya di Indonesia! ✅ | Cashback Mixparlay 100% | Dan Nikmati juga Promo - Promo lain nya hanya di Stasiunplay! JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : 22.00 - 00.00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE * noted : Kecuali saat maintenance rutin dari bank Senin - Minggu : OFFLINE JAM 23:00 WIB - 02:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 06:00 WIB Senin - Minggu : OFFLINE JAM 01:30 WIB - 03:30 WIB Senin - Minggu : OFFLINE JAM 23:00 WIB - 01:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 01:00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - sabtu : OFFLINE JAM 23:00 WIB - 03:00 WIB Minggu : OFFLINE JAM 23:00 WIB - 05:00 WIB Online Offline Gangguan Game Kami 800,953,583 05 Dec 2026 Rp.66.000.000 View Hot Match Sepakbola Basket E-Sport LIGUE 1 PRANCIS 05/12, 11:15 PM Lille VS Auxerre FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 2.50 1.02 Di Bawah 2.50 -1.13 PLAY LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM PROMO SBO SPORT Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY Game Lainnya IDNLIVE Live Casino Slot Games Golden Ox Dragon Kingdom Eyes of Fire Wild Booster Joker King Temujin Treasures Fishin Reels Juicy Fruits Mysterious Egypt Congo Cash Eye Of The Storm Hot Fiesta Voodoo Magic Emerald King Rainbow Road Hot To Burn Hold And Spin The Hand Of Midas Big Bass Bonanza Jungle Gorilla The Dog House Megaways The Tiger Warrior Street Racer Fu Fu Fu Drago-Jewels of Fortune Pyramid King Money Money Money Starz Megawayz The Book of Tut Three Star Fortune Hot To Burn Dance Party Mysterious Super 7s Release the Kraken TENTANG KAMI Kalkulator Mix Parlay JADWAL BANK Link-Alternatif RTP SLOT GACOR Lisensi ☰ Menu Menu Cepat Akses Menu Cepat STASIUNPLAY Live Stream Live Streaming STASIUNPLAY Skor Update Skor Update STASIUNPLAY Whatsapp Whatsapp STASIUNPLAY Telegram Telegram STASIUNPLAY ✖ Close Menu Stasiunplay Pusat Judi Slot Online Gacor Terlengkap dan Terpercaya Selamat datang di Stasiunplay , pusat judi slot online gacor terlengkap di kelasnya mulai sportsbook, e-sports, game slots, idnlive, togel, live casino, tangkas hingga game tembak ikan. Berbagai jenis taruhan paling populer bisa dimainkan di satu tempat ini hanya dengan 1 akun user ID. Proses pendaftaran yang mudah dan cepat juga menjadi keunggulan Stasiunplay88. Dilengkapi dengan teknologi terkini dan sistem enkripsi untuk pengalaman bermain tanpa hambatan. Memiliki desain menarik dan interaktif menjadikan Stasiunslot website pilihan. Didukung sistem pembayaran yang lengkap lewat kerjasama dengan bank swasta, ewallet dan virtual account populer di Indonesia sehingga memudahkan member bertransaksi deposit dan withdraw. Daftar sekarang juga hanya di Stasiunplay. Situs judi slot online gacor Stasiunplay ini memproses deposit hingga withdraw dengan cepat. Dengan minimal deposit Rp.10.000 kalian sudah bisa bermain serta mendapatkan kesempatan jackpot dari banyak game di sini, mulai dari slot online , togel, casino, dan lainnya. Tidak perlu takut, untuk slot rata-rata RTP winrate pada situs game slot online ini mencapai 98% membuat game menjadi mudah gacor atau jackpot. Stasiunplay sebagai situs online menyediakan berbagai macam promo yang bagus dan menarik untuk Membernya. Promo tersebut bisa diklaim oleh seluruh masyarakat Indonesia, dengan maksimal bonus yang bervariasi. Tentang Situs Judi Slot Online Gacor Stasiunplay Website: Stasiunplay Mata Uang: Indonesian Rupiah (IDR) Min Deposit: 10.000 IDR Provider Bola Terbaik: Ubobet, Sbobet, Saba Sports dan CMD368 Provider Slot Terbaik: Pragmatic Play, IDNSLOT, Playtech, PGSoft, Habanero, Skywind, Microgaming, No Limit City Game Togel Terbaik: Singapore 4D, Toto Macau 4D, Toto Macau 5D, Jowopools, Jakarta 4D Game Casino Terbaik: Playtech, Ho Gaming, Sbobet Casino, Sexy Gaming, WM Casino, Evolution, N2-live, Ebet, Pragmatic Casino Layanan Customer: Livechat, Telegram, Whatapp 24/7, Website Stasiunplay Stasiunplay Situs Resmi Judi Online Indonesia Stasiunplay adalah situs taruhan online resmi yang memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs yang menjamin keamanan data diri member sehingga menjadikan Stasiunplay sebagai standar kualitas terbaik agen judi online Indonesia. Keamanan dan kenyamanan member menjadi prioritas utama Stasiunplay. Dilengkapi pusat bantuan dengan customer service ramah dan profesional yang siap membantu kapan saja lewat platform sosial media resmi Stasiunplay atau live chat. Stasiunplay88 telah meningkatkan kualitas dengan fitur video tutorial, panduan betting, dan link alternatif yang membantu member menuju kemenangan. Daftar sekarang dan nikmati fasilitas lengkap Stasiunplay. Bandar Taruhan Judi Bola Online Terlengkap di Indonesia Stasiunplay88 adalah bandar taruhan judi bola online dengan pasaran bola aman, terlengkap dan terpercaya. Bagi kalian menyukai permainan taruhan judi bola dengan berbagai jenis pasaran seperti 1x2, handicap, over under, odds even, dan banyak pasaran lagi yang bisa anda mainkan. Stasiunplay Agen Penyedia Situs Slot Online Gacor Terlengkap dan Terpercaya Stasiunslot adalah situs slot gacor yang sekarang menjadi favorit dan banyak penggemar dari segala golongan usia, sebab mudah dimainkan dan memiliki persentase yang tinggi untuk mendapatkan jackpot. Hanya dengan memencetkan tombol/spin untuk menjalankan permainan (taruhan). Dan bisa juga mengatur berapa nominal yang ingin dipertaruhkan pada game slot online tersebut. Live Casino Stasiunplay Siapa yang tidak tahu permainan live casino di zaman modern seperti sekarang ini. Para pemain bisa merasa keseruan dan adrenalin saat bermain live casino, dan bisa kalian nikmati tanpa keluar rumah. Yang gak kalah asiknya setiap peraturan di dalam game sama dengan Casino beneran. Terdapat juga banyak pilihan permainan seperti Baccarat, Roulette, Sic Bo, Blackjack, Dragon Tiger dan banyak game lainnya hadir dengan tampilan menarik serta ditemani dealer cantik dan profesional menemani harimu selama 24 jam. Toto Stasiunplay Toto Stasiunplay adalah permainan tebak nomor yang termasuk permainan tergampang dan termudah. Sebab kalian cuma perlu menebak nomor yang akan diundi pada jam-jam yang telah ditentukan. Stasiunplay juga menyediakan pasaran seperti toto singapore, toto macau, toto sidney, toto jowopools, toto jakarta, toto taipei, toto saigon. Kalian juga bisa menyaksikan live pada saat bukaan pasaran nomor toto di setiap harinya. IDN Poker Stasiunplay Jika kalian pecinta permainan kartu seperti Poker, Ceme, Domino, Bandar Capsa susun, Blackjack, Niu-Niu, Super 10, Omaha, Superbull. Stasiunplay menjadi pilihan yang tepat buat kalian semua. Stasiunplay bekerjasama dengan pihak IDNPLAY dalam menghadirkan permainan kartu dan memberikan fasilitas maupun pengalaman bermain yang nyaman dan lengkap. IDNLIVE Stasiunplay Stasiunplay Live number menghadirkan game tradisional yang meningkatkan nostalgia bagi para pecinta game online akan permainan zaman dulu. Live number juga memiliki banyak permainan seru seperti game suwit, gongball, oglok, shio fight, fantan, head tail, dan masih banyak lagi. Mainkan game online yang paling hits dan terpercaya. Tembak ikan Stasiunplay Arahkan sasaran tembak ikan dengan strategi yang kalian rancang untuk mengalahkan lawan dan raih jackpot besar dari bermain tembak ikan. Setiap tembakan memiliki nominal yang berbeda tergantung dari keinginan pemain. Nikmati game terbaik hanya di Stasiunplay. FAQ (Frequently Asked Questions) - Stasiunplay Pusat Judi Slot Online Gacor dan Terpercaya Apa itu Stasiunplay? Stasiunplay adalah situs judi online terpercaya yang menyediakan layanan permainan terlengkap di Indonesia, termasuk: Slot Online: Pilihan game slot dari provider ternama dengan RTP tinggi. Sportsbook: Taruhan bola dengan berbagai jenis pasaran terbaik. Live Casino: Permainan kasino langsung dengan dealer profesional. Togel Online: Pasaran togel terpercaya seperti Singapore 4D dan Toto Macau. Game Arcade: Tembak ikan dan permainan interaktif lainnya. Stasiunplay dilengkapi lisensi resmi dari PAGCOR dan BMM Testlabs , menjamin keamanan data, transaksi, dan kenyamanan bermain. Bagaimana cara mendaftar di Stasiunplay? Proses pendaftaran hanya membutuhkan waktu 2-3 menit. Berikut langkah-langkahnya: Kunjungi situs resmi Stasiunplay. Klik tombol \"Daftar\" di halaman utama. Isi formulir pendaftaran: Nama lengkap sesuai rekening bank. Nomor telepon aktif. Email untuk verifikasi. Nama bank dan nomor rekening untuk transaksi. Buat username dan password untuk login. Klik \"Submit\" dan akun Anda akan langsung aktif. Catatan: Pastikan data yang Anda masukkan benar untuk memudahkan proses deposit dan withdraw. Bagaimana cara melakukan deposit di Stasiunplay? Stasiunplay menyediakan beberapa metode deposit yang aman dan mudah: Langkah-langkah: Login ke akun Anda. Klik menu \"Deposit\" di dashboard. Pilih metode pembayaran: Bank Transfer: BCA, Mandiri, BNI, dan lainnya. E-Wallet: Dana, OVO, Gopay, dan LinkAja. Virtual Account: Tersedia melalui jaringan bank besar di Indonesia. QRIS: Lakukan pembayaran lebih praktis dengan QRIS , yang mendukung berbagai e-wallet dan aplikasi perbankan dalam satu kode QR universal. Masukkan jumlah deposit minimal Rp10.000. Transfer sesuai instruksi yang diberikan. Saldo akan otomatis masuk ke akun Anda dalam 1-5 menit. Tips: Jika saldo belum masuk setelah transfer, segera hubungi customer service melalui live chat atau WhatsApp. Permainan apa saja yang tersedia di Stasiunplay? Stasiunplay menawarkan berbagai pilihan permainan dari provider terkemuka, termasuk: Slot Online: Game populer: Gates of Olympus, Sweet Bonanza, Starlight Princess. Provider: Pragmatic Play, Microgaming, PGSoft, Habanero, No Limit City. Live Casino: Permainan: Baccarat, Roulette, Sic Bo, Blackjack. Provider: Evolution Gaming, Sexy Gaming, Playtech, Pragmatic Casino. Sportsbook: Taruhan bola, basket, tenis, dan e-sports. Pasaran: Handicap, Over/Under, 1x2, Mix Parlay. Togel Online: Pasaran: Singapore 4D, Toto Macau, Jakarta 4D, Jowo Pools. Game Arcade: Permainan tembak ikan dan mini-game seru lainnya. Berapa minimal dan maksimal transaksi di Stasiunplay? Deposit Minimal: Rp10.000. Withdraw Minimal: Rp25.000. Deposit Maksimal: Tidak ada batasan tertentu, disesuaikan dengan metode pembayaran. Withdraw Maksimal: Bergantung pada saldo yang tersedia di akun Anda. Tips: Untuk transaksi besar, pastikan Anda menggunakan rekening bank yang sama dengan yang didaftarkan untuk mempercepat proses. Apakah Stasiunplay aman untuk dimainkan? Ya. Stasiunplay memiliki fitur keamanan unggulan, seperti: Enkripsi SSL: Melindungi data transaksi Anda. Lisensi Resmi: Dikeluarkan oleh PAGCOR dan BMM Testlabs. Server Tangguh: Menjamin permainan tanpa gangguan. Layanan Pelanggan Profesional: Siap membantu 24/7 jika ada masalah. Bagaimana jika saya lupa password akun? Jika Anda lupa password akun, ikuti langkah berikut: Klik \"Lupa Password\" di halaman login. Masukkan email atau nomor telepon yang terdaftar. Ikuti instruksi untuk reset password melalui email/SMS. Buat password baru dan login kembali. Tips: Gunakan kombinasi huruf, angka, dan simbol untuk membuat password yang kuat. Bagaimana jika saya mengalami kendala saat bermain atau bertransaksi? Jika Anda menghadapi masalah, jangan khawatir! Stasiunplay memiliki tim support yang siap membantu. Hubungi kami melalui: Live Chat: Tersedia di situs resmi dengan dukungan pelanggan 24/7. WhatsApp: Nomor tersedia di halaman kontak. Telegram: Grup resmi Stasiunplay. Kendala Umum yang Bisa Dibantu: Deposit/withdraw tidak masuk. Akun terkunci atau lupa password. Masalah teknis saat bermain. Pertanyaan tentang promo dan bonus. Apakah Stasiunplay menyediakan panduan bermain? Ya. Stasiunplay menyediakan berbagai panduan untuk membantu member: Video Tutorial: Cara bermain slot, taruhan bola, dan lainnya. Artikel Panduan: Strategi menang, aturan permainan, dan tips. Demo Game: Coba permainan slot gratis sebelum bermain dengan uang asli. Anda bisa mengakses panduan ini di halaman \" Panduan \" atau menghubungi customer service untuk informasi lebih lanjut. Apakah ada aplikasi Stasiunplay? Ya, Stasiunplay telah menyediakan aplikasi khusus ( APK ) yang dap",
+      "trackers": {
+        "google_analytics": [
+          "G-TDHCZ7P63Q"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://apk.spvbo.com/stasiunplay.apk"
+      ],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "dana",
+        "deposit",
+        "gacor",
+        "gopay",
+        "habanero",
+        "link alternatif",
+        "mandiri",
+        "ovo",
+        "pragmatic",
+        "qris",
+        "rtp",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/stasiunplay/img/logo/favicon.webp?v=1.0",
+      "candidate_links": [
+        "https://stasiunplay.live/page/link-alternatif",
+        "https://stasiunplay.live/page/rtp-slot-gacor",
+        "https://stasiunplay.live/register"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://stasiunplay.live/link-alternatif",
+      "final_url": "https://stasiunplay.live/home",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:18:07 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=COWCeGz5EJBt4JAd3YiyUyoM0iUIXLGKqs9Vl7KOEeWTAo%2FH5yN8kYtlA3RVxww9zZUto6Ypr6qfwaiae%2BwZFxhfuQTQSLwPLK9%2Fuh%2FrCovDzbbZ1B1eQw%2BKl%2B%2FZfR%2F%2FLazlUlmeAq6FuhXEc2ma\"}]}",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "cf-cache-status": "DYNAMIC",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a6545d67bfbafd20-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://stasiunplay.live/link-alternatif",
+          "status": 302
+        },
+        {
+          "url": "https://stasiunplay.live/home",
+          "status": 200
+        }
+      ],
+      "content_sha256": "b4d11516943ac304b16c2ae6222dbf67e8a486b07a1ec8cd3f4cf6e768f00f2a",
+      "favicon_mmh3": -245859221,
+      "signals": {
+        "title": "Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya",
+        "text_length": 16286,
+        "text_excerpt": "Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE Promo arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : Selamat datang di Stasiunplay - Situs game Online Uang Asli Terlengkap & Terpercaya di Indonesia! ✅ | Cashback Mixparlay 100% | Dan Nikmati juga Promo - Promo lain nya hanya di Stasiunplay! JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : 22.00 - 00.00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE * noted : Kecuali saat maintenance rutin dari bank Senin - Minggu : OFFLINE JAM 23:00 WIB - 02:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 06:00 WIB Senin - Minggu : OFFLINE JAM 01:30 WIB - 03:30 WIB Senin - Minggu : OFFLINE JAM 23:00 WIB - 01:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 01:00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - sabtu : OFFLINE JAM 23:00 WIB - 03:00 WIB Minggu : OFFLINE JAM 23:00 WIB - 05:00 WIB Online Offline Gangguan Game Kami 800,953,583 05 Dec 2026 Rp.66.000.000 View Hot Match Sepakbola Basket E-Sport LIGUE 1 PRANCIS 05/12, 11:15 PM Lille VS Auxerre FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 2.50 1.02 Di Bawah 2.50 -1.13 PLAY LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM PROMO SBO SPORT Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY Game Lainnya IDNLIVE Live Casino Slot Games Golden Ox Dragon Kingdom Eyes of Fire Wild Booster Joker King Temujin Treasures Fishin Reels Juicy Fruits Mysterious Egypt Congo Cash Eye Of The Storm Hot Fiesta Voodoo Magic Emerald King Rainbow Road Hot To Burn Hold And Spin The Hand Of Midas Big Bass Bonanza Jungle Gorilla The Dog House Megaways The Tiger Warrior Street Racer Fu Fu Fu Drago-Jewels of Fortune Pyramid King Money Money Money Starz Megawayz The Book of Tut Three Star Fortune Hot To Burn Dance Party Mysterious Super 7s Release the Kraken TENTANG KAMI Kalkulator Mix Parlay JADWAL BANK Link-Alternatif RTP SLOT GACOR Lisensi ☰ Menu Menu Cepat Akses Menu Cepat STASIUNPLAY Live Stream Live Streaming STASIUNPLAY Skor Update Skor Update STASIUNPLAY Whatsapp Whatsapp STASIUNPLAY Telegram Telegram STASIUNPLAY ✖ Close Menu Stasiunplay Pusat Judi Slot Online Gacor Terlengkap dan Terpercaya Selamat datang di Stasiunplay , pusat judi slot online gacor terlengkap di kelasnya mulai sportsbook, e-sports, game slots, idnlive, togel, live casino, tangkas hingga game tembak ikan. Berbagai jenis taruhan paling populer bisa dimainkan di satu tempat ini hanya dengan 1 akun user ID. Proses pendaftaran yang mudah dan cepat juga menjadi keunggulan Stasiunplay88. Dilengkapi dengan teknologi terkini dan sistem enkripsi untuk pengalaman bermain tanpa hambatan. Memiliki desain menarik dan interaktif menjadikan Stasiunslot website pilihan. Didukung sistem pembayaran yang lengkap lewat kerjasama dengan bank swasta, ewallet dan virtual account populer di Indonesia sehingga memudahkan member bertransaksi deposit dan withdraw. Daftar sekarang juga hanya di Stasiunplay. Situs judi slot online gacor Stasiunplay ini memproses deposit hingga withdraw dengan cepat. Dengan minimal deposit Rp.10.000 kalian sudah bisa bermain serta mendapatkan kesempatan jackpot dari banyak game di sini, mulai dari slot online , togel, casino, dan lainnya. Tidak perlu takut, untuk slot rata-rata RTP winrate pada situs game slot online ini mencapai 98% membuat game menjadi mudah gacor atau jackpot. Stasiunplay sebagai situs online menyediakan berbagai macam promo yang bagus dan menarik untuk Membernya. Promo tersebut bisa diklaim oleh seluruh masyarakat Indonesia, dengan maksimal bonus yang bervariasi. Tentang Situs Judi Slot Online Gacor Stasiunplay Website: Stasiunplay Mata Uang: Indonesian Rupiah (IDR) Min Deposit: 10.000 IDR Provider Bola Terbaik: Ubobet, Sbobet, Saba Sports dan CMD368 Provider Slot Terbaik: Pragmatic Play, IDNSLOT, Playtech, PGSoft, Habanero, Skywind, Microgaming, No Limit City Game Togel Terbaik: Singapore 4D, Toto Macau 4D, Toto Macau 5D, Jowopools, Jakarta 4D Game Casino Terbaik: Playtech, Ho Gaming, Sbobet Casino, Sexy Gaming, WM Casino, Evolution, N2-live, Ebet, Pragmatic Casino Layanan Customer: Livechat, Telegram, Whatapp 24/7, Website Stasiunplay Stasiunplay Situs Resmi Judi Online Indonesia Stasiunplay adalah situs taruhan online resmi yang memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs yang menjamin keamanan data diri member sehingga menjadikan Stasiunplay sebagai standar kualitas terbaik agen judi online Indonesia. Keamanan dan kenyamanan member menjadi prioritas utama Stasiunplay. Dilengkapi pusat bantuan dengan customer service ramah dan profesional yang siap membantu kapan saja lewat platform sosial media resmi Stasiunplay atau live chat. Stasiunplay88 telah meningkatkan kualitas dengan fitur video tutorial, panduan betting, dan link alternatif yang membantu member menuju kemenangan. Daftar sekarang dan nikmati fasilitas lengkap Stasiunplay. Bandar Taruhan Judi Bola Online Terlengkap di Indonesia Stasiunplay88 adalah bandar taruhan judi bola online dengan pasaran bola aman, terlengkap dan terpercaya. Bagi kalian menyukai permainan taruhan judi bola dengan berbagai jenis pasaran seperti 1x2, handicap, over under, odds even, dan banyak pasaran lagi yang bisa anda mainkan. Stasiunplay Agen Penyedia Situs Slot Online Gacor Terlengkap dan Terpercaya Stasiunslot adalah situs slot gacor yang sekarang menjadi favorit dan banyak penggemar dari segala golongan usia, sebab mudah dimainkan dan memiliki persentase yang tinggi untuk mendapatkan jackpot. Hanya dengan memencetkan tombol/spin untuk menjalankan permainan (taruhan). Dan bisa juga mengatur berapa nominal yang ingin dipertaruhkan pada game slot online tersebut. Live Casino Stasiunplay Siapa yang tidak tahu permainan live casino di zaman modern seperti sekarang ini. Para pemain bisa merasa keseruan dan adrenalin saat bermain live casino, dan bisa kalian nikmati tanpa keluar rumah. Yang gak kalah asiknya setiap peraturan di dalam game sama dengan Casino beneran. Terdapat juga banyak pilihan permainan seperti Baccarat, Roulette, Sic Bo, Blackjack, Dragon Tiger dan banyak game lainnya hadir dengan tampilan menarik serta ditemani dealer cantik dan profesional menemani harimu selama 24 jam. Toto Stasiunplay Toto Stasiunplay adalah permainan tebak nomor yang termasuk permainan tergampang dan termudah. Sebab kalian cuma perlu menebak nomor yang akan diundi pada jam-jam yang telah ditentukan. Stasiunplay juga menyediakan pasaran seperti toto singapore, toto macau, toto sidney, toto jowopools, toto jakarta, toto taipei, toto saigon. Kalian juga bisa menyaksikan live pada saat bukaan pasaran nomor toto di setiap harinya. IDN Poker Stasiunplay Jika kalian pecinta permainan kartu seperti Poker, Ceme, Domino, Bandar Capsa susun, Blackjack, Niu-Niu, Super 10, Omaha, Superbull. Stasiunplay menjadi pilihan yang tepat buat kalian semua. Stasiunplay bekerjasama dengan pihak IDNPLAY dalam menghadirkan permainan kartu dan memberikan fasilitas maupun pengalaman bermain yang nyaman dan lengkap. IDNLIVE Stasiunplay Stasiunplay Live number menghadirkan game tradisional yang meningkatkan nostalgia bagi para pecinta game online akan permainan zaman dulu. Live number juga memiliki banyak permainan seru seperti game suwit, gongball, oglok, shio fight, fantan, head tail, dan masih banyak lagi. Mainkan game online yang paling hits dan terpercaya. Tembak ikan Stasiunplay Arahkan sasaran tembak ikan dengan strategi yang kalian rancang untuk mengalahkan lawan dan raih jackpot besar dari bermain tembak ikan. Setiap tembakan memiliki nominal yang berbeda tergantung dari keinginan pemain. Nikmati game terbaik hanya di Stasiunplay. FAQ (Frequently Asked Questions) - Stasiunplay Pusat Judi Slot Online Gacor dan Terpercaya Apa itu Stasiunplay? Stasiunplay adalah situs judi online terpercaya yang menyediakan layanan permainan terlengkap di Indonesia, termasuk: Slot Online: Pilihan game slot dari provider ternama dengan RTP tinggi. Sportsbook: Taruhan bola dengan berbagai jenis pasaran terbaik. Live Casino: Permainan kasino langsung dengan dealer profesional. Togel Online: Pasaran togel terpercaya seperti Singapore 4D dan Toto Macau. Game Arcade: Tembak ikan dan permainan interaktif lainnya. Stasiunplay dilengkapi lisensi resmi dari PAGCOR dan BMM Testlabs , menjamin keamanan data, transaksi, dan kenyamanan bermain. Bagaimana cara mendaftar di Stasiunplay? Proses pendaftaran hanya membutuhkan waktu 2-3 menit. Berikut langkah-langkahnya: Kunjungi situs resmi Stasiunplay. Klik tombol \"Daftar\" di halaman utama. Isi formulir pendaftaran: Nama lengkap sesuai rekening bank. Nomor telepon aktif. Email untuk verifikasi. Nama bank dan nomor rekening untuk transaksi. Buat username dan password untuk login. Klik \"Submit\" dan akun Anda akan langsung aktif. Catatan: Pastikan data yang Anda masukkan benar untuk memudahkan proses deposit dan withdraw. Bagaimana cara melakukan deposit di Stasiunplay? Stasiunplay menyediakan beberapa metode deposit yang aman dan mudah: Langkah-langkah: Login ke akun Anda. Klik menu \"Deposit\" di dashboard. Pilih metode pembayaran: Bank Transfer: BCA, Mandiri, BNI, dan lainnya. E-Wallet: Dana, OVO, Gopay, dan LinkAja. Virtual Account: Tersedia melalui jaringan bank besar di Indonesia. QRIS: Lakukan pembayaran lebih praktis dengan QRIS , yang mendukung berbagai e-wallet dan aplikasi perbankan dalam satu kode QR universal. Masukkan jumlah deposit minimal Rp10.000. Transfer sesuai instruksi yang diberikan. Saldo akan otomatis masuk ke akun Anda dalam 1-5 menit. Tips: Jika saldo belum masuk setelah transfer, segera hubungi customer service melalui live chat atau WhatsApp. Permainan apa saja yang tersedia di Stasiunplay? Stasiunplay menawarkan berbagai pilihan permainan dari provider terkemuka, termasuk: Slot Online: Game populer: Gates of Olympus, Sweet Bonanza, Starlight Princess. Provider: Pragmatic Play, Microgaming, PGSoft, Habanero, No Limit City. Live Casino: Permainan: Baccarat, Roulette, Sic Bo, Blackjack. Provider: Evolution Gaming, Sexy Gaming, Playtech, Pragmatic Casino. Sportsbook: Taruhan bola, basket, tenis, dan e-sports. Pasaran: Handicap, Over/Under, 1x2, Mix Parlay. Togel Online: Pasaran: Singapore 4D, Toto Macau, Jakarta 4D, Jowo Pools. Game Arcade: Permainan tembak ikan dan mini-game seru lainnya. Berapa minimal dan maksimal transaksi di Stasiunplay? Deposit Minimal: Rp10.000. Withdraw Minimal: Rp25.000. Deposit Maksimal: Tidak ada batasan tertentu, disesuaikan dengan metode pembayaran. Withdraw Maksimal: Bergantung pada saldo yang tersedia di akun Anda. Tips: Untuk transaksi besar, pastikan Anda menggunakan rekening bank yang sama dengan yang didaftarkan untuk mempercepat proses. Apakah Stasiunplay aman untuk dimainkan? Ya. Stasiunplay memiliki fitur keamanan unggulan, seperti: Enkripsi SSL: Melindungi data transaksi Anda. Lisensi Resmi: Dikeluarkan oleh PAGCOR dan BMM Testlabs. Server Tangguh: Menjamin permainan tanpa gangguan. Layanan Pelanggan Profesional: Siap membantu 24/7 jika ada masalah. Bagaimana jika saya lupa password akun? Jika Anda lupa password akun, ikuti langkah berikut: Klik \"Lupa Password\" di halaman login. Masukkan email atau nomor telepon yang terdaftar. Ikuti instruksi untuk reset password melalui email/SMS. Buat password baru dan login kembali. Tips: Gunakan kombinasi huruf, angka, dan simbol untuk membuat password yang kuat. Bagaimana jika saya mengalami kendala saat bermain atau bertransaksi? Jika Anda menghadapi masalah, jangan khawatir! Stasiunplay memiliki tim support yang siap membantu. Hubungi kami melalui: Live Chat: Tersedia di situs resmi dengan dukungan pelanggan 24/7. WhatsApp: Nomor tersedia di halaman kontak. Telegram: Grup resmi Stasiunplay. Kendala Umum yang Bisa Dibantu: Deposit/withdraw tidak masuk. Akun terkunci atau lupa password. Masalah teknis saat bermain. Pertanyaan tentang promo dan bonus. Apakah Stasiunplay menyediakan panduan bermain? Ya. Stasiunplay menyediakan berbagai panduan untuk membantu member: Video Tutorial: Cara bermain slot, taruhan bola, dan lainnya. Artikel Panduan: Strategi menang, aturan permainan, dan tips. Demo Game: Coba permainan slot gratis sebelum bermain dengan uang asli. Anda bisa mengakses panduan ini di halaman \" Panduan \" atau menghubungi customer service untuk informasi lebih lanjut. Apakah ada aplikasi Stasiunplay? Ya, Stasiunplay telah menyediakan aplikasi khusus ( APK ) yang dap",
+        "trackers": {
+          "google_analytics": [
+            "G-TDHCZ7P63Q"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://apk.spvbo.com/stasiunplay.apk"
+        ],
+        "keywords_found": [
+          "bca",
+          "bni",
+          "dana",
+          "deposit",
+          "gacor",
+          "gopay",
+          "habanero",
+          "link alternatif",
+          "mandiri",
+          "ovo",
+          "pragmatic",
+          "qris",
+          "rtp",
+          "slot",
+          "togel",
+          "withdraw"
+        ],
+        "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/stasiunplay/img/logo/favicon.webp?v=1.0",
+        "candidate_links": [
+          "https://stasiunplay.live/page/link-alternatif",
+          "https://stasiunplay.live/page/rtp-slot-gacor",
+          "https://stasiunplay.live/register"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://stasiunplay.live/deposit",
+      "final_url": "https://stasiunplay.live/home",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:18:08 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=STYpp54PefB4iSFZ9GVqMsIneDdQJOV2klcPTgfNLyRAzJlw3VzYD5cnnZQryJxaAmEwOZ%2Bw%2FU08ztO8C8snUgG58f9Q4FtPPyO1TTO7s4Y9a%2B7bvROQER5te%2BLrW%2Fh6%2F4JWz8ebx%2F6hUj8k95Lc\"}]}",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "cf-cache-status": "DYNAMIC",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a6545d71a86570ad-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://stasiunplay.live/deposit",
+          "status": 302
+        },
+        {
+          "url": "https://stasiunplay.live/home",
+          "status": 200
+        }
+      ],
+      "content_sha256": "520501d9490d99f20dbba71eb3f8d1f1742d987ee30dc4ccd7cf6ab448bdf4ff",
+      "favicon_mmh3": -245859221,
+      "signals": {
+        "title": "Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya",
+        "text_length": 16286,
+        "text_excerpt": "Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE Promo arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : Selamat datang di Stasiunplay - Situs game Online Uang Asli Terlengkap & Terpercaya di Indonesia! ✅ | Cashback Mixparlay 100% | Dan Nikmati juga Promo - Promo lain nya hanya di Stasiunplay! JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : 22.00 - 00.00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE * noted : Kecuali saat maintenance rutin dari bank Senin - Minggu : OFFLINE JAM 23:00 WIB - 02:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 06:00 WIB Senin - Minggu : OFFLINE JAM 01:30 WIB - 03:30 WIB Senin - Minggu : OFFLINE JAM 23:00 WIB - 01:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 01:00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - sabtu : OFFLINE JAM 23:00 WIB - 03:00 WIB Minggu : OFFLINE JAM 23:00 WIB - 05:00 WIB Online Offline Gangguan Game Kami 800,953,583 05 Dec 2026 Rp.66.000.000 View Hot Match Sepakbola Basket E-Sport LIGUE 1 PRANCIS 05/12, 11:15 PM Lille VS Auxerre FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 2.50 1.02 Di Bawah 2.50 -1.13 PLAY LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM PROMO SBO SPORT Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY Game Lainnya IDNLIVE Live Casino Slot Games Golden Ox Dragon Kingdom Eyes of Fire Wild Booster Joker King Temujin Treasures Fishin Reels Juicy Fruits Mysterious Egypt Congo Cash Eye Of The Storm Hot Fiesta Voodoo Magic Emerald King Rainbow Road Hot To Burn Hold And Spin The Hand Of Midas Big Bass Bonanza Jungle Gorilla The Dog House Megaways The Tiger Warrior Street Racer Fu Fu Fu Drago-Jewels of Fortune Pyramid King Money Money Money Starz Megawayz The Book of Tut Three Star Fortune Hot To Burn Dance Party Mysterious Super 7s Release the Kraken TENTANG KAMI Kalkulator Mix Parlay JADWAL BANK Link-Alternatif RTP SLOT GACOR Lisensi ☰ Menu Menu Cepat Akses Menu Cepat STASIUNPLAY Live Stream Live Streaming STASIUNPLAY Skor Update Skor Update STASIUNPLAY Whatsapp Whatsapp STASIUNPLAY Telegram Telegram STASIUNPLAY ✖ Close Menu Stasiunplay Pusat Judi Slot Online Gacor Terlengkap dan Terpercaya Selamat datang di Stasiunplay , pusat judi slot online gacor terlengkap di kelasnya mulai sportsbook, e-sports, game slots, idnlive, togel, live casino, tangkas hingga game tembak ikan. Berbagai jenis taruhan paling populer bisa dimainkan di satu tempat ini hanya dengan 1 akun user ID. Proses pendaftaran yang mudah dan cepat juga menjadi keunggulan Stasiunplay88. Dilengkapi dengan teknologi terkini dan sistem enkripsi untuk pengalaman bermain tanpa hambatan. Memiliki desain menarik dan interaktif menjadikan Stasiunslot website pilihan. Didukung sistem pembayaran yang lengkap lewat kerjasama dengan bank swasta, ewallet dan virtual account populer di Indonesia sehingga memudahkan member bertransaksi deposit dan withdraw. Daftar sekarang juga hanya di Stasiunplay. Situs judi slot online gacor Stasiunplay ini memproses deposit hingga withdraw dengan cepat. Dengan minimal deposit Rp.10.000 kalian sudah bisa bermain serta mendapatkan kesempatan jackpot dari banyak game di sini, mulai dari slot online , togel, casino, dan lainnya. Tidak perlu takut, untuk slot rata-rata RTP winrate pada situs game slot online ini mencapai 98% membuat game menjadi mudah gacor atau jackpot. Stasiunplay sebagai situs online menyediakan berbagai macam promo yang bagus dan menarik untuk Membernya. Promo tersebut bisa diklaim oleh seluruh masyarakat Indonesia, dengan maksimal bonus yang bervariasi. Tentang Situs Judi Slot Online Gacor Stasiunplay Website: Stasiunplay Mata Uang: Indonesian Rupiah (IDR) Min Deposit: 10.000 IDR Provider Bola Terbaik: Ubobet, Sbobet, Saba Sports dan CMD368 Provider Slot Terbaik: Pragmatic Play, IDNSLOT, Playtech, PGSoft, Habanero, Skywind, Microgaming, No Limit City Game Togel Terbaik: Singapore 4D, Toto Macau 4D, Toto Macau 5D, Jowopools, Jakarta 4D Game Casino Terbaik: Playtech, Ho Gaming, Sbobet Casino, Sexy Gaming, WM Casino, Evolution, N2-live, Ebet, Pragmatic Casino Layanan Customer: Livechat, Telegram, Whatapp 24/7, Website Stasiunplay Stasiunplay Situs Resmi Judi Online Indonesia Stasiunplay adalah situs taruhan online resmi yang memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs yang menjamin keamanan data diri member sehingga menjadikan Stasiunplay sebagai standar kualitas terbaik agen judi online Indonesia. Keamanan dan kenyamanan member menjadi prioritas utama Stasiunplay. Dilengkapi pusat bantuan dengan customer service ramah dan profesional yang siap membantu kapan saja lewat platform sosial media resmi Stasiunplay atau live chat. Stasiunplay88 telah meningkatkan kualitas dengan fitur video tutorial, panduan betting, dan link alternatif yang membantu member menuju kemenangan. Daftar sekarang dan nikmati fasilitas lengkap Stasiunplay. Bandar Taruhan Judi Bola Online Terlengkap di Indonesia Stasiunplay88 adalah bandar taruhan judi bola online dengan pasaran bola aman, terlengkap dan terpercaya. Bagi kalian menyukai permainan taruhan judi bola dengan berbagai jenis pasaran seperti 1x2, handicap, over under, odds even, dan banyak pasaran lagi yang bisa anda mainkan. Stasiunplay Agen Penyedia Situs Slot Online Gacor Terlengkap dan Terpercaya Stasiunslot adalah situs slot gacor yang sekarang menjadi favorit dan banyak penggemar dari segala golongan usia, sebab mudah dimainkan dan memiliki persentase yang tinggi untuk mendapatkan jackpot. Hanya dengan memencetkan tombol/spin untuk menjalankan permainan (taruhan). Dan bisa juga mengatur berapa nominal yang ingin dipertaruhkan pada game slot online tersebut. Live Casino Stasiunplay Siapa yang tidak tahu permainan live casino di zaman modern seperti sekarang ini. Para pemain bisa merasa keseruan dan adrenalin saat bermain live casino, dan bisa kalian nikmati tanpa keluar rumah. Yang gak kalah asiknya setiap peraturan di dalam game sama dengan Casino beneran. Terdapat juga banyak pilihan permainan seperti Baccarat, Roulette, Sic Bo, Blackjack, Dragon Tiger dan banyak game lainnya hadir dengan tampilan menarik serta ditemani dealer cantik dan profesional menemani harimu selama 24 jam. Toto Stasiunplay Toto Stasiunplay adalah permainan tebak nomor yang termasuk permainan tergampang dan termudah. Sebab kalian cuma perlu menebak nomor yang akan diundi pada jam-jam yang telah ditentukan. Stasiunplay juga menyediakan pasaran seperti toto singapore, toto macau, toto sidney, toto jowopools, toto jakarta, toto taipei, toto saigon. Kalian juga bisa menyaksikan live pada saat bukaan pasaran nomor toto di setiap harinya. IDN Poker Stasiunplay Jika kalian pecinta permainan kartu seperti Poker, Ceme, Domino, Bandar Capsa susun, Blackjack, Niu-Niu, Super 10, Omaha, Superbull. Stasiunplay menjadi pilihan yang tepat buat kalian semua. Stasiunplay bekerjasama dengan pihak IDNPLAY dalam menghadirkan permainan kartu dan memberikan fasilitas maupun pengalaman bermain yang nyaman dan lengkap. IDNLIVE Stasiunplay Stasiunplay Live number menghadirkan game tradisional yang meningkatkan nostalgia bagi para pecinta game online akan permainan zaman dulu. Live number juga memiliki banyak permainan seru seperti game suwit, gongball, oglok, shio fight, fantan, head tail, dan masih banyak lagi. Mainkan game online yang paling hits dan terpercaya. Tembak ikan Stasiunplay Arahkan sasaran tembak ikan dengan strategi yang kalian rancang untuk mengalahkan lawan dan raih jackpot besar dari bermain tembak ikan. Setiap tembakan memiliki nominal yang berbeda tergantung dari keinginan pemain. Nikmati game terbaik hanya di Stasiunplay. FAQ (Frequently Asked Questions) - Stasiunplay Pusat Judi Slot Online Gacor dan Terpercaya Apa itu Stasiunplay? Stasiunplay adalah situs judi online terpercaya yang menyediakan layanan permainan terlengkap di Indonesia, termasuk: Slot Online: Pilihan game slot dari provider ternama dengan RTP tinggi. Sportsbook: Taruhan bola dengan berbagai jenis pasaran terbaik. Live Casino: Permainan kasino langsung dengan dealer profesional. Togel Online: Pasaran togel terpercaya seperti Singapore 4D dan Toto Macau. Game Arcade: Tembak ikan dan permainan interaktif lainnya. Stasiunplay dilengkapi lisensi resmi dari PAGCOR dan BMM Testlabs , menjamin keamanan data, transaksi, dan kenyamanan bermain. Bagaimana cara mendaftar di Stasiunplay? Proses pendaftaran hanya membutuhkan waktu 2-3 menit. Berikut langkah-langkahnya: Kunjungi situs resmi Stasiunplay. Klik tombol \"Daftar\" di halaman utama. Isi formulir pendaftaran: Nama lengkap sesuai rekening bank. Nomor telepon aktif. Email untuk verifikasi. Nama bank dan nomor rekening untuk transaksi. Buat username dan password untuk login. Klik \"Submit\" dan akun Anda akan langsung aktif. Catatan: Pastikan data yang Anda masukkan benar untuk memudahkan proses deposit dan withdraw. Bagaimana cara melakukan deposit di Stasiunplay? Stasiunplay menyediakan beberapa metode deposit yang aman dan mudah: Langkah-langkah: Login ke akun Anda. Klik menu \"Deposit\" di dashboard. Pilih metode pembayaran: Bank Transfer: BCA, Mandiri, BNI, dan lainnya. E-Wallet: Dana, OVO, Gopay, dan LinkAja. Virtual Account: Tersedia melalui jaringan bank besar di Indonesia. QRIS: Lakukan pembayaran lebih praktis dengan QRIS , yang mendukung berbagai e-wallet dan aplikasi perbankan dalam satu kode QR universal. Masukkan jumlah deposit minimal Rp10.000. Transfer sesuai instruksi yang diberikan. Saldo akan otomatis masuk ke akun Anda dalam 1-5 menit. Tips: Jika saldo belum masuk setelah transfer, segera hubungi customer service melalui live chat atau WhatsApp. Permainan apa saja yang tersedia di Stasiunplay? Stasiunplay menawarkan berbagai pilihan permainan dari provider terkemuka, termasuk: Slot Online: Game populer: Gates of Olympus, Sweet Bonanza, Starlight Princess. Provider: Pragmatic Play, Microgaming, PGSoft, Habanero, No Limit City. Live Casino: Permainan: Baccarat, Roulette, Sic Bo, Blackjack. Provider: Evolution Gaming, Sexy Gaming, Playtech, Pragmatic Casino. Sportsbook: Taruhan bola, basket, tenis, dan e-sports. Pasaran: Handicap, Over/Under, 1x2, Mix Parlay. Togel Online: Pasaran: Singapore 4D, Toto Macau, Jakarta 4D, Jowo Pools. Game Arcade: Permainan tembak ikan dan mini-game seru lainnya. Berapa minimal dan maksimal transaksi di Stasiunplay? Deposit Minimal: Rp10.000. Withdraw Minimal: Rp25.000. Deposit Maksimal: Tidak ada batasan tertentu, disesuaikan dengan metode pembayaran. Withdraw Maksimal: Bergantung pada saldo yang tersedia di akun Anda. Tips: Untuk transaksi besar, pastikan Anda menggunakan rekening bank yang sama dengan yang didaftarkan untuk mempercepat proses. Apakah Stasiunplay aman untuk dimainkan? Ya. Stasiunplay memiliki fitur keamanan unggulan, seperti: Enkripsi SSL: Melindungi data transaksi Anda. Lisensi Resmi: Dikeluarkan oleh PAGCOR dan BMM Testlabs. Server Tangguh: Menjamin permainan tanpa gangguan. Layanan Pelanggan Profesional: Siap membantu 24/7 jika ada masalah. Bagaimana jika saya lupa password akun? Jika Anda lupa password akun, ikuti langkah berikut: Klik \"Lupa Password\" di halaman login. Masukkan email atau nomor telepon yang terdaftar. Ikuti instruksi untuk reset password melalui email/SMS. Buat password baru dan login kembali. Tips: Gunakan kombinasi huruf, angka, dan simbol untuk membuat password yang kuat. Bagaimana jika saya mengalami kendala saat bermain atau bertransaksi? Jika Anda menghadapi masalah, jangan khawatir! Stasiunplay memiliki tim support yang siap membantu. Hubungi kami melalui: Live Chat: Tersedia di situs resmi dengan dukungan pelanggan 24/7. WhatsApp: Nomor tersedia di halaman kontak. Telegram: Grup resmi Stasiunplay. Kendala Umum yang Bisa Dibantu: Deposit/withdraw tidak masuk. Akun terkunci atau lupa password. Masalah teknis saat bermain. Pertanyaan tentang promo dan bonus. Apakah Stasiunplay menyediakan panduan bermain? Ya. Stasiunplay menyediakan berbagai panduan untuk membantu member: Video Tutorial: Cara bermain slot, taruhan bola, dan lainnya. Artikel Panduan: Strategi menang, aturan permainan, dan tips. Demo Game: Coba permainan slot gratis sebelum bermain dengan uang asli. Anda bisa mengakses panduan ini di halaman \" Panduan \" atau menghubungi customer service untuk informasi lebih lanjut. Apakah ada aplikasi Stasiunplay? Ya, Stasiunplay telah menyediakan aplikasi khusus ( APK ) yang dap",
+        "trackers": {
+          "google_analytics": [
+            "G-TDHCZ7P63Q"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://apk.spvbo.com/stasiunplay.apk"
+        ],
+        "keywords_found": [
+          "bca",
+          "bni",
+          "dana",
+          "deposit",
+          "gacor",
+          "gopay",
+          "habanero",
+          "link alternatif",
+          "mandiri",
+          "ovo",
+          "pragmatic",
+          "qris",
+          "rtp",
+          "slot",
+          "togel",
+          "withdraw"
+        ],
+        "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/stasiunplay/img/logo/favicon.webp?v=1.0",
+        "candidate_links": [
+          "https://stasiunplay.live/page/link-alternatif",
+          "https://stasiunplay.live/page/rtp-slot-gacor",
+          "https://stasiunplay.live/register"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\stasiunplay\\stasiunplay.live_20261205_231801\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

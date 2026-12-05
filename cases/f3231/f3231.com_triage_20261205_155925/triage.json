@@ -1,0 +1,49 @@
+{
+  "domain": "f3231.com",
+  "etld1": "f3231.com",
+  "source_url": "https://f3231.com/indexd1.html?invite_code=UJF55KHS1&utm_medium=social&utm_source=heylink.me",
+  "checked_at": "2026-12-05T15:59:25+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://f3231.com/",
+    "final_url": "https://f3231.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://f3231.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 862278378,
+    "signals": {
+      "title": "F32",
+      "text_length": 3,
+      "text_excerpt": "F32",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://dl.down2app.com/961/F32_9513.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://f3231.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 403,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

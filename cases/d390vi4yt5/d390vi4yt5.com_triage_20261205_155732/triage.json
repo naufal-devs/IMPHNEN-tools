@@ -1,0 +1,49 @@
+{
+  "domain": "d390vi4yt5.com",
+  "etld1": "d390vi4yt5.com",
+  "source_url": "https://d390vi4yt5.com/main/inicio?pid=2201433056&fromPage=AGENCY_ONE&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFlRGNEamxUNjQ0SGFldTByc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5SJIguAY15Uum71215MQRPXvCjFCTok-BAnmEC_oBBeBxUYeVnIJIjwDr0B_aem_ysodgsOxdFMcsNZtwwIT8A&_ts===gMyUCMwITN0UTOwcTN5cTMyITJ",
+  "checked_at": "2026-12-05T15:57:32+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://d390vi4yt5.com/",
+    "final_url": "https://d390vi4yt5.com/",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://d390vi4yt5.com/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -1000792146,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://d390vi4yt5.com/upload-buckets/s3/app-icon/6420371/app1.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 200,
+    "has_payment_cues": false,
+    "cues": [],
+    "nmid": [],
+    "has_long_digits": false
+  }
+}

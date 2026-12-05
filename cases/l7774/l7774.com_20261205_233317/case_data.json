@@ -1,0 +1,196 @@
+{
+  "seed_domain": "l7774.com",
+  "found_at": "2026-12-05T23:33:17+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "18.64.18.116",
+      "18.64.18.18",
+      "18.64.18.81",
+      "18.64.18.88"
+    ],
+    "AAAA": [],
+    "NS": [
+      "ns-1002.awsdns-61.net.",
+      "ns-127.awsdns-15.com.",
+      "ns-1399.awsdns-46.org.",
+      "ns-1975.awsdns-54.co.uk."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2024-08-11T06:21:19Z",
+    "updated": "2026-12-05T16:33:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/l7774.com"
+  },
+  "tls_sans": [
+    "*.l7774.com",
+    "l7774.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://l7774.com/",
+    "final_url": "https://l7774.com/",
+    "status_code": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:33:21 GMT",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "no-cache",
+      "domain": "l7774.com",
+      "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/l777",
+      "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+      "Vary": "Accept-Encoding",
+      "X-Cache": "Miss from cloudfront",
+      "Via": "1.1 2fcb26832fd9e1f64a9efe199b367e5c.cloudfront.net (CloudFront)",
+      "X-Amz-Cf-Pop": "CGK50-P2",
+      "X-Amz-Cf-Id": "3n7V7mR9F7B1F3xy2g4lb3kVYdQFWLuMdwiCb-oza5E2ULtrT9ehuw=="
+    },
+    "redirect_hops": [
+      {
+        "url": "https://l7774.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "447ebd8feaa487e28fc2a9c1120a51301d25218c73c868fcad637142b04ccfdc",
+    "favicon_mmh3": -239152361,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.gigaidr.cc/android/l777.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.cnbjwe.com/image/web_back/landingPage/2025-01-07/1736233697915&9GKMF9DPAZ.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://l7774.com/link-alternatif",
+      "final_url": "https://l7774.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:33:23 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "l7774.com",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/l777",
+        "Link": "</>; rel=preconnect; crossorigin=\"\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 e99e0866d91d8918c43ae119b2ebc71a.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK50-P2",
+        "X-Amz-Cf-Id": "CPtuIYGreZbdBNES4i1KCxGYOb6MTGFb3fQHTMQpp3x1GZp5wdmc6g=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://l7774.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "d64f9e352cb37ccb2279fdb9f47bf22a3f5c256811e143bbab57abc7debe6e08",
+      "favicon_mmh3": -239152361,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.gigaidr.cc/android/l777.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.cnbjwe.com/image/web_back/landingPage/2025-01-07/1736233697915&9GKMF9DPAZ.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://l7774.com/deposit",
+      "final_url": "https://l7774.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:33:25 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "l7774.com",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/l777",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 00287115cea022cc19a10d6722fac988.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK50-P2",
+        "X-Amz-Cf-Id": "Ck3dpjMIiNxWOE9G5Sb7wRS_d9LUgE_NW888UbxZZWdLc6Oe4-vETQ=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://l7774.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "447ebd8feaa487e28fc2a9c1120a51301d25218c73c868fcad637142b04ccfdc",
+      "favicon_mmh3": -239152361,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.gigaidr.cc/android/l777.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.cnbjwe.com/image/web_back/landingPage/2025-01-07/1736233697915&9GKMF9DPAZ.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\l7774\\l7774.com_20261205_233317\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

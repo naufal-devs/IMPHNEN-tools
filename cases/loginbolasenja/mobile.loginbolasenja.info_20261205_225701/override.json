@@ -1,0 +1,18 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "mobile.loginbolasenja.info",
+    "mobile.afb365asia.xyz",
+    "mobile.afb365elite.xyz",
+    "mobile.afb365play.xyz"
+  ],
+  "cluster_domain_details": {
+    "mobile.loginbolasenja.info": "Seed aktif HTTP 200 | google_analytics: UA-107764440-39",
+    "mobile.afb365asia.xyz": "tracker google_analytics:UA-107764440-39 == mobile.loginbolasenja.info",
+    "mobile.afb365elite.xyz": "tracker google_analytics:UA-107764440-39 == mobile.loginbolasenja.info",
+    "mobile.afb365play.xyz": "tracker google_analytics:UA-107764440-39 == mobile.loginbolasenja.info"
+  }
+}

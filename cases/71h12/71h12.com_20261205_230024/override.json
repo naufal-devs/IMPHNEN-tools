@@ -1,0 +1,17 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "71h12.com",
+    "71h17.com"
+  ],
+  "cluster_domain_details": {
+    "71h12.com": "Seed aktif HTTP 200 | favicon mmh3: 934849895",
+    "71h17.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  },
+  "ads_redirect_hops": [
+    "https://71h12.com/ (302) -> https://gj2lme.com/?_ts=%3D%3DgMyUCN1UDOyAzN4QjN5cTMyITJ (200)"
+  ]
+}

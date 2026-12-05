@@ -1,0 +1,53 @@
+{
+  "domain": "a.acep777.com",
+  "etld1": "acep777.com",
+  "source_url": "https://a.acep777.com/?chn=MTAzMDAx&id=MjA0NjI4Nzk%3D",
+  "checked_at": "2026-12-05T15:58:58+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://a.acep777.com/",
+    "final_url": "https://g.acewin1888.com",
+    "status_code": 200,
+    "headers": {
+      "server": "Microsoft-IIS/10.0",
+      "x_powered_by": "ASP.NET"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://a.acep777.com/",
+        "status": 302
+      },
+      {
+        "url": "https://g.acewin1888.com",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": -1396750228,
+    "signals": {
+      "title": "Ace Party",
+      "text_length": 103,
+      "text_excerpt": "Ace Party Cara Menginstal? Berhasil mendapatkan Rp 3000 Silakan pergi ke permainan untuk mendapatkannya",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://dl.acepartyapp.com/download/aceparty_V103002.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://g.acewin1888.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

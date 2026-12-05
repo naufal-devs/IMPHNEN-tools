@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "z399vv3g.com",
+    "st88001.com"
+  ],
+  "cluster_domain_details": {
+    "z399vv3g.com": "Seed aktif HTTP 200 | favicon mmh3: -1948969278",
+    "st88001.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  }
+}

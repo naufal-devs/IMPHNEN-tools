@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <link rel="stylesheet" href="/css/normalize.css">
+    <link rel="stylesheet" href="/css/flexible.css">
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/share.css">
+
+    <script src="/js/flexible.js"></script>
+    <script src="/js/modal.js"></script>
+
+    <title>Ace Party</title>
+</head>
+<body>
+    <div class="app">
+
+        <div class="floating-container fx-direction-column fx-flex fx-ais-end">
+            <div style="background-color:rgba(73,0,27,0.85);padding:0.1rem;border-top-left-radius:0.3rem;border-bottom-left-radius:0.3rem" class="fx-direction-column fx-flex ">
+                <a href="https://www.facebook.com/profile.php?id=61552042222334" target="_blank">
+                    <img src="/images/jumpbutton/fb.png" style="border:none; padding:0; margin:0;width:1rem;height:1rem">
+                </a>
+                <a href="https://whatsapp.com/channel/0029VbBCOYJD8SE2yXqLPn39" target="_blank">
+                    <img src="/images/jumpbutton/wa.png" style="border:none; padding:0; margin:0;width:1rem;height:1rem">
+                </a>
+                <a href="https://t.me/&#x2B;bzjUYsFF428xZDdl" target="_blank">
+                    <img src="/images/jumpbutton/tg.png" style="border:none; padding:0; margin:0;width:1rem;height:1rem">
+                </a>
+                <a href="https://direct.lc.chat/19291165/" target="_blank">
+                    <img src="/images/jumpbutton/kf.png" style="border:none; padding:0; margin:0;width:1rem;height:1rem">
+                </a>
+            </div>
+        </div>
+
+        <div class="btn-container-f fx-flex fx-jc-center">
+            <a href="javascript:void(0)" onclick="showDialog()">
+                <img src="/images/aceparty/Dapatkan.png" alt="" class="btn">
+            </a>
+        </div>
+
+        <div class="btn-container-s fx-flex fx-jc-center">
+            <a href="javascript:void(0)" onclick="downloadHere()">
+                <img src="/images/aceparty/Download.png" alt="" class="btn2">
+            </a>
+        </div>
+
+        <div class="btn-container-jump fx-flex fx-jc-end">
+            <a href="/home/CaraMenginstalView" style="text-decoration:underline;color:#FAB4BC">Cara Menginstal?</a>
+        </div>
+
+
+        <div class="lamp-container fx-flex fx-jc-center">
+            <img src="/images/aceparty/pic1.jpg" class="lamp-img">
+            <img src="/images/aceparty/pic2.jpg" class="lamp-img">
+            <img src="/images/aceparty/pic3.jpg" class="lamp-img">
+            <img src="/images/aceparty/pic4.jpg" class="lamp-img">
+            <img src="/images/aceparty/pic5.jpg" class="lamp-img">
+            <img src="/images/aceparty/pic6.jpg" class="lamp-img">
+        </div>
+
+        <div class="lamppointer-container fx-flex fx-jc-center ">
+            <div class="square lamp-pointerimg"> </div>
+            <div class="square lamp-pointerimg"></div>
+            <div class="square lamp-pointerimg"></div>
+            <div class="square lamp-pointerimg"></div>
+            <div class="square lamp-pointerimg"></div>
+            <div class="square lamp-pointerimg"></div>
+        </div>
+
+
+        <div class="modal-root" style="display: none;">
+            <div class="modal-root" style="display: block;">
+                <div class="modal-mask" onclick="hiddenPopup()"></div>
+                <div class="modal-dialog" style="
+                 width: 8.2rem;
+                 height: auto;
+                 border-radius: .35rem;
+                 background: rgb(245, 244, 252);
+                 margin: 0 auto;
+                 box-shadow: 0 0 0.133rem rgba(0, 0, 0, 0.5);
+                 padding:0.2667rem">
+                    <div class="closeicon fx-flex fx-jc-end">
+                        <a href="javascript:void(0)" onclick="hiddenPopup()">
+                            <img src="/images/modal/x.png" alt="" style="width: .3733rem;height: .4rem;" >
+                         </a>
+                    </div>
+                    <!-- content -->
+                    <div class="dialog-content">
+                        <div class="fx-flex fx-jc-center fx-wrap" style="padding: .2667rem;line-height: 0.7rem;">
+                            <p style="font-size: .5rem;margin: 0;color: rgb(142,55,89);">
+                                Berhasil mendapatkan Rp 3000</p>
+                            <p style="font-size: .5rem;margin: 0;color: rgb(142,55,89);">
+                                Silakan pergi ke permainan untuk
+                            </p>
+                            <p style="font-size: .5rem;margin: 0;color: rgb(142,55,89);">mendapatkannya</p>
+                        </div>
+                    </div>
+                    <!-- btn group -->
+                    <div class="fx-flex fx-jc-center" style="padding: .7rem 0;">
+                        <a onclick="downloadApp()" href="javascript:void(0)">
+                            <img src="/images/modal/Pergike.png"  style="border:none; padding:0; margin:0;width:3.4667rem;height:0.74667rem">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
+<script type="text/javascript">
+
+   function copyToClipboard (text)
+   {
+        if (!navigator.clipboard) {
+            const textArea = document.createElement("textarea");
+            textArea.value = text;
+            document.body.appendChild(textArea);
+            textArea.select();
+            try {
+                document.execCommand("copy");
+                console.log("copy e tep");
+            } catch (err) {
+                 console.error("copy e fail:", err);
+            } finally {
+                document.body.removeChild(textArea);
+            }
+            return;
+        }
+        navigator.clipboard.writeText(text).then(function () {
+              console.log('copy a  tep');
+        }).catch(function (err) {
+             console.error('copy e fail:', err);
+        });
+    }
+
+
+    function pergikeClick(){
+      let copyContext='{"id":"","chn":""}';
+       copyToClipboard(copyContext)
+
+       let url = 'https://dl.acepartyapp.com/download/aceparty_V103002.apk';
+      window.location.href = url;
+    }
+
+    function hiddenPopup() {
+        var dialog = document.querySelector('.modal-root');
+        dialog.style.display = 'none';
+    }
+
+    //dilaog
+    function downloadApp() {
+        downloadHere()
+        hiddenPopup()
+    }
+
+    //download
+    function downloadHere() {
+        let deviceType = getCustomDeviceType()
+        if(deviceType=='iOS')
+        {
+            let url = "https://web.aceparty55.com?chn=&id=";
+            console.log("iOS")
+            console.log(url)
+            window.location.href = url;
+        }
+        else if(deviceType=='Android')
+        {
+            console.log("Android")
+            pergikeClick();
+        }
+        else if(deviceType=='PC')
+        {    
+            let url = "https://dl.acepartyapp.com/download/aceparty_V103002.apk";
+            console.log("PC")
+            console.log(url)
+            window.location.href = url;
+        }
+    }
+
+    function getCustomDeviceType() {
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+        //iOS
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            return 'iOS';
+        }
+        //Android
+        if (/android/i.test(userAgent)) {
+            return 'Android';
+        }
+        //default PC
+        return 'PC';
+    }
+
+    function showDialog(params) {
+        var dialog = document.querySelector('.modal-root');
+        dialog.style.display = 'block';
+    }
+
+    function changeLamp(index = 0) {
+         let elementps = document.getElementsByClassName("lamp-pointerimg")
+         for (let j = 0; j < elementps.length; j++) 
+         {
+            let selElementps = elementps[j]
+            selElementps.style.backgroundColor='#5b0e30'
+         }
+
+         for (let i = 0; i < elementps.length; i++) {
+            let selElementps = elementps[i]
+            if (i == index) {
+                selElementps.style.backgroundColor='#dbddff'
+            }    
+         }
+
+        let elements = document.getElementsByClassName("lamp-img")
+        let selElement
+        for (let i = 0; i < elements.length; i++) {
+            elements[i].style.display = 'none'
+            if (i == index) {
+                selElement = elements[i]
+            }
+        }
+        selElement.style.display = 'block'
+    }
+
+    function loop(number) {
+        if (number > -1) {
+            //loop
+            let index = number
+            setInterval(() => {
+                changeLamp(index)
+                index++
+                //console.log("setinterval" + index)
+                index = index == document.getElementsByClassName("lamp-pointerimg").length ? 0 : index
+            }, 1500)
+        }
+        else {
+            //inital
+            changeLamp(0)
+            loop(1)
+        }
+    }
+
+    loop()
+</script>
+

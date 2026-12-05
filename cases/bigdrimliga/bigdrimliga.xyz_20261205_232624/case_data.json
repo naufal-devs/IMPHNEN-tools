@@ -1,0 +1,108 @@
+{
+  "seed_domain": "bigdrimliga.xyz",
+  "found_at": "2026-12-05T23:26:24+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.81.230",
+      "172.67.165.194"
+    ],
+    "AAAA": [
+      "2606:4700:3032::ac43:a5c2",
+      "2606:4700:3037::6815:51e6"
+    ],
+    "NS": [
+      "guy.ns.cloudflare.com.",
+      "ines.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-02-18T15:50:37.0Z",
+    "updated": "2026-03-01T12:23:48.0Z",
+    "raw_url": "https://rdap.centralnic.com/xyz/domain/bigdrimliga.xyz"
+  },
+  "tls_sans": [
+    "*.bigdrimliga.xyz",
+    "bigdrimliga.xyz"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://bigdrimliga.xyz/",
+    "final_url": "https://bigdrimliga.xyz/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:26:28 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Vary": "Accept-Encoding",
+      "Cache-Control": "private",
+      "Set-Cookie": "ASP.NET_SessionId=up130minbnat4ipefalug3n0; path=/; HttpOnly; SameSite=Lax",
+      "X-Powered-By": "ASP.NET",
+      "Referrer-Policy": "strict-origin-when-cross-origin",
+      "X-Content-Type-Options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "X-XSS-Protection": "0",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+      "Permissions-Policy": "accelerometer=(*), autoplay=(*), camera=(*), encrypted-media=(*), fullscreen=(*), geolocation=(*), gyroscope=(*), magnetometer=(*), microphone=(*), midi=(*), payment=(self), usb=(self), sync-xhr=(*), screen-wake-lock=(*)",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=hkyIH1f4SIVvWGWdMLi2PkKl5ZvLZbJ6IFUHNYKGVCXCtJtzBtSfFVIZM1aPKCfknd4XjOHLVmC%2F1hxZxTSfHV53DdTXzdmqZwnR4aq8eRCPMpcIWaorwjAwUJh9udW8QkUY6U7kz9CuLts2B38%3D\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65469aa3d7a321e-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://bigdrimliga.xyz/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "aeddd4b0fa5d3aa4efe2b859ff7da8435cb7b2e54b1b6babad2db56b0fefb740",
+    "favicon_mmh3": 1016634590,
+    "signals": {
+      "title": "DEWILIGA - Deposit Qris dan banyak PROMO harian",
+      "text_length": 782,
+      "text_excerpt": "DEWILIGA - Deposit Qris dan banyak PROMO harian Chat with us , powered by LiveChat Download APK Versi Mobile DAFTAR Home Hot Games Togel Slot Promo Promo Promo Promo Promo NEW Promo NEW NEW NEW NEW NEW Sabung Ayam Sports E-Sports Live Casino Hot Hot Fishing Table Game Crash Game Bingo Arcade PROMOSI Download Close Joker IDR 1.023.845.973 PragmaticPlay Gates of Olym.. Mahjong Wins .. Gates of Olym.. Mahjong Ozzo .. Gates of Ozzo Sugar Megarush PGSoft Mahjong Ways Mahjong Ways 2 Treasures of .. Leprechaun Ri.. Lucky Neko Captain's Bou.. PPPOP Gates of Olym.. Sweet Bonanza.. Olympus Wins Starlight Wins Triple Hop Pots Zeus vs Hades.. © 2020 DewiLiga All Rights Reserved Bank Provider Platform LOGIN Username Password Validation Pengumuman Events Jangan Tampilkan Dalam Sesi Ini",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": [
+          "755067857476772"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "deposit",
+        "qris",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://bigdrimliga.xyz/favicon.ico",
+      "candidate_links": [
+        "https://bigdrimliga.xyz/daftar"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bigdrimliga\\bigdrimliga.xyz_20261205_232624\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

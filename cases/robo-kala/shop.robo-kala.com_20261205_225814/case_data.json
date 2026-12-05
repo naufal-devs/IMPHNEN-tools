@@ -1,0 +1,114 @@
+{
+  "seed_domain": "shop.robo-kala.com",
+  "found_at": "2026-12-05T22:58:14+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.32.20",
+      "172.67.182.72"
+    ],
+    "AAAA": [
+      "2606:4700:3032::ac43:b648",
+      "2606:4700:3036::6815:2014"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/shop.robo-kala.com",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [
+    "*.robo-kala.com",
+    "robo-kala.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://shop.robo-kala.com/",
+    "final_url": "https://shop.robo-kala.com/products/robo-kala-2-in-1-laptop-1",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 15:58:26 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "x-powered-by": "PHP/8.6.0",
+      "Cache-Control": "max-age=0, s-maxage=3600, must-revalidate",
+      "expires": "Sat, 05 Dec 2026 15:17:59 GMT",
+      "vary": "Accept-Encoding",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Age": "2426",
+      "last-modified": "Sat, 05 Dec 2026 15:17:59 GMT",
+      "cf-cache-status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6VuJMpHDl0BSYiD4ulr5hx3DeNSdu1AnqHQTz0fzXKKpbduCDG9QtVZ9S8eFrRHOpG4G1NvHnLwiqleOCpo%2FvKfG08CU5F%2BXlYdHNQDyy0jV2PN4gyNkisEsfRNVpFeHnTpjELI54a03DLiuaqfAXO0%3D\"}]}",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6544097da2bbde1-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://shop.robo-kala.com/",
+        "status": 308
+      },
+      {
+        "url": "https://shop.robo-kala.com/products/robo-kala-2-in-1-laptop-1",
+        "status": 200
+      }
+    ],
+    "content_sha256": "3f7ff38a3c41b722a0fbe307ea443341ba6f80318f6448469dfdfb5d1fc35250",
+    "favicon_mmh3": -1468130867,
+    "signals": {
+      "title": "ALEXISTOGEL - Akses Praktis Situs Bandar Togel & Slot Online Paling Gacor dengan Bonus 50%",
+      "text_length": 11378,
+      "text_excerpt": "ALEXISTOGEL - Akses Praktis Situs Bandar Togel & Slot Online Paling Gacor dengan Bonus 50% sepertinya JavaScript tidak aktif pada browser anda Untuk pengalaman terbaik di situs kami, pastikan untuk mengaktifkan Javascript di browser Anda. lewati ke Konten download apps download app  from: gift registry Bahasa ID LOGIN DAFTAR Contact Us Toggle Nav about Kanmo Circle gift registry store finder contact us ALEXISTOGEL A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 0-9 Addo Adidas Airfree Alamii Amara Aqua Scale Asics Aveeno Awan Azetabio Baabaasheepz Babiators Baby Dove Baby Jogger Baby Rovega Babybee Banana Boat Banz Barbie Beaba Beauty Barn Bio Oil Biolane Bite Fighters Bizzi Growin Blackmores Blooming Marvellous Bonnels Bravado Bruder Brush Baby Buds Organics Bugaboo Buggygear Bumkins Cetaphil Chicco Childlife Clevamama Cocolatte Cottonseeds Cozy N Safe Crane Cybex Dae Organics Docare Doona Down To Earth Drew Dr. Brown's ELC Ergobaby Expert Care Ezyroller Felt So Sweet Fisher Price Flipper Friends Of Sally Gb Geko Graco Gund Habbie Haenim Happy Horse Happy Tummy Hauck Havaianas Hegen Hot Wheels Hybrid Inlacta DHA Interlac Ivenet Jack N Jill Joie Joolz Jujube Kiddycuts Kumon Leapfrog Leclerc Lee Vierra Lillebaby Little Bird Told Me Little Miss Janis London Taxi Love To Dream Magformers Mama's Choice Mamas&Papas Mamaway Maxi Cosi Megabloks Micro MiDeer Mimi & Lula Mini Monkey Moby Momami Mothercare Mustela My Buddy Tag My K Naif Nike Nordic Natural Nuby Nuna Oh Ma Grain Okiedog Peachy Phil & Ted's Philips Avent Pigeon Playgro Poled Global Ponycycle Puma Pureats QV Baby Real Shades Red Castle Ribbon Madness Sebamed Silver Cross Simply Idea Skip Hop Spectra Squishmallows Starbooks Stick-O Stokke Sudocrem Sumimo Sunnylife Sun-Staches Swimava Tommee Tippee Trunki Tutti Bambini Twistshake TY Toys Veja Vitaflow Vtech Waterland Wellness Xootz Yamatoya Zaxy Zoggs 4Moms 59S Brand A-Z A Addo Adidas Airfree Alamii Amara Aqua Scale Asics Aveeno Awan Azetabio B Baabaasheepz Babiators Baby Dove Baby Jogger Baby Rovega Babybee Banana Boat Banz Barbie Beaba Beauty Barn Bio Oil Biolane Bite Fighters Bizzi Growin Blackmores Blooming Marvellous Bonnels Bravado Bruder Brush Baby Buds Organics Bugaboo Buggygear Bumkins C Cetaphil Chicco Childlife Clevamama Cocolatte Cottonseeds Cozy N Safe Crane Cybex D Dae Organics Docare Doona Down To Earth Drew Dr. Brown's E ELC Ergobaby Expert Care Ezyroller F Felt So Sweet Fisher Price Flipper Friends Of Sally G Gb Geko Graco Gund H Habbie Haenim Happy Horse Happy Tummy Hauck Havaianas Hegen Hot Wheels Hybrid I Inlacta DHA Interlac Ivenet J Jack N Jill Joie Joolz Jujube K Kiddycuts Kumon L Leapfrog Leclerc Lee Vierra Lillebaby Little Bird Told Me Little Miss Janis London Taxi Love To Dream M Magformers Mama's Choice Mamas&Papas Mamaway Maxi Cosi Megabloks Micro MiDeer Mimi & Lula Mini Monkey Moby Momami Mothercare Mustela My Buddy Tag My K N Naif Nike Nordic Natural Nuby Nuna O Oh Ma Grain Okiedog P Peachy Phil & Ted's Philips Avent Pigeon Playgro Poled Global Ponycycle Puma Pureats Q QV Baby R Real Shades Red Castle Ribbon Madness S Sebamed Silver Cross Simply Idea Skip Hop Spectra Squishmallows Starbooks Stick-O Stokke Sudocrem Sumimo Sunnylife Sun-Staches Swimava T Tommee Tippee Trunki Tutti Bambini Twistshake TY Toys U V Veja Vitaflow Vtech W Waterland Wellness X Xootz Y Yamatoya Z Zaxy Zoggs 0-9 4Moms 59S ALEXIS SLOT produk terbaru aksesoris tas kacamata aksesoris rambut kebutuhan bayi pakaian tidur set & terusan piyama bodysuits sepatu & kaus kaki sepatu bayi sepatu anak sandal kaus kaki fashion bayi (0bln-3thn) atasan bawahan gaun setelan jaket & kardigan aksesoris pakaian renang anak laki-laki (18bln-8thn) atasan bawahan setelan jaket pakaian dalam pakaian ibu hamil anak perempuan (18bln-8thn) atasan bawahan gaun setelan jaket pakaian dalam pakaian tidur SITUS SLOT kereta dorong bayi baru lahir usia 6 bulan+ koper anak kursi mobil 0-13 Kg 0-36 Kg gendongan travel cots diaper bags aksesoris SLOT TOGEL selimut bantal & sprei ranjang bayi & balita perabotan matras SLOT botol sterilizer & warmers soothers & teethers celemek alat makan cangkir piring & mangkuk sendok & garpu pengolah makanan makanan & multivitamin alat menyusui pompa asi penyimpanan asi cooler bags kursi makan AGEN SLOT perawatan bayi perawatan kulit Sunscreen Shampo & Sabun perawatan rambut perawatan mulut perawatan diri perawatan ibu kesehatan & kebersihan Tissue basah Laundry & Cleaning Medical Air Purifier & Humidifier potty bak mandi handuk SLOT GACOR ayunan dan walker bayi alas bermain anak bayi mainan anak bayi mothercare toys elc toys ILMU Akun Saya Masuk Cari Pencarian Lanjutan cancel Cari cancel Akun Saya Masuk / buat akun buat akun Bantuan Daftar Keinginan Keranjang Saya ALEXISTOGEL - Akses Praktis Situs Bandar Togel & Slot Online Paling Gacor dengan Bonus 50% Serendah Rp 5.000 Earn 1.000.000 - 5.000.000 Bonus Use Installment Options from . Laarn more Available for : home delivery store pickup Nikmati keseruan bermain di ALEXISTOGEL, akses praktis ke situs bandar togel & slot online paling gacor! Klaim bonus deposit 50% member baru, kemudahan transaksi, serta jaminan JP paus. Daftar & raih kemenanganmu sekarang! 🍄 SUPER PIXEL BROS 🍄 © 1991 PIXEL THUNDER CORP — WORLD 1-1 SUPER PIXEL BROS ARROW/AD: MOVE · SPACE/UP: JUMP SMASH BLOCKS · GRAB\r\n                                MUSHROOM STOMP ENEMIES · REACH THE FLAG ► START SCORE 000000 COINS 🪙×00 LIVES ♥ ♥ ♥ WORLD 1-1 TIME 300 ◀ ▶ ⬆\r\n                            JUMP choose qty 1 2 3 4 5 6 7 8 9 10 LOGIN DAFTAR Share product: Share product: ALEXISTOGEL - Akses Praktis Situs Bandar Togel & Slot Online Paling Gacor dengan Bonus 50% Industri hiburan digital terus berkembang, dan kolaborasi eksklusif antara ALEXISTOGEL x Magiczna Paczka hadir sebagai standar baru bagi para pecinta taruhan online di Indonesia. Sebagai bandar togel terpercaya dan penyedia slot online paling gacor, platform ini menghadirkan pengalaman bermain yang aman, adil, dan transparan dengan sistem keamanan enkripsi tingkat tinggi. Bagi pemain yang berburu kemenangan maksimal, ALEXISTOGEL menawarkan berbagai pilihan game slot dengan persentase RTP (Return to Player) tinggi serta pasaran togel resmi terpopuler seperti Hongkong, Singapore, dan Sydney. Keunggulan utama dari kemitraan ini adalah promo spektakuler Bonus 50% yang bisa diklaim langsung oleh pemain baru, memberikan modal tambahan untuk meningkatkan peluang jackpot. Selain variasi permainan yang lengkap, keunggulan ALEXISTOGEL x Magiczna Paczka terletak pada kecepatan dan fleksibilitas transaksinya. Didukung oleh metode pembayaran modern mulai dari transfer bank lokal, e-wallet, hingga QRIS, proses deposit dan penarikan dana (withdraw) dapat diselesaikan dalam hitungan detik. Tim layanan pelanggan profesional juga siap melayani selama 24 jam nonstop untuk memastikan setiap kendala pemain teratasi dengan cepat. Bergabunglah bersama komunitas jutaan pemain lainnya hari ini. Manfaatkan Bonus 50% dan rasakan sensasi meraih jackpot paus secara konsisten hanya di situs resmi ALEXISTOGEL x Magiczna Paczka! Pertanyaan Seputar ALEXISTOGEL ❓ Apa itu ALEXISTOGEL x Magiczna Paczka dan apa keunggulannya? ALEXISTOGEL x Magiczna Paczka adalah bentuk kolaborasi strategis antara bandar togel online terpercaya ALEXISTOGEL dengan penyedia platform gaming modern Magiczna Paczka. Keunggulan utamanya meliputi ketersediaan game slot dengan tingkat RTP paling tinggi, pasaran togel paling lengkap, proteksi data pemain kelas dunia, serta ketersediaan promo bonus deposit 50% yang sangat menguntungkan pemain baru. ❓ Bagaimana cara mengklaim Bonus 50% untuk pemain baru di ALEXISTOGEL? Proses klaim Bonus 50% sangat mudah dan cepat. Anda hanya perlu melakukan pendaftaran akun resmi di situs ALEXISTOGEL x Magiczna Paczka, lalu melakukan deposit pertama sesuai dengan ketentuan minimal yang berlaku. Setelah transaksi deposit berhasil dikonfirmasi, Anda bisa memilih atau menghubungi tim Customer Service via Live Chat untuk mengaktifkan Bonus 50% sebelum mulai bermain. ❓ Mengapa ALEXISTOGEL dikenal sebagai situs slot online paling gacor? Situs ini disebut paling gacor karena secara konsisten menghadirkan permainan slot dari provider papan atas dengan persentase RTP (Return to Player) harian di atas rata-rata industri. Selain itu, ALEXISTOGEL memiliki algoritma permainan yang transparan, tanpa rekayasa, serta didukung oleh fitur bocoran pola slot gacor yang diperbarui secara real-time setiap harinya untuk membantu pemain menang. ❓ Pasaran togel resmi apa saja yang dapat dimainkan di ALEXISTOGEL? ALEXISTOGEL menyediakan akses penuh ke berbagai pasaran togel resmi dan terpopuler di dunia. Pemain dapat memasang taruhan pada pasaran besar seperti Togel Hongkong (HK), Togel Singapore (SGP), Togel Sydney (SDY), Macau, serta pasaran internasional terverifikasi lainnya. Semua hasil pengeluaran angka dijamin murni, akurat, dan bersumber langsung dari situs resmi masing-masing pasaran. ❓ Apakah keamanan data dan transaksi pemain di ALEXISTOGEL terjamin aman? Sangat terjamin. ALEXISTOGEL x Magiczna Paczka menggunakan teknologi enkripsi SSL tingkat lanjut untuk melindungi seluruh informasi pribadi serta riwayat transaksi para membernya. Platform ini menjamin bahwa seluruh data Sensitif pemain tidak akan pernah dibocorkan kepada pihak ketiga mana pun, sehingga Anda dapat fokus bermain dengan tenang dan nyaman. Testimoni Member ALEXISTOGEL N Nopal Member sejak 2026 • Jakarta Awalnya saya cukup ragu untuk mencoba platform baru, tetapi setelah mendaftar di ALEXISTOGEL x Magiczna Paczka dan mengklaim Bonus 50%, modal bermain saya jadi jauh lebih besar. Hanya dalam hitungan hari, saya berhasil mendapatkan jackpot di game slot Pragmatic. Penarikan dananya juga super cepat tanpa ada potongan! K Kicung Member sejak 2026 • Bali Sebagai pemain togel setia, pasaran di ALEXISTOGEL ini sangat lengkap dan transparan. Tidak pernah ada masalah keterlambatan dalam pembaruan angka keluaran. Yang paling luar biasa adalah saat saya tembus 4D di pasaran HK, proses withdraw puluhan juta rupiah langsung masuk ke rekening saya kurang dari lima menit saja! R Rudy Member sejak 2026 • Bandung Situs ini benar-benar terbukti gacor! Fitur bocoran RTP slot yang disediakan ALEXISTOGEL x Magiczna Paczka sangat membantu saya memilih game mana yang sedang memberikan pembayaran tinggi. Kemenangan demi kemenangan bisa saya dapatkan secara konsisten. CS yang melayani di Live Chat juga sangat ramah dan membantu. A Awin Member sejak 2026 • Binjai Pengalaman bermain slot online di ALEXISTOGEL terasa sangat lancar tanpa kendala lag berkat server Magiczna Paczka yang canggih. Ditambah lagi dengan kemudahan deposit menggunakan QRIS yang serba instan, rasanya ini adalah situs judi online paling nyaman dan menguntungkan yang pernah saya mainkan sepanjang tahun ini. Back to top ALEXISTOGEL ALEXISTOGEL LOGIN ALEXISTOGEL LINK ALEXISTOGEL ALTERNATIF ALEXISTOGEL RESMI ALEXISTOGEL LINK ALTERNATIF ALEXISTOGEL LOGIN ALTERNATIF ALEXISTOGEL LINK RESMI LINK SLOT butuh bantuan? hubungi kami hubungi kami bantuan dan faq 021-123456789 24 Hours ikuti kami di media sosial unduh aplikasi ALEXISTOGEL ikuti kami di media sosial we accept Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga Kementerian Perdagangan RI WhatsApp: +62 821 7750 2820 CLAIM BONUS © Copyright ALEXISTOGEL. All Rights Reserved.",
+      "trackers": {
+        "google_analytics": [
+          "G-404GXE7LR3"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "dana",
+        "deposit",
+        "gacor",
+        "link alternatif",
+        "pragmatic",
+        "qris",
+        "rtp",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://shop.robo-kala.com/assets/uploads/icon-slot-bet-200-alexistogel.png",
+      "candidate_links": [
+        "https://cc-qrga.fr/",
+        "https://shop.robo-kala.com/products/robo-kala-2-in-1-laptop-1",
+        "https://www.robo-kala.com/computer"
+      ]
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\robo-kala\\shop.robo-kala.com_20261205_225814\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

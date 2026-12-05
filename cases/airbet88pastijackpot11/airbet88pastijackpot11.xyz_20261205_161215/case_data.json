@@ -1,0 +1,378 @@
+{
+  "seed_domain": "airbet88pastijackpot11.xyz",
+  "found_at": "2026-12-05T16:12:15+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.61.189",
+      "172.67.213.14"
+    ],
+    "AAAA": [
+      "2606:4700:3032::6815:3dbd",
+      "2606:4700:3034::ac43:d50e"
+    ],
+    "NS": [
+      "lady.ns.cloudflare.com.",
+      "norm.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-07-16T10:32:01.0Z",
+    "updated": "2026-08-01T08:16:25.0Z",
+    "raw_url": "https://rdap.centralnic.com/xyz/domain/airbet88pastijackpot11.xyz"
+  },
+  "tls_sans": [
+    "*.airbet88pastijackpot11.xyz",
+    "airbet88pastijackpot11.xyz"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://airbet88pastijackpot11.xyz/",
+    "final_url": "https://airbet88pastijackpot11.xyz/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 09:12:40 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Set-Cookie": "AWSALBTG=/8CjtQc9zxkPa2FaeOo7nv3ctynOfIPMA+KxylfSrmUbJKZjbKSvIYJVB5R7zY9Zrg98wx65D/szeJyI/N2ClmL1O5czv/pPDxzJNh6Mjjrf0UqcMegAy5hL34x3XPZ0YDuUvxO2MRSi2R1oUMvnjj+BszeqHlZ7UguryEKACCix6OOuDe8=; Expires=Sat, 12 Dec 2026 09:12:40 GMT; Path=/, AWSALBTGCORS=/8CjtQc9zxkPa2FaeOo7nv3ctynOfIPMA+KxylfSrmUbJKZjbKSvIYJVB5R7zY9Zrg98wx65D/szeJyI/N2ClmL1O5czv/pPDxzJNh6Mjjrf0UqcMegAy5hL34x3XPZ0YDuUvxO2MRSi2R1oUMvnjj+BszeqHlZ7UguryEKACCix6OOuDe8=; Expires=Sat, 12 Dec 2026 09:12:40 GMT; Path=/; SameSite=None, AWSALB=weo14CFcl/AHyHqOJgEO2L2S2p54C6vBGhqgTkjHRydWepxy0SYIo5hJrX6UrPifC/nEWET/SjY0EowRNpFnQ8yp7d41tvy4TIjOcwuvi7Nljv6ZX65mmRpH3PRJ; Expires=Sat, 12 Dec 2026 09:12:40 GMT; Path=/, AWSALBCORS=weo14CFcl/AHyHqOJgEO2L2S2p54C6vBGhqgTkjHRydWepxy0SYIo5hJrX6UrPifC/nEWET/SjY0EowRNpFnQ8yp7d41tvy4TIjOcwuvi7Nljv6ZX65mmRpH3PRJ; Expires=Sat, 12 Dec 2026 09:12:40 GMT; Path=/; SameSite=None, ASP.NET_SessionId=k3v2rgg1vnpw4zz1ci5zudka; path=/; HttpOnly; SameSite=Lax, ASP.NET_SessionId=k3v2rgg1vnpw4zz1ci5zudka; path=/; HttpOnly; SameSite=Lax, __RequestVerificationToken=sbEBHa2MhJEYym02tJKCQted45wSjMMOS3Tte_-Tkt6IW4fLpPrZ3OwkeDDK_O1ZUlDMvXpiYxa7gFJevbhiUJndf2s1; path=/; HttpOnly",
+      "Cache-Control": "private, s-maxage=0",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FXoHX4BVG%2FH3NK4IPhD%2FAzGiMUgq1Dh9%2FFm3W%2FU%2FdyK8NGDs7fdAURB9lS6mVJsn6d4mv03gafIRk%2F2N%2BV8og0%2BkDLfuxZuQCUMZ6ChPzAIr1AmEFUQ%2BwkDnBgS2UA1cGkFcPVC5rDQBzUtXR%2FdTCPMkiJkYrVXqPw%3D%3D\"}]}",
+      "Vary": "Accept-Encoding",
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-Content-Type-Options": "nosniff",
+      "X-Xss-Protection": "1; mode=block",
+      "SERVER": "cloudflare",
+      "cf-cache-status": "DYNAMIC",
+      "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a651ee345b7020bb-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://airbet88pastijackpot11.xyz/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "e0e48ad5d0481f76116d1563398ade35e5f00792ae3de2e631985f1422e09b14",
+    "favicon_mmh3": -1450726664,
+    "signals": {
+      "title": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral",
+      "text_length": 5656,
+      "text_excerpt": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Pilih Metode Kontak Email WhatsApp Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari AIRBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 16.12.40 Jackpot Play IDR TOTO36 Night Live Draw\r\n                    Jum, 04-Des-2026 00.00.00 Game Populer MAIN Speed Baccarat L41 MAIN Fortune Gems 500 MAIN Treasures of Aztec MAIN Mahjong Ways MAIN Fortune Garuda 1000 MAIN Mahjong Ways 2 MAIN Wild Bounty Showdown MAIN Sweet Bonanza Xmas 2500 MAIN Bang Gacor 1000 MAIN MAHJONG 5 DRAGONS MAIN WILD BOUNTY 2 MAIN Duck Hunters MAIN Gates of Olympus POP MAIN Lucky Neko MAIN Mahjong MaxWin MAIN Aztec: Temple Awakening MAIN Gold Trio 10000 MAIN Royale House MAIN Roma Legacy MAIN Lucky Twins Wilds Link&Merge Video Slots Popular PEMENANG MESIN SLOT jo****8 IDR 27,504,900.00 Starlight Princess Super Scatter khairu****7 IDR 20,633,400.00 Gates of Olympus™ berunt****5 IDR 9,879,500.00 Gates of Olympus™ berunt****5 IDR 9,586,400.00 Gates of Olympus™ sunsh****9 IDR 8,986,860.00 Gates of Olympus 1000 kar****8 IDR 8,311,600.00 Gates of Olympus 1000 g****x IDR 7,510,000.00 Sweet Bonanza Dice n***z IDR 5,029,600.00 Gates of Olympus 1000 g****x IDR 4,532,000.00 Sweet Bonanza Dice jo****8 IDR 4,400,500.00 Starlight Princess Super Scatter COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis AIRBET88 App Nikmati berbagai permainan dalam satu genggaman AIRBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh AIRBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral AIRBET88 merupakan situs slot gacor maxwin hari ini resmi 2026 dengan daftar game slot online gacor gampang menang dan menyediakan pola slot88 gacor terbaik dan terpercaya Kebijaksanaan Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Tentang AIRBET88 Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Dukungan https://linknewshortener-ai88.com/telegramrotator Komunitas INSTAGRAM FACEBOOK PINTEREST TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 AIRBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports × OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM Airbet88Gacor_Bot",
+      "trackers": {
+        "google_analytics": [
+          "G-T9MGEMJYS7"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://d32j6o160xr4gf.cloudfront.net/airbet88-32bit.apk",
+        "https://d32j6o160xr4gf.cloudfront.net/airbet88.apk"
+      ],
+      "keywords_found": [
+        "deposit",
+        "gacor",
+        "maxwin",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://api2-ab8.imgnxb.com/images/bflp09snjwy/favicon_96c00afb-2339-4071-aabc-5685e6905423_1796454653423.png",
+      "candidate_links": [
+        "https://airbet88pastijackpot11.xyz/#"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://airbet88pastijackpot11.xyz/link-alternatif",
+      "final_url": "https://airbet88pastijackpot11.xyz/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:12:42 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=YiMPcYiJK3WjjLFNV6Rj5LEIRlmFUslYIUYOQ+qHbQrM+VlGx3fdQLBPGWZP35J0+N5ju0tkQNf7U70o3r1T/5FkT7chc0M36h1owu5CjzC9e8nXD8z2Urj47J8A/I5mdOzjYaWLO2otQpeLY9qh36AAKeMUpOhxv95FplwppTgGOUwuffA=; Expires=Sat, 12 Dec 2026 09:12:42 GMT; Path=/, AWSALBTGCORS=YiMPcYiJK3WjjLFNV6Rj5LEIRlmFUslYIUYOQ+qHbQrM+VlGx3fdQLBPGWZP35J0+N5ju0tkQNf7U70o3r1T/5FkT7chc0M36h1owu5CjzC9e8nXD8z2Urj47J8A/I5mdOzjYaWLO2otQpeLY9qh36AAKeMUpOhxv95FplwppTgGOUwuffA=; Expires=Sat, 12 Dec 2026 09:12:42 GMT; Path=/; SameSite=None, AWSALB=06rMSD6P7PZo5Dhntm3ytFwYK2+yHUtNZnWFtb6gXrI6eY0+mRPLojXKpqO8CUy5VuMjwZLIqFz75AFFuYOZHx9iRH72VwLOVkO7gYUMJZZcQRZZgg9OXf9HY/AM; Expires=Sat, 12 Dec 2026 09:12:42 GMT; Path=/, AWSALBCORS=06rMSD6P7PZo5Dhntm3ytFwYK2+yHUtNZnWFtb6gXrI6eY0+mRPLojXKpqO8CUy5VuMjwZLIqFz75AFFuYOZHx9iRH72VwLOVkO7gYUMJZZcQRZZgg9OXf9HY/AM; Expires=Sat, 12 Dec 2026 09:12:42 GMT; Path=/; SameSite=None, __RequestVerificationToken=idvNdoM83fWdOofFq0mYxPMYvuFwLMk_MhYgk_4Uoy69Q-qY8DbJxFtoCr3LZsepX6CAnF455BTjZsqJiu8ZXT_hhLA1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CFAR5xDVpahMM2vNQLwB4OOzYPCzY5N6Yyd9z3BzZRDdNedrLyA5ysNhdc9pR9suoZ%2BjvzaDRqkR9m%2FSO5oeAmBdWqqfDb31MaHhlZW5VAKEHapGfBostPs5z4Wlc6mDyU41jmy%2BDnY3X39tmD4w8SHvH06AK3X0KQ%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651ee3f9a4cce7f-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://airbet88pastijackpot11.xyz/link-alternatif",
+          "status": 302
+        },
+        {
+          "url": "https://airbet88pastijackpot11.xyz/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "c7fd51ee5329e1727e585308f22e7cf145ec3f366a2e3c5cc87c571ec3e32459",
+      "favicon_mmh3": -1450726664,
+      "signals": {
+        "title": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral",
+        "text_length": 5630,
+        "text_excerpt": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Pilih Metode Kontak Email WhatsApp Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari AIRBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 16.12.42 Jackpot Play IDR TOTO36 Night Live Draw\r\n                    Jum, 04-Des-2026 00.00.00 Game Populer MAIN Dragon Tiger Wild A06 MAIN Sweet Bonanza 2500 MAIN Bang Zeus Super Scatter MAIN Gates of Olympus 2500 MAIN MaxWin SicBo P16 MAIN Mahjong Ways 2 MAIN Goyang Gaib MAIN Sweet Bonanza Xmas 2500 MAIN Bang Gacor 1000 MAIN Wild Bandito MAIN Koi Gate MAIN Duck Hunters MAIN BANDITO RETURNS MAIN The Crypt MAIN Mahjong MaxWin MAIN Roma MAIN Wild Bounty Queen MAIN Royale House MAIN Roma Legacy MAIN Lucky Twins Wilds Link&Merge Video Slots Popular PEMENANG MESIN SLOT jo****8 IDR 27,504,900.00 Starlight Princess Super Scatter khairu****7 IDR 20,633,400.00 Gates of Olympus™ berunt****5 IDR 9,879,500.00 Gates of Olympus™ berunt****5 IDR 9,586,400.00 Gates of Olympus™ sunsh****9 IDR 8,986,860.00 Gates of Olympus 1000 kar****8 IDR 8,311,600.00 Gates of Olympus 1000 g****x IDR 7,510,000.00 Sweet Bonanza Dice n***z IDR 5,029,600.00 Gates of Olympus 1000 g****x IDR 4,532,000.00 Sweet Bonanza Dice jo****8 IDR 4,400,500.00 Starlight Princess Super Scatter COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis AIRBET88 App Nikmati berbagai permainan dalam satu genggaman AIRBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh AIRBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral AIRBET88 merupakan situs slot gacor maxwin hari ini resmi 2026 dengan daftar game slot online gacor gampang menang dan menyediakan pola slot88 gacor terbaik dan terpercaya Kebijaksanaan Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Tentang AIRBET88 Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Dukungan https://linknewshortener-ai88.com/telegramrotator Komunitas INSTAGRAM FACEBOOK PINTEREST TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 AIRBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports × OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM Airbet88Gacor_Bot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/airbet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/airbet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ab8.imgnxb.com/images/bflp09snjwy/favicon_96c00afb-2339-4071-aabc-5685e6905423_1796454653423.png",
+        "candidate_links": [
+          "https://airbet88pastijackpot11.xyz/#"
+        ]
+      }
+    },
+    "/alternatif-link": {
+      "requested_url": "https://airbet88pastijackpot11.xyz/alternatif-link",
+      "final_url": "https://airbet88pastijackpot11.xyz/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:12:44 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=yAEa1IA0pQ6QeMrKJRCo1bHKy6kKNyk6+u1BjaW2jiWyVMXKhAWXZOgL31X67qvxFGWujIFwpGTDZEx/fsjjic3+Qbnw/rD2TxjN+7SrVqldcS8wV3nwttF53Y+OInSELZV7+6Rx6kxNrT8H/fcFdBvuJbOaC1RqzJ+RDbzz9IQswp6ePJE=; Expires=Sat, 12 Dec 2026 09:12:44 GMT; Path=/, AWSALBTGCORS=yAEa1IA0pQ6QeMrKJRCo1bHKy6kKNyk6+u1BjaW2jiWyVMXKhAWXZOgL31X67qvxFGWujIFwpGTDZEx/fsjjic3+Qbnw/rD2TxjN+7SrVqldcS8wV3nwttF53Y+OInSELZV7+6Rx6kxNrT8H/fcFdBvuJbOaC1RqzJ+RDbzz9IQswp6ePJE=; Expires=Sat, 12 Dec 2026 09:12:44 GMT; Path=/; SameSite=None, AWSALB=Zoexuw2Jy6yA73ZF9Kbv1tqTNRsgmEnfUE5FI0gRZKcsyPsnMd5aw26fPmYkm21tpho1DvtWqVl0FeTjd5jhV7tx1uOq2kJbPqGCdovq0h1rwY7xfwlE9ZBi+CU1; Expires=Sat, 12 Dec 2026 09:12:44 GMT; Path=/, AWSALBCORS=Zoexuw2Jy6yA73ZF9Kbv1tqTNRsgmEnfUE5FI0gRZKcsyPsnMd5aw26fPmYkm21tpho1DvtWqVl0FeTjd5jhV7tx1uOq2kJbPqGCdovq0h1rwY7xfwlE9ZBi+CU1; Expires=Sat, 12 Dec 2026 09:12:44 GMT; Path=/; SameSite=None, __RequestVerificationToken=H0MCHdBdpyLuIm-yGKigzPTdm-rD8Amm7jtLTCzPf-ANfwJEmz2mcX-WQTokJFQDBf-L8nvst6RFbBJ1CgovEhiNFfk1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nr8MfS2riKwA25pLNiyL4FBG%2FR%2FtjHkd0do0MpztAlgFu%2FkvEW1HhfplqCKvKSbfhZvHwb5kp56I1w6QQowQ5KJmqu9M384n1vnGIe4fT%2BIKJ2Hy%2FJou1JC5bL84ZgW9grLDy964xQCGMMKhAQHBuGfC76SAkZj6JQ%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651ee4c2a0fd4de-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://airbet88pastijackpot11.xyz/alternatif-link",
+          "status": 302
+        },
+        {
+          "url": "https://airbet88pastijackpot11.xyz/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "94b0f7ee921c1baa7418e275fccdb2ca0bda9ffd2ee6261733bced9368d06694",
+      "favicon_mmh3": -1450726664,
+      "signals": {
+        "title": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral",
+        "text_length": 5695,
+        "text_excerpt": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Pilih Metode Kontak Email WhatsApp Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari AIRBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 16.12.44 Jackpot Play IDR TOTO36 Night Live Draw\r\n                    Jum, 04-Des-2026 00.00.00 Game Populer MAIN Speed Baccarat L41 MAIN Fortune Gems 500 MAIN Treasures of Aztec MAIN Gates of Olympus 2500 MAIN Fortune Garuda 1000 MAIN Mahjong Ways 2 MAIN Mahjong MaxWin Black Wilds MAIN Wild West Wanted MAIN 3 Adventures of Alice Hold & Win MAIN Mahjong Wilds Link & Merge MAIN WILD BOUNTY 2 MAIN Pedas Gila MAIN Gates of Olympus Roulette MAIN The Crypt MAIN Mahjong MaxWin MAIN Sweet Bonanza Candyland MAIN Wild Bounty Queen MAIN Royale House MAIN Fiery Sevens MAIN Lucky Twins Wilds Link&Merge Video Slots Popular PEMENANG MESIN SLOT jo****8 IDR 27,504,900.00 Starlight Princess Super Scatter khairu****7 IDR 20,633,400.00 Gates of Olympus™ berunt****5 IDR 9,879,500.00 Gates of Olympus™ berunt****5 IDR 9,586,400.00 Gates of Olympus™ sunsh****9 IDR 8,986,860.00 Gates of Olympus 1000 kar****8 IDR 8,311,600.00 Gates of Olympus 1000 g****x IDR 7,510,000.00 Sweet Bonanza Dice n***z IDR 5,029,600.00 Gates of Olympus 1000 g****x IDR 4,532,000.00 Sweet Bonanza Dice jo****8 IDR 4,400,500.00 Starlight Princess Super Scatter COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis AIRBET88 App Nikmati berbagai permainan dalam satu genggaman AIRBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh AIRBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral AIRBET88 merupakan situs slot gacor maxwin hari ini resmi 2026 dengan daftar game slot online gacor gampang menang dan menyediakan pola slot88 gacor terbaik dan terpercaya Kebijaksanaan Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Tentang AIRBET88 Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Dukungan https://linknewshortener-ai88.com/telegramrotator Komunitas INSTAGRAM FACEBOOK PINTEREST TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 AIRBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports × OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM Airbet88Gacor_Bot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/airbet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/airbet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ab8.imgnxb.com/images/bflp09snjwy/favicon_96c00afb-2339-4071-aabc-5685e6905423_1796454653423.png",
+        "candidate_links": [
+          "https://airbet88pastijackpot11.xyz/#"
+        ]
+      }
+    },
+    "/rtp": {
+      "requested_url": "https://airbet88pastijackpot11.xyz/rtp",
+      "final_url": "https://airbet88pastijackpot11.xyz/",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:12:46 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=I2j3Fr9SRY5pNDEqIVEGriSDu56A6u5pIZLcZnSuKyESkDASYkiY4oBK8sqgpE0IOPXi4yIhLUCpAjg+OSRkJdvVh31TnHrpqbQ/cxALXkcc8WNQUY4buo0hhma+yUeASJmRnUDtIb6ox+v4JifVZMeBGYFZ5PYtDHj9mOU+Go3BNSvlnBQ=; Expires=Sat, 12 Dec 2026 09:12:45 GMT; Path=/, AWSALBTGCORS=I2j3Fr9SRY5pNDEqIVEGriSDu56A6u5pIZLcZnSuKyESkDASYkiY4oBK8sqgpE0IOPXi4yIhLUCpAjg+OSRkJdvVh31TnHrpqbQ/cxALXkcc8WNQUY4buo0hhma+yUeASJmRnUDtIb6ox+v4JifVZMeBGYFZ5PYtDHj9mOU+Go3BNSvlnBQ=; Expires=Sat, 12 Dec 2026 09:12:45 GMT; Path=/; SameSite=None, AWSALB=i3jKiFWyRadMZVt2hRXZbPE3GYmSvUVh+4baG9mjU58L9aeSZe/uXwWNGXfXZg4hWB7R86e7wSf6iCm57cDfPIFMBGEqAQshYmTWaOeY6r/hnTMXtYWqVC7Po5Eb; Expires=Sat, 12 Dec 2026 09:12:45 GMT; Path=/, AWSALBCORS=i3jKiFWyRadMZVt2hRXZbPE3GYmSvUVh+4baG9mjU58L9aeSZe/uXwWNGXfXZg4hWB7R86e7wSf6iCm57cDfPIFMBGEqAQshYmTWaOeY6r/hnTMXtYWqVC7Po5Eb; Expires=Sat, 12 Dec 2026 09:12:45 GMT; Path=/; SameSite=None, __RequestVerificationToken=XUKXD3aFRnHcGED8UMFaOalbHDaK7RoimBZ3xnmXEa8YPZHIOsyifNytgwtcugcRDouhi0jsRU4LlHj5P_J_h8s-lY81; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=p7aB5Xe3R7r%2FTpiGtVBkp9djRJcFIqee9xodH4jZ3i9xmAGB1h2whHRDv2soKOv1PSsWTXX7AsRoZglzS3GUlmGoRjs6cgrnfp%2B%2BjXSlSQmaLZoHFGp0ZFXPkepXBds99hv%2Br4rmJSjJHxrmPPMMswn1kRcxVTCzDA%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651ee571f10fcfc-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://airbet88pastijackpot11.xyz/rtp",
+          "status": 302
+        },
+        {
+          "url": "https://airbet88pastijackpot11.xyz/",
+          "status": 200
+        }
+      ],
+      "content_sha256": "3912f7854ba2ac730771ee694450a5ee9fad5e9a5393fd47ab06a8146dca39a4",
+      "favicon_mmh3": -1450726664,
+      "signals": {
+        "title": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral",
+        "text_length": 5663,
+        "text_excerpt": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Pilih Metode Kontak Email WhatsApp Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari AIRBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 16.12.45 Jackpot Play IDR TOTO36 Night Live Draw\r\n                    Jum, 04-Des-2026 00.00.00 Game Populer MAIN MaxWin Red White MAIN Sweet Bonanza 2500 MAIN Golden Empire 1000 MAIN Gates of Olympus 2500 MAIN Fortune Garuda 1000 MAIN Mahjong Ways 2 MAIN Mahjong MaxWin Black Wilds MAIN Sweet Bonanza Xmas 2500 MAIN 3 Adventures of Alice Hold & Win MAIN Mahjong Wilds Link & Merge MAIN Koi Gate MAIN Duck Hunters MAIN BANDITO RETURNS MAIN The Crypt MAIN Mahjong MaxWin MAIN Roma MAIN SuperNiubiDeluxe MAIN Hot Hot Nexus MAIN Roma Legacy MAIN Legacy of Kong Maxways Video Slots Popular PEMENANG MESIN SLOT jo****8 IDR 27,504,900.00 Starlight Princess Super Scatter khairu****7 IDR 20,633,400.00 Gates of Olympus™ berunt****5 IDR 9,879,500.00 Gates of Olympus™ berunt****5 IDR 9,586,400.00 Gates of Olympus™ sunsh****9 IDR 8,986,860.00 Gates of Olympus 1000 kar****8 IDR 8,311,600.00 Gates of Olympus 1000 g****x IDR 7,510,000.00 Sweet Bonanza Dice n***z IDR 5,029,600.00 Gates of Olympus 1000 g****x IDR 4,532,000.00 Sweet Bonanza Dice jo****8 IDR 4,400,500.00 Starlight Princess Super Scatter COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis AIRBET88 App Nikmati berbagai permainan dalam satu genggaman AIRBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh AIRBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral AIRBET88 merupakan situs slot gacor maxwin hari ini resmi 2026 dengan daftar game slot online gacor gampang menang dan menyediakan pola slot88 gacor terbaik dan terpercaya Kebijaksanaan Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Tentang AIRBET88 Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Dukungan https://linknewshortener-ai88.com/telegramrotator Komunitas INSTAGRAM FACEBOOK PINTEREST TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 AIRBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports × OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM Airbet88Gacor_Bot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/airbet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/airbet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ab8.imgnxb.com/images/bflp09snjwy/favicon_96c00afb-2339-4071-aabc-5685e6905423_1796454653423.png",
+        "candidate_links": [
+          "https://airbet88pastijackpot11.xyz/#"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://airbet88pastijackpot11.xyz/deposit",
+      "final_url": "https://airbet88pastijackpot11.xyz/home/InvalidSession",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:12:47 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "AWSALBTG=ivGAPY1vUICSBzPArsOMIThxksbuxsesF8uCKThvQLo920B6O+whEBt0gkDWfoL9oJWa4Zn/R5qiON7Vrw2UVFPU8C2CXyA0GA0OgXu+Pm7e/5u+a28q7mkINcwUii3WJY+kOWvcbmudg8kc4ynY/EiKn8wgGTx2O+DXqtVMsnIFEAOdbcM=; Expires=Sat, 12 Dec 2026 09:12:47 GMT; Path=/, AWSALBTGCORS=ivGAPY1vUICSBzPArsOMIThxksbuxsesF8uCKThvQLo920B6O+whEBt0gkDWfoL9oJWa4Zn/R5qiON7Vrw2UVFPU8C2CXyA0GA0OgXu+Pm7e/5u+a28q7mkINcwUii3WJY+kOWvcbmudg8kc4ynY/EiKn8wgGTx2O+DXqtVMsnIFEAOdbcM=; Expires=Sat, 12 Dec 2026 09:12:47 GMT; Path=/; SameSite=None, AWSALB=XkGtQ7bJYAyXubVnSAeb+YE+nFcNJBASVpkBGpSZR/c3NFeLkWflK8QRVORkRJTljnApnI5kbCRPOXakcpVHdlYHhCAoKaWb395O11kt9S7e2GXSUNBkQL5J9GEG; Expires=Sat, 12 Dec 2026 09:12:47 GMT; Path=/, AWSALBCORS=XkGtQ7bJYAyXubVnSAeb+YE+nFcNJBASVpkBGpSZR/c3NFeLkWflK8QRVORkRJTljnApnI5kbCRPOXakcpVHdlYHhCAoKaWb395O11kt9S7e2GXSUNBkQL5J9GEG; Expires=Sat, 12 Dec 2026 09:12:47 GMT; Path=/; SameSite=None, __RequestVerificationToken=BsHHcSGy_nkUzOleKYtz7SJqeAkSP2Os5DgpPmd-Uq23gYSS0VAoCDd7GiygTtv0oO7eSGj35_mDaoDZzAiulsbAj3c1; path=/; HttpOnly",
+        "Cache-Control": "private, s-maxage=0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8LQJo%2BhKnQ6cqARajjpBeKrKqlr6x1orXxTTXyDCvOEIvmCbyDy3exBAqy30bfmUtBtShgVbY7IuXmVcWE%2F5tHbdmO0uLueojSDMnzUMIUBioqslCn3pl58e88iGNQoVl%2B008fpj1khaQSqZBJMJFhdskiv4%2FkyeLA%3D%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Redirect-Reason": "InvalidSession",
+        "X-Content-Type-Options": "nosniff",
+        "X-Xss-Protection": "1; mode=block",
+        "SERVER": "cloudflare",
+        "cf-cache-status": "DYNAMIC",
+        "Strict-Transport-Security": "max-age=15552001; includeSubDomains",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a651ee61dcce5f64-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://airbet88pastijackpot11.xyz/deposit",
+          "status": 302
+        },
+        {
+          "url": "https://airbet88pastijackpot11.xyz/home/InvalidSession",
+          "status": 200
+        }
+      ],
+      "content_sha256": "cf7f86d280ee93c9cf6418207ac39c14a01c6dd6fe6f607c1c13edfaeac96251",
+      "favicon_mmh3": -1450726664,
+      "signals": {
+        "title": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral",
+        "text_length": 5697,
+        "text_excerpt": "AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN 한국어 KOREAN 中文 CHINESE 日本語 JAPANESE ไทย THAI မြန်မာစာ BURMESE ខេមរភាសា KHMER हिन्दी HINDI தமிழ் TAMIL తెలుగు TELUGU Tiếng Việt VIETNAMESE বাংলাদেশী BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Pilih Metode Kontak Email WhatsApp Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari AIRBET88. SYARAT & KETENTUAN × DAFTAR Buat Akun Baru Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Promosi Pemberitahuan Pemeliharaan Terjadwal: BIGPOT pada 04-Des-2026 dari 21.38.39 sampai 05-Des-2026 23.00.00. Selama waktu ini, BIGPOT permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Pemeliharaan Terjadwal: MMTangkas pada 04-Des-2026 dari 21.22.40 sampai 05-Des-2026 23.00.00. Selama waktu ini, MMTangkas permainan tidak akan tersedia. Kami memohon maaf atas ketidaknyamanan yang mungkin ditimbulkan. Sab, 05-Des-2026 16.12.47 Jackpot Play IDR TOTO36 Night Live Draw\r\n                    Jum, 04-Des-2026 00.00.00 Game Populer MAIN Dragon Tiger Wild A06 MAIN Sweet Bonanza 2500 MAIN Bang Zeus Super Scatter MAIN Gates of Olympus 2500 MAIN Fortune Garuda 1000 MAIN Gates of Olympus 1000 MAIN Goyang Gaib MAIN Sweet Bonanza Xmas 2500 MAIN Bang Gacor 1000 MAIN MAHJONG 5 DRAGONS MAIN Koi Gate MAIN Duck Hunters MAIN Gates of Olympus Roulette MAIN The Crypt MAIN Mahjong Wins Triple Pot MAIN Roma MAIN Wild Bounty Queen MAIN Royale House MAIN Fiery Sevens MAIN Lucky Twins Wilds Link&Merge Video Slots Popular PEMENANG MESIN SLOT jo****8 IDR 27,504,900.00 Starlight Princess Super Scatter khairu****7 IDR 20,633,400.00 Gates of Olympus™ berunt****5 IDR 9,879,500.00 Gates of Olympus™ berunt****5 IDR 9,586,400.00 Gates of Olympus™ sunsh****9 IDR 8,986,860.00 Gates of Olympus 1000 kar****8 IDR 8,311,600.00 Gates of Olympus 1000 g****x IDR 7,510,000.00 Sweet Bonanza Dice n***z IDR 5,029,600.00 Gates of Olympus 1000 g****x IDR 4,532,000.00 Sweet Bonanza Dice jo****8 IDR 4,400,500.00 Starlight Princess Super Scatter COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN COBA MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN MAIN Unduh aplikasi gratis AIRBET88 App Nikmati berbagai permainan dalam satu genggaman AIRBET88 App Panduan instalasi Pindai kode QR untuk Unduh Android APK × Panduan Instalasi Instalasi Android Pindai kode QR untuk Android Pilih buka situs web Pilih \"UNDUH\" untuk mengunduh AIRBET88 App Pilih \"PENGATURAN\" Pilih \"Mengizinkan\" dari sumber kami Pilih \"Terima\" Pilih \"INSTAL\" Instalasi gagal? Coba versi 32-bit di sini jika versi bawaan tidak bisa diinstal. AIRBET88: Situs Slot Gacor Maxwin Gampang Menang Link Slot88 Resmi Viral AIRBET88 merupakan situs slot gacor maxwin hari ini resmi 2026 dengan daftar game slot online gacor gampang menang dan menyediakan pola slot88 gacor terbaik dan terpercaya Kebijaksanaan Responsible Gambling Pusat Bantuan Syarat dan Ketentuan Tentang AIRBET88 Platform Promosi Loyalty Referral Kategori Hot Games Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports Dukungan https://linknewshortener-ai88.com/telegramrotator Komunitas INSTAGRAM FACEBOOK PINTEREST TARUHAN SLOT Penyedia slot online dengan beragam pilihan game menarik yang memudahkan pemain untuk mencapai jackpot TARUHAN OLAHRAGA Sportsbook Gaming Platform Terbaik menawarkan lebih banyak game, odds yang lebih tinggi, dan menyediakan pilihan yang lebih banyak untuk pemain. TARUHAN LIVE KASINO Platform Pilihan bagi perusahaan-perusahaan terbaik di dunia, dengan pilihan variasi game terbanyak TARUHAN TOGEL Platform togel yang menarik dari perusahan terbaik di dunia yang menawarkan hadiah kemenangan besar * Selama bank maintenance dan bank offline deposit dan penarikan tidak dapat diproses Deposit Rata-rata 1 Menit Penarikan Rata-rata 3 Menit Bersertifikasi Dari Tanggung Jawab Bermain Browser Yang Didukung ©2026 AIRBET88. Hak cipta dilindungi | 18+ Platform Penyedia Layanan Slots Live Casino Olahraga Togel Crash Game Arcade E-Sports × Silahkan login terlebih dahulu. OK Tidak Ya × MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. Nama Pengguna × MASUK DENGAN TELEGRAM Airbet88Gacor_Bot",
+        "trackers": {
+          "google_analytics": [
+            "G-T9MGEMJYS7"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://d32j6o160xr4gf.cloudfront.net/airbet88-32bit.apk",
+          "https://d32j6o160xr4gf.cloudfront.net/airbet88.apk"
+        ],
+        "keywords_found": [
+          "deposit",
+          "gacor",
+          "maxwin",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://api2-ab8.imgnxb.com/images/bflp09snjwy/favicon_96c00afb-2339-4071-aabc-5685e6905423_1796454653423.png",
+        "candidate_links": [
+          "https://airbet88pastijackpot11.xyz/#"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "/alternatif-link": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\airbet88pastijackpot11\\airbet88pastijackpot11.xyz_20261205_161215\\screenshots\\alternatif-link_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\airbet88pastijackpot11\\airbet88pastijackpot11.xyz_20261205_161215\\screenshots\\rtp_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\airbet88pastijackpot11\\airbet88pastijackpot11.xyz_20261205_161215\\screenshots\\deposit_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

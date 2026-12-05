@@ -1,0 +1,46 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "shop.robo-kala.com",
+    "18hoki.rajaratu99.com",
+    "alfaris.delivery",
+    "badbatchalert.com",
+    "bankertotologin.com",
+    "basicallyyoursbeauty.com",
+    "buyutjitu.sbs",
+    "casachimayo.nm-unlimited2.net",
+    "countryblessingsbyjody.com",
+    "dindukcapil-lp.pages.dev",
+    "fick-heil.de",
+    "hoepfner-fertighaeuser.de",
+    "jerryseinfeldvegas.com",
+    "judolbet88abc.app",
+    "losreyessouthwest.com"
+  ],
+  "cluster_domain_details": {
+    "shop.robo-kala.com": "Seed aktif HTTP 200 | google_analytics: G-404GXE7LR3 | favicon mmh3: -1468130867",
+    "18hoki.rajaratu99.com": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "alfaris.delivery": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "badbatchalert.com": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com | tracker google_analytics:UA-39467830-1 == kidultotomacau.top | tracker google_tag_manager:GTM-KL7BC3L == kidultotomacau.top",
+    "bankertotologin.com": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "basicallyyoursbeauty.com": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "buyutjitu.sbs": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "casachimayo.nm-unlimited2.net": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "countryblessingsbyjody.com": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "dindukcapil-lp.pages.dev": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "fick-heil.de": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com | tracker google_analytics:UA-39467830-1 == kidultotomacau.top | tracker google_tag_manager:GTM-KL7BC3L == kidultotomacau.top",
+    "hoepfner-fertighaeuser.de": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "jerryseinfeldvegas.com": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com | tracker google_analytics:UA-39467830-1 == kidultotomacau.top | tracker google_tag_manager:GTM-KL7BC3L == kidultotomacau.top",
+    "judolbet88abc.app": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com",
+    "losreyessouthwest.com": "tracker google_analytics:G-404GXE7LR3 == shop.robo-kala.com"
+  },
+  "ads_redirect_hops": [
+    "https://shop.robo-kala.com/ (308) -> https://shop.robo-kala.com/products/robo-kala-2-in-1-laptop-1 (200)"
+  ],
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

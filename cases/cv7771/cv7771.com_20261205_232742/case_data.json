@@ -1,0 +1,196 @@
+{
+  "seed_domain": "cv7771.com",
+  "found_at": "2026-12-05T23:27:42+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "13.35.1.30",
+      "13.35.1.58",
+      "13.35.1.93",
+      "13.35.1.94"
+    ],
+    "AAAA": [],
+    "NS": [
+      "ns-1002.awsdns-61.net.",
+      "ns-127.awsdns-15.com.",
+      "ns-1399.awsdns-46.org.",
+      "ns-1975.awsdns-54.co.uk."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "abuse_email": "complaint@gname.com",
+    "created": "2024-09-21T06:30:33Z",
+    "updated": "2026-12-05T16:27:28Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/cv7771.com"
+  },
+  "tls_sans": [
+    "*.cv7771.com",
+    "cv7771.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://cv7771.com/",
+    "final_url": "https://cv7771.com/",
+    "status_code": 200,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Date": "Sat, 05 Dec 2026 16:27:46 GMT",
+      "X-Powered-By": "Next.js",
+      "Content-Encoding": "gzip",
+      "Cache-Control": "no-cache",
+      "domain": "cv7771.com",
+      "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+      "x-middleware-rewrite": "/en/cv777",
+      "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+      "Vary": "Accept-Encoding",
+      "X-Cache": "Miss from cloudfront",
+      "Via": "1.1 eff1ecc55ce3f2f1dacfe2c90f9fe0a8.cloudfront.net (CloudFront)",
+      "X-Amz-Cf-Pop": "CGK60-P1",
+      "X-Amz-Cf-Id": "Gm6I3Wl9drqbzfj_tHg59mkRy5U-vg1K9YgLfMzJ_5X1xNJQVSFm-Q=="
+    },
+    "redirect_hops": [
+      {
+        "url": "https://cv7771.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "6d0cba122aac39b3e3d9bdae8026cedc459e7f5f3e071174f59a48aa98ff19ae",
+    "favicon_mmh3": 1668520402,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://download.cv789app.com/android/cv789_official_ct2.apk"
+      ],
+      "keywords_found": [],
+      "favicon_url": "https://images.cnbjwe.com/image/web_back/landingPage/2026-03-10/1773159549488&R5BRRFQWQP&1.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://cv7771.com/link-alternatif",
+      "final_url": "https://cv7771.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:27:49 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "cv7771.com",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/cv777",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 90ba724cb03cb4bf577d9366a1193ad2.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK60-P1",
+        "X-Amz-Cf-Id": "uE5ECyfGSRIWBiD31erh8roTf6tcaMXteT_gXyDlGIsy5815EekG6g=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://cv7771.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "6ce399b3327692817a18f94fc230fb151b3846076fdfb1c383f410ee7130ca35",
+      "favicon_mmh3": 1668520402,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.cv789app.com/android/cv789_official_ct2.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.cnbjwe.com/image/web_back/landingPage/2026-03-10/1773159549488&R5BRRFQWQP&1.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://cv7771.com/deposit",
+      "final_url": "https://cv7771.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Date": "Sat, 05 Dec 2026 16:27:50 GMT",
+        "X-Powered-By": "Next.js",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "no-cache",
+        "domain": "cv7771.com",
+        "Set-Cookie": "NEXT_LOCALE=en; Path=/; SameSite=lax",
+        "x-middleware-rewrite": "/en/cv777",
+        "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0lgicimgzqii-.css>; rel=preload; as=\"style\", </_next/static/chunks/0bm4sdync1~u0.css>; rel=preload; as=\"style\"",
+        "Vary": "Accept-Encoding",
+        "X-Cache": "Miss from cloudfront",
+        "Via": "1.1 562e4f7ccff34ea99b5d3b6e10b0a2e6.cloudfront.net (CloudFront)",
+        "X-Amz-Cf-Pop": "CGK60-P1",
+        "X-Amz-Cf-Id": "VqnEBzw5887l_8zBcOoA0eT-8-JOlICHY9ebeumXEH8msHXGmgTHyw=="
+      },
+      "redirect_hops": [
+        {
+          "url": "https://cv7771.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "6ce399b3327692817a18f94fc230fb151b3846076fdfb1c383f410ee7130ca35",
+      "favicon_mmh3": 1668520402,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://download.cv789app.com/android/cv789_official_ct2.apk"
+        ],
+        "keywords_found": [],
+        "favicon_url": "https://images.cnbjwe.com/image/web_back/landingPage/2026-03-10/1773159549488&R5BRRFQWQP&1.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\cv7771\\cv7771.com_20261205_232742\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "domain": "f.rejeki9.vip",
+  "etld1": "rejeki9.vip",
+  "source_url": "https://f.rejeki9.vip/?slcode=KRIw4rj6sR",
+  "checked_at": "2026-12-05T15:59:06+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://f.rejeki9.vip/",
+    "final_url": "https://f.rejeki9.vip/",
+    "status_code": 200,
+    "headers": {
+      "server": "Tengine",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://f.rejeki9.vip/",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "Brand lama yang terpercaya",
+      "text_length": 26,
+      "text_excerpt": "Brand lama yang terpercaya",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://f.rejeki9.vip/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

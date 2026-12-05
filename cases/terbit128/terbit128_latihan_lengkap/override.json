@@ -1,0 +1,37 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "content_tracker_config",
+    "link_alternatif_dan_apk"
+  ],
+  "cluster_domains": [
+    "lc014.terbit128.live",
+    "terbit128.xyz",
+    "web-app.terbit128site.app"
+  ],
+  "cluster_domain_details": {
+    "lc014.terbit128.live": "Seed HTTP 200; GA G-4J67Q8JM32; konfigurasi #appSetting/#pwaInfo TERBIT128 (TB28); APK TERBIT128_11.0.0.apk",
+    "terbit128.xyz": "HTTP 200 LineDetectionConfig TB28 memuat domainList [https://lc014.terbit128.live, https://lc017.terbit128.live] & linkApk TERBIT128_11.0.0.apk",
+    "web-app.terbit128site.app": "HTTP 200 portal web-app TERBIT128 (aset identik /assets/rajaplay/terbit128/ & branding TB28)"
+  },
+  "mirror_domains": [
+    "https://lc014.terbit128.live",
+    "https://lc017.terbit128.live",
+    "https://rtp.terbit128.live",
+    "https://app.terbit128.live",
+    "https://web-app.terbit128site.app"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://asset01.source-static.us/browser/apk/TERBIT128/TERBIT128_11.0.0.apk"
+  ],
+  "legal_claims": [
+    "Badge 'Copyrights 18+' pada footer situs",
+    "Tautan 'Lisensi' dan 'Tangung Jawab' tercantum di footer tanpa nomor registrasi lisensi pada beranda publik"
+  ],
+  "judol_shot_url": "https://lc014.terbit128.live/promotion",
+  "cluster_shot_url": "https://terbit128.xyz/",
+  "ads_shot_url": "https://web-app.terbit128site.app/",
+  "summary": "Situs lc014.terbit128.live mengoperasikan portal judi daring bermerek TERBIT128 (template vendor rajaplay, backend Express + Angular, CDN asset01.source-static.us) yang secara eksplisit menyatakan diri sebagai 'Situs Judi Slot Online Terbaik dan Terpercaya di Indonesia' serta memuat permainan slot (Pragmatic, PG Soft), togel 12 pasaran, casino, sportsbook, dan keterangan transaksi DANA OTOMATIS serta Q-RIS. Melalui blok konfigurasi publik #appSetting/#pwaInfo, halaman Line Detection terbit128.xyz, dan aplikasi web web-app.terbit128site.app, teridentifikasi klaster lintas 3 eTLD+1 aktif (terbit128.live, terbit128.xyz, terbit128site.app) beserta distribusi APK Android TERBIT128_11.0.0.apk.",
+  "baseline_notes": "Pada 5 Des 2026 pukul 14:25 WIB: lc014.terbit128.live, terbit128.xyz, dan web-app.terbit128site.app aktif HTTP 200; terbit128.cc berstatus NXDOMAIN pada DoH 1.1.1.1; registrar terbit128.live adalah NameCheap, Inc. (abuse@namecheap.com). Belum dikirim tiket abuse karena masih tahap latihan pra-lomba."
+}

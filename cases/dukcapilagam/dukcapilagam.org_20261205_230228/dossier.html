@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<title>Dossier dukcapilagam.org</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10pt; color: #1a202c; line-height: 1.45; }
+  h1 { font-size: 16pt; margin: 0 0 6px 0; border-bottom: 2px solid #1a202c; padding-bottom: 6px; }
+  h2 { font-size: 12pt; margin: 14px 0 6px 0; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 8px; }
+  .meta, table { width: 100%; border-collapse: collapse; margin: 8px 0 12px 0; font-size: 9pt; }
+  th, td { border: 1px solid #cbd5e1; padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; font-weight: 600; }
+  pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
+  .page-break { break-before: page; page-break-before: always; }
+  .marker { font-size: 7pt; color: #64748b; float: right; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
+</style>
+</head>
+<body>
+  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000033 | Tim MEKARA</div>
+  <h1>Dossier Temuan: dukcapilagam.org</h1>
+  <table class="meta">
+    <tr><th style="width:24%">Submission ID</th><td>SUB-000033</td></tr>
+    <tr><th>Tim</th><td>MEKARA</td></tr>
+    <tr><th>Seed Domain</th><td><code>dukcapilagam.org</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
+    <tr><th>Waktu Temuan</th><td>2026-12-06T01:09:47+07:00</td></tr>
+    <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
+  </table>
+
+  <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
+  <p>Situs dukcapilagam.org (domain .org spoofing nama daerah, bukan domain resmi .go.id) mengoperasikan laman judi bola SBOBET berbahasa Indonesia dengan metode deposit Bank Transfer, Ovo, Dana, Gopay, dan Pulsa. Domain ini merupakan bagian dari klaster terukur berisi 11 domain aktif (10 domain seri dukcapil&lt;kabupaten&gt;.org pada NS Cloudflare identik fish/pranab + seed canonical ke https://astoreisgood.com + 14x tautan backend 192.46.227.108 + LiveChat 13518084).</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+
+  <h2>Daftar Klaim Item</h2>
+  <table>
+    <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_10</code></td><td>&gt;=10 domain terverifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 8</td></tr></tbody>
+    <tfoot>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">16</th><th>Cap klaster: 16/20</th></tr>
+    </tfoot>
+  </table>
+
+  <div class="box">
+    <strong>Pernyataan Integritas:</strong> Seluruh bukti diambil langsung dari halaman publik apa adanya tanpa memodifikasi DOM atau memalsukan nomor tiket. Tidak ada data pribadi korban (NIK/HP/kredensial bocor) di luar informasi yang memang terpampang publik.
+  </div>
+
+  <div class="page-break"></div>
+  <h2>1. Blok Terstruktur (claims.json) <span class="marker">[SEC:CLAIMS]</span></h2>
+  <pre>{
+  &quot;submission_id&quot;: &quot;SUB-000033&quot;,
+  &quot;team&quot;: &quot;MEKARA&quot;,
+  &quot;seed_domain&quot;: &quot;dukcapilagam.org&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
+  &quot;found_at&quot;: &quot;2026-12-06T01:09:47+07:00&quot;,
+  &quot;claims&quot;: [
+    {
+      &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
+      &quot;evidence_page&quot;: 4
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_10&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
+      &quot;evidence_page&quot;: 8
+    }
+  ],
+  &quot;cluster_claim&quot;: [
+    &quot;astoreisgood.com&quot;,
+    &quot;dukcapilkabsolok.org&quot;,
+    &quot;dukcapillimapuluhkota.org&quot;,
+    &quot;dukcapilpadang.org&quot;,
+    &quot;dukcapilpadangpariaman.org&quot;,
+    &quot;dukcapilpasaman.org&quot;,
+    &quot;dukcapilpasamanbarat.org&quot;,
+    &quot;dukcapilpesisirselatan.org&quot;,
+    &quot;dukcapilsijunjung.org&quot;,
+    &quot;dukcapiltanahdatar.org&quot;
+  ],
+  &quot;tools_used&quot;: [
+    &quot;dnspython&quot;,
+    &quot;headless-chromium&quot;,
+    &quot;python-requests&quot;,
+    &quot;rdap.org&quot;
+  ],
+  &quot;ai_used&quot;: [
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
+  ],
+  &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
+}</pre>
+
+  <div class="page-break"></div>
+  <h2>2. Bukti Situs Aktif & Infrastruktur <span class="marker">[SEC:ACTIVE]</span></h2>
+  <table>
+    <tr><th style="width:25%">URL Final & Status</th><td><code>https://dukcapilagam.org/</code> (HTTP 200)</td></tr>
+    <tr><th>SHA-256 Body</th><td><code>cf641d27e9c8c2150606e50398e34c0783a3d1b56db81dee697be43a6aa27687</code></td></tr>
+    <tr><th>DNS A / NS</th><td>A: 104.21.44.31, 172.67.194.86<br/>NS: fish.ns.cloudflare.com., pranab.ns.cloudflare.com.</td></tr>
+    <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
+    <tr><th>Favicon mmh3</th><td><code>1881638199</code></td></tr>
+  </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/dukcapilagam/dukcapilagam.org_20261205_230228/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://dukcapilagam.org/ | Captured: 2026-12-06T01:09:47+07:00</p></div>
+  <pre>{
+  &quot;Date&quot;: &quot;Sat, 05 Dec 2026 18:10:11 GMT&quot;,
+  &quot;Content-Type&quot;: &quot;text/html&quot;,
+  &quot;Transfer-Encoding&quot;: &quot;chunked&quot;,
+  &quot;Connection&quot;: &quot;keep-alive&quot;,
+  &quot;Server&quot;: &quot;cloudflare&quot;,
+  &quot;Last-Modified&quot;: &quot;Mon, 12 Sep 2022 10:07:37 GMT&quot;,
+  &quot;Vary&quot;: &quot;Accept-Encoding,User-Agent&quot;,
+  &quot;Nel&quot;: &quot;{\&quot;report_to\&quot;:\&quot;cf-nel\&quot;,\&quot;success_fraction\&quot;:0.0,\&quot;max_age\&quot;:604800}&quot;,
+  &quot;Report-To&quot;: &quot;{\&quot;group\&quot;:\&quot;cf-nel\&quot;,\&quot;max_age\&quot;:604800,\&quot;endpoints\&quot;:[{\&quot;url\&quot;:\&quot;https://a.nel.cloudflare.com/report/v4?s=h4RqrZp0uDnbSLPA89Wgd%2Fd1fLz9jueMgRdia4sIshjZO8z0Ixy8P8xFogfg%2FyIvYbaASSeRSnr0P80mm7veZcchuV6zEVhlUDPcBW%2BxrNjq3vxI5d1d2rWUs%2F2%2FaP59G2m4QaSfHxG81laiHZ%2Fr\&quot;}]}&quot;,
+  &quot;cf-cache-status&quot;: &quot;DYNAMIC&quot;,
+  &quot;Content-Encoding&quot;: &quot;zstd&quot;,
+  &quot;CF-RAY&quot;: &quot;a65501921c685ff6-SIN&quot;,
+  &quot;alt-svc&quot;: &quot;h3=\&quot;:443\&quot;; ma=86400&quot;
+}</pre>
+
+  <div class="page-break"></div>
+  <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
+  <table>
+    <tr><th style="width:25%">Judul Halaman</th><td>Situs judi Bola Sbobet, Bandar Taruhan Bola sbobet, Judi Slot Gacor</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bonus new member, dana, deposit, gacor, gopay, ovo, pragmatic, slot, togel</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>Situs judi Bola Sbobet, Bandar Taruhan Bola sbobet, Judi Slot Gacor | Jenis Deposit Bank Transfer, Ovo, Dana, Gopay, dan Pulsa Minimal Deposit Rp25.000 | TIKISLOT sangat mengerti apa yang player senang di saat seperti ini, maka dari itu kami memberikan Bonus New Member bagi setiap player atau member yang baru bergabung bersama TIKISLOT; bonus hingga 50% dan Bonus Cashback setiap minggunya. | TIKISLOT adalah Situs Judi Online resmi terpercaya yang didirikan pada tahun 2020 | Semua jenis taruhan bola Sbobet di atas bisa di nikmati hanya dengan deposit Rp.25.000,- saja</td></tr>
+  </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/dukcapilagam/dukcapilagam.org_20261205_230228/screenshots/dukcapilpadang_judol_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://dukcapilpadang.org/ | Captured: 2026-12-06T01:09:47+07:00</p></div>
+
+  <div class="page-break"></div>
+  <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/dukcapilagam/dukcapilagam.org_20261205_230228/screenshots/dukcapilkabsolok_cluster_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://dukcapilkabsolok.org/ | Captured: 2026-12-06T01:09:47+07:00</p></div>
+  <p><strong>TLS SAN:</strong> *.dukcapilagam.org, dukcapilagam.org</p>
+  <p><strong>crt.sh:</strong> </p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://dukcapilagam.org/, https://dukcapilkabsolok.org/, https://dukcapillimapuluhkota.org/, https://dukcapilpadang.org/, https://astoreisgood.com/</p>
+  <table>
+    <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
+    <tbody><tr><td>dukcapilagam.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>Seed HTTP 200; NS fish.ns.cloudflare.com &amp; pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapilkabsolok.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish/pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapillimapuluhkota.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish/pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapilpadang.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish/pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapilpadangpariaman.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish.ns.cloudflare.com &amp; pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapilpasaman.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish.ns.cloudflare.com &amp; pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapilpasamanbarat.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish.ns.cloudflare.com &amp; pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapilpesisirselatan.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish.ns.cloudflare.com &amp; pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapilsijunjung.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish.ns.cloudflare.com &amp; pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>dukcapiltanahdatar.org</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS fish.ns.cloudflare.com &amp; pranab.ns.cloudflare.com; judul SBOBET identik; rel=canonical https://astoreisgood.com; 14x IP 192.46.227.108 &amp; direct.lc.chat/13518084/</td></tr>
+<tr><td>astoreisgood.com</td><td>ns_cloudflare_fish_pranab, rel_canonical_astoreisgood_origin_ip_192_46_227_108_livechat_13518084, pola_penamaan_seri_spoof_dukcapil</td><td>HTTP 200; NS angela/thaddeus.ns.cloudflare.com; situs HONDA80 * Astoreisgood yang menjadi target rel=canonical seluruh domain seri dukcapil*.org</td></tr></tbody>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
+  <table>
+    <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
+    <tbody><tr><td>Bank</td><td>Bank Transfer</td><td></td><td>Tidak ada nomor rekening spesifik disebutkan</td></tr>
+<tr><td>E-wallet</td><td>Ovo</td><td></td><td></td></tr>
+<tr><td>E-wallet</td><td>Dana</td><td></td><td></td></tr>
+<tr><td>E-wallet</td><td>Gopay</td><td></td><td></td></tr>
+<tr><td>Pulsa</td><td>Pulsa</td><td></td><td></td></tr></tbody>
+  </table>
+  
+
+  <div class="page-break"></div>
+  <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/dukcapilagam/dukcapilagam.org_20261205_230228/screenshots/astoreisgood_canonical_ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://astoreisgood.com/ | Captured: 2026-12-06T01:09:47+07:00</p></div>
+  <table>
+    <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
+    <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
+    
+    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://dukcapilagam.org/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>APK / App Store</th><td>-</td></tr>
+    <tr><th>Klaim Legal</th><td>Situs Judi Online resmi terpercaya yang didirikan pada tahun 2020; mitra resmi dari judi bola SBOBET; bandar atau agen judi bola sbobet resmi; mitra agen bola SBOBET</td></tr>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>7. Laporan Tindakan, Baseline Efek & Penutup <span class="marker">[SEC:ACTION]</span></h2>
+  <table>
+    <thead><tr><th>Jalur</th><th>Tujuan</th><th>Ref ID / Tiket</th><th>Status</th></tr></thead>
+    <tbody><tr><td colspan='4'>Belum ada tindakan/tiket abuse yang dicatat.</td></tr></tbody>
+  </table>
+  <p><strong>Baseline saat submit:</strong> DNS aktif, domain mengembalikan HTTP 200 saat pengambilan awal.</p>
+</body>
+</html>

@@ -1,0 +1,215 @@
+{
+  "seed_domain": "slotunited-id.xyz",
+  "found_at": "2026-12-06T01:49:33+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.62.22",
+      "172.67.218.160"
+    ],
+    "AAAA": [
+      "2606:4700:3030::6815:3e16",
+      "2606:4700:3031::ac43:daa0"
+    ],
+    "NS": [
+      "lia.ns.cloudflare.com.",
+      "rene.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-07-06T08:54:38.0Z",
+    "updated": "2026-08-01T08:14:04.0Z",
+    "raw_url": "https://rdap.centralnic.com/xyz/domain/slotunited-id.xyz"
+  },
+  "tls_sans": [
+    "*.slotunited-id.xyz",
+    "slotunited-id.xyz"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://slotunited-id.xyz/",
+    "final_url": "https://slotunited-id.xyz/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:17:30 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "X-DNS-Prefetch-Control": "on",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "X-XSS-Protection": "1; mode=block",
+      "X-Frame-Options": "SAMEORIGIN",
+      "X-Content-Type-Options": "nosniff",
+      "Referrer-Policy": "origin-when-cross-origin",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' *.tawk.to cdn.jsdelivr.net fw-cdn.com *.freshdesk.com *.freshworks.com https://fonts.googleapis.com/css https://*.freshchat.com/ https:; manifest-src 'self'; child-src 'self'; style-src 'self' 'unsafe-inline' fonts.googleapis.com *.tawk.to cdn.jsdelivr.net *.freshdesk.com *.freshworks.com https://fonts.googleapis.com/css https://*.freshchat.com/ https://www.datadoghq-browser-agent.com; font-src 'self' fonts.gstatic.com cdn.livechatinc.com *.tawk.to data:; img-src 'self' cdn.jsdelivr.net tawk.link https: data: cdn.databerjalan.com cdn.databerjalan.com cdn.livechat-files.com www.google-analytics.com; media-src 'self' data: cdn.databerjalan.com dataset.catgarong.com cdn.livechatinc.com youtube.com vimeo.com geo.dailymotion.com twitch.com; object-src 'self' data:; connect-src 'self' data: cdn.databerjalan.com cdn.databerjalan.com cdn.livechat-files.com www.google-analytics.com unpkg.com *.tawk.to wss://*.tawk.to https://browser-intake-datadoghq.com https: wss:; frame-src *.tawk.to https:; frame-ancestors 'self'; form-action 'self' *.tawk.to; worker-src blob:;",
+      "Cache-Control": "private, no-store",
+      "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+      "Link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0f-13zsh0i0hv.css>; rel=preload; as=\"style\", </_next/static/chunks/0vwm6nhgmr90a.css>; rel=preload; as=\"style\"",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NH0J13NmhfTDA4ix2vQt3XiJUPlRNpZbTQ8yGDdcECJ3y1TAui%2FmZzXfYkWHbwwK32FbWMd6gy5kIRxSWzjSYuQb5uVsmcqCDRCOJokTiy5iuFUiVRdjvwcKj41R59%2F5z%2B8D7cxZ3LHl4E1yKx8VDw%3D%3D\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6545c849baffd74-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://slotunited-id.xyz/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "8f50229843e891570a7bb7b84d7bfac6a416ca5bd97ddd4b755d54aae0e6cd1e",
+    "favicon_mmh3": 1071697955,
+    "signals": {
+      "title": "SLOTUNITED | Slot Online Login Cepat Mudah Menang Daftar Sekarang! - Slotunited - Situs Judi Slot Online, Judi Bola & Live\n  Casino, 24/7, Terbesar di Indonesia",
+      "text_length": 2624,
+      "text_excerpt": "SLOTUNITED | Slot Online Login Cepat Mudah Menang Daftar Sekarang! - Slotunited - Situs Judi Slot Online, Judi Bola & Live\n  Casino, 24/7, Terbesar di Indonesia Beranda Togel Slot Casino Games Sports Promo Selamat! Anda mendapatkan saldo IDR 0 Klaim Saldo Login situs slot online terpercaya dengan winrate tinggi dan proses WD super cepat. Jangan lewatkan kesempatan cuan hari ini, daftar sekarang juga! Selengkapnya Permainan Togel Slot Casino Games Sports Promo Bantuan & Panduan Tentang Kami Syarat dan Ketentuan Kebijakan Privasi Pusat Bantuan Hubungi Kami F.A.Q Referral Blog SERVICE 24 JAM ENGINE TERBAIK AMAN DAN TERPERCAYA RAHASIA TERJAMIN Download APP Produk Kami Permainan Togel Coba keberuntungan Anda dalam permainan togel online yang menarik. Temukan pengalaman bermain yang seru dengan berbagai pilihan pasaran dan kesempatan memenangkan hadiah besar. Daftar sekarang untuk mulai menikmati sensasi taruhan togel secara online! Permainan Slot Nikmati sensasi tak terlupakan permainan slot online dengan beragam tema menarik, bonus menggiurkan, dan kesempatan memenangkan hadiah besar. Mainkan slot online sekarang dan rasakan keseruan tanpa batas! Permainan Casino Jelajahi dunia permainan casino online yang mengasyikkan dan menghibur. Nikmati beragam permainan menarik seperti baccarat, sweet bonanza, roulette, langsung dari kenyamanan rumah Anda. Bergabunglah sekarang dan alami kegembiraan tak terbatas dari permainan casino virtual. Permainan Sports Rasakan sensasi permainan SPORTSBOOK online dan nikmati berbagai olahraga favorit seperti sportsbook sepakbola, sportsbook basket, sportsbook tenis, sportsbook e-sports. Bergabunglah sekarang dan nikmati sensasi taruhan olahraga di permainan SPORTSBOOK online yang menegangkan. Hubungi Kami Pembayaran Transfer Bank QRIS Virtual Account E Wallet Pulsa Tanggung Jawab Bermain © 2026 - Website managed by Slotunited Beranda Promo Tentang Kami Referral Pusat Bantuan Version 3.8.6.7 Keluaran Togel Jadwal Pasaran Togel Jadwal Pasaran Pasaran Jadwal Jam Tutup Jam Buka > Game Populer Lihat Semua HOT Demo Main Game Gates of Olympus 2500 Gates of Olympus 2500 Demo Main Game HOT NEW Main Game Aztec: Temple Awakening Aztec: Temple Awakening Main Game HOT Demo Main Game Gates of Olympus POP Gates of Olympus POP Demo Main Game NEW HOT Main Game Mahjong Magic Mahjong Magic Main Game HOT PROMO Demo Main Game Legacy Of Kong Maxways Legacy Of Kong Maxways Demo Main Game HOT Main Game Mahjong Ways Mahjong Ways Main Game Rekomendasi Permainan Pragmatic Slot Advant Slot PP Pop Slot Playtech Slot Spade Slots Pocket Games Soft Beranda Daftar Login Promo Live Chat",
+      "trackers": {
+        "google_tag_manager": [
+          "GTM-PN3R9ZVT",
+          "GTM-TDBT8MH9"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://dataset.catgarong.com/assets/files/app/android/slotunited/Slotunited-1.4.0.8.apk"
+      ],
+      "keywords_found": [
+        "pragmatic",
+        "qris",
+        "slot",
+        "togel",
+        "wd"
+      ],
+      "favicon_url": "https://cdn.databerjalan.com/assets/images/companies/slotunited/slotunited-favicon.png",
+      "candidate_links": [
+        "https://slotunitedgames.com/",
+        "https://nearshotarts.com/",
+        "https://pencarimaxwin.xyz/",
+        "https://p2q3oirejwqoilands.top/",
+        "https://cutt.ly/Official24jamSlotUnited",
+        "https://dataset.catgarong.com/assets/files/app/android/slotunited/Slotunited-1.4.0.8.apk"
+      ],
+      "canonical": "https://slotunitedgames.com/"
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slotunited-id\\slotunited-id.xyz_20261205_231726\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slotunited-id\\slotunited-id.xyz_20261205_231726\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slotunited-id\\slotunited-id.xyz_20261205_231726\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slotunited-id\\slotunited-id.xyz_20261205_231726\\screenshots\\ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut dirinya 'Situs Judi Slot Online, Judi Bola & Live Casino' dan memuat kata 'slot', 'togel', 'casino' berulang kali.\", \"verbatim_quotes\": [\"Slotunited - Situs Judi Slot Online, Judi Bola & Live\", \"Login situs slot online terpercaya dengan winrate tinggi dan proses WD super cepat.\", \"Coba keberuntungan Anda dalam permainan togel online yang menarik.\", \"Nikmati sensasi tak terlupakan permainan slot online dengan beragam tema menarik, bonus menggiurkan, dan kesempatan memenangkan hadiah besar.\", \"Jelajahi dunia permainan casino online yang mengasyikkan dan menghibur.\", \"© 2026 - Website managed by Slotunited\", \"Version 3.8.6.7\"], \"judol_elements\": {\"promo_keywords\": [\"Promo\", \"bonus menggiurkan\", \"Klaim Saldo\", \"cuan hari ini\", \"daftar sekarang juga\"], \"rtp_mentions\": [\"winrate tinggi\"], \"togel_markets\": [\"Keluaran Togel\", \"Jadwal Pasaran Togel\", \"Jadwal Pasaran\", \"Pasaran\", \"Jam Tutup\", \"Jam Buka\"], \"deposit_wd_cues\": [\"proses WD super cepat\", \"Pembayaran\", \"Transfer Bank\", \"QRIS\", \"Virtual Account\", \"E Wallet\", \"Pulsa\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"Transfer Bank\", \"account_name\": \"\", \"notes\": \"Tercantum di bagian 'Pembayaran' tanpa detail nomor rekening\"}, {\"method\": \"QRIS\", \"detail\": \"QRIS\", \"account_name\": \"\", \"notes\": \"Tercantum di bagian 'Pembayaran'\"}, {\"method\": \"VA\", \"detail\": \"Virtual Account\", \"account_name\": \"\", \"notes\": \"Tercantum di bagian 'Pembayaran'\"}, {\"method\": \"E-wallet\", \"detail\": \"E Wallet\", \"account_name\": \"\", \"notes\": \"Tercantum di bagian 'Pembayaran'\"}, {\"method\": \"Pulsa\", \"detail\": \"Pulsa\", \"account_name\": \"\", \"notes\": \"Tercantum di bagian 'Pembayaran'\"}], \"legal_claims\": [\"SERVICE 24 JAM\", \"ENGINE TERBAIK\", \"AMAN DAN TERPERCAYA\", \"RAHASIA TERJAMIN\", \"Tanggung Jawab Bermain\"], \"dossier_summary_id\": \"Slotunited (slotunited-id.xyz) mendeskripsikan dirinya sebagai 'Situs Judi Slot Online, Judi Bola & Live Casino' dengan layanan 24/7. Situs menawarkan empat kategori permainan: Togel, Slot, Casino, dan Sports, serta menyebut winrate tinggi dan proses WD super cepat. Metode pembayaran yang dicantumkan meliputi Transfer Bank, QRIS, Virtual Account, E Wallet, dan Pulsa. Halaman menampilkan footer '© 2026 - Website managed by Slotunited' dan 'Version 3.8.6.7'.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut dirinya 'Situs Judi Slot Online, Judi Bola & Live Casino' dan memuat kata 'slot', 'togel', 'casino' berulang kali.",
+      "verbatim_quotes": [
+        "Slotunited - Situs Judi Slot Online, Judi Bola & Live",
+        "Login situs slot online terpercaya dengan winrate tinggi dan proses WD super cepat.",
+        "Coba keberuntungan Anda dalam permainan togel online yang menarik.",
+        "Nikmati sensasi tak terlupakan permainan slot online dengan beragam tema menarik, bonus menggiurkan, dan kesempatan memenangkan hadiah besar.",
+        "Jelajahi dunia permainan casino online yang mengasyikkan dan menghibur.",
+        "© 2026 - Website managed by Slotunited",
+        "Version 3.8.6.7"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Promo",
+          "bonus menggiurkan",
+          "Klaim Saldo",
+          "cuan hari ini",
+          "daftar sekarang juga"
+        ],
+        "rtp_mentions": [
+          "winrate tinggi"
+        ],
+        "togel_markets": [
+          "Keluaran Togel",
+          "Jadwal Pasaran Togel",
+          "Jadwal Pasaran",
+          "Pasaran",
+          "Jam Tutup",
+          "Jam Buka"
+        ],
+        "deposit_wd_cues": [
+          "proses WD super cepat",
+          "Pembayaran",
+          "Transfer Bank",
+          "QRIS",
+          "Virtual Account",
+          "E Wallet",
+          "Pulsa"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "Transfer Bank",
+          "account_name": "",
+          "notes": "Tercantum di bagian 'Pembayaran' tanpa detail nomor rekening"
+        },
+        {
+          "method": "QRIS",
+          "detail": "QRIS",
+          "account_name": "",
+          "notes": "Tercantum di bagian 'Pembayaran'"
+        },
+        {
+          "method": "VA",
+          "detail": "Virtual Account",
+          "account_name": "",
+          "notes": "Tercantum di bagian 'Pembayaran'"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "E Wallet",
+          "account_name": "",
+          "notes": "Tercantum di bagian 'Pembayaran'"
+        },
+        {
+          "method": "Pulsa",
+          "detail": "Pulsa",
+          "account_name": "",
+          "notes": "Tercantum di bagian 'Pembayaran'"
+        }
+      ],
+      "legal_claims": [
+        "SERVICE 24 JAM",
+        "ENGINE TERBAIK",
+        "AMAN DAN TERPERCAYA",
+        "RAHASIA TERJAMIN",
+        "Tanggung Jawab Bermain"
+      ],
+      "dossier_summary_id": "Slotunited (slotunited-id.xyz) mendeskripsikan dirinya sebagai 'Situs Judi Slot Online, Judi Bola & Live Casino' dengan layanan 24/7. Situs menawarkan empat kategori permainan: Togel, Slot, Casino, dan Sports, serta menyebut winrate tinggi dan proses WD super cepat. Metode pembayaran yang dicantumkan meliputi Transfer Bank, QRIS, Virtual Account, E Wallet, dan Pulsa. Halaman menampilkan footer '© 2026 - Website managed by Slotunited' dan 'Version 3.8.6.7'."
+    },
+    "usage": {
+      "completion_tokens": 722,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1041,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1763
+    },
+    "timestamp": "2026-12-06T01:49:42+07:00"
+  },
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ]
+}

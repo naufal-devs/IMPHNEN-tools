@@ -1,0 +1,314 @@
+{
+  "seed_domain": "t6g7.rosereports.com",
+  "found_at": "2026-12-05T16:17:26+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.0.75",
+      "104.18.1.75"
+    ],
+    "AAAA": [
+      "2606:4700::6812:14b",
+      "2606:4700::6812:4b"
+    ],
+    "NS": [],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Name.com, Inc.",
+    "abuse_email": "abuse@name.com",
+    "created": "2021-11-16T20:17:42Z",
+    "updated": "2026-12-05T09:17:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/rosereports.com"
+  },
+  "tls_sans": [
+    "t6g7.rosereports.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://t6g7.rosereports.com/",
+    "final_url": "https://t6g7.rosereports.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 09:18:01 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a651f60c3af68a56-CGK",
+      "CF-Cache-Status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fJkT0%2BFuGiDe2OGRdU1eHkGF6gtIv%2Fu71hkPyWAJbusl5fPCosDQLyYOPxzz51mJfQ%2F3p8YffJ3m8xoJLrNT3HlOG7MTKjUoAfplH%2BIHTC6%2FCLSm%2FLyaCQ5yIUV8K2yUAj2bjiK1BnLPF8J3%2Bk68Se7XmA%3D%3D\"}]}",
+      "Age": "603",
+      "Cache-Control": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+      "Server": "cloudflare",
+      "X-Cache-Date": "Sat, 05 Dec 2026 09:07:58 GMT",
+      "X-Cache-Source": "INDEX-PAGE",
+      "X-Cache-Status": "HIT",
+      "X-Data-Time": "9ms",
+      "X-From": "R2",
+      "X-Original-Cache-Control": "no-cache",
+      "X-R2-Path": "v109/index.html",
+      "X-Version": "v109",
+      "Content-Encoding": "br",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://t6g7.rosereports.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "a6d0ff1337a681b1128d69ba493ff3ec45a08663d2aa555849fb13f750178b04",
+    "favicon_mmh3": 1486990168,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://t6g7.rosereports.com/upload-buckets/s3/app-icon/4554756/1789711495433e3251572-80ac-418f-afe2-e43dc30dc8fc/33.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://t6g7.rosereports.com/link-alternatif",
+      "final_url": "https://t6g7.rosereports.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:18:03 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a651f6170b27960c-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=j2V0RG3x2c8PWroQDz8hk58ckQBybw8Ddnw%2FWudwegoCOjncj%2B%2Bu4hi06J26dudikxthKJ6O9FYvTp4oD%2F5rlS72otOU7nh%2FWGxTTeuDSrtMXSY3niZKKTMpxKPPHulZ750MPH1qGzL5b3r75HripHasOQ%3D%3D\"}]}",
+        "Age": "1",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 09:18:01 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "10ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://t6g7.rosereports.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "a6d0ff1337a681b1128d69ba493ff3ec45a08663d2aa555849fb13f750178b04",
+      "favicon_mmh3": 1486990168,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://t6g7.rosereports.com/upload-buckets/s3/app-icon/4554756/1789711495433e3251572-80ac-418f-afe2-e43dc30dc8fc/33.png",
+        "candidate_links": []
+      }
+    },
+    "/alternatif-link": {
+      "requested_url": "https://t6g7.rosereports.com/alternatif-link",
+      "final_url": "https://t6g7.rosereports.com/alternatif-link",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:18:05 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a651f62149b45c61-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7whbB2uXJNChWJV7Ya39pOvhl7YnN2COES0sVM7RjDrcej7B7X6NQe7G0a2SqsFWBEhJ2g%2BS%2FrLvtCBQDBbQWdP5P5LqDmiZpkv1yjNKLq2dijznW0DoLCpck1vbgV4%2FaB3qk7O51S4HChp4ENDmogjbwA%3D%3D\"}]}",
+        "Age": "3",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 09:18:01 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "7ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://t6g7.rosereports.com/alternatif-link",
+          "status": 200
+        }
+      ],
+      "content_sha256": "a6d0ff1337a681b1128d69ba493ff3ec45a08663d2aa555849fb13f750178b04",
+      "favicon_mmh3": 1486990168,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://t6g7.rosereports.com/upload-buckets/s3/app-icon/4554756/1789711495433e3251572-80ac-418f-afe2-e43dc30dc8fc/33.png",
+        "candidate_links": []
+      }
+    },
+    "/rtp": {
+      "requested_url": "https://t6g7.rosereports.com/rtp",
+      "final_url": "https://t6g7.rosereports.com/rtp",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:18:06 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a651f62bcc3ac5f0-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fH0ngnVuTl%2BONp0oVQguzUI0WaWqZzm1rMR8oFXjnqCoTM0TNE42Vj%2Fc7CxuzuDzwERkc6yTlckLgOkSexxLOYWVvd8ABX7bWVR4fCbGVLValUc0CgTV4fnchTl7zeXMeCSNGpZoLnSkPlqdhH3vo897QA%3D%3D\"}]}",
+        "Age": "5",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 09:18:01 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "10ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://t6g7.rosereports.com/rtp",
+          "status": 200
+        }
+      ],
+      "content_sha256": "a6d0ff1337a681b1128d69ba493ff3ec45a08663d2aa555849fb13f750178b04",
+      "favicon_mmh3": 1486990168,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://t6g7.rosereports.com/upload-buckets/s3/app-icon/4554756/1789711495433e3251572-80ac-418f-afe2-e43dc30dc8fc/33.png",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://t6g7.rosereports.com/deposit",
+      "final_url": "https://t6g7.rosereports.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:18:08 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a651f6360bb64e3a-CGK",
+        "CF-Cache-Status": "HIT",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=i4%2BabKq9qqBw8WCTxk4HUfOAzNywHRFwCdZtnl5VGb9Xi6j2xxBgiwe5HztzpWP2z%2B0s0Vmg9rsXlSmRWrOJIg7NvrTbLPgyQLLuHLq0rO5NCY8THWMXLx3yh5aWHYlK6v6d%2FcFJWZWNKuRo58LKB0bSdg%3D%3D\"}]}",
+        "Age": "6",
+        "Cache-Control": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+        "Server": "cloudflare",
+        "X-Cache-Date": "Sat, 05 Dec 2026 09:18:01 GMT",
+        "X-Cache-Source": "INDEX-PAGE",
+        "X-Cache-Status": "HIT",
+        "X-Data-Time": "10ms",
+        "X-From": "R2",
+        "X-Original-Cache-Control": "no-cache",
+        "X-R2-Path": "v109/index.html",
+        "X-Version": "v109",
+        "Content-Encoding": "br",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://t6g7.rosereports.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "a6d0ff1337a681b1128d69ba493ff3ec45a08663d2aa555849fb13f750178b04",
+      "favicon_mmh3": 1486990168,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://t6g7.rosereports.com/upload-buckets/s3/app-icon/4554756/1789711495433e3251572-80ac-418f-afe2-e43dc30dc8fc/33.png",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\home_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\link-alternatif_framed.png",
+    "/alternatif-link": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\alternatif-link_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\rtp_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\deposit_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

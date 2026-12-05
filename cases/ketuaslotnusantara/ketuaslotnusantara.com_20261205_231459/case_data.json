@@ -1,0 +1,300 @@
+{
+  "seed_domain": "ketuaslotnusantara.com",
+  "found_at": "2026-12-06T02:05:48+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.28.145",
+      "172.67.170.223"
+    ],
+    "AAAA": [
+      "2606:4700:3032::6815:1c91",
+      "2606:4700:3032::ac43:aadf"
+    ],
+    "NS": [
+      "hayes.ns.cloudflare.com.",
+      "lana.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-08-18T11:24:54Z",
+    "updated": "2026-12-05T16:14:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/ketuaslotnusantara.com"
+  },
+  "tls_sans": [
+    "*.ketuaslotnusantara.com",
+    "ketuaslotnusantara.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://ketuaslotnusantara.com/",
+    "final_url": "https://ketuaslotnusantara.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:15:06 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "X-Powered-By": "PHP/8.3.37",
+      "Set-Cookie": "PHPSESSID=fmu8optp0o0l726htellqtd41v; path=/; secure; HttpOnly; SameSite=None",
+      "Cache-Control": "no-cache, private",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=imOn0K1f4LJJFsnX0ltlqL6Jqzv0ZGnIiXbXgRGg6GnRI2fe7VvOoNurAYD31Wcf4sWZ82ax4KTYMBSj42e5V3M2k0ThqSJ7%2BRJHXiGUWV9RdZYk2G1cBAqcxj8klBzxRfkqrLr3EN0QUDYQ3wVPkuatCTDw\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "vary": "accept-encoding",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65458fd0b5bfd07-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://ketuaslotnusantara.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "31507ec74721107b9fa3cb9b14c5add225dc3dcd849b0a553108e6b2347c3f45",
+    "favicon_mmh3": -991908394,
+    "signals": {
+      "title": "Ketuaslot – Situs Slot NXT Terpercaya 2026 dengan RTP Live Tinggi dan Potensi Maxwin Lebih Besar - Ketuaslot – Situs Slot Online Terpercaya 2026 Berteknologi NXT dengan RTP Live Tinggi dan Potensi Maxwin Maksimal",
+      "text_length": 1470,
+      "text_excerpt": "Ketuaslot – Situs Slot NXT Terpercaya 2026 dengan RTP Live Tinggi dan Potensi Maxwin Lebih Besar - Ketuaslot – Situs Slot Online Terpercaya 2026 Berteknologi NXT dengan RTP Live Tinggi dan Potensi Maxwin Maksimal > Login Daftar Promosi Result Togel RTP Slot Home Slot Casino Sport Togel Table Fishing COCK F. Arcade Promo MEGAGACOR Olympus Home Slot Casino Sport Togel Table Fishing COCK F. Arcade Promo MEGAGACOR Olympus OK Username Password LOGIN DAFTAR LOGIN DAFTAR PROMOSI Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000 . Menang Berapapun Akan Dibayar Lunas Hanya di Ketuaslot Pasaran Togel Lihat lebih banyak Singapore 5635 HH : MM : SS Hongkong Pools 7353 HH : MM : SS Sydney Pools 2461 HH : MM : SS Hongkong Lotto 1463 HH : MM : SS Sydney Lotto 9727 HH : MM : SS Populer Lihat lebih banyak 1 2 3 4 5 6 7 8 9 10 11 12 Terbaru Lihat lebih banyak Slot Lihat lebih banyak Casino Lihat lebih banyak Provider Kami Cara Pembayaran Temui Kami Ketuaslot adalah situs slot online berbasis NXT Engine terbaik 2026 yang menghadirkan pengalaman bermain paling stabil, cepat, dan menguntungkan bagi seluruh pemain. Dengan teknologi NXT terbaru, KetuaSlot mampu memberikan performa game yang lebih halus, akurat, dan memiliki tingkat RTP tinggi , sehingga peluang menang setiap member menjadi jauh lebih besar. Tidak heran jika KetuaSlot dikenal sebagai platform slot NXT nomor satu yang dipercaya ribuan pemain setiap harinya. Powered By Home Login Daftar Promosi Live Chat",
+      "trackers": {
+        "google_analytics": [
+          "G-P0M9KZCBD8"
+        ],
+        "google_tag_manager": [
+          "GTM-MG9CTMKL"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://fffiiillleee.com/apk/ketuaslot1.apk"
+      ],
+      "keywords_found": [
+        "deposit",
+        "maxwin",
+        "rtp",
+        "slot",
+        "togel",
+        "wd"
+      ],
+      "favicon_url": "https://nxt-upload-bucket.ajp7e.upcloudobjects.com/2025/8/2/faviktu-1742885092842-1754102465853.webp",
+      "candidate_links": [
+        "https://ketuaslotsultan.com/",
+        "https://ketuaslotsultan.com/amp",
+        "https://ketuaslotcuantajir.com/",
+        "https://ketuaslotjawara.com/",
+        "https://joiboy.ink/TelegramKetuaslot",
+        "https://fffiiillleee.com/apk/ketuaslot1.apk"
+      ],
+      "canonical": "https://ketuaslotsultan.com/"
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://ketuaslotnusantara.com/link-alternatif",
+      "final_url": "https://ketuaslotnusantara.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:15:15 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "X-Powered-By": "PHP/8.3.37",
+        "Set-Cookie": "PHPSESSID=7a83so973eesur9ltbi0pf0g3a; path=/; secure; HttpOnly; SameSite=None",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=9C5cDqAezhArQOdbIXlW%2BNxQ%2BwgbAPQB%2FGBSeZQt%2BGk7t2dKB6edL0AuRjHI8yNCOVbLL%2FoEPsJo%2FMXH3K4mcI1Adm1YJz23oqsm3mXgs4A1zgcgmTeLuUiK1qqLDWJGSBbc4B9uRthJYDbobh%2Fhs7sDn0f%2B\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "vary": "accept-encoding",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a654593ace72c370-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://ketuaslotnusantara.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "f11cc1dc3ecd6fd39eafdae22921ea3abb92456b13e21e4ba6c043b54fc7a487",
+      "favicon_mmh3": -991908394,
+      "signals": {
+        "title": "404",
+        "text_length": 226,
+        "text_excerpt": "404 Oops! http://ketuaslotnusantara.com/link-alternatif Tidak ditemukan Halaman yang anda cari mungkin telah dipindahkan atau tidak dapat diakses sementara. Kembali ke Beranda Otomatis alihkan ke halaman utama dalam 5 detik...",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://ketuaslotnusantara.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://ketuaslotnusantara.com/deposit",
+      "final_url": "https://ketuaslotnusantara.com/login",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:15:17 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "X-Powered-By": "PHP/8.3.37",
+        "Set-Cookie": "PHPSESSID=l9fip1gt18koc3pofbml4pg314; path=/; secure; HttpOnly; SameSite=None",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cagiZ9S6C%2Br%2BS2wSL6lqkQgOaUGVqTTW3qubE2N0C2By3odKVdowhVfjoWtFjtDRmAoX8lyXfwV05UlCgBXffAXRBqv2PD0acdNm4U5gUS44zDaFKN%2FscxxBmS06T7FZ2FSZEYOfq6zYJgmZzP4AkFhxhLau\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "vary": "accept-encoding",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a65459455f66aa0f-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://ketuaslotnusantara.com/deposit",
+          "status": 302
+        },
+        {
+          "url": "https://ketuaslotnusantara.com/deposit-qris",
+          "status": 302
+        },
+        {
+          "url": "https://ketuaslotnusantara.com/login",
+          "status": 200
+        }
+      ],
+      "content_sha256": "e4d62e49449a5f955a63293d3dda7b45cc5a20a1b5a24dd1b795527fd9e71b2f",
+      "favicon_mmh3": -991908394,
+      "signals": {
+        "title": "Login - Ketuaslot – Situs Slot Online Terpercaya 2026 Berteknologi NXT dengan RTP Live Tinggi dan Potensi Maxwin Maksimal",
+        "text_length": 395,
+        "text_excerpt": "Login - Ketuaslot – Situs Slot Online Terpercaya 2026 Berteknologi NXT dengan RTP Live Tinggi dan Potensi Maxwin Maksimal > Login Daftar Promosi Result Togel RTP Slot Home Slot Casino Sport Togel Table Fishing COCK F. Arcade Promo MEGAGACOR Olympus Home Slot Casino Sport Togel Table Fishing COCK F. Arcade Promo MEGAGACOR Olympus Masuk User Name Password Login Belum punya akun? Daftar sekarang",
+        "trackers": {
+          "google_analytics": [
+            "G-P0M9KZCBD8"
+          ],
+          "google_tag_manager": [
+            "GTM-MG9CTMKL"
+          ],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://fffiiillleee.com/apk/ketuaslot1.apk"
+        ],
+        "keywords_found": [
+          "maxwin",
+          "rtp",
+          "slot",
+          "togel"
+        ],
+        "favicon_url": "https://nxt-upload-bucket.ajp7e.upcloudobjects.com/2025/8/2/faviktu-1742885092842-1754102465853.webp",
+        "candidate_links": [
+          "https://ketuaslotnusantara.com/login",
+          "https://ketuaslotnusantara.com/register",
+          "https://ketuaslotnusantara.com/rtp"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\ketuaslotnusantara\\ketuaslotnusantara.com_20261205_231459\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\ketuaslotnusantara\\ketuaslotnusantara.com_20261205_231459\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\ketuaslotnusantara\\ketuaslotnusantara.com_20261205_231459\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\ketuaslotnusantara\\ketuaslotnusantara.com_20261205_231459\\screenshots\\ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut 'Situs Slot Online Terpercaya 2026', 'RTP Live Tinggi', 'Result Togel', 'RTP Slot', serta promo 'Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000' — semua ciri khas situs judi online.\", \"verbatim_quotes\": [\"Ketuaslot – Situs Slot NXT Terpercaya 2026 dengan RTP Live Tinggi dan Potensi Maxwin Lebih Besar\", \"Login Daftar Promosi Result Togel RTP Slot\", \"Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000\", \"Menang Berapapun Akan Dibayar Lunas Hanya di Ketuaslot\", \"Ketuaslot adalah situs slot online berbasis NXT Engine terbaik 2026\", \"KetuaSlot mampu memberikan performa game yang lebih halus, akurat, dan memiliki tingkat RTP tinggi\"], \"judol_elements\": {\"promo_keywords\": [\"Promosi\", \"MEGAGACOR\", \"Maxwin\", \"Potensi Maxwin Maksimal\"], \"rtp_mentions\": [\"RTP Slot\", \"RTP Live Tinggi\", \"tingkat RTP tinggi\"], \"togel_markets\": [\"Singapore\", \"Hongkong Pools\", \"Sydney Pools\", \"Hongkong Lotto\", \"Sydney Lotto\"], \"deposit_wd_cues\": [\"Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000\", \"Menang Berapapun Akan Dibayar Lunas\"]}, \"payment_instruments\": [{\"method\": \"Tidak disebutkan\", \"detail\": \"\", \"account_name\": \"\", \"notes\": \"Teks hanya menampilkan bagian 'Cara Pembayaran' tanpa rincian bank/e-wallet/QRIS/VA\"}], \"legal_claims\": [\"Situs Slot NXT Terpercaya 2026\", \"Situs Slot Online Terpercaya 2026\", \"platform slot NXT nomor satu yang dipercaya ribuan pemain setiap harinya\"], \"dossier_summary_id\": \"Ketuaslot (ketuaslotnusantara.com) memposisikan diri sebagai situs slot online berbasis NXT Engine terpercaya 2026 dengan klaim RTP Live tinggi dan potensi maxwin maksimal. Halaman menampilkan menu Slot, Casino, Sport, Togel, Table, Fishing, dan Arcade, serta pasaran togel Singapore, Hongkong Pools, Sydney Pools, Hongkong Lotto, dan Sydney Lotto. Promo yang tercantum adalah Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000 dengan klaim Menang Berapapun Akan Dibayar Lunas. Rincian metode pembayaran tidak dijabarkan pada teks ini.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut 'Situs Slot Online Terpercaya 2026', 'RTP Live Tinggi', 'Result Togel', 'RTP Slot', serta promo 'Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000' — semua ciri khas situs judi online.",
+      "verbatim_quotes": [
+        "Ketuaslot – Situs Slot NXT Terpercaya 2026 dengan RTP Live Tinggi dan Potensi Maxwin Lebih Besar",
+        "Login Daftar Promosi Result Togel RTP Slot",
+        "Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000",
+        "Menang Berapapun Akan Dibayar Lunas Hanya di Ketuaslot",
+        "Ketuaslot adalah situs slot online berbasis NXT Engine terbaik 2026",
+        "KetuaSlot mampu memberikan performa game yang lebih halus, akurat, dan memiliki tingkat RTP tinggi"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Promosi",
+          "MEGAGACOR",
+          "Maxwin",
+          "Potensi Maxwin Maksimal"
+        ],
+        "rtp_mentions": [
+          "RTP Slot",
+          "RTP Live Tinggi",
+          "tingkat RTP tinggi"
+        ],
+        "togel_markets": [
+          "Singapore",
+          "Hongkong Pools",
+          "Sydney Pools",
+          "Hongkong Lotto",
+          "Sydney Lotto"
+        ],
+        "deposit_wd_cues": [
+          "Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000",
+          "Menang Berapapun Akan Dibayar Lunas"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Tidak disebutkan",
+          "detail": "",
+          "account_name": "",
+          "notes": "Teks hanya menampilkan bagian 'Cara Pembayaran' tanpa rincian bank/e-wallet/QRIS/VA"
+        }
+      ],
+      "legal_claims": [
+        "Situs Slot NXT Terpercaya 2026",
+        "Situs Slot Online Terpercaya 2026",
+        "platform slot NXT nomor satu yang dipercaya ribuan pemain setiap harinya"
+      ],
+      "dossier_summary_id": "Ketuaslot (ketuaslotnusantara.com) memposisikan diri sebagai situs slot online berbasis NXT Engine terpercaya 2026 dengan klaim RTP Live tinggi dan potensi maxwin maksimal. Halaman menampilkan menu Slot, Casino, Sport, Togel, Table, Fishing, dan Arcade, serta pasaran togel Singapore, Hongkong Pools, Sydney Pools, Hongkong Lotto, dan Sydney Lotto. Promo yang tercantum adalah Minimal Deposit Rp 10.000 dan Minimal WD Rp 50.000 dengan klaim Menang Berapapun Akan Dibayar Lunas. Rincian metode pembayaran tidak dijabarkan pada teks ini."
+    },
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 794,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1413
+    },
+    "timestamp": "2026-12-06T02:07:28+07:00"
+  },
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ]
+}

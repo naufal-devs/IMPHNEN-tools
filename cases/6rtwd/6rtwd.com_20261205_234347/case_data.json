@@ -1,0 +1,92 @@
+{
+  "seed_domain": "6rtwd.com",
+  "found_at": "2026-12-05T23:43:47+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.52.252",
+      "172.67.206.19"
+    ],
+    "AAAA": [
+      "2606:4700:3035::6815:34fc",
+      "2606:4700:3037::ac43:ce13"
+    ],
+    "NS": [
+      "dara.ns.cloudflare.com.",
+      "walt.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2026-06-27T07:01:21Z",
+    "updated": "2026-12-05T16:43:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/6rtwd.com"
+  },
+  "tls_sans": [
+    "*.6rtwd.com",
+    "6rtwd.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://6rtwd.com/",
+    "final_url": "https://6rtwd.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:43:51 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Last-Modified": "Fri, 04 Dec 2026 08:52:12 GMT",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Vary": "Accept-Encoding",
+      "set-cookie": "__cf_bm=1Wwj2.8LSdvbtCa2JWy8vPtuFn_5l8ZK99CKJ4llgms-1796489031.2802393-1.0.1.1-4NfizXuJFlqESO8Y_mOVQvzG8_jcRqUARD3MbWQYT44rCJuOLZBR9HrPrT97a74TF4MS.dt3OQKSwi1r8VjK0EPE7MwgNjHvYwYyKnJ.d2W3JaPEeq7xoEJVUXXkbDss; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=6rtwd.com; Expires=Sat, 05 Dec 2026 17:13:51 GMT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2oPxJdgKAcU85DBQgMZr37uTt2jG5PCDkdL1%2FADYJbRX2XMAyinuXQTPWhHRLfgkzSid9oXFcpWUyS2ljt2oXn%2B2Ncuy7u4U9qgUze9mwUA74WY7KRuH%2Bxq3moEcP7T2P1cE2%2BWjnMU%3D\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a654831d7a38dc41-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://6rtwd.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "48deb064c3f5a571000a00018891f060dba73ced525ba85e5e145659877f1dae",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://6rtwd.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\6rtwd\\6rtwd.com_20261205_234347\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

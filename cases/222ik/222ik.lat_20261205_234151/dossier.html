@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<title>Dossier 222ik.lat</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10pt; color: #1a202c; line-height: 1.45; }
+  h1 { font-size: 16pt; margin: 0 0 6px 0; border-bottom: 2px solid #1a202c; padding-bottom: 6px; }
+  h2 { font-size: 12pt; margin: 14px 0 6px 0; color: #0f172a; border-left: 4px solid #2563eb; padding-left: 8px; }
+  .meta, table { width: 100%; border-collapse: collapse; margin: 8px 0 12px 0; font-size: 9pt; }
+  th, td { border: 1px solid #cbd5e1; padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; font-weight: 600; }
+  pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
+  .page-break { break-before: page; page-break-before: always; }
+  .marker { font-size: 7pt; color: #64748b; float: right; }
+  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
+</style>
+</head>
+<body>
+  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000094 | Tim MEKARA</div>
+  <h1>Dossier Temuan: 222ik.lat</h1>
+  <table class="meta">
+    <tr><th style="width:24%">Submission ID</th><td>SUB-000094</td></tr>
+    <tr><th>Tim</th><td>MEKARA</td></tr>
+    <tr><th>Seed Domain</th><td><code>222ik.lat</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Waktu Temuan</th><td>2026-12-05T23:41:51+07:00</td></tr>
+    <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
+  </table>
+
+  <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
+  <p>Situs 222ik.lat teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:41:51+07:00.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+
+  <h2>Daftar Klaim Item</h2>
+  <table>
+    <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 8</td></tr></tbody>
+    <tfoot>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">6</th><th>Cap klaster: 6/20</th></tr>
+    </tfoot>
+  </table>
+
+  <div class="box">
+    <strong>Pernyataan Integritas:</strong> Seluruh bukti diambil langsung dari halaman publik apa adanya tanpa memodifikasi DOM atau memalsukan nomor tiket. Tidak ada data pribadi korban (NIK/HP/kredensial bocor) di luar informasi yang memang terpampang publik.
+  </div>
+
+  <div class="page-break"></div>
+  <h2>1. Blok Terstruktur (claims.json) <span class="marker">[SEC:CLAIMS]</span></h2>
+  <pre>{
+  &quot;submission_id&quot;: &quot;SUB-000094&quot;,
+  &quot;team&quot;: &quot;MEKARA&quot;,
+  &quot;seed_domain&quot;: &quot;222ik.lat&quot;,
+  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;found_at&quot;: &quot;2026-12-05T23:41:51+07:00&quot;,
+  &quot;claims&quot;: [
+    {
+      &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
+      &quot;evidence_page&quot;: 8
+    }
+  ],
+  &quot;cluster_claim&quot;: [],
+  &quot;tools_used&quot;: [
+    &quot;dnspython&quot;,
+    &quot;headless-chromium&quot;,
+    &quot;python-requests&quot;,
+    &quot;rdap.org&quot;
+  ],
+  &quot;ai_used&quot;: [
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+  ],
+  &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
+}</pre>
+
+  <div class="page-break"></div>
+  <h2>2. Bukti Situs Aktif & Infrastruktur <span class="marker">[SEC:ACTIVE]</span></h2>
+  <table>
+    <tr><th style="width:25%">URL Final & Status</th><td><code>https://222ik.lat/</code> (HTTP 200)</td></tr>
+    <tr><th>SHA-256 Body</th><td><code>e25072a9ca4e45525896daf88eed689c4d12b291029aec05094b24b29a3baf78</code></td></tr>
+    <tr><th>DNS A / NS</th><td>A: 104.21.11.196, 172.67.150.59<br/>NS: dina.ns.cloudflare.com., jeremy.ns.cloudflare.com.</td></tr>
+    <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
+    <tr><th>Favicon mmh3</th><td><code>-1323992605</code></td></tr>
+  </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/222ik/222ik.lat_20261205_234151/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://222ik.lat/ | Captured: 2026-12-05T23:41:51+07:00</p></div>
+  <pre>{
+  &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:41:55 GMT&quot;,
+  &quot;Content-Type&quot;: &quot;text/html&quot;,
+  &quot;Transfer-Encoding&quot;: &quot;chunked&quot;,
+  &quot;Connection&quot;: &quot;keep-alive&quot;,
+  &quot;Server&quot;: &quot;cloudflare&quot;,
+  &quot;last-modified&quot;: &quot;Thu, 03 Dec 2026 05:44:17 GMT&quot;,
+  &quot;vary&quot;: &quot;Accept-Encoding&quot;,
+  &quot;Report-To&quot;: &quot;{\&quot;group\&quot;:\&quot;cf-nel\&quot;,\&quot;max_age\&quot;:604800,\&quot;endpoints\&quot;:[{\&quot;url\&quot;:\&quot;https://a.nel.cloudflare.com/report/v4?s=J23GSrD3ExsTSaVGmHIgT48ENCoilWBlLXJX15TTuyoepIljEKSA%2BaE7JN9q23l5jV%2BLkEFMAfjkrsvlx23zjFR0KdKo9FI8E9gWqbIamLcg6W5O0hOA5SDqfHmvQBbUvutDHTK2hlw%3D\&quot;}]}&quot;,
+  &quot;x-frame-options&quot;: &quot;SAMEORIGIN&quot;,
+  &quot;x-content-type-options&quot;: &quot;nosniff&quot;,
+  &quot;x-xss-protection&quot;: &quot;1; mode=block&quot;,
+  &quot;x-permitted-cross-domain-policies&quot;: &quot;master-only&quot;,
+  &quot;referrer-policy&quot;: &quot;same-origin&quot;,
+  &quot;alt-svc&quot;: &quot;h3=\&quot;:443\&quot;; ma=86400&quot;,
+  &quot;Nel&quot;: &quot;{\&quot;report_to\&quot;:\&quot;cf-nel\&quot;,\&quot;success_fraction\&quot;:0.0,\&quot;max_age\&quot;:604800}&quot;,
+  &quot;cf-cache-status&quot;: &quot;DYNAMIC&quot;,
+  &quot;Content-Encoding&quot;: &quot;zstd&quot;,
+  &quot;CF-RAY&quot;: &quot;a654804c3987f890-SIN&quot;
+}</pre>
+
+  <div class="page-break"></div>
+  <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
+  <table>
+    <tr><th style="width:25%">Judul Halaman</th><td>222IK: Situs Gacor RTP Live Bantu Pilih Game Sebelum Mulai</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>gacor, rtp, slot</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>222IK: Situs Gacor RTP Live Bantu Pilih Game Sebelum Mulai â¦ 222IK Official â¦ Bandar Slot Resmi â¦ Situs Slot Online â¦ Agen Slot Terpercaya â¦ Situs Resmi â¦ Slot Gacor Hari Ini â¦ Link Login Resmi â¦ Slot Resmi 222IK â¦ Situs Online Terpercaya â¦ Situs Slot Gacor â¦ Situs Gacor Terpercaya â¦ 222IK Official â¦ 222IK Official â¦ Bandar Slot Resmi â¦ Situs Slot Online â¦ Agen Slot Terpercaya â¦ Agen Slot Terpercaya â¦ Slot Gacor Hari Ini â¦ Link Login Resmi â¦ Slot Resmi 222IK â¦ Situs Online Terpercaya â¦ Situs Slot Gacor â¦ Situs Gacor Terpercaya â¦ 222IK Official LO</td></tr>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <p><strong>TLS SAN:</strong> *.222ik.lat, 222ik.lat</p>
+  <p><strong>crt.sh:</strong> </p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://pintuhomebe.com/hbhot32702</p>
+  <table>
+    <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
+    <tbody><tr><td>222ik.lat</td><td></td><td>favicon mmh3: -1323992605 | TLS SAN: *.222ik.lat, 222ik.lat</td></tr></tbody>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
+  <table>
+    <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
+    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+  </table>
+  
+
+  <div class="page-break"></div>
+  <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <table>
+    <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
+    <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
+    
+    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://222ik.lat/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>APK / App Store</th><td>-</td></tr>
+    <tr><th>Klaim Legal</th><td>Badge/deklarasi batas usia 18+ terpampang di halaman publik; Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>7. Laporan Tindakan, Baseline Efek & Penutup <span class="marker">[SEC:ACTION]</span></h2>
+  <table>
+    <thead><tr><th>Jalur</th><th>Tujuan</th><th>Ref ID / Tiket</th><th>Status</th></tr></thead>
+    <tbody><tr><td colspan='4'>Belum ada tindakan/tiket abuse yang dicatat.</td></tr></tbody>
+  </table>
+  <p><strong>Baseline saat submit:</strong> DNS aktif, domain mengembalikan HTTP 200 saat pengambilan awal.</p>
+</body>
+</html>

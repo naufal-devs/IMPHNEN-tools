@@ -1,0 +1,51 @@
+{
+  "domain": "rr78922.com",
+  "etld1": "rr78922.com",
+  "source_url": "https://rr78922.com/?pid=2166950590&fromPage=AGENCY_ONE",
+  "checked_at": "2026-12-05T15:58:47+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "home": {
+    "requested_url": "https://rr78922.com/",
+    "final_url": "https://c9l3.cnjfw.com/?_ts=%3D%3DgMyUiNyUDNycTM2QjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "server": "cloudflare",
+      "x_powered_by": ""
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rr78922.com/",
+        "status": 302
+      },
+      {
+        "url": "https://c9l3.cnjfw.com/?_ts=%3D%3DgMyUiNyUDNycTM2QjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "favicon_mmh3": 884716454,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://c9l3.cnjfw.com/upload-buckets/s3/app-icon/6760590/17953407882478ec86a67-634b-414c-b3cb-f068aac8119b/RR789.png",
+      "candidate_links": []
+    }
+  },
+  "deposit_check": {
+    "status": 404,
+    "has_payment_cues": false,
+    "cues": []
+  }
+}

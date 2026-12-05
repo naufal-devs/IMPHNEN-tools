@@ -1,0 +1,14 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "fku478u4r.com",
+    "xr8804.com"
+  ],
+  "cluster_domain_details": {
+    "fku478u4r.com": "Seed aktif HTTP 200 | favicon mmh3: -1115815689",
+    "xr8804.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "seed_domain": "666i2k.com",
+  "found_at": "2026-12-05T23:43:22+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.76.182",
+      "172.67.198.105"
+    ],
+    "AAAA": [
+      "2606:4700:3031::ac43:c669",
+      "2606:4700:3033::6815:4cb6"
+    ],
+    "NS": [
+      "dara.ns.cloudflare.com.",
+      "walt.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "GoDaddy.com, LLC",
+    "abuse_email": "abuse@godaddy.com",
+    "created": "2026-03-21T16:24:45Z",
+    "updated": "2026-12-05T16:43:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/666i2k.com"
+  },
+  "tls_sans": [
+    "*.666i2k.com",
+    "666i2k.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://666i2k.com/",
+    "final_url": "https://666i2k.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:43:26 GMT",
+      "Content-Type": "text/html",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Last-Modified": "Fri, 04 Dec 2026 08:52:12 GMT",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Vary": "Accept-Encoding",
+      "set-cookie": "__cf_bm=fm0gKkKWawMyf.2viTU5RZDe_bFrdRDbEfOd4u7dxxM-1796489006.872226-1.0.1.1-rvJMhNHn3weq09mTlU1BTeoGMEs_qPCg_tnVGum14dytdlRBsnChWB14T14HIaHFsspiLbYkQLR.X9wVHaMjDBYk85DLakeiFS5J_cFZTKrYLKv23OKPq0i4GOIJOcc5; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=666i2k.com; Expires=Sat, 05 Dec 2026 17:13:26 GMT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nF%2FYh8BjrflDKu6V%2FFRLn85qW9keQChBL%2BK5ob%2BQjp%2Bzy4NS%2FidufT9caasraTkYysBnP%2FKTUE8k%2B8FjeXgmwA3UfJGnm9uShX9cXg9pQV46V%2BvfOpRBsBkDiDhQ1DzUnGwmJBSyL3lG\"}]}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a6548284e9864f81-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://666i2k.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "eaac173ff1a8c827d50fb08d08234e75859704dc8d5e27606a12f57cc7c135f9",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "",
+      "text_length": 0,
+      "text_excerpt": "",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [],
+      "favicon_url": "https://666i2k.com/favicon.ico",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\666i2k\\666i2k.com_20261205_234322\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

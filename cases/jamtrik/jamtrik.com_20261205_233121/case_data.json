@@ -1,0 +1,220 @@
+{
+  "seed_domain": "jamtrik.com",
+  "found_at": "2026-12-05T23:31:21+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.34.73",
+      "172.67.155.221"
+    ],
+    "AAAA": [
+      "2606:4700:3033::6815:2249",
+      "2606:4700:3033::ac43:9bdd"
+    ],
+    "NS": [
+      "darl.ns.cloudflare.com.",
+      "rosa.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2025-10-16T08:45:19Z",
+    "updated": "2026-12-05T16:31:13Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/jamtrik.com"
+  },
+  "tls_sans": [
+    "jamtrik.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://jamtrik.com/",
+    "final_url": "https://jamtrik.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:31:27 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "Pragma": "no-cache",
+      "Vary": "Accept-Encoding",
+      "Set-Cookie": "PHPSESSID=2538a547263d7f823f579009471f866f; path=/; secure; HttpOnly; SameSite=None",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ScVS1ZzFVaoIa0u4Oyonxmkey8BWmiwSZGG6lNZ25ANzEbM7Gzw9UvPQgL%2Fdd7gqnOkTmtQGhkfNjGoLVtoHhn0R0OJKZcS7wOa86C8sh1Puczm5tY%2FMNpD2aQGy3PecJg8C0RZ7f1fdRA%3D%3D\"}]}",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-cache-status": "DYNAMIC",
+      "Content-Encoding": "zstd",
+      "CF-RAY": "a65470eece575d17-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://jamtrik.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "74a9413be9992ad6962ac2cf4bc85c40e9b757c84c1e7212f1030ef9ca8a64c6",
+    "favicon_mmh3": -134277797,
+    "signals": {
+      "title": "Jamtoto - Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan",
+      "text_length": 7492,
+      "text_excerpt": "Jamtoto - Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan TOGEL KUPON PRAGMATIC PLAY PG SOFT JILI MEGAWIN PRIME SIGMA PopOK ATG Games ASKMESLOT SHADY LADY HABANERO SPADEGAMING NOLIMIT CITY FASTSPIN JOKER MICROGAMING 5G GAMES HACKSAW GAMING NEXTSPIN PLAYSTAR PLAYTECH ADVANT PLAY COSMOPLAY CQ9 WOW GAMING LIVE22 SBO SLOT PRAGMATIC PLAY EVOLUTION MICROGAMING PRETTY GAMING ION CASINO SEXY GAMING SA GAMING ALLBET PLAYTECH LIVE OPUS PLUS SBOBET CASINO SABA SBOBET CMD368 TFGAMING JILI SPADE GAMING FASTSPIN ASKMESLOT WS168 SV388 PRAGMATIC PLAY GEMINI JILI JOKER PRIME SIGMA ASKMESLOT MICRO GAMING HACKSAW GAMING PLAYTECH WOW GAMING BERANDA PROMOSI EVENT WHATSAPP LIVECHAT Selamat Datang pada situs JAMTOTO | Tempat bermain mahjong ways dan pragmatic andalan pemain indonesia Remember Me Masuk Daftar Sekarang GANTI PASSWORD ⚠️ Password Anda kurang aman! Harap ganti dengan password yang lebih kuat. Persyaratan Password: Minimal 6 karakter Mengandung minimal 1 huruf kecil (a-z), 1 huruf besar (A-Z), angka (0-9) Tidak boleh mengandung pola berurutan (123, abc, qwerty) Hindari password yang mudah ditebak Ganti Password DAFTAR Pilih Bank BCA Mandiri BNI BRI CIMB Danamon Permata BJB PANIN OCBC DKI SUMUT BSI NEO JAGO SeaBank DBS NOBU Jenius DANA OVO ShopeePay GOPAY LinkAja Sakuku AstraPay Lain-lain Daftar Close HOME TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE PROMOSI EVENT Desktop Wap Selamat Datang pada situs JAMTOTO | Tempat bermain mahjong ways dan pragmatic andalan pemain indonesia Masuk Daftar TENTANG KAMI BANTUAN PERATURAN INFORMASI BANK HUBUNGI KAMI KEBIJAKAN PRIVASI PERSETUJUAN COOKIES × ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.63 -0.5 -0.69 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.25 0.66 -0.25 -0.74 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 0 BET NOW Ipswich Town 0.00 0.38 0.00 -0.46 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.72 0.00 0.66 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB Bayer Leverkusen 0 : 0 BET NOW Borussia Monchengladbach 0.00 0.00 0.00 0.00 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 1 BET NOW Hull City 0.25 0.52 -0.25 -0.60 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.71 -1.75 -0.77 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -1 -0.76 1 0.70 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB SC Freiburg 0 : 0 BET NOW TSG Hoffenheim 0.00 0.00 0.00 0.00 Previous Next SG METRO 6023 5/12/2026 SYDNEY 4D 2731 5/12/2026 SYDNEY POOL 2461 5/12/2026 SYDNEY LOTTO 9727 5/12/2026 SINGAPORE 5635 5/12/2026 MALAYSIA 8223 5/12/2026 QATAR 0116 5/12/2026 HONGKONG 7353 5/12/2026 TOTO WUHAN 9778 5/12/2026 HK SIANG 4627 5/12/2026 TAIWAN 4992 5/12/2026 TOTOMACAU 1 4070 5/12/2026 TOTOMACAU 2 0974 5/12/2026 TOTOMACAU 3 1466 5/12/2026 TOTOMACAU 4 9912 5/12/2026 TOTOMACAU 5 0507 5/12/2026 TOTOMACAU 6 3694 5/12/2026 Togel Result SG METRO 6023 05-12-2026 7057 04-12-2026 8530 03-12-2026 7318 02-12-2026 2795 01-12-2026 5239 30-11-2026 8031 29-11-2026 9493 28-11-2026 SYDNEY 4D 2731 05-12-2026 3630 04-12-2026 8352 03-12-2026 1983 02-12-2026 0787 01-12-2026 7988 30-11-2026 5993 29-11-2026 8765 28-11-2026 SYDNEY POOL 2461 05-12-2026 6774 04-12-2026 8701 03-12-2026 2692 02-12-2026 8587 01-12-2026 8127 30-11-2026 5370 29-11-2026 6395 28-11-2026 SYDNEY LOTTO 9727 05-12-2026 0172 04-12-2026 6689 03-12-2026 5205 02-12-2026 7485 01-12-2026 7963 30-11-2026 8756 29-11-2026 6624 28-11-2026 SINGAPORE 5635 05-12-2026 7612 03-12-2026 5705 02-12-2026 6227 30-11-2026 7981 29-11-2026 1487 28-11-2026 1036 26-11-2026 8064 25-11-2026 MALAYSIA 8223 05-12-2026 6265 04-12-2026 0952 03-12-2026 8385 02-12-2026 9320 01-12-2026 1846 30-11-2026 0804 29-11-2026 5008 28-11-2026 QATAR 0116 05-12-2026 1492 04-12-2026 3485 03-12-2026 1654 02-12-2026 0349 01-12-2026 7214 30-11-2026 9441 29-11-2026 0989 28-11-2026 HONGKONG 7353 05-12-2026 1924 04-12-2026 0479 03-12-2026 8519 02-12-2026 4291 01-12-2026 5905 30-11-2026 0578 29-11-2026 4877 28-11-2026 TOTO WUHAN 9778 05-12-2026 5192 05-12-2026 7829 05-12-2026 6732 05-12-2026 1837 05-12-2026 9936 05-12-2026 5030 04-12-2026 3205 04-12-2026 HK SIANG 4627 05-12-2026 6443 04-12-2026 6364 03-12-2026 1241 02-12-2026 3711 01-12-2026 4166 30-11-2026 9772 29-11-2026 0753 28-11-2026 TAIWAN 4992 05-12-2026 7367 04-12-2026 2978 03-12-2026 6529 02-12-2026 9442 01-12-2026 5110 30-11-2026 0763 29-11-2026 4355 28-11-2026 TOTOMACAU 1 4070 05-12-2026 3875 04-12-2026 2307 03-12-2026 3657 02-12-2026 2596 01-12-2026 8088 30-11-2026 2263 29-11-2026 3008 28-11-2026 TOTOMACAU 2 0974 05-12-2026 5693 04-12-2026 3309 03-12-2026 4647 02-12-2026 3300 01-12-2026 7495 30-11-2026 6106 29-11-2026 1820 28-11-2026 TOTOMACAU 3 1466 05-12-2026 9970 04-12-2026 5324 03-12-2026 2048 02-12-2026 7117 01-12-2026 5125 30-11-2026 2320 29-11-2026 4555 28-11-2026 TOTOMACAU 4 9912 05-12-2026 9697 04-12-2026 9230 03-12-2026 1202 02-12-2026 4524 01-12-2026 0502 30-11-2026 3522 29-11-2026 4712 28-11-2026 TOTOMACAU 5 0507 05-12-2026 3594 04-12-2026 5942 03-12-2026 4572 02-12-2026 3728 01-12-2026 6438 30-11-2026 1099 29-11-2026 5670 28-11-2026 TOTOMACAU 6 3694 05-12-2026 6481 04-12-2026 5944 03-12-2026 4072 02-12-2026 1422 02-12-2026 4932 30-11-2026 1251 29-11-2026 8719 28-11-2026 ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.63 -0.5 -0.69 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.25 0.66 -0.25 -0.74 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 0 BET NOW Ipswich Town 0.00 0.38 0.00 -0.46 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.72 0.00 0.66 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB Bayer Leverkusen 0 : 0 BET NOW Borussia Monchengladbach 0.00 0.00 0.00 0.00 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 1 BET NOW Hull City 0.25 0.52 -0.25 -0.60 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.71 -1.75 -0.77 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -1 -0.76 1 0.70 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB SC Freiburg 0 : 0 BET NOW TSG Hoffenheim 0.00 0.00 0.00 0.00 Previous Next Bank Lokal BCA Mandiri BNI BRI CIMB Danamon Permata BJB PANIN OCBC DKI SUMUT BSI NEO JAGO SeaBank DBS NOBU E Money & Pulsa Jenius DANA OVO ShopeePay GOPAY LinkAja Sakuku AstraPay Lain-lain QRIS Telkomsel Axiata TENTANG KAMI | BANTUAN | PERATURAN | INFORMASI BANK | HUBUNGI KAMI | KEBIJAKAN PRIVASI | PERSETUJUAN COOKIES © 2015 - 2026 Copyright JAMTOTO. All Rights Reserved. MOBILE WAP LAPOR PUSAT MEMBER SERVICE JAMTOTO Chat with us , powered by LiveChat Kami menggunakan cookies untuk mengoptimalkan navigasi, fitur serta konten yang lebih Relevan. Untuk informasi lengkap tentang cookies silahkan lihat Persetujuan Cookies . Dengan menggunakan situs ini, Anda menyetujui penggunaan cookies serta data pribadi sesuai Kebijakan Privasi . ×",
+      "trackers": {
+        "google_analytics": [
+          "G-51YK1DR742"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": [
+          "1241402110274069",
+          "1360290322829479",
+          "1381963143171570",
+          "1726946128146757",
+          "2505888093136347",
+          "4366056493673974",
+          "591159893615347",
+          "600146982465375",
+          "605391588839157",
+          "630053389619702",
+          "657708053750947",
+          "721249217742226",
+          "787104196953790"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "bri",
+        "dana",
+        "deposit",
+        "gacor",
+        "gopay",
+        "habanero",
+        "mandiri",
+        "ovo",
+        "pg soft",
+        "pragmatic",
+        "qris",
+        "slot",
+        "togel"
+      ],
+      "favicon_url": "https://jamtrik.com/favicon.png",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://jamtrik.com/link-alternatif",
+      "final_url": "https://jamtrik.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:31:29 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Vary": "Accept-Encoding",
+        "Set-Cookie": "PHPSESSID=dd119d94e27464bae0c848797bd4921a; path=/; secure; HttpOnly; SameSite=None",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=z1o%2B8GdrAAaZR%2FAIv6e6xKMFwT3hKfYn%2F9J3cxpy7Ag%2FfFTDL4INtufpa9FOoK8gQLysknNBLdTmh26vxGwRl87ksCrId6qWZNBqw9kKKPPlCeOP1Zao4Zng5v2XDb1dRdN4QnPLbCzdYw%3D%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a65470fdce86f91c-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://jamtrik.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "f63ad925e97fa94a76bf5063a4c12f2c97bede8a3d68c9275e022978378d87c5",
+      "favicon_mmh3": -1324021202,
+      "signals": {
+        "title": "404 PAGE NOT FOUND",
+        "text_length": 157,
+        "text_excerpt": "404 PAGE NOT FOUND 404 PAGE NOT FOUND Halaman tidak ditemukan Halaman tidak ditemukan Silakan kembali ke Halaman Depan © 2015 Copyright. All Rights Reserved.",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://jamtrik.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://jamtrik.com/deposit",
+      "final_url": "https://jamtrik.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:31:31 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Server": "cloudflare",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Pragma": "no-cache",
+        "Vary": "Accept-Encoding",
+        "Set-Cookie": "PHPSESSID=f1b0a9376c43f4d2d5986cee8a3b09f8; path=/; secure; HttpOnly; SameSite=None",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tx6AcFd2znPVA8p3S%2F3hmga0NNyeGhe6u00QepRz4cTxo1HSPdzHM7DIrAPVXfNqjZLR6daszrFc095XNGBbki1Z1IMwxL%2BJAjPXg4WheihhkWxv2nGGn1e4r1nDXmgJ1qm1wxDuA14%2FHw%3D%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "cf-cache-status": "DYNAMIC",
+        "Content-Encoding": "zstd",
+        "CF-RAY": "a654710a3958fd0c-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://jamtrik.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "f63ad925e97fa94a76bf5063a4c12f2c97bede8a3d68c9275e022978378d87c5",
+      "favicon_mmh3": -1324021202,
+      "signals": {
+        "title": "404 PAGE NOT FOUND",
+        "text_length": 157,
+        "text_excerpt": "404 PAGE NOT FOUND 404 PAGE NOT FOUND Halaman tidak ditemukan Halaman tidak ditemukan Silakan kembali ke Halaman Depan © 2015 Copyright. All Rights Reserved.",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://jamtrik.com/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jamtrik\\jamtrik.com_20261205_233121\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "headless-chromium"
+  ]
+}

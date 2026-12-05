@@ -1,0 +1,37 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_ga_pixel",
+    "link_alternatif_dan_apk"
+  ],
+  "cluster_domains": [
+    "kingjr99indo.online",
+    "kjraja.com",
+    "kjrwin.vip",
+    "kingjr99win.com"
+  ],
+  "cluster_domain_details": {
+    "kingjr99indo.online": "Seed HTTP 200; GA G-BJ4W9JKRF3, Pixel 1150767556374746 & 1486547843082653; canonical https://kingjr99win.com; APK kingjr99.apk",
+    "kjraja.com": "HTTP 302 rotasi link alternatif; GA G-BJ4W9JKRF3, Pixel 1150767556374746 & 1486547843082653; canonical https://kingjr99win.com",
+    "kjrwin.vip": "HTTP 200 (jxoaz12345.kjrwin.vip); GA G-BJ4W9JKRF3, Pixel 1150767556374746 & 1486547843082653; APK kingjr99.apk",
+    "kingjr99win.com": "HTTP 200 & target rel=canonical seluruh klaster; GA G-BJ4W9JKRF3, Pixel 1150767556374746 & 1486547843082653; APK kingjr99.apk"
+  },
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://apk.spvbo.com/kingjr99.apk"
+  ],
+  "mirror_domains": [
+    "https://kingjr99indo.online/page/link-alternatif",
+    "https://kjraja.com/",
+    "https://jxoaz12345.kjrwin.vip/",
+    "https://kingjr99win.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://kjraja.com/ -> 302 -> https://jxoaz12345.kjrwin.vip/"
+  ],
+  "legal_claims": [
+    "Copyright 'Copyright © - KINGJR99. Seluruh hak cipta dilindungi' pada footer beranda",
+    "Tautan 'Lisensi' serta klaim 'KINGJR99 adalah situs judi online resmi terlengkap dan terpercaya' dan LiveChat dukungan tanpa identitas badan hukum maupun nomor lisensi regulator"
+  ],
+  "summary": "Situs kingjr99indo.online adalah portal judi daring bermerek KINGJR99 (slot, live casino, poker, sportsbook, togel, tembak ikan, sabung ayam) di balik Cloudflare CDN. Melalui Google Analytics G-BJ4W9JKRF3, dua Meta Pixel (1150767556374746 dan 1486547843082653), tag canonical ke kingjr99win.com, rantai redirect HTTP 302 kjraja.com -> jxoaz12345.kjrwin.vip, halaman /page/link-alternatif, serta distribusi APK kingjr99.apk, terverifikasi klaster aktif berisi 4 domain eTLD+1 berbeda."
+}

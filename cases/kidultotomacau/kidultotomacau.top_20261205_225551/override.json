@@ -1,0 +1,64 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_ua_gtm_bersama",
+    "amphtml_redirect_dan_apk"
+  ],
+  "cluster_domains": [
+    "kidultotomacau.top",
+    "kidultotomacautop.pages.dev",
+    "restosiomaybandung.online",
+    "tabelhokimaxwin.com",
+    "situsbandarterbaru.com",
+    "jepe77.lol",
+    "immortal-romance-slot.com",
+    "hentaitv.org",
+    "activercartesim.com",
+    "badbatchalert.com",
+    "drivingdirectionssingapore.com",
+    "eaynt.org",
+    "edubooksrent.com",
+    "greaterpitt.com",
+    "google-to-akartoto.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "kidultotomacau.top": "Seed aktif HTTP 200; UA-39467830-1, GTM-KL7BC3L, GTM-MVDRFFD; rel=amphtml kidultotomacautop.pages.dev; favicon mmh3: 418353100",
+    "kidultotomacautop.pages.dev": "HTTP 200 & target rel=amphtml seed; rel=canonical https://kidultotomacau.top/; memuat shortlink chill.ly/kayutogel & ln.run/tabel-macau",
+    "restosiomaybandung.online": "HTTP 200 portal KAYUTOGEL (kayubatuapung.restosiomaybandung.online); target 301 dari chill.ly/kayutogel; APK kayutogel_1_52.apk",
+    "tabelhokimaxwin.com": "HTTP 200 target langsung HTTP 301 dari ln.run/tabel-macau pada halaman AMP kidultotomacautop.pages.dev",
+    "situsbandarterbaru.com": "HTTP 200 (BBFSTOTO); berbagi UA-39467830-1 dan GTM-KL7BC3L identik",
+    "jepe77.lol": "HTTP 200 (JEPE77); berbagi UA-39467830-1 dan GTM-KL7BC3L identik",
+    "immortal-romance-slot.com": "HTTP 200 (WING4D); berbagi UA-39467830-1 dan GTM-KL7BC3L identik",
+    "hentaitv.org": "HTTP 200 (MINITOTO); berbagi UA-39467830-1 dan GTM-KL7BC3L identik",
+    "activercartesim.com": "HTTP 200; berbagi UA-39467830-1 dan GTM-KL7BC3L identik",
+    "badbatchalert.com": "HTTP 200; berbagi UA-39467830-1 dan GTM-KL7BC3L identik",
+    "drivingdirectionssingapore.com": "HTTP 200; berbagi UA-39467830-1, GTM-KL7BC3L, dan GTM-MVDRFFD identik",
+    "eaynt.org": "HTTP 200; berbagi UA-39467830-1, GTM-KL7BC3L, dan GTM-MVDRFFD identik",
+    "edubooksrent.com": "HTTP 200; berbagi UA-39467830-1, GTM-KL7BC3L, dan GTM-MVDRFFD identik",
+    "greaterpitt.com": "HTTP 200; berbagi UA-39467830-1, GTM-KL7BC3L, dan GTM-MVDRFFD identik",
+    "google-to-akartoto.pages.dev": "HTTP 200; berbagi UA-39467830-1 dan GTM-KL7BC3L identik"
+  },
+  "mirror_domains": [
+    "https://kidultotomacau.top/",
+    "https://kidultotomacautop.pages.dev/",
+    "https://kayubatuapung.restosiomaybandung.online/",
+    "https://tabelhokimaxwin.com/",
+    "https://situsbandarterbaru.com/",
+    "https://jepe77.lol/"
+  ],
+  "ads_redirect_hops": [
+    "https://chill.ly/kayutogel -> 301 -> https://kayubatuapung.restosiomaybandung.online/",
+    "https://ln.run/tabel-macau -> 301 -> https://tabelhokimaxwin.com/"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://chapp.stableconnects.com/kayutogel/kayutogel_1_52.apk"
+  ],
+  "legal_claims": [
+    "Klaim situs resmi Toto Macau 5D / Kayutogel dan Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi regulator"
+  ],
+  "judol_shot_url": "https://kayubatuapung.restosiomaybandung.online/",
+  "cluster_shot_url": "https://kidultotomacautop.pages.dev/",
+  "ads_shot_url": "https://situsbandarterbaru.com/",
+  "summary": "Situs kidultotomacau.top adalah portal togel & judi daring (Toto Macau 5D / jaringan KAYUTOGEL) di balik Cloudflare CDN yang memuat tag Analytics & GTM identik (UA-39467830-1, GTM-KL7BC3L, GTM-MVDRFFD) dengan jaringan >=15 domain judol. Halaman AMP resmi kidultotomacautop.pages.dev mengarahkan langsung via rantai HTTP 301 shortlink chill.ly/kayutogel ke portal aktif kayubatuapung.restosiomaybandung.online (yang mendistribusikan APK Android kayutogel_1_52.apk) serta ln.run/tabel-macau ke tabelhokimaxwin.com."
+}

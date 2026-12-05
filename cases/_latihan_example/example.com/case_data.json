@@ -1,0 +1,89 @@
+{
+  "seed_domain": "example.com",
+  "found_at": "2026-12-05T12:36:08+07:00",
+  "dns": {
+    "A": [
+      "104.20.23.154",
+      "172.66.147.243"
+    ],
+    "AAAA": [
+      "2606:4700:10::6814:179a",
+      "2606:4700:10::ac42:93f3"
+    ],
+    "NS": [
+      "elliott.ns.cloudflare.com.",
+      "hera.ns.cloudflare.com."
+    ],
+    "MX": [
+      "0 ."
+    ],
+    "TXT": [
+      "_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9",
+      "v=spf1 -all"
+    ]
+  },
+  "rdap": {
+    "registrar": null,
+    "abuse_email": null,
+    "created": null,
+    "updated": null,
+    "raw_url": "https://rdap.org/domain/example.com",
+    "error": "HTTP 403"
+  },
+  "tls_sans": [],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://example.com/",
+    "final_url": "https://example.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 05:36:26 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "Server": "cloudflare",
+      "last-modified": "Tue, 01 Dec 2026 17:44:20 GMT",
+      "allow": "GET, HEAD",
+      "Age": "8",
+      "cf-cache-status": "HIT",
+      "Content-Encoding": "br",
+      "CF-RAY": "a650b17458046be1-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://example.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "Example Domain",
+      "text_length": 171,
+      "text_excerpt": "Example Domain This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "keywords_found": [],
+      "favicon_url": "data:,",
+      "candidate_links": []
+    }
+  },
+  "extra_pages": {},
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\_latihan_example\\example.com\\screenshots\\home_framed.png"
+  },
+  "ai_analysis": null,
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "seed_domain": "kingjr99indo.online",
+  "found_at": "2026-12-06T00:26:38+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.31.179",
+      "172.67.178.241"
+    ],
+    "AAAA": [
+      "2606:4700:3031::ac43:b2f1",
+      "2606:4700:3034::6815:1fb3"
+    ],
+    "NS": [
+      "candy.ns.cloudflare.com.",
+      "henry.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2025-03-26T09:47:42.000Z",
+    "updated": "2026-12-05T09:10:33.962Z",
+    "raw_url": "https://rdap.radix.host/rdap/domain/kingjr99indo.online"
+  },
+  "tls_sans": [
+    "*.kingjr99indo.online",
+    "kingjr99indo.online"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://kingjr99indo.online/",
+    "final_url": "https://kingjr99indo.online/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 17:15:06 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "vary": "Accept-Encoding",
+      "cache-control": "public, s-maxage=86400",
+      "x-cacheable": "1",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "age": "0",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=UpqD%2Fl4TH2QoWnJIZP1EHPxX9FddxB40kcGm%2FuIACahMBVJftGecJxYIMtXhVpi%2F2V5tBV68gWLLSDbo1TyFX9ModYZTQKe6adqeokM2QWHN7i%2FOkhi3zbmogDeT%2BUkSb87qsiDEKf%2F5y4d0CmYT67Yf\"}]}",
+      "x-cache": "MISS",
+      "x-cache-hits": "0",
+      "set-cookie": "SRVNAME=226; path=/",
+      "cf-cache-status": "DYNAMIC",
+      "content-encoding": "zstd",
+      "Server": "cloudflare",
+      "CF-RAY": "a654b0e1df5398b3-SIN",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://kingjr99indo.online/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "1d2cfb14dc0fdb2a6917a8290957efb5e5bbfc0258a2f7d48ec4f48605e82704",
+    "favicon_mmh3": 1168035477,
+    "signals": {
+      "title": "KINGJR99 - Situs Permainan Game Online No. 1  Terbaik",
+      "text_length": 8250,
+      "text_excerpt": "KINGJR99 - Situs Permainan Game Online No. 1  Terbaik Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : KINGJR99 menghadirkan sistem DEPOSIT YANG SEMAKIN MUDAH\nDengan FITUR Terbaru, Deposit Via :\n- VIRTUAL ACCOUNT\n- E-WALLET\n- QRIS (SCAN BARCODE).\nLink Alternatif KINGJR99 :\n🌐 https://kjraja.com/\n🌐 https://pintu.cfd/lckjr JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : 22.00 - 00.00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE * noted : Kecuali saat maintenance rutin dari bank Senin - Minggu : OFFLINE JAM 23:00 WIB - 02:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 06:00 WIB Senin - Minggu : OFFLINE JAM 01:30 WIB - 03:30 WIB Senin - Minggu : OFFLINE JAM 23:00 WIB - 01:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 01:00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - sabtu : OFFLINE JAM 23:00 WIB - 03:00 WIB Minggu : OFFLINE JAM 23:00 WIB - 05:00 WIB Online Offline Gangguan Game Kami 800,953,583 06 Dec 2026 Rp.61.000.000 View Hot Match Sepakbola Basket E-Sport LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM PROMO SBO SPORT Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY Game Lainnya IDNLIVE Live Casino Slot Games Golden Ox Dragon Kingdom Eyes of Fire Wild Booster Joker King Temujin Treasures Fishin Reels Juicy Fruits Mysterious Egypt Congo Cash Eye Of The Storm Hot Fiesta Voodoo Magic Emerald King Rainbow Road Hot To Burn Hold And Spin The Hand Of Midas Big Bass Bonanza Jungle Gorilla The Dog House Megaways The Tiger Warrior Street Racer Fu Fu Fu Drago-Jewels of Fortune Pyramid King Money Money Money Starz Megawayz The Book of Tut Three Star Fortune Hot To Burn Dance Party Mysterious Super 7s Release the Kraken voucher88 MOBILE JADWAL BANK Video Tutorial link-alternatif RTP-Live-Slot-Gacor Lisensi KINGJR99 AGEN JUDI SLOT ONLINE TERPERCAYA DI INDONESIA KINGJR99 | KINGJR99 SLOT | KINGJR99 LIVE CASINO | KINGJR99 POKER | KINGJR99 SPORTSBOOK | KINGJR99 TOGEL | KINGJR99 BOLA | KINGJR99 ESPORT | KINGJR99 LINK ALTERNATIF | KINGJR99 adalah situs judi online resmi terlengkap dan terpercaya. Anda dapat menemukan semua permainan judi online di situs kami. Togel, Slot, Bola, Poker, Live Casino, dan E-Sports dapat anda temukan di situs KINGJR99. KINGJR99 menjamin 100% kerahasiaan, keamanan, dan privasi semua data dari member dan pemain tercinta di situs KINGJR99. Situs kami berdiri dan terbentuk di server dengan teknologi berkualitas tinggi yang tentunya akan membuat pengalaman bermain anda semakin berbeda dengan situs pasaran lain di kelasnya. Segera bergabung bersama kami untuk mendapatkan ID permainan Anda. KINGJR99 SITUS JUDI ONLINE TERPERCAYA DI ASIA Sebagai situs yang memang sudah terpercaya, kami mengutamakan salah satu bentuk kenyamanan bagi para player atau pemain tercinta kami. Member setia situs KINGJR99 tidak perlu ragu akan proses deposit dan withdrawal Anda. Kami memproses dana player dengan Aman dan dengan sistem teknologi terkini. Berapapun nominal kemenangan WD Anda, pasti akan 100% terbayar lunas ke rekening Anda. Situs KINGJR99 telah dipercaya jutaan member kami karena kredibilitas dan kejujuran kami dalam setiap membayar kemenangan player kami. KINGJR99 SITUS SLOT TERBAIK DAN TERLENGKAP Situs KINGJR99 juga terpredikat sebagai situs game casino online atau situs judi online terlengkap yang pernah ada di Indonesia. Kami memberikan dan menyediakan semua opsi permainan mulai dari jenis togel, slot, judi bola, live casino dan juga e-sport. Dengan menggunakan teknologi tercanggih dari beberapa provider ternama di Dunia seperti Pragmatic Play, Evolution Gaming, IDN Play, IDN Live, dan berbagai jenis provider judi online lainnya, kami harap Anda dapat selalu senang dan enjoy bermain di situs KINGJR99. KINGJR99 SITUS TOGEL ONLINE PASARAN TERLENGKAP Anda dapat menemukan pasaran togel terlengkap di situs KINGJR99 yang tidak pernah anda temukan di situs lainnya. Mulai dari pasaran togel singapura, togel sydney, togel toto macau, togel hongkong, togel jakarta, dan berbagai pasaran besar di seluruh dunia lainnya. Anda dapat mulai melakukan taruhan togel dengan minimal nominal Rp100 perak saja. Berapapun kemenangan Anda akan kami bayarkan dengan lunas hingga sampai ke rekening Anda. KINGJR99 SITUS SLOT GACOR GAMPANG MAXWIN Manfaatkan kemudahan akses permainan slot di situs KINGJR99 dengan jenis permainan slot terbaik dari provider slot ternama di dunia. Pragmatic Play dengan permainan terpopuler seperti misalnya Gates of Olympus, Sweet Bonanza, dan starlight princess. Kami prioritaskan kenyamanan bermain Anda yang tentu juga 100% privasi dan keamanan data pribadi anda terjaga dengan baik bersama situs KINGJR99. KINGJR99 SITUS JUDI LIVE CASINO TERLENGKAP KINGJR99 menghadirkan beberapa permainan live casino dengan kerjasama melalui beberapa provider judi online terbaik di dunia, misalnya pragmatic play, evolution gaming, sbobet casino, WM Casino, Sexy Gaming, eBet, PlayTech, dan berbagai macam jenis provider terbaik lainnya. Anda bisa melalukan betting mulai dari Rp 5rb rupiah saja untuk dapat mencoba bermain di situs KINGJR99. Cukup gunakan 1 ID saja untuk semua jenis permainan. Kingjr99 situs judi online terbaik dan terlengkap selalu menjaga bentuk pelayanan dan kualitas dari situs kami. Pastikan Anda selalu mengakses situs web resmi Kingjr99 yang dapat Anda cek di situs official Kingjr99. Anda dapat juga melakukan pencarian di Google untuk keyword Kingjr99 agar terhindar dari situs penipuan yang mengatasnamakan brand kami. Kingjr99 selalu memberikan informasi update terkait link alternatif yang dapat Anda gunakan untuk mengakses situs web kami. Copyright © - KINGJR99. Seluruh hak cipta dilindungi Login Anggota Username Kata Sandi Lupa Kata Sandi? Daftar Chat with us , powered by LiveChat",
+      "trackers": {
+        "google_analytics": [
+          "G-BJ4W9JKRF3"
+        ],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": [
+          "1150767556374746",
+          "1486547843082653"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://apk.spvbo.com/kingjr99.apk"
+      ],
+      "keywords_found": [
+        "dana",
+        "deposit",
+        "gacor",
+        "link alternatif",
+        "maxwin",
+        "pragmatic",
+        "qris",
+        "rtp",
+        "slot",
+        "togel",
+        "wd"
+      ],
+      "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/kingjr99/img/logo/favicon.webp?v=1.0",
+      "candidate_links": [
+        "https://kingjr99indo.online/page/link-alternatif",
+        "https://kingjr99indo.online/page/rtp-live-slot-gacor",
+        "https://kingjr99indo.online/register",
+        "https://kjraja.com/"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/page/link-alternatif": {
+      "requested_url": "https://kingjr99indo.online/page/link-alternatif",
+      "final_url": "https://kingjr99indo.online/page/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:10:54 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5uROD%2Bdg5tGLtIyiE4i6BDq%2B4d0GhADJRU88T5Kcr7SmVI3mr1wOqtM70TYxZhOVkcCq8JBZYprwE%2F9XcAissJloBqYKIQsSi16AkScpvGKYjNSfqrhK%2Bq%2F%2FQGtmo2qJXGwWrHMZsbSbruCFtPiClrwz\"}]}",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "set-cookie": "SRVNAME=221; path=/",
+        "cf-cache-status": "DYNAMIC",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a651eb9ead59dfc6-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://kingjr99indo.online/page/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "5c7282c754c068c01476bc266ab1d5a2cfeb73b88f7d55067cc66789b41bdfb8",
+      "favicon_mmh3": 1168035477,
+      "signals": {
+        "title": "KINGJR99 - Situs Permainan Game Online No. 1  Terbaik",
+        "text_length": 1649,
+        "text_excerpt": "KINGJR99 - Situs Permainan Game Online No. 1  Terbaik TENTANG KAMI video-website link-alternatif MOBILE MM mobile Tembak Ikan Mobile Live Number Mobile E-Sports Mobile Sport Mobile Live Casino Mobile Slots Mobile JADWAL BANK Info voucher88 Video Tutorial sponsors Cara Betting Bertanggung Jawab Kebijakan Phising Kalkulator Mix Parlay RTP-Live-Slot-Gacor LINK ALTERNATIF KINGJR99 Menyediakan Link Alternatif untuk anda. Apa itu Link alternatif? Link alternatif adalah link web KINGJR99 Resmi sebagai link alternatif atau pilihan bagi anda jika link utama www.KINGJR99.com tidak bisa di buka dikarenakan problem block dari provider koneksi internet seperti Nawala, Internet Positif menjadikan web link utama tidak dapat dibuka kembali dan anda tidak dapat membuka dan bermain KINGJR99. Link alternatif ini akan membantu anda untuk tetap bisa membuka KINGJR99 dengan link yang kami sediakan. Link alternatif haruslah link yang dapat dipercaya dan dipastikan RESMI milik KINGJR99, maka dari itu link alternatif yang tersedia disini adalah link Resmi yang benar dan tepat. Link yang tersebar selain dari yang tersedia disini harap diabaikan. Dibawah ini adalah link KINGJR99 yang Resmi : Berikut adalah link KINGJR99 yang bisa di akses dengan cepat, aman, dan anti blokir : 1. LINK ALTERNATIF KINGJR99 HARAP Diperhatikan! link lain yang tidak tertera di atas harap tidak diakses dan abaikan Link lain yang mengatasnamakan KINGJR99, kami tidak bertanggung jawab atas tindakan kecurangan dan penipuan didalamnya. Harap berhati-hati dengan penipuan. link alternatif RESMI KINGJR99 adalah yang tertera diatas. Terima kasih Chat with us , powered by LiveChat",
+        "trackers": {
+          "google_analytics": [
+            "G-BJ4W9JKRF3"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": [
+            "1150767556374746",
+            "1486547843082653"
+          ]
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [
+          "gacor",
+          "link alternatif",
+          "rtp",
+          "slot"
+        ],
+        "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/kingjr99/img/logo/favicon.webp",
+        "candidate_links": [
+          "https://kingjr99indo.online/page/link-alternatif",
+          "https://kingjr99indo.online/page/rtp-live-slot-gacor",
+          "https://nasirames-gameplay789789.promointeractive.xyz/jFyEuRq"
+        ]
+      }
+    },
+    "/page/rtp-live-slot-gacor": {
+      "requested_url": "https://kingjr99indo.online/page/rtp-live-slot-gacor",
+      "final_url": "https://kingjr99indo.online/page/rtp-live-slot-gacor",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:10:56 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Cmbci6Maor%2B5NlxMmLmaJxlBalD1CHQN1ToCLteOQAXT5I2MuRdXVx9h6Az16IZNQFLIZHIsgzMtu%2B%2FFMEyjCdwPqdjNCpwCRuQ%2FJzYA4ROow3FfuovcT4WrsRlZ4DYqNYSzAW8I0WCTMYqtYbAd6rW5\"}]}",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "set-cookie": "SRVNAME=64; path=/",
+        "cf-cache-status": "DYNAMIC",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a651ebaaddf3fe90-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://kingjr99indo.online/page/rtp-live-slot-gacor",
+          "status": 200
+        }
+      ],
+      "content_sha256": "70e276551783ef06cd869f554ed991eeb9ce7e3812eeb190c649a08c803198c4",
+      "favicon_mmh3": 1168035477,
+      "signals": {
+        "title": "KINGJR99 - Situs Permainan Game Online No. 1  Terbaik",
+        "text_length": 409,
+        "text_excerpt": "KINGJR99 - Situs Permainan Game Online No. 1  Terbaik TENTANG KAMI video-website link-alternatif MOBILE MM mobile Tembak Ikan Mobile Live Number Mobile E-Sports Mobile Sport Mobile Live Casino Mobile Slots Mobile JADWAL BANK Info voucher88 Video Tutorial sponsors Cara Betting Bertanggung Jawab Kebijakan Phising Kalkulator Mix Parlay RTP-Live-Slot-Gacor RTP-Live-Slot-Gacor Chat with us , powered by LiveChat",
+        "trackers": {
+          "google_analytics": [
+            "G-BJ4W9JKRF3"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": [
+            "1150767556374746",
+            "1486547843082653"
+          ]
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [
+          "gacor",
+          "rtp",
+          "slot"
+        ],
+        "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/kingjr99/img/logo/favicon.webp",
+        "candidate_links": [
+          "https://kingjr99indo.online/page/link-alternatif",
+          "https://kingjr99indo.online/page/rtp-live-slot-gacor"
+        ]
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://kingjr99indo.online/deposit",
+      "final_url": "https://kingjr99indo.online/home",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 09:10:58 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "vary": "Accept-Encoding",
+        "cache-control": "public, s-maxage=86400",
+        "x-cacheable": "1",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "age": "0",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=CozrtJBonOr3d26Z6v1y7N8yVOkxuHzfxY5Y%2BUGJLS7316RYWdcXmxIuXq7ok7dWAEqWDj5%2Bz%2FE5kz3Cjm5107av9fWuh4N6jTj0XpmQvXXfpBtF0BxBuwFeOTse5sMTJBtXaqcoig9cGVa9BFV7iByM\"}]}",
+        "x-cache": "MISS",
+        "x-cache-hits": "0",
+        "cf-cache-status": "DYNAMIC",
+        "content-encoding": "zstd",
+        "Server": "cloudflare",
+        "CF-RAY": "a651ebb37ebbfe21-SIN",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://kingjr99indo.online/deposit",
+          "status": 302
+        },
+        {
+          "url": "https://kingjr99indo.online/home",
+          "status": 200
+        }
+      ],
+      "content_sha256": "a5d6a1172ff537c2581b8f4c8ce66ba44bbbeb05ac035de605841269f925dd75",
+      "favicon_mmh3": 1168035477,
+      "signals": {
+        "title": "KINGJR99 - Situs Permainan Game Online No. 1  Terbaik",
+        "text_length": 11111,
+        "text_excerpt": "KINGJR99 - Situs Permainan Game Online No. 1  Terbaik Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : KINGJR99 menghadirkan sistem DEPOSIT YANG SEMAKIN MUDAH\nDengan FITUR Terbaru, Deposit Via :\n- VIRTUAL ACCOUNT\n- E-WALLET\n- QRIS (SCAN BARCODE).\nLink Alternatif KINGJR99 :\n🌐 https://kjraja.com/\n🌐 https://pintu.cfd/lckjr JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : 22.00 - 00.00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE * noted : Kecuali saat maintenance rutin dari bank Senin - Minggu : OFFLINE JAM 23:00 WIB - 02:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 06:00 WIB Senin - Minggu : OFFLINE JAM 01:30 WIB - 03:30 WIB Senin - Minggu : OFFLINE JAM 23:00 WIB - 01:00 WIB Senin - Minggu : OFFLINE JAM 22:00 WIB - 01:00 WIB Senin - Minggu : TIDAK ADA OFFLINE Senin - sabtu : OFFLINE JAM 23:00 WIB - 03:00 WIB Minggu : OFFLINE JAM 23:00 WIB - 05:00 WIB Online Offline Gangguan Game Kami 854,265,092 05 Dec 2026 Rp.66.000.000 View Hot Match Sepakbola Basket E-Sport INDONESIA SUPER LEAGU... 05/12, 7:00 PM Java United FC VS PSIM Yogyakarta FT.Handicap Home 0 -0.75 Away 0 0.75 Over/Under Di Atas 2.75 -1.21 Di Bawah 2.75 1.00 PLAY INDONESIA SUPER LEAGU... 05/12, 7:00 PM Garudayaksa FC VS Borneo FC Samarinda FT.Handicap Home 0 0.00 Away 0 0.00 Over/Under Di Atas 2.75 1.03 Di Bawah 2.75 -1.26 PLAY LIGA UTAMA INGGRIS 05/12, 7:30 PM Chelsea VS Liverpool FT.Handicap Home 0 0.50 Away 0 -0.50 Over/Under Di Atas 3.25 -1.25 Di Bawah 3.25 1.11 PLAY LA LIGA SPANYOL 05/12, 8:00 PM Racing Santander VS Deportivo La Coruna FT.Handicap Home 0 -0.25 Away 0 0.25 Over/Under Di Atas 3.00 1.07 Di Bawah 3.00 -1.20 PLAY LA LIGA SPANYOL 05/12, 8:15 PM Rayo Vallecano VS Levante FT.Handicap Home 0 -0.75 Away 0 0.75 Over/Under Di Atas 2.75 1.05 Di Bawah 2.75 -1.17 PLAY LIGA SERIE A ITALIA 05/12, 9:00 PM Monza VS Como FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 3.00 -1.04 Di Bawah 3.00 -1.06 PLAY BUNDESLIGA JERMAN 05/12, 9:30 PM RB Leipzig VS FSV Mainz 05 FT.Handicap Home 0 -1.00 Away 0 1.00 Over/Under Di Atas 3.75 -1.12 Di Bawah 3.75 1.01 PLAY BUNDESLIGA JERMAN 05/12, 9:30 PM Bayer Leverkusen VS Borussia Monchengladbach FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.25 1.03 Di Bawah 3.25 -1.14 PLAY LIGA UTAMA INGGRIS 05/12, 10:00 PM Aston Villa VS Crystal Palace FT.Handicap Home 0 -0.75 Away 0 0.75 Over/Under Di Atas 3.00 -1.20 Di Bawah 3.00 1.07 PLAY LIGA UTAMA INGGRIS 05/12, 10:00 PM Bournemouth AFC VS Hull City FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 -1.14 Di Bawah 3.00 1.03 PLAY LIGA UTAMA INGGRIS 05/12, 10:00 PM Manchester United VS Coventry City FT.Handicap Home 0 -1.00 Away 0 1.00 Over/Under Di Atas 3.25 -1.08 Di Bawah 3.25 -1.02 PLAY LIGUE 1 PRANCIS 05/12, 11:15 PM Lille VS Auxerre FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 2.50 1.02 Di Bawah 2.50 -1.13 PLAY LIGA SERIE A ITALIA 06/12, 12:00 AM Frosinone VS Inter Milan FT.Handicap Home 0 1.25 Away 0 -1.25 Over/Under Di Atas 4.00 -1.06 Di Bawah 4.00 -1.04 PLAY LIGA UTAMA INGGRIS 06/12, 12:30 AM Nottingham Forest VS Brighton & Hove Albion FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 2.50 -1.19 Di Bawah 2.50 1.06 PLAY LA LIGA SPANYOL 06/12, 12:30 AM Villarreal VS Real Sociedad FT.Handicap Home 0 -0.50 Away 0 0.50 Over/Under Di Atas 3.50 -1.08 Di Bawah 3.50 -1.02 PLAY LIGA SERIE A ITALIA 06/12, 2:45 AM Napoli VS Lecce FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 3.00 -1.01 Di Bawah 3.00 -1.09 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM Paris FC VS Le Mans FT.Handicap Home 0 -1.25 Away 0 1.25 Over/Under Di Atas 3.00 0.05 Di Bawah 3.00 -1.17 PLAY LIGUE 1 PRANCIS 06/12, 2:45 AM AS Monaco VS Angers FT.Handicap Home 0 -1.75 Away 0 1.75 Over/Under Di Atas 3.00 -1.02 Di Bawah 3.00 -1.08 PLAY LA LIGA SPANYOL 06/12, 3:00 AM PROMO SBO SPORT Barcelona VS Celta Vigo FT.Handicap Home 0 -2.25 Away 0 2.25 Over/Under Di Atas 3.75 -1.04 Di Bawah 3.75 -1.06 PLAY LIGA UTAMA INGGRIS 06/12, 3:00 AM Brentford VS Manchester City FT.Handicap Home 0 0.25 Away 0 -0.25 Over/Under Di Atas 3.00 1.05 Di Bawah 3.00 -1.17 PLAY NBA 06/12, 7:30 AM Detroit Pistons VS Boston Celtics FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 206.00 -1.04 Di Bawah 206.00 -1.16 PLAY NBA 06/12, 10:00 AM Portland Trail Blazers VS Memphis Grizzlies FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 226.50 -1.14 Di Bawah 226.50 -1.05 PLAY NBA 26/12, 12:00 AM New York Knicks VS San Antonio Spurs FT.Handicap Home 0 1.50 Away 0 -1.50 Over/Under Di Atas 228.50 -1.17 Di Bawah 228.50 -1.03 PLAY NBA 26/12, 3:00 AM Boston Celtics VS Miami Heat FT.Handicap Home 0 -5.50 Away 0 5.50 Over/Under Di Atas 230.50 -1.09 Di Bawah 230.50 -1.09 PLAY NBA 26/12, 5:00 AM LA Lakers VS Philadelphia 76ers FT.Handicap Home 0 -1.50 Away 0 1.50 Over/Under Di Atas 237.50 -1.04 Di Bawah 237.50 -1.16 PLAY NBA 26/12, 8:00 AM Minnesota Timberwolves VS Oklahoma City Thunder FT.Handicap Home 0 4.50 Away 0 -4.50 Over/Under Di Atas 233.50 -1.16 Di Bawah 233.50 -1.04 PLAY NBA 26/12, 10:30 AM Golden State Warriors VS Denver Nuggets FT.Handicap Home 0 2.50 Away 0 -2.50 Over/Under Di Atas 235.50 -1.14 Di Bawah 235.50 -1.05 PLAY PGL Major Singapore 05/12, 6:00 PM Aurora Gaming VS Team Falcons FT.Handicap Home 0 0.00 Away 0 0.00 Over/Under Di Atas 0.00 2.34 Di Bawah 0.00 1.56 PLAY PGL Major Singapore 05/12, 6:00 PM G2 Esports VS Team Spirit FT.Handicap Home 0 0.00 Away 0 0.00 Over/Under Di Atas 0.00 3.33 Di Bawah 0.00 1.32 PLAY ROG Journey Winter 05/12, 6:00 PM Fnatic VS Berlin International Gaming FT.Handicap Home 0 0.00 Away 0 0.00 Over/Under Di Atas 0.00 1.83 Di Bawah 0.00 1.89 PLAY DreamLeague 05/12, 6:00 PM Team OG VS Aurora FT.Handicap Home 0 0.00 Away 0 0.00 Over/Under Di Atas 0.00 2.31 Di Bawah 0.00 1.60 PLAY DreamLeague 05/12, 6:00 PM Liquid VS Legion FT.Handicap Home 0 0.00 Away 0 0.00 Over/Under Di Atas 0.00 1.08 Di Bawah 0.00 6.68 PLAY DreamLeague 05/12, 6:00 PM RISE VS HULIGANI FT.Handicap Home 0 0.00 Away 0 0.00 Over/Under Di Atas 0.00 1.55 Di Bawah 0.00 2.44 PLAY ROG Journey Winter 05/12, 9:00 PM SAW VS B8 FT.Handicap Home 0 0.00 Away 0 0.00 Over/Under Di Atas 0.00 2.66 Di Bawah 0.00 1.44 PLAY Game Lainnya IDNLIVE Live Casino Slot Games Golden Ox Dragon Kingdom Eyes of Fire Wild Booster Joker King Temujin Treasures Fishin Reels Juicy Fruits Mysterious Egypt Congo Cash Eye Of The Storm Hot Fiesta Voodoo Magic Emerald King Rainbow Road Hot To Burn Hold And Spin The Hand Of Midas Big Bass Bonanza Jungle Gorilla The Dog House Megaways The Tiger Warrior Street Racer Fu Fu Fu Drago-Jewels of Fortune Pyramid King Money Money Money Starz Megawayz The Book of Tut Three Star Fortune Hot To Burn Dance Party Mysterious Super 7s Release the Kraken voucher88 MOBILE JADWAL BANK Video Tutorial link-alternatif RTP-Live-Slot-Gacor Lisensi KINGJR99 AGEN JUDI SLOT ONLINE TERPERCAYA DI INDONESIA KINGJR99 | KINGJR99 SLOT | KINGJR99 LIVE CASINO | KINGJR99 POKER | KINGJR99 SPORTSBOOK | KINGJR99 TOGEL | KINGJR99 BOLA | KINGJR99 ESPORT | KINGJR99 LINK ALTERNATIF | KINGJR99 adalah situs judi online resmi terlengkap dan terpercaya. Anda dapat menemukan semua permainan judi online di situs kami. Togel, Slot, Bola, Poker, Live Casino, dan E-Sports dapat anda temukan di situs KINGJR99. KINGJR99 menjamin 100% kerahasiaan, keamanan, dan privasi semua data dari member dan pemain tercinta di situs KINGJR99. Situs kami berdiri dan terbentuk di server dengan teknologi berkualitas tinggi yang tentunya akan membuat pengalaman bermain anda semakin berbeda dengan situs pasaran lain di kelasnya. Segera bergabung bersama kami untuk mendapatkan ID permainan Anda. KINGJR99 SITUS JUDI ONLINE TERPERCAYA DI ASIA Sebagai situs yang memang sudah terpercaya, kami mengutamakan salah satu bentuk kenyamanan bagi para player atau pemain tercinta kami. Member setia situs KINGJR99 tidak perlu ragu akan proses deposit dan withdrawal Anda. Kami memproses dana player dengan Aman dan dengan sistem teknologi terkini. Berapapun nominal kemenangan WD Anda, pasti akan 100% terbayar lunas ke rekening Anda. Situs KINGJR99 telah dipercaya jutaan member kami karena kredibilitas dan kejujuran kami dalam setiap membayar kemenangan player kami. KINGJR99 SITUS SLOT TERBAIK DAN TERLENGKAP Situs KINGJR99 juga terpredikat sebagai situs game casino online atau situs judi online terlengkap yang pernah ada di Indonesia. Kami memberikan dan menyediakan semua opsi permainan mulai dari jenis togel, slot, judi bola, live casino dan juga e-sport. Dengan menggunakan teknologi tercanggih dari beberapa provider ternama di Dunia seperti Pragmatic Play, Evolution Gaming, IDN Play, IDN Live, dan berbagai jenis provider judi online lainnya, kami harap Anda dapat selalu senang dan enjoy bermain di situs KINGJR99. KINGJR99 SITUS TOGEL ONLINE PASARAN TERLENGKAP Anda dapat menemukan pasaran togel terlengkap di situs KINGJR99 yang tidak pernah anda temukan di situs lainnya. Mulai dari pasaran togel singapura, togel sydney, togel toto macau, togel hongkong, togel jakarta, dan berbagai pasaran besar di seluruh dunia lainnya. Anda dapat mulai melakukan taruhan togel dengan minimal nominal Rp100 perak saja. Berapapun kemenangan Anda akan kami bayarkan dengan lunas hingga sampai ke rekening Anda. KINGJR99 SITUS SLOT GACOR GAMPANG MAXWIN Manfaatkan kemudahan akses permainan slot di situs KINGJR99 dengan jenis permainan slot terbaik dari provider slot ternama di dunia. Pragmatic Play dengan permainan terpopuler seperti misalnya Gates of Olympus, Sweet Bonanza, dan starlight princess. Kami prioritaskan kenyamanan bermain Anda yang tentu juga 100% privasi dan keamanan data pribadi anda terjaga dengan baik bersama situs KINGJR99. KINGJR99 SITUS JUDI LIVE CASINO TERLENGKAP KINGJR99 menghadirkan beberapa permainan live casino dengan kerjasama melalui beberapa provider judi online terbaik di dunia, misalnya pragmatic play, evolution gaming, sbobet casino, WM Casino, Sexy Gaming, eBet, PlayTech, dan berbagai macam jenis provider terbaik lainnya. Anda bisa melalukan betting mulai dari Rp 5rb rupiah saja untuk dapat mencoba bermain di situs KINGJR99. Cukup gunakan 1 ID saja untuk semua jenis permainan. Kingjr99 situs judi online terbaik dan terlengkap selalu menjaga bentuk pelayanan dan kualitas dari situs kami. Pastikan Anda selalu mengakses situs web resmi Kingjr99 yang dapat Anda cek di situs official Kingjr99. Anda dapat juga melakukan pencarian di Google untuk keyword Kingjr99 agar terhindar dari situs penipuan yang mengatasnamakan brand kami. Kingjr99 selalu memberikan informasi update terkait link alternatif yang dapat Anda gunakan untuk mengakses situs web kami. Copyright © - KINGJR99. Seluruh hak cipta dilindungi Login Anggota Username Kata Sandi Lupa Kata Sandi? Daftar Chat with us , powered by LiveChat",
+        "trackers": {
+          "google_analytics": [
+            "G-BJ4W9JKRF3"
+          ],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": [
+            "1150767556374746",
+            "1486547843082653"
+          ]
+        },
+        "nmid_candidates": [],
+        "apk_urls": [
+          "https://apk.spvbo.com/kingjr99.apk"
+        ],
+        "keywords_found": [
+          "dana",
+          "deposit",
+          "gacor",
+          "link alternatif",
+          "maxwin",
+          "pragmatic",
+          "qris",
+          "rtp",
+          "slot",
+          "togel",
+          "wd"
+        ],
+        "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/kingjr99/img/logo/favicon.webp?v=1.0",
+        "candidate_links": [
+          "https://kingjr99indo.online/page/link-alternatif",
+          "https://kingjr99indo.online/page/rtp-live-slot-gacor",
+          "https://kingjr99indo.online/register",
+          "https://kjraja.com/"
+        ]
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\kingjr99indo\\kingjr99indo.online_20261205_161030\\screenshots\\home_framed.png",
+    "/page/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\kingjr99indo\\kingjr99indo.online_20261205_161030\\screenshots\\page_link-alternatif_framed.png",
+    "/page/rtp-live-slot-gacor": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\kingjr99indo\\kingjr99indo.online_20261205_161030\\screenshots\\page_rtp-live-slot-gacor_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\kingjr99indo\\kingjr99indo.online_20261205_161030\\screenshots\\deposit_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\kingjr99indo\\kingjr99indo.online_20261205_161030\\screenshots\\ads_redirect_mirror_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut dirinya 'situs judi online resmi terlengkap dan terpercaya' dan memuat istilah khas judi seperti slot, togel, live casino, sportsbook, deposit, withdrawal, serta RTP-Live-Slot-Gacor.\", \"verbatim_quotes\": [\"KINGJR99 adalah situs judi online resmi terlengkap dan terpercaya.\", \"KINGJR99 SITUS SLOT GACOR GAMPANG MAXWIN\", \"KINGJR99 menghadirkan sistem DEPOSIT YANG SEMAKIN MUDAH\", \"Berapapun nominal kemenangan WD Anda, pasti akan 100% terbayar lunas ke rekening Anda.\", \"Anda dapat mulai melakukan taruhan togel dengan minimal nominal Rp100 perak saja.\", \"Cukup gunakan 1 ID saja untuk semua jenis permainan.\", \"RTP-Live-Slot-Gacor\"], \"judol_elements\": {\"promo_keywords\": [\"gacor\", \"maxwin\", \"link alternatif\", \"slot\", \"togel\", \"pragmatic\", \"rtp\", \"deposit\", \"wd\"], \"rtp_mentions\": [\"RTP-Live-Slot-Gacor\"], \"togel_markets\": [\"togel singapura\", \"togel sydney\", \"togel toto macau\", \"togel hongkong\", \"togel jakarta\"], \"deposit_wd_cues\": [\"KINGJR99 menghadirkan sistem DEPOSIT YANG SEMAKIN MUDAH\", \"Deposit Via : - VIRTUAL ACCOUNT - E-WALLET - QRIS (SCAN BARCODE).\", \"Kami memproses dana player dengan Aman dan dengan sistem teknologi terkini.\", \"Berapapun nominal kemenangan WD Anda, pasti akan 100% terbayar lunas ke rekening Anda.\"]}, \"payment_instruments\": [{\"method\": \"VA\", \"detail\": \"VIRTUAL ACCOUNT\", \"account_name\": \"\", \"notes\": \"Tercantum sebagai metode Deposit Via\"}, {\"method\": \"E-wallet\", \"detail\": \"E-WALLET\", \"account_name\": \"\", \"notes\": \"Tercantum sebagai metode Deposit Via\"}, {\"method\": \"QRIS\", \"detail\": \"QRIS (SCAN BARCODE)\", \"account_name\": \"\", \"notes\": \"Tercantum sebagai metode Deposit Via\"}], \"legal_claims\": [\"KINGJR99 adalah situs judi online resmi terlengkap dan terpercaya.\", \"KINGJR99 menjamin 100% kerahasiaan, keamanan, dan privasi semua data dari member dan pemain tercinta di situs KINGJR99.\", \"Berapapun nominal kemenangan WD Anda, pasti akan 100% terbayar lunas ke rekening Anda.\", \"Situs KINGJR99 telah dipercaya jutaan member kami karena kredibilitas dan kejujuran kami dalam setiap membayar kemenangan player kami.\"], \"dossier_summary_id\": \"KINGJR99 (kingjr99indo.online) memposisikan diri sebagai situs judi online resmi dengan klaim menyediakan togel, slot, bola, poker, live casino, dan e-sports. Halaman mencantumkan metode deposit via virtual account, e-wallet, dan QRIS, serta menyebut link alternatif https://kjraja.com/ dan https://pintu.cfd/lckjr. Klaim utama mencakup pembayaran penuh kemenangan WD ke rekening pemain dan jaminan kerahasiaan data member. Tidak ada nomor rekening spesifik yang disebutkan pada teks ini.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut dirinya 'situs judi online resmi terlengkap dan terpercaya' dan memuat istilah khas judi seperti slot, togel, live casino, sportsbook, deposit, withdrawal, serta RTP-Live-Slot-Gacor.",
+      "verbatim_quotes": [
+        "KINGJR99 adalah situs judi online resmi terlengkap dan terpercaya.",
+        "KINGJR99 SITUS SLOT GACOR GAMPANG MAXWIN",
+        "KINGJR99 menghadirkan sistem DEPOSIT YANG SEMAKIN MUDAH",
+        "Berapapun nominal kemenangan WD Anda, pasti akan 100% terbayar lunas ke rekening Anda.",
+        "Anda dapat mulai melakukan taruhan togel dengan minimal nominal Rp100 perak saja.",
+        "Cukup gunakan 1 ID saja untuk semua jenis permainan.",
+        "RTP-Live-Slot-Gacor"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "gacor",
+          "maxwin",
+          "link alternatif",
+          "slot",
+          "togel",
+          "pragmatic",
+          "rtp",
+          "deposit",
+          "wd"
+        ],
+        "rtp_mentions": [
+          "RTP-Live-Slot-Gacor"
+        ],
+        "togel_markets": [
+          "togel singapura",
+          "togel sydney",
+          "togel toto macau",
+          "togel hongkong",
+          "togel jakarta"
+        ],
+        "deposit_wd_cues": [
+          "KINGJR99 menghadirkan sistem DEPOSIT YANG SEMAKIN MUDAH",
+          "Deposit Via : - VIRTUAL ACCOUNT - E-WALLET - QRIS (SCAN BARCODE).",
+          "Kami memproses dana player dengan Aman dan dengan sistem teknologi terkini.",
+          "Berapapun nominal kemenangan WD Anda, pasti akan 100% terbayar lunas ke rekening Anda."
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "VA",
+          "detail": "VIRTUAL ACCOUNT",
+          "account_name": "",
+          "notes": "Tercantum sebagai metode Deposit Via"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "E-WALLET",
+          "account_name": "",
+          "notes": "Tercantum sebagai metode Deposit Via"
+        },
+        {
+          "method": "QRIS",
+          "detail": "QRIS (SCAN BARCODE)",
+          "account_name": "",
+          "notes": "Tercantum sebagai metode Deposit Via"
+        }
+      ],
+      "legal_claims": [
+        "KINGJR99 adalah situs judi online resmi terlengkap dan terpercaya.",
+        "KINGJR99 menjamin 100% kerahasiaan, keamanan, dan privasi semua data dari member dan pemain tercinta di situs KINGJR99.",
+        "Berapapun nominal kemenangan WD Anda, pasti akan 100% terbayar lunas ke rekening Anda.",
+        "Situs KINGJR99 telah dipercaya jutaan member kami karena kredibilitas dan kejujuran kami dalam setiap membayar kemenangan player kami."
+      ],
+      "dossier_summary_id": "KINGJR99 (kingjr99indo.online) memposisikan diri sebagai situs judi online resmi dengan klaim menyediakan togel, slot, bola, poker, live casino, dan e-sports. Halaman mencantumkan metode deposit via virtual account, e-wallet, dan QRIS, serta menyebut link alternatif https://kjraja.com/ dan https://pintu.cfd/lckjr. Klaim utama mencakup pembayaran penuh kemenangan WD ke rekening pemain dan jaminan kerahasiaan data member. Tidak ada nomor rekening spesifik yang disebutkan pada teks ini."
+    },
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3202,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 4010
+    },
+    "timestamp": "2026-12-06T00:15:31+07:00"
+  },
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "signal_classes": [
+    "content_tracker_atau_favicon_apk",
+    "mirror_atau_klaster_terverifikasi"
+  ],
+  "cluster_domains": [
+    "wow99.quest",
+    "scratchinfortraction.com"
+  ],
+  "cluster_domain_details": {
+    "wow99.quest": "Seed aktif HTTP 200 | meta_pixel: 2840454615985117 | favicon mmh3: -1045509696",
+    "scratchinfortraction.com": "tracker meta_pixel:2840454615985117 == wow99.quest"
+  },
+  "legal_claims": [
+    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "seed_domain": "dadu4dtogel.com",
+  "found_at": "2026-12-06T01:30:50+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.21.35.249",
+      "172.67.181.195"
+    ],
+    "AAAA": [
+      "2606:4700:3034::ac43:b5c3",
+      "2606:4700:3035::6815:23f9"
+    ],
+    "NS": [
+      "andy.ns.cloudflare.com.",
+      "collins.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-10-11T18:44:08Z",
+    "updated": "2026-12-05T16:13:43Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/dadu4dtogel.com"
+  },
+  "tls_sans": [
+    "*.dadu4dtogel.com",
+    "dadu4dtogel.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://dadu4dtogel.com/",
+    "final_url": "https://dadu4dtogel.com/",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 16:14:05 GMT",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a654577d4c8aa8ee-SIN",
+      "CF-Cache-Status": "DYNAMIC",
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+      "Server": "cloudflare",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wyEOtHtjvgB3Bg3qgQU2G6DRf0ok4zCpbxlExYUjOwXX%2FAJrtXgmaRllmojHVT8Z3XWEO3%2BaItUlmCPhdgAbhNYu09AFz6wbTCD2vnWL%2Ba%2BCb98ZiB2ii86UzAgsJrn2DA%2BjNxSX%2BtpnRZQeTu3Q69U%3D\"}]}",
+      "Vary": "Accept-Encoding",
+      "Pragma": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Set-Cookie": "PHPSESSID=12e1629e7e09b66dc261619694f9804d; path=/; secure; HttpOnly; SameSite=None, __cf_bm=EYXezIrjQAwCHPFN15TfHQFf7G1Ij16.qp7d.rqHw8c-1796487244.3651872-1.0.1.1-U9XriDFAqk6Msj_6CsHISUhUvjbPcqYUcHB_Iz8S1Mk2NKqk6cvRy.I.wC_uxtr26c5enwboFMG65a8MY5p7hNdtpKhcTloYaP7hlaFtWedzJ60JnfV5asld4MEtU8KE; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=dadu4dtogel.com; Expires=Sat, 05 Dec 2026 16:44:05 GMT",
+      "Content-Encoding": "zstd",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://dadu4dtogel.com/",
+        "status": 200
+      }
+    ],
+    "content_sha256": "906187b99bb8f8c259ef07d0726406dda5f7e797be31337c7db2e235cc0b382a",
+    "favicon_mmh3": null,
+    "signals": {
+      "title": "Dadu4d Situs Utama Togel Toto Macau 4D Dengan Rincian Data Keluaran Angka",
+      "text_length": 7709,
+      "text_excerpt": "Dadu4d Situs Utama Togel Toto Macau 4D Dengan Rincian Data Keluaran Angka TOGEL KUPON PRAGMATIC PLAY PG SOFT JILI MEGAWIN PRIME SIGMA PopOK ATG Games ASKMESLOT SHADY LADY HABANERO SPADEGAMING NOLIMIT CITY FASTSPIN JOKER MICROGAMING 5G GAMES HACKSAW GAMING NEXTSPIN PLAYSTAR PLAYTECH ADVANT PLAY COSMOPLAY CQ9 WOW GAMING LIVE22 SBO SLOT PRAGMATIC PLAY EVOLUTION MICROGAMING PRETTY GAMING ION CASINO SEXY GAMING SA GAMING ALLBET PLAYTECH LIVE OPUS PLUS SBOBET CASINO SABA SBOBET CMD368 TFGAMING JILI SPADE GAMING FASTSPIN ASKMESLOT WS168 SV388 PRAGMATIC PLAY GEMINI JILI JOKER PRIME SIGMA ASKMESLOT MICRO GAMING HACKSAW GAMING PLAYTECH WOW GAMING BERANDA PROMOSI EVENT TELEGRAM LIVECHAT SELAMAT DATANG DI SITUS DADU4D. KAMI PERCAYA BOSKU AKAN MENDAPATKAN KEMENANGAN BESAR DALAM PERMAINAN ANDA. KAMI AKAN MELAYANI, DAN MEMBANTU ANDA DI SITUS KAMI DENGAN SENANG HATI YA BOSKU. Remember Me Masuk Daftar Sekarang Main di Telegram GANTI PASSWORD ⚠️ Password Anda kurang aman! Harap ganti dengan password yang lebih kuat. Persyaratan Password: Minimal 6 karakter Mengandung minimal 1 huruf kecil (a-z), 1 huruf besar (A-Z), angka (0-9) Tidak boleh mengandung pola berurutan (123, abc, qwerty) Hindari password yang mudah ditebak Ganti Password DAFTAR Pilih Bank BCA Mandiri BNI BRI CIMB Danamon Permata BJB PANIN OCBC DKI SUMUT BSI NEO JAGO SeaBank NOBU Maybank Mestika Sinarmas Mega Jenius DANA OVO GOPAY LinkAja BluBCA Superbank Allobank SAQU Lain-lain Daftar Close HOME TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE PROMOSI EVENT Desktop Wap SELAMAT DATANG DI SITUS DADU4D. KAMI PERCAYA BOSKU AKAN MENDAPATKAN KEMENANGAN BESAR DALAM PERMAINAN ANDA. KAMI AKAN MELAYANI, DAN MEMBANTU ANDA DI SITUS KAMI DENGAN SENANG HATI YA BOSKU. Masuk Daftar TENTANG KAMI BANTUAN PERATURAN INFORMASI BANK HUBUNGI KAMI KEBIJAKAN PRIVASI PERSETUJUAN COOKIES × ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.65 -0.5 -0.71 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.25 0.49 -0.25 -0.57 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 0 BET NOW Ipswich Town 0.00 0.32 0.00 -0.40 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.72 0.00 0.66 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB Bayer Leverkusen 1 : 1 BET NOW Borussia Monchengladbach 0.00 0.32 0.00 -0.40 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 1 BET NOW Hull City 0.5 0.53 -0.5 -0.61 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.71 -1.75 -0.77 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB SC Freiburg 1 : 1 BET NOW TSG Hoffenheim 0.00 0.74 0.00 -0.82 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -0.75 -0.67 0.75 0.61 Previous Next HK SIANG 4627 5/12/2026 SYDNEY LOTTO 9727 5/12/2026 HAIPHONG 1389 5/12/2026 SINGAPORE 5635 5/12/2026 MALAYSIA 8223 5/12/2026 JINAN 5363 5/12/2026 QATAR 0116 5/12/2026 BOGOR 0384 5/12/2026 HONGKONG LOTTO 6407 4/12/2026 TOTO WUHAN 9778 5/12/2026 TOTO MACAU0000 4070 5/12/2026 TOTOMACAU1300 0974 5/12/2026 TOTOMACAU1600 1466 5/12/2026 TOTOMACAU1900 9912 5/12/2026 TOTOMACAU2200 0507 5/12/2026 TOTOMACAU2300 3694 5/12/2026 Togel Result HK SIANG 4627 05-12-2026 6443 04-12-2026 6364 03-12-2026 1241 02-12-2026 3711 01-12-2026 4166 30-11-2026 9772 29-11-2026 0753 28-11-2026 SYDNEY LOTTO 9727 05-12-2026 0172 04-12-2026 6689 03-12-2026 5205 02-12-2026 7485 01-12-2026 7963 30-11-2026 8756 29-11-2026 6624 28-11-2026 HAIPHONG 1389 05-12-2026 4348 04-12-2026 0559 03-12-2026 3831 02-12-2026 5324 01-12-2026 3338 30-11-2026 5884 29-11-2026 3785 28-11-2026 SINGAPORE 5635 05-12-2026 7612 03-12-2026 5705 02-12-2026 6227 30-11-2026 7981 29-11-2026 1487 28-11-2026 1036 26-11-2026 8064 25-11-2026 MALAYSIA 8223 05-12-2026 6265 04-12-2026 0952 03-12-2026 8385 02-12-2026 9320 01-12-2026 1846 30-11-2026 0804 29-11-2026 5008 28-11-2026 JINAN 5363 05-12-2026 4053 04-12-2026 7394 03-12-2026 7994 02-12-2026 8785 01-12-2026 5339 30-11-2026 7245 29-11-2026 8595 28-11-2026 QATAR 0116 05-12-2026 1492 04-12-2026 3485 03-12-2026 1654 02-12-2026 0349 01-12-2026 7214 30-11-2026 9441 29-11-2026 0989 28-11-2026 BOGOR 0384 05-12-2026 7882 04-12-2026 2693 03-12-2026 4544 02-12-2026 3538 01-12-2026 6199 30-11-2026 9314 29-11-2026 1235 28-11-2026 HONGKONG LOTTO 6407 04-12-2026 3846 03-12-2026 4575 02-12-2026 0482 01-12-2026 6802 30-11-2026 6198 29-11-2026 5924 28-11-2026 2736 27-11-2026 TOTO WUHAN 9778 05-12-2026 5192 05-12-2026 7829 05-12-2026 6732 05-12-2026 1837 05-12-2026 9936 05-12-2026 5030 04-12-2026 3205 04-12-2026 TOTO MACAU0000 4070 05-12-2026 3875 04-12-2026 2307 03-12-2026 3657 02-12-2026 2596 01-12-2026 8088 30-11-2026 2263 29-11-2026 3008 28-11-2026 TOTOMACAU1300 0974 05-12-2026 5693 04-12-2026 3309 03-12-2026 4647 02-12-2026 3300 01-12-2026 7495 30-11-2026 6106 29-11-2026 1820 28-11-2026 TOTOMACAU1600 1466 05-12-2026 9970 04-12-2026 5324 03-12-2026 2048 02-12-2026 7117 01-12-2026 5125 30-11-2026 2320 29-11-2026 4555 28-11-2026 TOTOMACAU1900 9912 05-12-2026 9697 04-12-2026 9230 03-12-2026 1202 02-12-2026 4524 01-12-2026 0502 30-11-2026 3522 29-11-2026 4712 28-11-2026 TOTOMACAU2200 0507 05-12-2026 3594 04-12-2026 5942 03-12-2026 4572 02-12-2026 3728 01-12-2026 6438 30-11-2026 1099 29-11-2026 5670 28-11-2026 TOTOMACAU2300 3694 05-12-2026 6481 04-12-2026 5944 03-12-2026 4072 02-12-2026 1422 01-12-2026 4932 30-11-2026 1251 29-11-2026 8719 28-11-2026 ENGLISH PREMIER LEAGUE December 5, 2026 — 23:35 WIB Manchester United 0 : 0 BET NOW Coventry City 0.5 0.65 -0.5 -0.71 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Aston Villa 0 : 3 BET NOW Crystal Palace 0.25 0.49 -0.25 -0.57 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Leeds United 1 : 0 BET NOW Ipswich Town 0.00 0.32 0.00 -0.40 ENGLISH PREMIER LEAGUE December 6, 2026 — 00:30 WIB Nottingham Forest 0 : 0 BET NOW Brighton & Hove Albion 0.00 -0.72 0.00 0.66 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB Bayer Leverkusen 1 : 1 BET NOW Borussia Monchengladbach 0.00 0.32 0.00 -0.40 ENGLISH PREMIER LEAGUE December 5, 2026 — 22:00 WIB Bournemouth AFC 0 : 1 BET NOW Hull City 0.5 0.53 -0.5 -0.61 ENGLISH PREMIER LEAGUE December 6, 2026 — 03:00 WIB Brentford 0 : 0 BET NOW Manchester City 0.00 -0.65 0.00 0.59 SPAIN LA LIGA December 6, 2026 — 03:00 WIB Barcelona 0 : 0 BET NOW Celta Vigo 1.75 0.71 -1.75 -0.77 GERMANY BUNDESLIGA December 5, 2026 — 21:30 WIB SC Freiburg 1 : 1 BET NOW TSG Hoffenheim 0.00 0.74 0.00 -0.82 ITALY SERIE A December 6, 2026 — 00:00 WIB Frosinone 0 : 0 BET NOW Inter Milan -0.75 -0.67 0.75 0.61 Previous Next TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang Bank Lokal BCA Mandiri BNI BRI CIMB Danamon Permata BJB PANIN OCBC DKI SUMUT BSI NEO JAGO SeaBank NOBU Maybank Mestika Sinarmas Mega BluBCA Superbank Allobank SAQU E Money & Pulsa Jenius DANA OVO GOPAY LinkAja Lain-lain AntarBank Telkomsel Axiata Crypto Currency USDT TENTANG KAMI | BANTUAN | PERATURAN | INFORMASI BANK | HUBUNGI KAMI | KEBIJAKAN PRIVASI | PERSETUJUAN COOKIES © 2015 - 2026 Copyright DADU4D. All Rights Reserved. MOBILE WAP LAPOR PUSAT MEMBER SERVICE Chat with us , powered by LiveChat Kami menggunakan cookies untuk mengoptimalkan navigasi, fitur serta konten yang lebih Relevan. Untuk informasi lengkap tentang cookies silahkan lihat Persetujuan Cookies . Dengan menggunakan situs ini, Anda menyetujui penggunaan cookies serta data pribadi sesuai Kebijakan Privasi . ×",
+      "trackers": {
+        "google_tag_manager": [
+          "GTM-MXJ2SC2J"
+        ],
+        "meta_pixel": [
+          "1521241976769266"
+        ]
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://solusidadu4d.com/downloads/app/Dadu4D.apk"
+      ],
+      "keywords_found": [
+        "bca",
+        "bni",
+        "bri",
+        "dana",
+        "deposit",
+        "gopay",
+        "habanero",
+        "mandiri",
+        "ovo",
+        "pg soft",
+        "pragmatic",
+        "slot",
+        "togel",
+        "withdraw"
+      ],
+      "favicon_url": "https://dadu4dtogel.com/favicon.png",
+      "candidate_links": [
+        "https://link.dadu4dresmi.com/",
+        "https://dadu4drtp.com/",
+        "https://dadu4d.org/",
+        "https://kliksafe.org/dadu4d",
+        "https://solusidadu4d.com/downloads/app/Dadu4D.apk",
+        "https://rtp-dadu4d54.lol/",
+        "https://rtp-dadu4d56.lol/"
+      ],
+      "canonical": "https://dadu4dtogel.com/"
+    }
+  },
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://dadu4dtogel.com/link-alternatif",
+      "final_url": "https://dadu4dtogel.com/link-alternatif",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:14:07 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a654578aac8640c2-SIN",
+        "CF-Cache-Status": "DYNAMIC",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Server": "cloudflare",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=dtR1kaIy1l%2BpYkw8%2Bfd33bNef02DyUyRhcjnYOIGdBuLn7jx%2BaFX3FjnlD1Vf91uo5PtJu0Wjy00aWmBRzvdz6TWmsQhCPN%2FotTMJA4yCpq3JaMjhwFcH6UP6nEFzZBNz7hJMF%2BZ23y%2BmmZB0ni69xs%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "Pragma": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "PHPSESSID=eb73d40c0d0983c2f7db23dfbc6dddb8; path=/; secure; HttpOnly; SameSite=None, __cf_bm=qZGqENVsDAREVGzS8OPv_vz5hwYMwHZHnkCcxqTqZh0-1796487246.5140193-1.0.1.1-7gms8K_GWhOTDFMW2bt2E8k6Hm5FHzM5N2d0RSoDPb.bRUkgODrEpqa5nZoeAkjIGO1XvZPU1DtgUSj1CEWml_kO4itpSYIfrfc1TLTBwkwmbEXOijJahdHOyGN.JPRq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=dadu4dtogel.com; Expires=Sat, 05 Dec 2026 16:44:07 GMT",
+        "Content-Encoding": "zstd",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://dadu4dtogel.com/link-alternatif",
+          "status": 200
+        }
+      ],
+      "content_sha256": "2c17b1f553a917fcc3497155eb71a1d2c9fa9d27a0a74f074306f86417ed2f9c",
+      "favicon_mmh3": 73925934,
+      "signals": {
+        "title": "404 PAGE NOT FOUND",
+        "text_length": 157,
+        "text_excerpt": "404 PAGE NOT FOUND 404 PAGE NOT FOUND Halaman tidak ditemukan Halaman tidak ditemukan Silakan kembali ke Halaman Depan © 2015 Copyright. All Rights Reserved.",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://dadu4dtogel.com/favicon.ico",
+        "candidate_links": []
+      }
+    },
+    "/deposit": {
+      "requested_url": "https://dadu4dtogel.com/deposit",
+      "final_url": "https://dadu4dtogel.com/deposit",
+      "status_code": 200,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 16:14:08 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "CF-Ray": "a65457983a0b409a-SIN",
+        "CF-Cache-Status": "DYNAMIC",
+        "Cache-Control": "no-store, no-cache, must-revalidate",
+        "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "Server": "cloudflare",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Z5UF%2B%2BIrHnUJJ%2FXnhPyTLaZeqHcCL9cMk1n6y68DKjQb5A4xwPBjMFkcojM9vsmjP1AEQOlummj9RALmytKSNqAIH5wW%2FnYBJm1Wv%2F6wM5s1sxSEF5EwGBGyzw292lRJ%2FJebtyPoIxyQyC4%2Fv196wE0%3D\"}]}",
+        "Vary": "Accept-Encoding",
+        "Pragma": "no-cache",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Set-Cookie": "PHPSESSID=5d85763ddffbf7ac37d4aa80c00a3265; path=/; secure; HttpOnly; SameSite=None, __cf_bm=yYUvxtRhKPn87g.9_S1cH4eFR_WUqkT30IUg3B39.EA-1796487248.6779683-1.0.1.1-_EKYpEGxA1F6YcqHVQDqfF5jBo6N5pod4MCjPa1KBnQLo_zsh67r525pP.KtLDD.o51UrTksec8eaEu3Qn8STdgolugL01eln.9RWcrhPOBT8ETq3UfVEVr3IfeDyuTv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=dadu4dtogel.com; Expires=Sat, 05 Dec 2026 16:44:08 GMT",
+        "Content-Encoding": "zstd",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://dadu4dtogel.com/deposit",
+          "status": 200
+        }
+      ],
+      "content_sha256": "2c17b1f553a917fcc3497155eb71a1d2c9fa9d27a0a74f074306f86417ed2f9c",
+      "favicon_mmh3": 73925934,
+      "signals": {
+        "title": "404 PAGE NOT FOUND",
+        "text_length": 157,
+        "text_excerpt": "404 PAGE NOT FOUND 404 PAGE NOT FOUND Halaman tidak ditemukan Halaman tidak ditemukan Silakan kembali ke Halaman Depan © 2015 Copyright. All Rights Reserved.",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://dadu4dtogel.com/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\dadu4dtogel\\dadu4dtogel.com_20261205_231359\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\dadu4dtogel\\dadu4dtogel.com_20261205_231359\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\dadu4dtogel\\dadu4dtogel.com_20261205_231359\\screenshots\\link_alternatif_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\dadu4dtogel\\dadu4dtogel.com_20261205_231359\\screenshots\\deposit_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\dadu4dtogel\\dadu4dtogel.com_20261205_231359\\screenshots\\ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks memuat kata 'togel' dan 'slot' berulang, judul 'Dadu4d Situs Utama Togel Toto Macau 4D', daftar pasar togel dengan data keluaran angka, serta menu 'DEPOSIT WITHDRAW' dan 'BET NOW'.\", \"verbatim_quotes\": [\"Dadu4d Situs Utama Togel Toto Macau 4D Dengan Rincian Data Keluaran Angka\", \"SELAMAT DATANG DI SITUS DADU4D. KAMI PERCAYA BOSKU AKAN MENDAPATKAN KEMENANGAN BESAR DALAM PERMAINAN ANDA.\", \"HOME TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE\", \"TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang\", \"© 2015 - 2026 Copyright DADU4D. All Rights Reserved.\"], \"judol_elements\": {\"promo_keywords\": [\"PROMOSI\", \"EVENT\", \"BET NOW\", \"Mainkan Sekarang\", \"Daftar Sekarang\"], \"rtp_mentions\": [], \"togel_markets\": [\"HK SIANG\", \"SYDNEY LOTTO\", \"HAIPHONG\", \"SINGAPORE\", \"MALAYSIA\", \"JINAN\", \"QATAR\", \"BOGOR\", \"HONGKONG LOTTO\", \"TOTO WUHAN\", \"TOTO MACAU0000\", \"TOTOMACAU1300\", \"TOTOMACAU1600\", \"TOTOMACAU1900\", \"TOTOMACAU2200\", \"TOTOMACAU2300\"], \"deposit_wd_cues\": [\"Deposit Withdraw\", \"Pilih Bank\", \"E Money & Pulsa\", \"Crypto Currency USDT\", \"AntarBank\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BJB, PANIN, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, NOBU, Maybank, Mestika, Sinarmas, Mega, Jenius, BluBCA, Superbank, Allobank, SAQU, Lain-lain\", \"account_name\": \"\", \"notes\": \"Daftar bank pada form 'Pilih Bank' dan bagian 'Bank Lokal'\"}, {\"method\": \"E-wallet\", \"detail\": \"DANA, OVO, GOPAY, LinkAja\", \"account_name\": \"\", \"notes\": \"Tercantum pada form 'Pilih Bank' dan bagian 'E Money & Pulsa'\"}, {\"method\": \"Pulsa\", \"detail\": \"Telkomsel, Axiata\", \"account_name\": \"\", \"notes\": \"Tercantum pada bagian 'E Money & Pulsa'\"}, {\"method\": \"Crypto\", \"detail\": \"USDT\", \"account_name\": \"\", \"notes\": \"Tercantum pada bagian 'Crypto Currency USDT'\"}], \"legal_claims\": [], \"dossier_summary_id\": \"Dadu4dtogel.com menampilkan diri sebagai 'Situs Utama Togel Toto Macau 4D' dengan data keluaran angka dan daftar pasar togel seperti HK SIANG, SYDNEY LOTTO, SINGAPORE, dan TOTOMACAU. Situs juga memuat kategori permainan TOGEL, SLOT, LIVE CASINO, SPORT, ARCADE, SABUNG, dan INTERACTIVE, serta menu Deposit dan Withdraw. Metode pembayaran mencakup banyak bank lokal, e-money (DANA, OVO, GOPAY, LinkAja), pulsa, dan USDT. Footer menyebut '© 2015 - 2026 Copyright DADU4D. All Rights Reserved.'\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat kata 'togel' dan 'slot' berulang, judul 'Dadu4d Situs Utama Togel Toto Macau 4D', daftar pasar togel dengan data keluaran angka, serta menu 'DEPOSIT WITHDRAW' dan 'BET NOW'.",
+      "verbatim_quotes": [
+        "Dadu4d Situs Utama Togel Toto Macau 4D Dengan Rincian Data Keluaran Angka",
+        "SELAMAT DATANG DI SITUS DADU4D. KAMI PERCAYA BOSKU AKAN MENDAPATKAN KEMENANGAN BESAR DALAM PERMAINAN ANDA.",
+        "HOME TOGEL SLOT LIVE CASINO SPORT ARCADE SABUNG INTERACTIVE",
+        "TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang",
+        "© 2015 - 2026 Copyright DADU4D. All Rights Reserved."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "PROMOSI",
+          "EVENT",
+          "BET NOW",
+          "Mainkan Sekarang",
+          "Daftar Sekarang"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "HK SIANG",
+          "SYDNEY LOTTO",
+          "HAIPHONG",
+          "SINGAPORE",
+          "MALAYSIA",
+          "JINAN",
+          "QATAR",
+          "BOGOR",
+          "HONGKONG LOTTO",
+          "TOTO WUHAN",
+          "TOTO MACAU0000",
+          "TOTOMACAU1300",
+          "TOTOMACAU1600",
+          "TOTOMACAU1900",
+          "TOTOMACAU2200",
+          "TOTOMACAU2300"
+        ],
+        "deposit_wd_cues": [
+          "Deposit Withdraw",
+          "Pilih Bank",
+          "E Money & Pulsa",
+          "Crypto Currency USDT",
+          "AntarBank"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BJB, PANIN, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, NOBU, Maybank, Mestika, Sinarmas, Mega, Jenius, BluBCA, Superbank, Allobank, SAQU, Lain-lain",
+          "account_name": "",
+          "notes": "Daftar bank pada form 'Pilih Bank' dan bagian 'Bank Lokal'"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "DANA, OVO, GOPAY, LinkAja",
+          "account_name": "",
+          "notes": "Tercantum pada form 'Pilih Bank' dan bagian 'E Money & Pulsa'"
+        },
+        {
+          "method": "Pulsa",
+          "detail": "Telkomsel, Axiata",
+          "account_name": "",
+          "notes": "Tercantum pada bagian 'E Money & Pulsa'"
+        },
+        {
+          "method": "Crypto",
+          "detail": "USDT",
+          "account_name": "",
+          "notes": "Tercantum pada bagian 'Crypto Currency USDT'"
+        }
+      ],
+      "legal_claims": [],
+      "dossier_summary_id": "Dadu4dtogel.com menampilkan diri sebagai 'Situs Utama Togel Toto Macau 4D' dengan data keluaran angka dan daftar pasar togel seperti HK SIANG, SYDNEY LOTTO, SINGAPORE, dan TOTOMACAU. Situs juga memuat kategori permainan TOGEL, SLOT, LIVE CASINO, SPORT, ARCADE, SABUNG, dan INTERACTIVE, serta menu Deposit dan Withdraw. Metode pembayaran mencakup banyak bank lokal, e-money (DANA, OVO, GOPAY, LinkAja), pulsa, dan USDT. Footer menyebut '© 2015 - 2026 Copyright DADU4D. All Rights Reserved.'"
+    },
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3932,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 4811
+    },
+    "timestamp": "2026-12-06T01:32:01+07:00"
+  },
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ]
+}

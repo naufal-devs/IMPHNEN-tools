@@ -266,7 +266,7 @@ def _render_html(
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
   <p>{_esc(summary_text)}</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>{_esc(NETRA_MODEL)}</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>{_esc(NETRA_MODEL)}</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
@@ -423,7 +423,7 @@ def build_dossier(
         "claims": claims,
         "cluster_claim": cluster_norm,
         "tools_used": sorted(set(case_data.get("tools_used", []) + extra.get("tools_used", []))),
-        "ai_used": [f"{NETRA_MODEL} via api.netra.sh"],
+        "ai_used": [f"{NETRA_MODEL} via Netra (api.netraruntime.com)"],
         "contact": contact,
     }
 

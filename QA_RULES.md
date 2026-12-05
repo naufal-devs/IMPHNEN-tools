@@ -18,7 +18,7 @@ Peraturan wajib untuk AI maupun tim sebelum menyetujui paket `dossier.pdf` + `cl
 ## 3. Verifikasi Metadata Resmi & AI Wajib Netra
 1. Ganti seluruh placeholder (`Tim Latihan`, `LATIHAN-*`, `ketua@example.com`) dengan `--team` dan `--contact` resmi tim sebelum submit.
 2. `found_at` wajib ISO 8601 dengan zona waktu (`+07:00`) dan berumur `<= 24 jam` saat waktu submit (jalankan ulang `--with-ai --ask-ai` tepat pada hari kompetisi).
-3. Wajib ada panggilan nyata ke `deepseek/deepseek-v4.1-flash:uncensored` via `https://api.netra.sh/v1` (`NETRA_API_KEY` hanya disimpan di `.env`, **dilarang** di-commit atau dibagikan).
+3. Wajib ada panggilan nyata ke `deepseek/deepseek-v4.1-flash:uncensored` via `https://api.netraruntime.com/v1` (`NETRA_API_KEY` diambil di `/hackaton-anti-judol/tim`, disimpan di `.env` lokal, **dilarang** di-commit atau dibagikan). `ai_used` wajib menyebut `deepseek` (maks 64 KB & 40 item di `claims.json`).
 
 ## 4. Validasi Wajib Sesudah Build
 Jalankan validator dengan urutan argumen **`claims.json` dulu, lalu `dossier.pdf`**:
@@ -28,7 +28,7 @@ python -u validate_submission.py <path\claims.json> <path\dossier.pdf> --ask-ai
 
 ## 5. Anti-Duplikat & Pembagian Klaster vs Independen
 1. **1 Klaster = 1 Submission.** Pisahkan kandidat yang sudah punya pasangan/sinyal klaster (`01_ada_klaster`) dari domain tunggal independen (`02_independen`), dan cek silang `eTLD+1`, tracker, APK, dan favicon agar tidak menumpuk submission dari klaster yang sama.
-2. Sudah `20/20` dengan bukti `AUTO` kuat = berhenti memoles klaster tersebut dan lanjutkan ke klaster unik berikutnya menuju kuota 60 submission penuh (`1.0x`).
+3. **Jeda 5 menit berlaku pada setiap kiriman (baru maupun update, maks 5 update/seed)** sesuai Playbook Peserta 5 Des 2026: selalu periksa kotak `Diabaikan` di preview submit sebelum menekan tombol kirim.
 
 ## 6. Disiplin Lingkungan & Keamanan Mutlak
 1. **Dilarang keras** memprobe pasif, memindai, maupun melaporkan domain `.go.id` / `.mil.id`.

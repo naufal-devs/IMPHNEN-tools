@@ -2,11 +2,14 @@
 
 from __future__ import annotations
 
-NETRA_BASE_URL = "https://api.netra.sh/v1"
+NETRA_BASE_URL = "https://api.netraruntime.com/v1"
+NETRA_FALLBACK_URL = "https://api.netra.sh/v1"
 NETRA_MODEL = "deepseek/deepseek-v4.1-flash:uncensored"
 NETRA_RPM_LIMIT = 30
 
 MAX_PDF_BYTES = 25 * 1024 * 1024  # 25 MB
+MAX_CLAIMS_BYTES = 64 * 1024  # 64 KB (Playbook 5 Des 2026)
+MAX_CLAIMS_ITEMS = 40
 CAP_PER_CLUSTER = 20
 FULL_CLUSTERS_MAX = 4
 FULL_SUBMISSIONS_MAX = 60

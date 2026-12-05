@@ -14,6 +14,8 @@ from pypdf import PdfReader
 from constants import (
     CAP_PER_CLUSTER,
     ITEM_CATALOG,
+    MAX_CLAIMS_BYTES,
+    MAX_CLAIMS_ITEMS,
     MAX_PDF_BYTES,
     NETRA_MODEL,
     VALID_CATEGORIES,
@@ -36,6 +38,9 @@ def validate_submission(claims_path: Path, pdf_path: Path, ask_ai: bool = False)
         print(f"[FAIL] File PDF tidak ditemukan: {pdf_path}")
         return False
 
+    claims_bytes = claims_path.stat().st_size
+    if claims_bytes > MAX_CLAIMS_BYTES:
+        errors.append(f"Ukuran claims.json {claims_bytes} bytes melebihi batas 64 KB.")
     claims_data = json.loads(claims_path.read_text(encoding="utf-8"))
 
     # 1. seed_domain normalization & government domain ban (.go.id / .mil.id)
@@ -99,6 +104,8 @@ def validate_submission(claims_path: Path, pdf_path: Path, ask_ai: bool = False)
     raw_claims = claims_data.get("claims") or []
     if not raw_claims:
         errors.append("Array claims kosong.")
+    elif len(raw_claims) > MAX_CLAIMS_ITEMS:
+        errors.append(f"Jumlah item klaim ({len(raw_claims)}) melebihi batas 40 item.")
 
     seen_codes: set[str] = set()
     has_auto = False

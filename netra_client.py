@@ -19,13 +19,10 @@ TOOLKIT_DIR = Path(__file__).resolve().parent
 DEFAULT_LOG_PATH = TOOLKIT_DIR / "logs" / "netra_usage.jsonl"
 
 
-def load_api_key(explicit_key: str | None = None) -> str:
-    """Resolve NETRA_API_KEY from argument, environment, or local .env file."""
-    if explicit_key and explicit_key.strip():
-        return explicit_key.strip()
-    env_key = os.environ.get("NETRA_API_KEY", "").strip()
-    if env_key:
-        return env_key
+def _read_env_var(name: str) -> str:
+    val = os.environ.get(name, "").strip()
+    if val:
+        return val
     env_file = TOOLKIT_DIR / ".env"
     if env_file.exists():
         for line in env_file.read_text(encoding="utf-8").splitlines():
@@ -33,14 +30,31 @@ def load_api_key(explicit_key: str | None = None) -> str:
             if not line or line.startswith("#") or "=" not in line:
                 continue
             k, v = line.split("=", 1)
-            if k.strip() == "NETRA_API_KEY":
-                val = v.strip().strip('"').strip("'")
-                if val:
-                    return val
+            if k.strip() == name:
+                cleaned = v.strip().strip('"').strip("'")
+                if cleaned:
+                    return cleaned
+    return ""
+
+
+def load_api_key(explicit_key: str | None = None) -> str:
+    """Resolve NETRA_API_KEY from argument, environment, or local .env file."""
+    if explicit_key and explicit_key.strip():
+        return explicit_key.strip()
+    found = _read_env_var("NETRA_API_KEY")
+    if found:
+        return found
     raise RuntimeError(
         "NETRA_API_KEY belum diset. Set environment variable NETRA_API_KEY "
         "atau isi di D:\\Lomba\\IMPHNEN\\toolkit\\.env (jangan dibagikan ke luar tim)."
     )
+
+
+def load_base_url(explicit_url: str | None = None) -> str:
+    """Resolve NETRA_BASE_URL from argument, environment/.env, or official Playbook default."""
+    if explicit_url and explicit_url.strip():
+        return explicit_url.strip().rstrip("/")
+    return (_read_env_var("NETRA_BASE_URL") or NETRA_BASE_URL).rstrip("/")
 
 
 class NetraClient:
@@ -49,13 +63,13 @@ class NetraClient:
     def __init__(
         self,
         api_key: str | None = None,
-        base_url: str = NETRA_BASE_URL,
+        base_url: str | None = None,
         model: str = NETRA_MODEL,
         max_rpm: int = 25,
         log_path: Path = DEFAULT_LOG_PATH,
     ) -> None:
         self.api_key = load_api_key(api_key)
-        self.base_url = base_url.rstrip("/")
+        self.base_url = load_base_url(base_url)
         self.model = model
         self.max_rpm = max(1, min(max_rpm, 30))
         self.log_path = log_path

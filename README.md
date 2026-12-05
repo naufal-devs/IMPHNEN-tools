@@ -14,7 +14,7 @@ If you are an AI assistant operating on another machine, **strictly follow these
    - Only use read-only `GET`/`HEAD`, public DNS/DoH, public RDAP/WHOIS, TLS handshake SANs, `crt.sh`, `urlscan.io`, and unmodified headless browser screenshots.
    - Do **not** run vulnerability scanners, brute-forcers, exploit payloads, or DOM edits.
 2. **Mandatory Netra AI Usage (Disqualification if Missing):**
-   - Required endpoint: `https://api.netra.sh/v1` (OpenAI-compatible)
+   - Required endpoint: `https://api.netraruntime.com/v1` (OpenAI-compatible; overrides via `NETRA_BASE_URL` in `.env`)
    - Required model: `deepseek/deepseek-v4.1-flash:uncensored`
    - Rate limit: **30 RPM** per team key (toolkit enforces 25 RPM + retry on HTTP `429`).
    - **NEVER commit `.env` or share `NETRA_API_KEY` outside the team (`[DQ]`).**

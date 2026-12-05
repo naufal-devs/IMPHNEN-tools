@@ -402,20 +402,40 @@ def classify_site_status(home: dict[str, Any]) -> dict[str, str]:
     return {"status": "AKTIF_LAYAK", "reason": f"HTTP {code} aktif"}
 
 
+def resolve_group_slug(domain: str, explicit_group: str | None = None) -> str:
+    """Group runs by brand/keyword folder under cases/ so related domains stay organized."""
+    if explicit_group and explicit_group.strip():
+        return re.sub(r"[^a-zA-Z0-9_-]", "_", explicit_group.strip().lower())
+    reg = etld_plus_one(domain)
+    if CASES_DIR.exists():
+        existing = sorted(
+            (d.name for d in CASES_DIR.iterdir() if d.is_dir() and not d.name.startswith("_")),
+            key=len,
+            reverse=True,
+        )
+        for name in existing:
+            if len(name) >= 4 and name.lower() in reg.lower():
+                return name
+    stem = reg.split(".")[0]
+    return re.sub(r"[^a-z0-9_-]", "_", stem.lower()) or "other"
+
+
 def run_recon(
     raw_domain: str,
     extra_paths: list[str],
     with_ai: bool = False,
     capture_shot: bool = True,
     case_name: str | None = None,
+    group_name: str | None = None,
 ) -> Path:
     """Run full passive OSINT pipeline for a single seed domain and persist artifacts."""
     domain = normalize_domain(raw_domain)
     reg_domain = etld_plus_one(domain)
     now_dt = datetime.now(WIB)
     now_wib = now_dt.isoformat(timespec="seconds")
+    group_slug = resolve_group_slug(domain, group_name)
     folder_name = case_name.strip() if case_name else f"{domain}_{now_dt.strftime('%Y%m%d_%H%M%S')}"
-    case_dir = CASES_DIR / folder_name
+    case_dir = CASES_DIR / group_slug / folder_name
     raw_dir = case_dir / "raw"
     shots_dir = case_dir / "screenshots"
     raw_dir.mkdir(parents=True, exist_ok=True)
@@ -519,7 +539,8 @@ def main() -> None:
     parser.add_argument("--paths", nargs="*", default=["/link-alternatif", "/rtp", "/deposit"], help="Path publik tambahan")
     parser.add_argument("--with-ai", action="store_true", help="Kirim teks bukti ke DeepSeek Uncensored via Netra")
     parser.add_argument("--no-screenshot", action="store_true", help="Lewati pengambilan screenshot browser")
-    parser.add_argument("--case-name", help="Nama folder output khusus di dalam cases/ (default: <domain>_<timestamp>)")
+    parser.add_argument("--case-name", help="Nama folder output khusus di dalam cases/<grup>/ (default: <domain>_<timestamp>)")
+    parser.add_argument("--group", help="Nama folder grup merek/klaster di dalam cases/ (default: deteksi otomatis dari domain)")
     args = parser.parse_args()
     run_recon(
         args.domain,
@@ -527,6 +548,7 @@ def main() -> None:
         with_ai=args.with_ai,
         capture_shot=not args.no_screenshot,
         case_name=args.case_name,
+        group_name=args.group,
     )
 
 

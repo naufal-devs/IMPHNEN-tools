@@ -31,6 +31,7 @@ def _read_targets(csv_path: Path) -> list[dict[str, str]]:
             rows.append({
                 "url": raw_url,
                 "kategori": (row.get("kategori") or "").strip() or "tidak_yakin",
+                "grup": (row.get("grup") or "").strip(),
                 "catatan_tim": (row.get("catatan_tim") or "").strip(),
             })
     return rows
@@ -58,7 +59,7 @@ def run_batch(
         raw_url = item["url"]
         domain = normalize_domain(raw_url)
         print(f"\n==================== [{idx}/{len(targets)}] {domain} ====================")
-        case_json = run_recon(raw_url, paths, with_ai=with_ai, capture_shot=True)
+        case_json = run_recon(raw_url, paths, with_ai=with_ai, capture_shot=True, group_name=item.get("grup") or None)
         data = json.loads(case_json.read_text(encoding="utf-8"))
 
         status_info = data.get("site_status") or {}

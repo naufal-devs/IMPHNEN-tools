@@ -53,9 +53,9 @@
 
 ---
 
-## 3. Status Terakhir: 20 Submission Sudah Direvisi (`__REVISI_OK`)
+## 3. Status Terakhir: 21 Submission Sudah Direvisi (`__REVISI_OK`)
 
-Seluruh 20 folder di bawah ini **SUDAH LULUS validasi deterministik `Lampiran C`**, seluruh `evidence_page` terverifikasi memiliki **`images_on_page >= 1`**, sudah diekspor dengan akhiran **`__REVISI_OK`** dan file penanda `_SUDAH_REVISI_SIAP_KIRIM.txt` di dalam `build/submissions_ready/`:
+Seluruh 21 folder di bawah ini **SUDAH LULUS validasi deterministik `Lampiran C`**, seluruh `evidence_page` terverifikasi memiliki **`images_on_page >= 1`**, sudah diekspor dengan akhiran **`__REVISI_OK`** dan file penanda `_SUDAH_REVISI_SIAP_KIRIM.txt` di dalam `build/submissions_ready/`:
 
 | ID | Seed Domain | Kategori | Hal. | Klaim | Klaster | Skor (Mentah -> Cap) | Status Portal Saat Terakhir |
 |---|---|---|---:|---:|---:|---|---|
@@ -75,6 +75,7 @@ Seluruh 20 folder di bawah ini **SUDAH LULUS validasi deterministik `Lampiran C`
 | `SUB-000025` | `summerwren.com` | `judol` | 10 | 10 | 5 | `19 -> 19/20` | Siap kirim baru |
 | `SUB-000026` | `thejuicekit.com` | `judol` | 9 | 10 | 6 | `20 -> 20/20` | Siap kirim baru *(note: Netra `--ask-ai` 503 sebelumnya; deterministik LULUS setelah tambah `EVID_KEYWORD`)* |
 | `SUB-000033` | `dukcapilagam.org` | `judol` | 9 | 9 | 10 | `16 -> 16/20` | Siap kirim baru |
+| `SUB-000041` | `rr78933.com` | `judol` | 11 | 13 | 22 | `28 -> 20/20` | Siap kirim baru *(klaster 22 domain RR789.APP, APK + App Store iOS, Curaçao GLH)* |
 | `SUB-000046` | `dadu4dtogel.com` | `judol` | 11 | 13 | 8 | `30 -> 20/20` | Siap kirim baru |
 | `SUB-000047` | `ketuaslotnusantara.com` | `judol` | 12 | 11 | 14 | `23 -> 20/20` | Siap kirim baru *(di folder `02_independen/`)* |
 | `SUB-000048` | `mabcafe.com` | `judol` | 11 | 11 | 7 | `22 -> 20/20` | Siap kirim baru *(di folder `02_independen/`)* |
@@ -92,20 +93,19 @@ Jangan pernah merevisi atau menyubmit domain berikut karena berbagi ID pelacak /
 - **`SUB-000008` (`salsa18nice.com`)** — berbagi `G-4J67Q8JM32` / `GTM-N887RCZ3` dengan `SUB-000004` (`lc014.terbit128.live`, `19/20`). **SKIP.**
 - **`SUB-000024` (`shop.robo-kala.com`)** — berbagi `UA-39467830-1` / `GTM-KL7BC3L` dengan `SUB-000020` (`kidultotomacau.top`, `20/20`). **SKIP.**
 
-**Aturan Wajib sebelum mulai merevisi target apa pun:** Selalu cek silang semua `trackers` (GA, GTM, Meta Pixel) dan `cluster_claim` / `crtsh_domains` target baru terhadap seluruh `20` submission `__REVISI_OK` untuk memastikan `0` bentrok!
+**Aturan Wajib sebelum mulai merevisi target apa pun:** Selalu cek silang semua `trackers` (GA, GTM, Meta Pixel) dan `cluster_claim` / `crtsh_domains` target baru terhadap seluruh `21` submission `__REVISI_OK` untuk memastikan `0` bentrok!
 
 ---
 
 ## 5. Antrean Target Paling Menguntungkan Berikutnya (Sudah Disaring Bebas Bentrok)
 
-Dari hasil penyaringan terakhir sebelum pindah device (semuanya tercek `OV=[]` terhadap paket yang sudah selesai dan aktif `HTTP 200`):
+Dari hasil penyaringan terakhir (semuanya tercek `OV=[]` terhadap paket yang sudah selesai dan aktif `HTTP 200`):
 
-1. **`SUB-000041` (`rr78933.com`)** — estimasi awal `11/20`, 3 domain klaster, aktif `HTTP 200` (prioritas berikutnya)
-2. **`SUB-000019` (`jnetoto.uk`)** — estimasi awal `11/20`, 2 domain klaster, aktif `HTTP 200` (`2.08 MB` HTML)
-3. **`SUB-000088` (`topbola16.site`)** — estimasi awal `11/20`, 2 domain klaster, aktif `HTTP 200`
-4. **`SUB-000067` (`budaya4dtogel1.com`)** — estimasi awal `11/20`, 1 domain klaster, aktif `HTTP 200`
-5. **`SUB-000066` (`bola.bbm88a.makeup`)** — estimasi awal `10/20`, 2 domain klaster, aktif `HTTP 200`
-6. Kandidat sisa lainnya di `build/submissions_ready/INDEX_SUBMISSIONS.csv` (filter `status_revisi == ""`, urutkan `skor_cap` tertinggi, lalu probe live HTTP, redirect chain, canonical, shortlink, APK, dan domain klaster nyata sebelum membangun ulang).
+1. **`SUB-000019` (`jnetoto.uk`)** — estimasi awal `11/20`, 2 domain klaster, aktif `HTTP 200` (`2.08 MB` HTML) *(prioritas berikutnya)*
+2. **`SUB-000088` (`topbola16.site`)** — estimasi awal `11/20`, 2 domain klaster, aktif `HTTP 200`
+3. **`SUB-000067` (`budaya4dtogel1.com`)** — estimasi awal `11/20`, 1 domain klaster, aktif `HTTP 200`
+4. **`SUB-000066` (`bola.bbm88a.makeup`)** — estimasi awal `10/20`, 2 domain klaster, aktif `HTTP 200`
+5. Kandidat sisa lainnya di `build/submissions_ready/INDEX_SUBMISSIONS.csv` (filter `status_revisi == ""`, urutkan `skor_cap` tertinggi, lalu probe live HTTP, redirect chain, canonical, shortlink, APK, dan domain klaster nyata sebelum membangun ulang).
 
 *(Opsional jika target di `INDEX_SUBMISSIONS.csv` menipis: `build/hasil_filter_judol_indo.csv` berisi `924` domain judol Indo unik yang sudah dideduplikasi klaster, sementara `131` duplikat klaster diarsipkan di `build/report/duplikat_klaster_dihapus.csv`.)*
 

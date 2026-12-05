@@ -42,6 +42,8 @@ If you are an AI assistant operating on another machine, **strictly follow these
 | `dossier_builder.py` | Builds `dossier.pdf` (via headless Edge/Chrome `--print-to-pdf` with selectable text layer) and `claims.json` using **2-pass rendering** so every `evidence_page` matches the exact physical PDF page number. Supports `override.json` for manual cluster/payment/abuse ticket additions. |
 | `validate_submission.py` | Deterministic validator checking Lampiran C & Section 5/6/9 rules (domain normalization, `found_at` <= 24h, PDF size & text layer, `eTLD+1` deduplication, tiered `AUTO`/`JURI`/point-5 rules, blockpage/NIK guards), plus `--ask-ai` to send `claims.json` + extracted PDF text to DeepSeek Netra for pre-audit review (`ai_validation_report.md`). |
 | `batch_runner.py` | Reads `targets.csv` (Excel-compatible UTF-8-SIG), runs `osint_recon.py` per target, skips blocked/dead/parked targets, optionally builds & validates PDFs (`--build`), and writes `hasil_cek_targets.csv`. |
+| `screen_links.py` | Low-CPU, zero-browser sequential screener for large JSON link lists (`links.json`), detecting `AKTIF_LAYAK` vs `DIBLOKIR`/`MATI_ERROR`, checking `/deposit` hints, and mapping shared tracker/favicon clusters (`cluster_map.json`). |
+| `build_submissions.py` | Sequential 1-by-1 dossier builder that picks 1 representative per unique cluster from `cluster_map.json`, avoids parallel laptop lag, builds `dossier.pdf` + `claims.json`, and validates each package. |
 | `.env.example` | Template for `NETRA_API_KEY`. Copy to `.env` locally (never commit `.env`). |
 | `targets.example.csv` | Template for `targets.csv` (`url,kategori,catatan_tim`). |
 | `override.example.json` | Template for manual enrichment (`cluster_domains`, `payments`, `actions`, `apk_urls`, `mirror_domains`, `legal_claims`). |
@@ -96,6 +98,15 @@ Put all candidate URLs into `targets.csv`, then run:
 python batch_runner.py --with-ai --build --ask-ai --team "Nama Tim" --contact "ketua@email.com"
 ```
 Open `hasil_cek_targets.csv` in Excel to see which domains are `AKTIF_LAYAK` vs `DIBLOKIR`/`MATI_ERROR`, estimated `AUTO` points, discovered trackers/APKs, registrar abuse emails, and exact output folder paths.
+
+### C. Large Link List (`links.json`) Sequential Screening & Cluster Build
+```powershell
+# 1. Fast lag-free sequential triage (no browser spawned)
+python -u screen_links.py --input path/to/links.json --output hasil_links_triage.csv --clusters cluster_map.json
+
+# 2. Build 1 dossier per unique cluster sequentially (zero parallel lag; use --limit 0 for all)
+python -u build_submissions.py --limit 6 --with-ai --ask-ai --team "Nama Tim" --contact "ketua@email.com"
+```
 
 ---
 

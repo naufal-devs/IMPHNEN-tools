@@ -20,14 +20,14 @@ from osint_recon import (
     capture_screenshot,
     classify_site_status,
     etld_plus_one,
-    fetch_http_evidence,
-    get_dns_records,
-    get_rdap_info,
-    get_tls_sans,
+    fetch_page,
     is_forbidden_gov_domain,
     is_valid_domain,
     normalize_domain,
     query_crtsh,
+    query_dns,
+    query_rdap,
+    query_tls_san,
     resolve_group_slug,
 )
 from validate_submission import validate_submission
@@ -165,14 +165,15 @@ def _fast_recon(domain: str, with_ai: bool, fast_mode: bool) -> Path:
     case_dir = CASES_DIR / group_slug / f"{domain}_{ts_slug}"
     case_dir.mkdir(parents=True, exist_ok=True)
 
-    dns_info = get_dns_records(domain)
-    rdap_info = get_rdap_info(domain)
-    tls_sans = get_tls_sans(domain)
+    dns_info = query_dns(domain)
+    rdap_info = query_rdap(domain)
+    tls_sans = query_tls_san(domain)
     crtsh_domains = [] if fast_mode else query_crtsh(domain)
 
-    home = fetch_http_evidence(f"https://{domain}/")
+    home = fetch_page(f"https://{domain}/")
     if "error" in home:
-        home = fetch_http_evidence(f"http://{domain}/")
+        home = fetch_page(f"http://{domain}/")
+    home.pop("raw_html", None)
 
     site_status = classify_site_status(home)
     extra_pages: dict[str, Any] = {}
@@ -182,7 +183,8 @@ def _fast_recon(domain: str, with_ai: bool, fast_mode: bool) -> Path:
         base_scheme = "https" if str(home.get("final_url", "")).startswith("https://") else "http"
         extra_paths = ["/link-alternatif", "/deposit"] if fast_mode else ["/link-alternatif", "/rtp", "/deposit"]
         for p in extra_paths:
-            ev = fetch_http_evidence(f"{base_scheme}://{domain}{p}")
+            ev = fetch_page(f"{base_scheme}://{domain}{p}")
+            ev.pop("raw_html", None)
             if ev.get("status_code") == 200:
                 extra_pages[p] = ev
 

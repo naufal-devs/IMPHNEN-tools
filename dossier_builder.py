@@ -142,25 +142,35 @@ def _render_html(
     headers_pretty = json.dumps(home.get("headers", {}), indent=2, ensure_ascii=False)
 
     shots = case_data.get("screenshots", {})
-    home_shot_html = ""
-    if shots.get("home") and Path(shots["home"]).exists():
-        uri = Path(shots["home"]).resolve().as_uri()
-        home_shot_html = (
-            f"<div class='shot'><img src='{_esc(uri)}' alt='Screenshot Home'/>"
-            f"<p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>"
-            f"Screenshot 01 | URL: {_esc(home.get('final_url') or domain)} | Captured: {_esc(claims_obj['found_at'])}</p></div>"
-        )
+    def _shot_block(keys: tuple[str, ...], label: str, url_hint: str) -> str:
+        for key in keys:
+            if shots.get(key) and Path(shots[key]).exists():
+                uri = Path(shots[key]).resolve().as_uri()
+                resolved_url = url_hint if url_hint else (f"https://{domain}{key}" if key.startswith("/") else f"https://{domain}/")
+                return (
+                    f"<div class='shot'><img src='{_esc(uri)}' alt='{_esc(label)}'/>"
+                    f"<p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>"
+                    f"{_esc(label)} | URL: {_esc(resolved_url)} | Captured: {_esc(claims_obj['found_at'])}</p></div>"
+                )
+        return ""
 
-    pay_shot_html = ""
-    for key in ("/deposit", "deposit"):
-        if shots.get(key) and Path(shots[key]).exists():
-            uri = Path(shots[key]).resolve().as_uri()
-            pay_shot_html = (
-                f"<div class='shot'><img src='{_esc(uri)}' alt='Screenshot Deposit'/>"
-                f"<p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>"
-                f"Screenshot Deposit | URL: https://{_esc(domain)}/deposit | Captured: {_esc(claims_obj['found_at'])}</p></div>"
-            )
-            break
+    home_shot_html = _shot_block(("home",), "Screenshot 01 (Beranda)", str(home.get("final_url") or f"https://{domain}/"))
+    judol_shot_html = _shot_block(
+        ("/page/rtp-live-slot-gacor", "/rtp", "rtp", "/promotion", "/slots"),
+        "Screenshot Bukti Judol/Promo/RTP",
+        str(extra.get("judol_shot_url") or ""),
+    )
+    cluster_shot_html = _shot_block(
+        ("/page/link-alternatif", "/link-alternatif", "/alternatif-link", "link-alternatif"),
+        "Screenshot Link Alternatif / Klaster",
+        str(extra.get("cluster_shot_url") or ""),
+    )
+    pay_shot_html = _shot_block(("/deposit", "deposit"), "Screenshot Deposit", f"https://{domain}/deposit")
+    ads_shot_html = _shot_block(
+        ("ads", "/ads", "redirect", "/page/apk"),
+        "Screenshot Target Redirect / Mirror / APK",
+        str(extra.get("ads_shot_url") or (extra.get("mirror_domains", [f"https://{domain}/"])[-1])),
+    )
 
     detail_map = extra.get("cluster_domain_details") or {}
     trk_info = signals.get("trackers") or {}
@@ -248,7 +258,7 @@ def _render_html(
   pre {{ background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }}
   .page-break {{ break-before: page; page-break-before: always; }}
   .marker {{ font-size: 7pt; color: #64748b; float: right; }}
-  .shot img {{ max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }}
+  .shot img {{ max-width: 100%; max-height: 82mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }}
   .box {{ background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }}
 </style>
 </head>
@@ -304,6 +314,7 @@ def _render_html(
     <tr><th>Kata Kunci Terdeteksi</th><td>{_esc(', '.join(signals.get('keywords_found', [])))}</td></tr>
     <tr><th>Kutipan Verbatim (AI/Manual)</th><td>{_esc(' | '.join(ai_parsed.get('verbatim_quotes', [])) or signals.get('text_excerpt', '')[:600])}</td></tr>
   </table>
+  {judol_shot_html}
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
@@ -314,6 +325,7 @@ def _render_html(
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
     <tbody>{cluster_rows}</tbody>
   </table>
+  {cluster_shot_html}
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
@@ -333,6 +345,7 @@ def _render_html(
     <tr><th>APK / App Store</th><td>{_esc(', '.join(extra.get('apk_urls') or signals.get('apk_urls', [])) or ('Teridentifikasi pada override' if extra.get('apk_or_store') else '-'))}</td></tr>
     <tr><th>Klaim Legal</th><td>{_esc('; '.join(ai_parsed.get('legal_claims', []) or extra.get('legal_claims', [])))}</td></tr>
   </table>
+  {ads_shot_html}
 
   <div class="page-break"></div>
   <h2>7. Laporan Tindakan, Baseline Efek & Penutup <span class="marker">[SEC:ACTION]</span></h2>

@@ -150,8 +150,11 @@ def validate_submission(claims_path: Path, pdf_path: Path, ask_ai: bool = False)
             ptxt = page_texts.get(pg, "")
             pdf_pg = reader.pages[pg - 1]
             pimgs = len(pdf_pg.images) if hasattr(pdf_pg, "images") else 0
-            if code == "EVID_BASIC" and pimgs == 0:
-                errors.append(f"EVID_BASIC menunjuk Hal. {pg}, tetapi halaman tsb tidak memuat gambar screenshot.")
+            if pimgs == 0:
+                errors.append(
+                    f"{code} menunjuk Hal. {pg}, tetapi halaman tsb tidak memuat screenshot/gambar "
+                    "(aturan panitia: bukti wajib bergambar)."
+                )
             if code == "ADS_REDIRECT" and "->" not in ptxt and "301" not in ptxt and "302" not in ptxt:
                 errors.append(f"ADS_REDIRECT menunjuk Hal. {pg}, tetapi halaman tsb tidak memuat rantai redirect nyata.")
             if code == "ADS_STORE" and ".apk" not in ptxt.lower() and "play.google.com" not in ptxt.lower() and "playstore" not in ptxt.lower():

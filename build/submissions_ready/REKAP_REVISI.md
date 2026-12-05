@@ -1,6 +1,6 @@
 # Rekap Folder Submission Yang Sudah Direvisi (REVISI_OK)
 
-Total folder ditandai `__REVISI_OK`: **20 submission** (seluruhnya lulus validasi deterministik Lampiran C & memiliki minimal 1 screenshot di setiap `evidence_page`).
+Total folder ditandai `__REVISI_OK`: **21 submission** (seluruhnya lulus validasi deterministik Lampiran C & memiliki minimal 1 screenshot di setiap `evidence_page`).
 
 | Submission ID | Domain | Kategori | Hal. | Klaim | Klaster | Skor (Mentah -> Cap) | Folder |
 |---|---|---|---:|---:|---:|---|---|
@@ -20,6 +20,7 @@ Total folder ditandai `__REVISI_OK`: **20 submission** (seluruhnya lulus validas
 | SUB-000025 | summerwren.com | judol | 10 | 10 | 5 | 19 -> 19/20 | `D:\Lomba\IMPHNEN\build\submissions_ready\01_ada_klaster\SUB-000025_summerwren.com__REVISI_OK` |
 | SUB-000026 | thejuicekit.com | judol | 9 | 10 | 6 | 20 -> 20/20 | `D:\Lomba\IMPHNEN\build\submissions_ready\01_ada_klaster\SUB-000026_thejuicekit.com__REVISI_OK` |
 | SUB-000033 | dukcapilagam.org | judol | 9 | 9 | 10 | 16 -> 16/20 | `D:\Lomba\IMPHNEN\build\submissions_ready\01_ada_klaster\SUB-000033_dukcapilagam.org__REVISI_OK` |
+| SUB-000041 | rr78933.com | judol | 11 | 13 | 22 | 28 -> 20/20 | `D:\opung\IMPHNEN\build\submissions_ready\01_ada_klaster\SUB-000041_rr78933.com__REVISI_OK` |
 | SUB-000046 | dadu4dtogel.com | judol | 11 | 13 | 8 | 30 -> 20/20 | `D:\Lomba\IMPHNEN\build\submissions_ready\01_ada_klaster\SUB-000046_dadu4dtogel.com__REVISI_OK` |
 | SUB-000047 | ketuaslotnusantara.com | judol | 12 | 11 | 14 | 23 -> 20/20 | `D:\Lomba\IMPHNEN\build\submissions_ready\02_independen\SUB-000047_ketuaslotnusantara.com__REVISI_OK` |
 | SUB-000048 | mabcafe.com | judol | 11 | 11 | 7 | 22 -> 20/20 | `D:\Lomba\IMPHNEN\build\submissions_ready\02_independen\SUB-000048_mabcafe.com__REVISI_OK` |

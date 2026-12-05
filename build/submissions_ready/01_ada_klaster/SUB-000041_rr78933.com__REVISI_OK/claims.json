@@ -1,0 +1,95 @@
+{
+  "submission_id": "SUB-000041",
+  "team": "MEKARA",
+  "seed_domain": "rr78933.com",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T03:41:20+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "ADS_STORE",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 10
+    }
+  ],
+  "cluster_claim": [
+    "a1d8.xiaozaobao.com",
+    "a8a4.qzshengtang.com",
+    "c8j5.mgninfo.com",
+    "c9l3.cnjfw.com",
+    "i2d6.egrandis.com",
+    "j3k1.qiangshengjk.com",
+    "n8h7.et169.com",
+    "q5o7.realleepriest.com",
+    "rr789.app",
+    "rr789.com",
+    "rr78911.com",
+    "rr78922.com",
+    "rr78944.com",
+    "rr78955.com",
+    "rr78966.com",
+    "rr78977.com",
+    "rr78988.com",
+    "rr78999.com",
+    "s1y2.xaqdzj.com",
+    "s3o1.ncsunmao.com",
+    "t4a1.esports17.com"
+  ],
+  "tools_used": [
+    "crt.sh",
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

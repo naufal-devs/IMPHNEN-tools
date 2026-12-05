@@ -1,0 +1,258 @@
+{
+  "seed_domain": "rr78933.com",
+  "found_at": "2026-12-06T03:41:20+07:00",
+  "site_status": {
+    "status": "AKTIF_LAYAK",
+    "reason": "HTTP 200 aktif"
+  },
+  "dns": {
+    "A": [
+      "104.18.10.58",
+      "104.18.11.58"
+    ],
+    "AAAA": [
+      "2606:4700::6812:a3a",
+      "2606:4700::6812:b3a"
+    ],
+    "NS": [
+      "dayana.ns.cloudflare.com.",
+      "mario.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": []
+  },
+  "rdap": {
+    "registrar": "Dynadot Inc",
+    "abuse_email": "abuse@dynadot.com",
+    "created": "2026-06-16T07:30:54Z",
+    "updated": "2026-12-05T20:40:58Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/rr78933.com"
+  },
+  "tls_sans": [
+    "rr78933.com"
+  ],
+  "crtsh_domains": [],
+  "home": {
+    "requested_url": "https://rr78933.com/",
+    "final_url": "https://c8j5.mgninfo.com/?_ts=%3D%3DgMyUiMzIjM5gzMwUjN5cTMyITJ",
+    "status_code": 200,
+    "headers": {
+      "Date": "Sat, 05 Dec 2026 20:41:32 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Transfer-Encoding": "chunked",
+      "Connection": "keep-alive",
+      "CF-Ray": "a655df48badfd8ca-CGK",
+      "CF-Cache-Status": "HIT",
+      "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=heHlnh7%2BKgDxjMNEf6qI2w05hSHXTQcg6t%2BZXLBl6T9aPUxPbZVo%2BYbuzy%2F8I7l7nVkdWNpxx%2FUYbILr02oRn%2BF8obLq4eIBeS%2Fgr9QWfVuoS5%2BbJMpNmmjEOEHWb%2F1tomS50Jh1xCvNhF5RdXEB\"}]}",
+      "Age": "149",
+      "Cache-Control": "no-cache",
+      "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "Link": "</assets/index-r2-CyYhtHQT.css>; rel=preload; as=style, </assets/vendor_modules-r2-9b7WOkhW.css>; rel=preload; as=style, </assets/index-r2-D7yqitea.js>; rel=preload; as=script",
+      "Server": "cloudflare",
+      "X-Cache-Date": "Sat, 05 Dec 2026 20:39:03 GMT",
+      "X-Cache-Source": "INDEX-PAGE",
+      "X-Cache-Status": "HIT",
+      "X-Data-Time": "7ms",
+      "X-From": "R2",
+      "X-Original-Cache-Control": "no-cache",
+      "X-R2-Path": "v109/index.html",
+      "X-Version": "v109",
+      "Content-Encoding": "gzip",
+      "alt-svc": "h3=\":443\"; ma=86400"
+    },
+    "redirect_hops": [
+      {
+        "url": "https://rr78933.com/",
+        "status": 302
+      },
+      {
+        "url": "https://c8j5.mgninfo.com/?_ts=%3D%3DgMyUiMzIjM5gzMwUjN5cTMyITJ",
+        "status": 200
+      }
+    ],
+    "content_sha256": "460820a262789bdfebeac95b3a80fd6b24f177ef17ea19f35daf35631fdcc97c",
+    "favicon_mmh3": 884716454,
+    "signals": {
+      "title": "RR789.APP — RR789",
+      "text_length": 1641,
+      "text_excerpt": "SITUS SLOT & CASINO ONLINE TERPERCAYA — BANYAK PERMAINAN • BONUS BESAR • JACKPOT BESAR — DAFTAR SEKARANG & JADI JUTAWAN\n\nUnduh app kami, menangkan hadiah super!\n\nPerbarui\nMasuk\nDaftar\n🎁 REWARD MEMBER AKTIF • LOGIN HARI INI & CEK KESEMPATAN BONUS AKUN ANDA!\nBONUS AJAK TEMAN 138000K ! BAGIKAN LINK & DAPATKAN HINGGA 5% KOMISI !\nGAJI VIP HINGGA 226000K ! MAIN & KLAIM BONUS SETIAP HARI !\nHUJAN ANGPAO TERBESAR ! KLAIM BONUS HINGGA 77777K ! LOGIN SEKARANG !\n3,377,665,692.60\nK\nPopuler\nPG\nPP\nJili\nFASTSPIN\nG759\nFaChai\nJDB\nTOPPLAYER\nCP\nPLAYSON\nSpribe\nRUBYPLAY\nPANDA\ninout\nPOPOK\nPLAYNGO\nEvolution\nYELLOWBAT\nKAGAMING\nPopuler\n100\nMenampilkan 16 Dari 100 Permainan\nSemua\nUnduh aplikasi\n\nUnduh dan pasang aplikasi di desktop Anda untuk pengalaman bermain yang lebih lancar\n\nIOS\nAndroid\n\n©2026 RR789.APP Seluruh hak cipta\n\nRR789.APP dioperasikan oleh RR789 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.\n\nRR789.APP beroperasi di bawah Master License dari Gaming Services Provider, N.V.\nNomor Lisensi: GLH-OCCHKTW0666862023\n\n1. Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.\n2. Permainan ini mengandung pembelian dalam aplikasi (in-app purchases).\n3. Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan.\n\n00:17:48\nBeranda\nPromosi\nUndang\nPenarikan\nProfil\n\nJangan ingatkan lagi hari ini\n\n--- /main/promo ---\nPromosi\nCashback Langsung\nVIP\nKode Penukaran\nRiwayat\nBelum Diambil\nBeranda\nPromosi\nUndang\nPenarikan\nProfil",
+      "trackers": {
+        "google_analytics": [],
+        "google_tag_manager": [],
+        "google_adsense": [],
+        "meta_pixel": []
+      },
+      "nmid_candidates": [],
+      "apk_urls": [
+        "https://s3o1.ncsunmao.com/upload-buckets/s3/6760590/RR789_Slots_30000035.apk",
+        "https://apps.apple.com/us/app/dragontide-clash/id6781409044"
+      ],
+      "keywords_found": [
+        "bonus",
+        "cashback",
+        "casino",
+        "daftar",
+        "evolution",
+        "jackpot",
+        "jili",
+        "penarikan",
+        "pg",
+        "pp",
+        "promosi",
+        "slot",
+        "spribe",
+        "vip"
+      ],
+      "favicon_url": "https://c8j5.mgninfo.com/upload-buckets/s3/app-icon/6760590/17953407882478ec86a67-634b-414c-b3cb-f068aac8119b/RR789.png",
+      "candidate_links": [
+        "https://rr78933.com/",
+        "https://rr78922.com/",
+        "https://rr78944.com/",
+        "https://rr78911.com/",
+        "https://rr78955.com/",
+        "https://rr78966.com/",
+        "https://rr78977.com/",
+        "https://rr78988.com/",
+        "https://rr78999.com/",
+        "https://rr789.com/",
+        "https://rr789.app/",
+        "https://s3o1.ncsunmao.com/",
+        "https://c8j5.mgninfo.com/",
+        "https://c9l3.cnjfw.com/",
+        "https://n8h7.et169.com/",
+        "https://q5o7.realleepriest.com/",
+        "https://a8a4.qzshengtang.com/",
+        "https://s1y2.xaqdzj.com/",
+        "https://j3k1.qiangshengjk.com/",
+        "https://a1d8.xiaozaobao.com/",
+        "https://t4a1.esports17.com/",
+        "https://i2d6.egrandis.com/"
+      ]
+    }
+  },
+  "extra_pages": {
+    "/main/promo": {
+      "requested_url": "https://rr78933.com/main/promo",
+      "final_url": "https://rr78933.com/main/promo",
+      "status_code": 404,
+      "headers": {
+        "Date": "Sat, 05 Dec 2026 20:41:32 GMT",
+        "Content-Type": "text/html;charset=utf-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "no-cache",
+        "access-control-allow-headers": "*",
+        "access-control-allow-methods": "*",
+        "access-control-expose-headers": "tag,x-tag,x-auth-tag,x-retry,x-token-data,x-block",
+        "cross-origin-resource-policy": "cross-origin",
+        "referrer-policy": "no-referrer",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "x-powered-by": "Nuxt",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fCLLzW8QwXykX1GVdSdjHfKWv29OKzyf9IfZRS2LZY87O5Q6xzvW5C2fwM1dyulWHnp6mBkZGH6o5GMkX1aL6tIM7XGEC8wgrJkSNik30HYR2a8ntmIoJ6s1jdhY9pzOnYhGmg%2FD13ZTrg%3D%3D\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Content-Encoding": "gzip",
+        "Server": "cloudflare",
+        "CF-RAY": "a655df49fe1f0fad-CGK",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "redirect_hops": [
+        {
+          "url": "https://rr78933.com/main/promo",
+          "status": 404
+        }
+      ],
+      "content_sha256": "e916b2d47b551238c430a3850f10b34a65f6e95f93ee95d1fab75dab34e7b3f4",
+      "favicon_mmh3": -458515647,
+      "signals": {
+        "title": "",
+        "text_length": 0,
+        "text_excerpt": "",
+        "trackers": {
+          "google_analytics": [],
+          "google_tag_manager": [],
+          "google_adsense": [],
+          "meta_pixel": []
+        },
+        "nmid_candidates": [],
+        "apk_urls": [],
+        "keywords_found": [],
+        "favicon_url": "https://rr78933.com/favicon.ico",
+        "candidate_links": []
+      }
+    }
+  },
+  "screenshots": {
+    "home": "D:\\opung\\IMPHNEN\\cases\\rr78933\\rr78933.com_20261206_034120\\screenshots\\home_framed.png",
+    "/rtp": "D:\\opung\\IMPHNEN\\cases\\rr78933\\rr78933.com_20261206_034120\\screenshots\\promo_framed.png",
+    "/link-alternatif": "D:\\opung\\IMPHNEN\\cases\\rr78933\\rr78933.com_20261206_034120\\screenshots\\mirror_framed.png",
+    "ads": "D:\\opung\\IMPHNEN\\cases\\rr78933\\rr78933.com_20261206_034120\\screenshots\\ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut 'SITUS SLOT & CASINO ONLINE TERPERCAYA', 'JACKPOT BESAR', 'BONUS', 'Cashback Langsung', dan 'Penarikan' — indikator kuat situs judi online.\", \"verbatim_quotes\": [\"SITUS SLOT & CASINO ONLINE TERPERCAYA\", \"BANYAK PERMAINAN • BONUS BESAR • JACKPOT BESAR\", \"DAFTAR SEKARANG & JADI JUTAWAN\", \"BONUS AJAK TEMAN 138000K ! BAGIKAN LINK & DAPATKAN HINGGA 5% KOMISI !\", \"GAJI VIP HINGGA 226000K ! MAIN & KLAIM BONUS SETIAP HARI !\", \"HUJAN ANGPAO TERBESAR ! KLAIM BONUS HINGGA 77777K ! LOGIN SEKARANG !\", \"Cashback Langsung\", \"Penarikan\", \"RR789.APP dioperasikan oleh RR789 N.V., dengan nomor registrasi perusahaan 18662\", \"Nomor Lisensi: GLH-OCCHKTW0666862023\", \"Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.\"], \"judol_elements\": {\"promo_keywords\": [\"bonus\", \"cashback\", \"promosi\", \"VIP\", \"angpao\", \"komisi\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"Penarikan\", \"Daftar\", \"Masuk\"]}, \"payment_instruments\": [], \"legal_claims\": [\"RR789.APP dioperasikan oleh RR789 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.\", \"RR789.APP beroperasi di bawah Master License dari Gaming Services Provider, N.V.\", \"Nomor Lisensi: GLH-OCCHKTW0666862023\", \"Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.\", \"Permainan ini mengandung pembelian dalam aplikasi (in-app purchases).\"], \"dossier_summary_id\": \"RR789.APP (rr78933.com) memposisikan diri sebagai 'SITUS SLOT & CASINO ONLINE TERPERCAYA' dengan penekanan pada bonus besar dan jackpot. Halaman menampilkan beragam provider permainan seperti PG, PP, Jili, Spribe, dan Evolution, serta menu Promosi, Undang, dan Penarikan. Situs mengklaim dioperasikan oleh RR789 N.V. di Curaçao dengan nomor lisensi GLH-OCCHKTW0666862023. Tersedia aplikasi Android (APK) dan iOS, dengan disclaimer khusus pengguna 18 tahun ke atas.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut 'SITUS SLOT & CASINO ONLINE TERPERCAYA', 'JACKPOT BESAR', 'BONUS', 'Cashback Langsung', dan 'Penarikan' — indikator kuat situs judi online.",
+      "verbatim_quotes": [
+        "SITUS SLOT & CASINO ONLINE TERPERCAYA",
+        "BANYAK PERMAINAN • BONUS BESAR • JACKPOT BESAR",
+        "DAFTAR SEKARANG & JADI JUTAWAN",
+        "BONUS AJAK TEMAN 138000K ! BAGIKAN LINK & DAPATKAN HINGGA 5% KOMISI !",
+        "GAJI VIP HINGGA 226000K ! MAIN & KLAIM BONUS SETIAP HARI !",
+        "HUJAN ANGPAO TERBESAR ! KLAIM BONUS HINGGA 77777K ! LOGIN SEKARANG !",
+        "Cashback Langsung",
+        "Penarikan",
+        "RR789.APP dioperasikan oleh RR789 N.V., dengan nomor registrasi perusahaan 18662",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023",
+        "Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "bonus",
+          "cashback",
+          "promosi",
+          "VIP",
+          "angpao",
+          "komisi"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "Penarikan",
+          "Daftar",
+          "Masuk"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "RR789.APP dioperasikan oleh RR789 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.",
+        "RR789.APP beroperasi di bawah Master License dari Gaming Services Provider, N.V.",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023",
+        "Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.",
+        "Permainan ini mengandung pembelian dalam aplikasi (in-app purchases)."
+      ],
+      "dossier_summary_id": "RR789.APP (rr78933.com) memposisikan diri sebagai 'SITUS SLOT & CASINO ONLINE TERPERCAYA' dengan penekanan pada bonus besar dan jackpot. Halaman menampilkan beragam provider permainan seperti PG, PP, Jili, Spribe, dan Evolution, serta menu Promosi, Undang, dan Penarikan. Situs mengklaim dioperasikan oleh RR789 N.V. di Curaçao dengan nomor lisensi GLH-OCCHKTW0666862023. Tersedia aplikasi Android (APK) dan iOS, dengan disclaimer khusus pengguna 18 tahun ke atas."
+    },
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1221,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1911
+    },
+    "timestamp": "2026-12-06T03:45:13+07:00"
+  },
+  "tools_used": [
+    "python-requests",
+    "dnspython",
+    "rdap.org",
+    "crt.sh",
+    "headless-chromium"
+  ]
+}

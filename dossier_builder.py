@@ -208,7 +208,7 @@ def _render_html(
   pre {{ background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }}
   .page-break {{ break-before: page; page-break-before: always; }}
   .marker {{ font-size: 7pt; color: #64748b; float: right; }}
-  .shot img {{ max-width: 100%; max-height: 115mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }}
+  .shot img {{ max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }}
   .box {{ background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }}
 </style>
 </head>
@@ -254,8 +254,8 @@ def _render_html(
     <tr><th>Registrar / Abuse</th><td>{_esc(rdap.get('registrar'))} | {_esc(rdap.get('abuse_email'))}</td></tr>
     <tr><th>Favicon mmh3</th><td><code>{_esc(home.get('favicon_mmh3'))}</code></td></tr>
   </table>
-  <pre>{_esc(headers_pretty)}</pre>
   {home_shot_html}
+  <pre>{_esc(headers_pretty)}</pre>
 
   <div class="page-break"></div>
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>

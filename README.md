@@ -42,10 +42,12 @@ If you are an AI assistant operating on another machine, **strictly follow these
 | `netra_client.py` | OpenAI-compatible client for `https://api.netra.sh/v1` (`deepseek/deepseek-v4.1-flash:uncensored`) with 25 RPM sliding-window limiter, HTTP 429 retry, JSONL audit logging (`logs/netra_usage.jsonl`), evidence extraction, keyword generation, and pre-audit review. |
 | `osint_recon.py` | Passive OSINT collector per `seed_domain`. Saves each run into a distinct folder under `cases/<domain>_<timestamp>/` (or `--case-name`), collects DNS, RDAP (with IANA TLD bootstrap fallback for `.live`/etc.), TLS SAN, `crt.sh`, HTTP headers, redirect hops, Shodan-compatible favicon `mmh3` hash, GA/GTM/AdSense/Meta Pixel/APK URLs, blockpage/parked status check, and timestamped URL-framed screenshots via headless Edge/Chrome. |
 | `dossier_builder.py` | Builds `dossier.pdf` (via headless Edge/Chrome `--print-to-pdf` with selectable text layer) and `claims.json` using **2-pass rendering** so every `evidence_page` matches the exact physical PDF page number. Supports `override.json` for manual cluster/payment/abuse ticket additions. |
-| `validate_submission.py` | Deterministic validator checking Lampiran C & Section 5/6/9 rules (domain normalization, `found_at` <= 24h, PDF size & text layer, `eTLD+1` deduplication, tiered `AUTO`/`JURI`/point-5 rules, blockpage/NIK guards), plus `--ask-ai` to send `claims.json` + extracted PDF text to DeepSeek Netra for pre-audit review (`ai_validation_report.md`). |
+| `validate_submission.py` | Deterministic validator checking Lampiran C, Section 5/6/9, and physical PDF page checks (`EVID_BASIC` screenshot presence, `ADS_REDIRECT` hop chains, `ADS_STORE` links, `KLASTER_*` concrete evidence column, zero empty pages), plus `--ask-ai` Netra pre-audit review. |
 | `batch_runner.py` | Reads `targets.csv` (Excel-compatible UTF-8-SIG), runs `osint_recon.py` per target, skips blocked/dead/parked targets, optionally builds & validates PDFs (`--build`), and writes `hasil_cek_targets.csv`. |
 | `screen_links.py` | Low-CPU, zero-browser sequential screener for large JSON link lists (`links.json`), detecting `AKTIF_LAYAK` vs `DIBLOKIR`/`MATI_ERROR`, checking `/deposit` hints, and mapping shared tracker/favicon clusters (`cluster_map.json`). |
 | `build_submissions.py` | Sequential 1-by-1 dossier builder that picks 1 representative per unique cluster from `cluster_map.json`, avoids parallel laptop lag, builds `dossier.pdf` + `claims.json`, and validates each package. |
+| `batch_build_organized.py` | Organized sequential builder separating validated `dossier.pdf` + `claims.json` packages into `01_ada_klaster/` (multi-domain clusters) and `02_independen/` (single standalone targets) with automatic tracker-collision guard and `INDEX_SUBMISSIONS.csv`. |
+| `QA_RULES.md` | Zero-tolerance QA guardrails and anti-regression checklist enforced before any submission. |
 | `.env.example` | Template for `NETRA_API_KEY`. Copy to `.env` locally (never commit `.env`). |
 | `targets.example.csv` | Template for `targets.csv` (`url,kategori,catatan_tim`). |
 | `override.example.json` | Template for manual enrichment (`cluster_domains`, `payments`, `actions`, `apk_urls`, `mirror_domains`, `legal_claims`). |
@@ -108,7 +110,12 @@ python -u screen_links.py --input path/to/links.json --output hasil_links_triage
 
 # 2. Build 1 dossier per unique cluster sequentially (zero parallel lag; use --limit 0 for all)
 python -u build_submissions.py --limit 6 --with-ai --ask-ai --team "Nama Tim" --contact "ketua@email.com"
+
+# 3. Build & organize into 01_ada_klaster/ vs 02_independen/ (with anti-tracker-collision guard)
+python -u batch_build_organized.py --team "Nama Tim" --contact "ketua@email.com" --limit 60 --with-ai --ask-ai
 ```
+
+See `QA_RULES.md` for mandatory zero-regression quality gates before uploading any dossier.
 
 ---
 

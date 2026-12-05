@@ -93,7 +93,7 @@ def validate_submission(claims_path: Path, pdf_path: Path, ask_ai: bool = False)
     if len(empty_pages) == num_pages:
         errors.append("PDF tidak memiliki text layer (terdeteksi gambar murni).")
     elif empty_pages:
-        warnings.append(f"Halaman PDF tanpa text layer: {empty_pages}")
+        errors.append(f"Halaman PDF tanpa text layer (gambar kosong): {empty_pages}")
 
     # 6. Claims catalog & tiered scoring rules
     raw_claims = claims_data.get("claims") or []
@@ -139,6 +139,18 @@ def validate_submission(claims_path: Path, pdf_path: Path, ask_ai: bool = False)
 
         if not isinstance(pg, int) or pg < 1 or pg > num_pages:
             errors.append(f"{code}: evidence_page={pg} di luar jumlah halaman PDF (1..{num_pages}).")
+        else:
+            ptxt = page_texts.get(pg, "")
+            pdf_pg = reader.pages[pg - 1]
+            pimgs = len(pdf_pg.images) if hasattr(pdf_pg, "images") else 0
+            if code == "EVID_BASIC" and pimgs == 0:
+                errors.append(f"EVID_BASIC menunjuk Hal. {pg}, tetapi halaman tsb tidak memuat gambar screenshot.")
+            if code == "ADS_REDIRECT" and "->" not in ptxt and "301" not in ptxt and "302" not in ptxt:
+                errors.append(f"ADS_REDIRECT menunjuk Hal. {pg}, tetapi halaman tsb tidak memuat rantai redirect nyata.")
+            if code == "ADS_STORE" and ".apk" not in ptxt.lower() and "play.google.com" not in ptxt.lower() and "playstore" not in ptxt.lower():
+                errors.append(f"ADS_STORE menunjuk Hal. {pg}, tetapi halaman tsb tidak memuat tautan .apk/Play Store.")
+            if code.startswith("KLASTER_") and "Nilai Bukti Konkret" not in ptxt:
+                errors.append(f"{code} menunjuk Hal. {pg}, tetapi tabel belum menampilkan kolom 'Nilai Bukti Konkret'.")
 
     if juri_items and not has_auto:
         errors.append(f"Item JURI ({juri_items}) tidak dinilai karena belum ada minimal 1 item berlabel AUTO.")

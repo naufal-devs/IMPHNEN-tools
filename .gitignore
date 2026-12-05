@@ -1,0 +1,10 @@
+.env
+logs/
+cases/
+targets.csv
+hasil_cek_targets.csv
+_smoke_test/
+__pycache__/
+*.pyc
+*.pdf
+*.png

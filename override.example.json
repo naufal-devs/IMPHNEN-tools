@@ -1,0 +1,43 @@
+{
+  "category_claim": "judol",
+  "signal_classes": [
+    "content_tracker_config",
+    "certificate_or_mirror"
+  ],
+  "cluster_domains": [
+    "contoh-seed.xyz",
+    "mirror1.com",
+    "mirror2.net"
+  ],
+  "mirror_domains": [
+    "https://contoh-seed.xyz",
+    "https://mirror1.com",
+    "https://mirror2.net"
+  ],
+  "payment_claims": [
+    "PAY_BANK",
+    "PAY_QRIS"
+  ],
+  "payments": [
+    {
+      "method": "Bank",
+      "detail": "BCA 1234567890",
+      "account_name": "PT CONTOH",
+      "notes": "Terpampang di halaman /deposit publik"
+    }
+  ],
+  "apk_or_store": false,
+  "apk_urls": [],
+  "legal_claims": [],
+  "actions": [
+    {
+      "item_code": "ACT_TICKET",
+      "channel": "Abuse Registrar",
+      "target": "abuse@registrar.com",
+      "ref_id": "ISI-NOMOR-TIKET-ASLI",
+      "status": "Terkirim"
+    }
+  ],
+  "summary": "Ringkasan faktual temuan dalam bahasa Indonesia.",
+  "baseline_notes": "Status DNS, Google index, Safe Browsing saat waktu submit."
+}

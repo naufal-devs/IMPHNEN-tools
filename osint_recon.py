@@ -344,6 +344,7 @@ def capture_screenshot(url: str, out_raw_png: Path, out_framed_png: Path, captur
         "--headless",
         "--disable-gpu",
         "--hide-scrollbars",
+        "--virtual-time-budget=9000",
         "--window-size=1440,900",
         f"--screenshot={out_raw_png}",
         url,

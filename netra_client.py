@@ -97,7 +97,7 @@ class NetraClient:
         user_prompt: str,
         temperature: float = 0.2,
         max_tokens: int = 1600,
-        retries: int = 4,
+        retries: int = 5,
     ) -> dict[str, Any]:
         """Send chat completion request to Netra with 429 handling and audit logging."""
         url = f"{self.base_url}/chat/completions"
@@ -158,7 +158,7 @@ class NetraClient:
                     "attempt": attempt,
                     "error": str(exc),
                 })
-                time.sleep(min(10, 2 * attempt))
+                time.sleep(min(15, 3 * attempt))
 
         raise RuntimeError(f"Netra API gagal setelah {retries} percobaan: {last_err}")
 

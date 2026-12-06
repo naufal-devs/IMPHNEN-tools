@@ -82,7 +82,14 @@
         "deposit",
         "pragmatic",
         "slot",
-        "withdraw"
+        "withdraw",
+        "gading389",
+        "casino",
+        "poker",
+        "lottery",
+        "promosi",
+        "bonus",
+        "18+"
       ],
       "favicon_url": "https://imbg.site/uploads/71e2d5c3.webp",
       "candidate_links": [
@@ -277,9 +284,67 @@
   },
   "screenshots": {
     "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gading389\\gading389.space_20261205_161524\\screenshots\\home_framed.png",
-    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gading389\\gading389.space_20261205_161524\\screenshots\\rtp_framed.png"
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gading389\\gading389.space_20261205_161524\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gading389\\gading389.space_20261205_161524\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gading389\\gading389.space_20261205_161524\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\":\"judol\",\"confidence_reason\":\"Teks memuat judul 'GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal', menu permainan kasino/slot (SLOTS, LIVE GAMES, SPORTS, CASINO, P2P, LOTRE, TEMBAK IKAN, E-GAMES), serta jejak deposit/withdraw dan promo bonus new member.\",\"verbatim_quotes\":[\"GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal\",\"HOME PERMAINAN HOT SLOTS HOT LIVE GAMES SPORTS CASINO P2P NEW LOTRE TEMBAK IKAN E-GAMES PROMOSI REFERRAL INFO HUBUNGI KAMI\",\"Deposit Terakhir\",\"Waktu rata-rata 1Mins WITHDRAW Average Refill Hour 1 Mins\",\"Pengguna Online 216462\",\"@2026 GADING389. Seluruh hak cipta | 18+ | v1.55\",\"Bonus New Member 100%\"],\"judol_elements\":{\"promo_keywords\":[\"Bonus New Member 100%\",\"PROMOSI\",\"REFERRAL\"],\"rtp_mentions\":[],\"togel_markets\":[],\"deposit_wd_cues\":[\"Deposit Terakhir\",\"Waktu rata-rata 1Mins WITHDRAW\",\"Average Refill Hour 1 Mins\",\"Cara Melakukan Deposit\",\"Cara Melakukan Withdraw\"]},\"payment_instruments\":[{\"method\":\"Bank/E-wallet\",\"detail\":\"BCA, BNI, BRI, MANDIRI, CIMB, NEO, DANAMON, PERMATA, BSI, MAYBANK, OCBC, UOB, BTN, BTPN, JAGO, BJB, MEGA, SEABANK, ALLO BANK\",\"account_name\":\"\",\"notes\":\"Daftar bank dari dropdown register; nama pemilik rekening tidak tercantum di teks\"}],\"legal_claims\":[\"badge 18+\",\"Copyright tanpa badan hukum maupun nomor izin resmi\"],\"dossier_summary_id\":\"GADING389.space menampilkan judul 'Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal' dengan menu permainan SLOTS, LIVE GAMES, SPORTS, CASINO, P2P, LOTRE, TEMBAK IKAN, dan E-GAMES. Halaman memuat indikator aktivitas seperti 'Deposit Terakhir', 'Waktu rata-rata 1Mins WITHDRAW', dan 'Pengguna Online 216462'. Pendaftaran menyediakan pilihan bank antara lain BCA, BNI, BRI, MANDIRI, CIMB, NEO, DANAMON, PERMATA, BSI, MAYBANK, OCBC, UOB, BTN, BTPN, JAGO, BJB, MEGA, SEABANK, dan ALLO BANK. Footer mencantumkan '@2026 GADING389. Seluruh hak cipta | 18+ | v1.55' tanpa nomor izin resmi yang disebutkan.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat judul 'GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal', menu permainan kasino/slot (SLOTS, LIVE GAMES, SPORTS, CASINO, P2P, LOTRE, TEMBAK IKAN, E-GAMES), serta jejak deposit/withdraw dan promo bonus new member.",
+      "verbatim_quotes": [
+        "GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal",
+        "HOME PERMAINAN HOT SLOTS HOT LIVE GAMES SPORTS CASINO P2P NEW LOTRE TEMBAK IKAN E-GAMES PROMOSI REFERRAL INFO HUBUNGI KAMI",
+        "Deposit Terakhir",
+        "Waktu rata-rata 1Mins WITHDRAW Average Refill Hour 1 Mins",
+        "Pengguna Online 216462",
+        "@2026 GADING389. Seluruh hak cipta | 18+ | v1.55",
+        "Bonus New Member 100%"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Bonus New Member 100%",
+          "PROMOSI",
+          "REFERRAL"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "Deposit Terakhir",
+          "Waktu rata-rata 1Mins WITHDRAW",
+          "Average Refill Hour 1 Mins",
+          "Cara Melakukan Deposit",
+          "Cara Melakukan Withdraw"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank/E-wallet",
+          "detail": "BCA, BNI, BRI, MANDIRI, CIMB, NEO, DANAMON, PERMATA, BSI, MAYBANK, OCBC, UOB, BTN, BTPN, JAGO, BJB, MEGA, SEABANK, ALLO BANK",
+          "account_name": "",
+          "notes": "Daftar bank dari dropdown register; nama pemilik rekening tidak tercantum di teks"
+        }
+      ],
+      "legal_claims": [
+        "badge 18+",
+        "Copyright tanpa badan hukum maupun nomor izin resmi"
+      ],
+      "dossier_summary_id": "GADING389.space menampilkan judul 'Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal' dengan menu permainan SLOTS, LIVE GAMES, SPORTS, CASINO, P2P, LOTRE, TEMBAK IKAN, dan E-GAMES. Halaman memuat indikator aktivitas seperti 'Deposit Terakhir', 'Waktu rata-rata 1Mins WITHDRAW', dan 'Pengguna Online 216462'. Pendaftaran menyediakan pilihan bank antara lain BCA, BNI, BRI, MANDIRI, CIMB, NEO, DANAMON, PERMATA, BSI, MAYBANK, OCBC, UOB, BTN, BTPN, JAGO, BJB, MEGA, SEABANK, dan ALLO BANK. Footer mencantumkan '@2026 GADING389. Seluruh hak cipta | 18+ | v1.55' tanpa nomor izin resmi yang disebutkan."
+    },
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1877,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 2574
+    },
+    "timestamp": "2026-12-06T08:02:44+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

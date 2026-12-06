@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,25 +25,28 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000037</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>jonathanscottlavine.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:04:39+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs jonathanscottlavine.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:04:39+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>jonathanscottlavine.com (HTTP 200, GitHub Pages 185.199.108.153, NS launch1/2.spaceship.net) memuat judul dan JSON-LD &#x27;POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin&#x27; dengan kata kunci scatter33, slot gacor, rtp, togel, dan sbobet. Halaman memiliki tag &lt;link rel=&#x27;amphtml&#x27;&gt; ke mirror Cloudflare Pages https://jonathanscot-link.pages.dev/amp/ dan https://jonathanscot-link.pages.dev/. Tombol MASUK/GABUNG pada AMP mengarah ke https://young-fire.parkun.workers.dev/?s=POKERSLOT-https://jonathanscottlavine.com/ yang HTTP 301 redirect ke https://traklylink.com/ketua-parkun?s=POKERSLOT-https://jonathanscottlavine.com/. Teks halaman didominasi istilah slot, togel, promo deposit (25K bonus 25K, 20K bonus 30K), QRIS, DANA, dan pulsa.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
     <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr></tbody>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 8</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">6</th><th>Cap klaster: 6/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">14</th><th>Cap klaster: 14/20</th></tr>
     </tfoot>
   </table>
 
@@ -57,7 +60,7 @@
   &quot;submission_id&quot;: &quot;SUB-000037&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;jonathanscottlavine.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:04:39+07:00&quot;,
   &quot;claims&quot;: [
     {
@@ -70,19 +73,33 @@
     },
     {
       &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
-      &quot;evidence_page&quot;: 5
+      &quot;evidence_page&quot;: 4
     },
     {
       &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
       &quot;evidence_page&quot;: 3
     },
     {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
       &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
-      &quot;evidence_page&quot;: 6
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 8
     }
   ],
   &quot;cluster_claim&quot;: [
-    &quot;jonathanscot-link.pages.dev&quot;
+    &quot;jonathanscot-link.pages.dev&quot;,
+    &quot;traklylink.com&quot;,
+    &quot;young-fire.parkun.workers.dev&quot;
   ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
@@ -91,7 +108,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -105,7 +122,7 @@
     <tr><th>Registrar / Abuse</th><td>Spaceship, Inc. | abuse@spaceship.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-335941121</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/jonathanscottlavine/jonathanscottlavine.com_20261205_230439/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://jonathanscottlavine.com/ | Captured: 2026-12-05T23:04:39+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/jonathanscottlavine/jonathanscottlavine.com_20261205_230439/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://jonathanscottlavine.com/ | Captured: 2026-12-05T23:04:39+07:00</p></div>
   <pre>{
   &quot;Connection&quot;: &quot;keep-alive&quot;,
   &quot;Content-Length&quot;: &quot;138292&quot;,
@@ -137,36 +154,43 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, bonus new member, bri, dana, deposit, gacor, gopay, habanero, link alternatif, mandiri, maxwin, ovo, pg soft, pragmatic, qris, rtp, slot, togel, wd, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin scatter33 scatter33 login scatter33 daftar scatter33 link alternatif scatter33 slot scatter33 qris scatter33 casino scatter33 sbobet scatter33 poker scatter33 togel scatter33 gacor scatter33 rtp scatter33 maxwin scatter33 slot zeus scatter33 terbaru scatter33 2026 slot gacor slot88🏆 slot 4d scatter33🏆 slot 4d scatter33🏆 situs slot scatter33🏆 situs slot scatter33🏆 situs 4d scatter33🏆 slot slot scatter33🏆 slot terlengkap scatter33🏆 slot gacor --daftar(slot88) slot gacor --masuk(slot 10k) slot gacor --link(scatter33) slot ga</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, bonus new member, bri, dana, deposit, gacor, gopay, habanero, link alternatif, mandiri, maxwin, ovo, pg soft, pragmatic, qris, rtp, sbobet, slot, togel, wd, withdraw</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin | scatter33 slot gacor rtp togel sbobet | SITUS DEPOSIT 25K BONUS 25K SITUS DEPOSIT 20 BONUS 20 SITUS DEPOSIT 20K BONUS 30K | slot qris --scatter33 | slot dana --scatter33 | slot pulsa --scatter33 | JADWAL slot SINGAPORE JAM GACOR DAN POLA OLYMPUS | slot toto togel macau | bandar togel toto togel toto 4d | judi bola nowgoal spbo unogoal</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/jonathanscottlavine/jonathanscottlavine.com_20261205_230439/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://jonathanscot-link.pages.dev/amp/ | Captured: 2026-12-05T23:04:39+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/jonathanscottlavine/jonathanscottlavine.com_20261205_230439/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://jonathanscot-link.pages.dev/ | Captured: 2026-12-05T23:04:39+07:00</p></div>
   <p><strong>TLS SAN:</strong> jonathanscottlavine.com, www.jonathanscottlavine.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://jonathanscot-link.pages.dev/amp/, https://jonathanscottlavine.com/, https://www.samsung.com/id/smartphones/, https://www.samsung.com/id/smartphones/galaxy-s25/buy/?modelCode=SM-S731BDBCXID, https://www.samsung.com/id/smartphones/galaxy-z-fold7/buy/</p>
+  <p><strong>Link Alternatif / Mirror:</strong> jonathanscottlavine.com, jonathanscot-link.pages.dev</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>jonathanscottlavine.com</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>Seed aktif HTTP 200 | favicon mmh3: -335941121</td></tr>
-<tr><td>jonathanscot-link.pages.dev</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>judul_identik == jonathanscottlavine.com</td></tr></tbody>
+    <tbody><tr><td>jonathanscottlavine.com</td><td>Hyperlink AMP &amp; Mirror Identik (&lt;link rel=&#x27;amphtml&#x27;&gt; mengarah ke Cloudflare Pages jonathanscot-link.pages.dev/amp/ &amp; root identik), Rantai Redirect Worker &amp; Tracker (young-fire.parkun.workers.dev -&gt; HTTP 301 traklylink.com/ketua-parkun membawa parameter ?s=POKERSLOT-https://jonathanscottlavine.com/)</td><td>Seed utama (HTTP 200, IP 185.199.108-111.153, NS spaceship.net, TXT google-site-verification), cloaking template produk dengan metadata POKERSLOT &amp; scatter33.</td></tr>
+<tr><td>jonathanscot-link.pages.dev</td><td>Hyperlink AMP &amp; Mirror Identik (&lt;link rel=&#x27;amphtml&#x27;&gt; mengarah ke Cloudflare Pages jonathanscot-link.pages.dev/amp/ &amp; root identik), Rantai Redirect Worker &amp; Tracker (young-fire.parkun.workers.dev -&gt; HTTP 301 traklylink.com/ketua-parkun membawa parameter ?s=POKERSLOT-https://jonathanscottlavine.com/)</td><td>Mirror Cloudflare Pages identik (HTTP 200) beserta halaman AMP (/amp/) tombol MASUK/GABUNG POKERSLOT.</td></tr>
+<tr><td>young-fire.parkun.workers.dev</td><td>Hyperlink AMP &amp; Mirror Identik (&lt;link rel=&#x27;amphtml&#x27;&gt; mengarah ke Cloudflare Pages jonathanscot-link.pages.dev/amp/ &amp; root identik), Rantai Redirect Worker &amp; Tracker (young-fire.parkun.workers.dev -&gt; HTTP 301 traklylink.com/ketua-parkun membawa parameter ?s=POKERSLOT-https://jonathanscottlavine.com/)</td><td>Node Cloudflare Worker perantara dari AMP (/amp/) yang melakukan HTTP 301 redirect dengan parameter ?s=POKERSLOT-https://jonathanscottlavine.com/.</td></tr>
+<tr><td>traklylink.com</td><td>Hyperlink AMP &amp; Mirror Identik (&lt;link rel=&#x27;amphtml&#x27;&gt; mengarah ke Cloudflare Pages jonathanscot-link.pages.dev/amp/ &amp; root identik), Rantai Redirect Worker &amp; Tracker (young-fire.parkun.workers.dev -&gt; HTTP 301 traklylink.com/ketua-parkun membawa parameter ?s=POKERSLOT-https://jonathanscottlavine.com/)</td><td>Tujuan HTTP 301 redirect dari young-fire.parkun.workers.dev (path /ketua-parkun?s=POKERSLOT-https://jonathanscottlavine.com/).</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>QRIS</td><td>slot qris --scatter33</td><td></td><td>QRIS disebut pada judul &#x27;Slot QRIS Tanpa Potongan&#x27; dan daftar kata kunci</td></tr>
+<tr><td>E-wallet DANA</td><td>slot dana --scatter33</td><td></td><td></td></tr>
+<tr><td>Pulsa</td><td>slot pulsa --scatter33</td><td></td><td></td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/jonathanscottlavine/jonathanscottlavine.com_20261205_230439/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://jonathanscot-link.pages.dev/amp/ | Captured: 2026-12-05T23:04:39+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
     
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://jonathanscottlavine.com/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://jonathanscottlavine.com/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://jonathanscottlavine.com/ (&lt;link rel=&#x27;amphtml&#x27;&gt;) -&gt; https://jonathanscot-link.pages.dev/amp/ (HTTP 200)<br/>https://jonathanscot-link.pages.dev/amp/ -&gt; https://young-fire.parkun.workers.dev/?s=POKERSLOT-https://jonathanscottlavine.com/ -&gt; HTTP 301 -&gt; https://traklylink.com/ketua-parkun?s=POKERSLOT-https://jonathanscottlavine.com/</div></td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
     <tr><th>Klaim Legal</th><td></td></tr>
   </table>
@@ -175,7 +199,8 @@
   <h2>7. Laporan Tindakan, Baseline Efek & Penutup <span class="marker">[SEC:ACTION]</span></h2>
   <table>
     <thead><tr><th>Jalur</th><th>Tujuan</th><th>Ref ID / Tiket</th><th>Status</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada tindakan/tiket abuse yang dicatat.</td></tr></tbody>
+    <tbody><tr><td></td><td></td><td><code>SUB-000037-ISP-185.199.108.153</code></td><td></td></tr>
+<tr><td></td><td></td><td><code>Spaceship, Inc. (abuse@spaceship.com)</code></td><td></td></tr></tbody>
   </table>
   <p><strong>Baseline saat submit:</strong> DNS aktif, domain mengembalikan HTTP 200 saat pengambilan awal.</p>
 </body>

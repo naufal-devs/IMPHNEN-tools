@@ -1,17 +1,44 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "rel_amphtml_surgawi_wow99_nojaim_com_dari_seed",
+    "shortlink_302_grouplangit_com_viplinkwow99_ke_wow99baru_sbs",
+    "registrar_konsisten_dynadot_wow99_quest_grouplangit_wow99baru",
+    "host_aset_dash_takenupload_org_dan_cloaking_vijay_sales"
   ],
   "cluster_domains": [
     "wow99.quest",
-    "scratchinfortraction.com"
+    "surgawi.wow99-nojaim.com",
+    "grouplangit.com",
+    "wow99baru.sbs",
+    "dash.takenupload.org"
   ],
   "cluster_domain_details": {
-    "wow99.quest": "Seed aktif HTTP 200 | meta_pixel: 2840454615985117 | favicon mmh3: -1045509696",
-    "scratchinfortraction.com": "tracker meta_pixel:2840454615985117 == wow99.quest"
+    "wow99.quest": "Seed aktif HTTP 200 (Dynadot, NS jacqueline/walt.ns.cloudflare.com); menyematkan rel=amphtml ke surgawi.wow99-nojaim.com, aset berlabel WOW99 di dash.takenupload.org, dan link grouplangit.com/viplinkwow99 di balik cloaking Vijay Sales",
+    "surgawi.wow99-nojaim.com": "HTTP 200 (GoDaddy, NS fay/rodney.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; judul identik 'WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome' dan menautkan grouplangit.com/viplinkwow99",
+    "grouplangit.com": "Hub tautan (/viplinkwow99, Dynadot — registrar sama dengan seed & wow99baru.sbs; NS agustin/paloma.ns.cloudflare.com) yang tertanam langsung di seed & AMP serta mengembalikan HTTP 302 -> https://wow99baru.sbs",
+    "wow99baru.sbs": "Tujuan akhir redirect HTTP 302 dari https://grouplangit.com/viplinkwow99; registrar identik Dynadot (NS ns1/ns2.bhhdns.com & ns1/ns2.nsconnect247.com)",
+    "dash.takenupload.org": "Host aset berlabel eksplisit 'WOW99' yang dimuat langsung pada skema JSON/HTML halaman wow99.quest (NameCheap, NS conrad/raegan.ns.cloudflare.com)"
   },
+  "mirror_domains": [
+    "https://wow99.quest/",
+    "https://surgawi.wow99-nojaim.com/",
+    "https://grouplangit.com/viplinkwow99",
+    "https://wow99baru.sbs/"
+  ],
+  "ads_redirect_hops": [
+    "https://grouplangit.com/viplinkwow99 -> 302 https://wow99baru.sbs (tautan registrasi/VIP langsung dari seed & AMP WOW99, 2 hop)"
+  ],
+  "affiliate_trackers": [
+    "https://grouplangit.com/viplinkwow99"
+  ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman yang diperiksa menampilkan deklarasi hak cipta dan klaim portal resmi WOW99 tanpa identitas badan hukum maupun nomor lisensi regulator",
+    "Ketidakkonsistenan identitas & konten (cloaking): DOM wow99.quest mencatut aset & skrip toko ritel elektronik India Vijay Sales (vsprod.vijaysales.com, unbxdapi, clevertap) sementara judul, AMP surgawi.wow99-nojaim.com, serta redirect grouplangit.com/viplinkwow99 mengarahkan pengguna ke portal slot88 WOW99"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://surgawi.wow99-nojaim.com/",
+  "cluster_shot_url": "https://surgawi.wow99-nojaim.com/",
+  "ads_shot_url": "https://wow99.quest/",
+  "summary": "Situs wow99.quest (HTTP 200, Dynadot, Cloudflare NS jacqueline/walt) menerapkan cloaking ritel elektronik Vijay Sales untuk menyamarkan portal slot daring bermerek WOW99 ('WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome'). Domain seed menyematkan laman AMP eksternal https://surgawi.wow99-nojaim.com/, aset berlabel WOW99 pada dash.takenupload.org, serta tautan pengalih https://grouplangit.com/viplinkwow99 (Dynadot) yang melakukan HTTP 302 ke wow99baru.sbs (Dynadot), membentuk klaster 4 anggota non-seed (5 domain eTLD+1 unik) dengan ketidakkonsistenan identitas cloaking yang jelas."
 }

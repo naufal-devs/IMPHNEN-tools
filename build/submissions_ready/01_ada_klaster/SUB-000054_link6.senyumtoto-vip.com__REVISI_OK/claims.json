@@ -1,0 +1,83 @@
+{
+  "submission_id": "SUB-000054",
+  "team": "MEKARA",
+  "seed_domain": "link6.senyumtoto-vip.com",
+  "category_claim": "judol",
+  "found_at": "2026-12-05T23:20:27+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "ADS_STORE",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 9
+    }
+  ],
+  "cluster_claim": [
+    "amp.senyumtotonih.com",
+    "carisituskami.com",
+    "link4.senyumtoto-masuk.com",
+    "rtp4.prediksi-senyumtoto.xyz",
+    "senyumkali.link",
+    "senyumtoto.com",
+    "senyumtotod10.com",
+    "senyumtotod2.com",
+    "senyumtotokl4.com",
+    "senyumtotov5.com"
+  ],
+  "tools_used": [
+    "dnspython",
+    "none",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

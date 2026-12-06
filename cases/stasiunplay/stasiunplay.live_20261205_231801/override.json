@@ -1,6 +1,66 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun",
+    "shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate",
+    "shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay",
+    "registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk"
+  ],
+  "cluster_domains": [
+    "stasiunplay.live",
+    "stsynplay.com",
+    "ebklp12345.stsnply.net",
+    "stasiun.mpmeraung.com",
+    "8pbvlfz2.masukstasiun.com",
+    "klewekamp.online",
+    "landingsplash.xyz",
+    "zonastasiunplayinfo.xyz",
+    "skorupdate.com"
+  ],
+  "cluster_domain_details": {
+    "stasiunplay.live": "Seed aktif HTTP 200 (NameCheap, NS candy/henry.ns.cloudflare.com); judul 'Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya'; rel=canonical ke stsynplay.com & amphtml ke stasiun.mpmeraung.com",
+    "stsynplay.com": "Target eksplisit rel=canonical dari seed (NameCheap, NS eva/noel.ns.cloudflare.com); HTTP 302 -> https://ebklp12345.stsnply.net/ (judul Stasiunplay identik, berbagi klewekamp.online & stasiunplay.apk)",
+    "ebklp12345.stsnply.net": "HTTP 200; tujuan langsung redirect 302 dari stsynplay.com dengan konten mirror utama Stasiunplay (juga memiliki subdomain leoet13820.stsnply.net)",
+    "stasiun.mpmeraung.com": "Target eksplisit rel=amphtml dari seed (NameCheap, NS etta/tony.ns.cloudflare.com); HTTP 302 -> https://8pbvlfz2.masukstasiun.com/",
+    "8pbvlfz2.masukstasiun.com": "HTTP 200; tujuan langsung 302 dari AMP stasiun.mpmeraung.com yang memuat aset ikon & bank milik klewekamp.online",
+    "klewekamp.online": "NameCheap (NS aida/thaddeus.ns.cloudflare.com); menghosting aset navigasi/sosial/bank Stasiunplay (/uploads/tele_icon1.gif, wa_icon1.gif, skore_update889999.gif) untuk seed, canonical & AMP",
+    "landingsplash.xyz": "NameCheap (NS dimitris/lucy.ns.cloudflare.com); menghosting banner promosi khusus /banner/image/Stasiunplay/GIF tertanam langsung pada seed & canonical",
+    "zonastasiunplayinfo.xyz": "HTTP 200; domain informasi mirror resmi tujuan HTTP 302 langsung dari tautan pelacak https://go.onelink.fit/zonastasiun/ di HTML seed",
+    "skorupdate.com": "HTTP 200 (/collabs/stasiunplay/); halaman kolaborasi promosi resmi tujuan HTTP 302 langsung dari tautan https://go.onelink.fit/stasiunplay-skorupdate di HTML seed"
+  },
+  "mirror_domains": [
+    "https://stasiunplay.live/",
+    "https://stsynplay.com/",
+    "https://ebklp12345.stsnply.net/",
+    "https://stasiun.mpmeraung.com/",
+    "https://8pbvlfz2.masukstasiun.com/",
+    "https://go.onelink.fit/zonastasiun/",
+    "https://zonastasiunplayinfo.xyz/",
+    "https://go.onelink.fit/stasiunplay-skorupdate",
+    "https://skorupdate.com/collabs/stasiunplay/"
+  ],
+  "ads_redirect_hops": [
+    "https://stsynplay.com/ -> 302 https://ebklp12345.stsnply.net/ (HTTP 200 mirror utama Stasiunplay, 2 hop)",
+    "https://stasiun.mpmeraung.com/ -> 302 https://8pbvlfz2.masukstasiun.com/ (HTTP 200 mirror AMP Stasiunplay, 2 hop)",
+    "https://go.onelink.fit/zonastasiun/ -> 302 https://zonastasiunplayinfo.xyz/ (HTTP 200 tautan kampanye di beranda seed, 2 hop)",
+    "https://go.onelink.fit/stasiunplay-skorupdate -> 302 https://skorupdate.com/collabs/stasiunplay/ (HTTP 200 tautan kampanye di beranda seed, 2 hop)"
+  ],
+  "affiliate_trackers": [
+    "https://go.onelink.fit/stasiunplay-skorupdate",
+    "https://go.onelink.fit/zonastasiun/",
+    "https://landingsplash.xyz/banner/image/Stasiunplay/GIF"
+  ],
   "apk_or_store": true,
   "apk_urls": [
-    "https://apk.spvbo.com/stasiunplay.apk"
-  ]
+    "https://apk.spvbo.com/stasiunplay.apk (HTTP 200 terverifikasi, ukuran 5.064.887 byte, tertaut langsung dari stasiunplay.live & stsynplay.com)"
+  ],
+  "legal_claims": [
+    "Situs yang diperiksa memajang badge/teks 'PAGCOR', 'BMM', 'GLI', 'Lisensi', dan 'Copyright' pada beranda tanpa mencantumkan nomor lisensi regulator yang dapat diverifikasi maupun identitas badan hukum pengelola",
+    "Ketidakkonsistenan klaim legalitas: klaim lisensi 'PAGCOR/BMM/GLI' tanpa nomor izin resmi tidak selaras dengan penggunaan rantai pengalihan shortlink & mirror acak (stsynplay -> stsnply.net, mpmeraung -> masukstasiun.com) serta distribusi file Android eksternal stasiunplay.apk"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://ebklp12345.stsnply.net/",
+  "cluster_shot_url": "https://8pbvlfz2.masukstasiun.com/",
+  "ads_shot_url": "https://skorupdate.com/collabs/stasiunplay/",
+  "summary": "Situs stasiunplay.live (HTTP 200, NameCheap, Cloudflare NS candy/henry) mengoperasikan portal judi slot, sbobet, idnlive, poker, dan togel daring bermerek Stasiunplay ('Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya'). Melalui penelusuran rel=canonical (stsynplay.com -> 302 ebklp12345.stsnply.net), rel=amphtml (stasiun.mpmeraung.com -> 302 8pbvlfz2.masukstasiun.com), shortlink kampanye go.onelink.fit (/zonastasiun/ -> 302 zonastasiunplayinfo.xyz; /stasiunplay-skorupdate -> 302 skorupdate.com/collabs/stasiunplay/), serta host aset khusus klewekamp.online & landingsplash.xyz, terbukti klaster terdiri atas 8 domain anggota non-seed di cluster_claim (total 9 eTLD+1 unik bersama seed). Situs juga mengedarkan biner Android aktif stasiunplay.apk (HTTP 200, 5.064.887 byte) serta memajang klaim PAGCOR/BMM/GLI tanpa badan hukum maupun nomor lisensi sah."
 }

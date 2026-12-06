@@ -1,8 +1,8 @@
 {
-  "submission_id": "SUB-000091",
+  "submission_id": "SUB-000181",
   "team": "MEKARA",
   "seed_domain": "woles4dup.com",
-  "category_claim": "tidak_yakin",
+  "category_claim": "judol",
   "found_at": "2026-12-05T23:40:03+07:00",
   "claims": [
     {
@@ -15,11 +15,27 @@
     },
     {
       "item_code": "EVID_KEYWORD",
-      "evidence_page": 5
+      "evidence_page": 4
     },
     {
       "item_code": "EVID_FINGERPRINT",
       "evidence_page": 3
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 8
     },
     {
       "item_code": "ADS_AUDIT",
@@ -30,7 +46,13 @@
       "evidence_page": 8
     }
   ],
-  "cluster_claim": [],
+  "cluster_claim": [
+    "rdrnwl.net",
+    "service.lc1001ai.com",
+    "woles4d.rtp-update.com",
+    "woles4dfyp.space",
+    "woles4dup.info"
+  ],
   "tools_used": [
     "dnspython",
     "headless-chromium",
@@ -38,7 +60,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

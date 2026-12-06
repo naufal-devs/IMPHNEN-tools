@@ -2,33 +2,74 @@
   "submission_id": "SUB-000035",
   "team": "MEKARA",
   "seed_domain": "g0hiqlt.com",
-  "category_claim": "tidak_yakin",
+  "category_claim": "judol",
   "found_at": "2026-12-05T23:03:23+07:00",
   "claims": [
     {
       "item_code": "EVID_BASIC",
-      "evidence_page": 3
+      "evidence_page": 5
     },
     {
       "item_code": "EVID_ACTIVE",
-      "evidence_page": 3
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 6
     },
     {
       "item_code": "EVID_FINGERPRINT",
-      "evidence_page": 3
+      "evidence_page": 5
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 7
     },
     {
       "item_code": "KLASTER_SIG2",
-      "evidence_page": 6
+      "evidence_page": 7
     },
     {
       "item_code": "KLASTER_3",
-      "evidence_page": 6
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 10
     }
   ],
   "cluster_claim": [
+    "8hhh.com",
+    "8hhh1.com",
+    "8hhh2.com",
+    "8hhh3.com",
+    "8hhh4.com",
     "8hhh5.com",
-    "8hhh6.com"
+    "8hhh6.com",
+    "8hhh7.com",
+    "8hhh88.com",
+    "8hhh9.com",
+    "f18nn50.com",
+    "g2zjuo0.com",
+    "sl4ttwb.com",
+    "ubkv5di.com",
+    "yw2e08b.com"
   ],
   "tools_used": [
     "dnspython",
@@ -37,7 +78,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

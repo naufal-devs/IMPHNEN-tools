@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,25 +25,30 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000031</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>arenadebatalla.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:01:39+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs arenadebatalla.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:01:39+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>arenadebatalla.com menampilkan brand 8055 sebagai &#x27;Situs Slot Online Gacor Hari Ini Terpercaya&#x27; dengan akses APK dan H5, serta 192 game aktif dan 84 room slot. Halaman mencantumkan rute deposit DANA dan Linkaja (minimum Rp 10,000) serta withdraw BCA dan Danamon (minimum Rp 10,000), plus daftar metode DANA, Linkaja, OVO, QRIS, USDT, dan VA. Mirror Cloudflare Pages arenadebatalla-com.pages.dev menautkan 10 mirror H5/APK yang semuanya mengarah ke mediafiregame.link/?id=342432&amp;v=5.3.21.apk. Halaman rpvip1web.online menyebut dirinya &#x27;situs slot resmi berbahasa Indonesia&#x27; dan menyatakan tidak memproses deposit, penarikan, atau menyimpan saldo.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
-    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
-<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr></tbody>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>KLASTER_10</code></td><td>&gt;=10 domain terverifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 12</td></tr>
+<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 12</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">6</th><th>Cap klaster: 6/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">20</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -57,32 +62,63 @@
   &quot;submission_id&quot;: &quot;SUB-000031&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;arenadebatalla.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:01:39+07:00&quot;,
   &quot;claims&quot;: [
     {
       &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;evidence_page&quot;: 5
     },
     {
       &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;evidence_page&quot;: 5
     },
     {
       &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
-      &quot;evidence_page&quot;: 4
+      &quot;evidence_page&quot;: 6
     },
     {
       &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 7
     },
     {
       &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
-      &quot;evidence_page&quot;: 5
+      &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_10&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 12
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_STORE&quot;,
+      &quot;evidence_page&quot;: 12
     }
   ],
   &quot;cluster_claim&quot;: [
-    &quot;arenadebatalla-com.pages.dev&quot;
+    &quot;8180slot.online&quot;,
+    &quot;an777.online&quot;,
+    &quot;arenadebatalla-com.pages.dev&quot;,
+    &quot;baru01web.online&quot;,
+    &quot;big11web.online&quot;,
+    &quot;download.tqvgfyip.com&quot;,
+    &quot;fc888web.online&quot;,
+    &quot;qtgame.online&quot;,
+    &quot;rpvip1web.online&quot;,
+    &quot;rvip1.online&quot;,
+    &quot;vt38.online&quot;,
+    &quot;x88vipweb.online&quot;
   ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
@@ -91,7 +127,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -105,7 +141,7 @@
     <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>210580900</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/arenadebatalla/arenadebatalla.com_20261205_230139/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://arenadebatalla.com/ | Captured: 2026-12-05T23:01:39+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/arenadebatalla/arenadebatalla.com_20261205_230139/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://arenadebatalla.com/ | Captured: 2026-12-05T23:01:39+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:01:43 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=utf-8&quot;,
@@ -129,45 +165,64 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>8055 | Situs Slot Online Gacor Hari Ini Terpercaya &amp; Link Alternatif APK</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bca, dana, deposit, gacor, link alternatif, ovo, qris, rtp, slot, wd, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>8055 | Situs Slot Online Gacor Hari Ini Terpercaya &amp; Link Alternatif APK 8055 arenadebatalla.com/ APK Main H5 Rute APK aktif Akses H5 aktif Live SM-*******301 16 menit lalu Live Bố*ản 1 jam lalu 84 room slot DANA siap Live SM-*******301 16 menit lalu Live Bố*ản 1 jam lalu 8055 APK + Main H5 Fast mobile access with live route updates. Download APK Main H5 28 Wins Today 13 Big Wins Session Pace 28 0 super wins today Trend Snapshot muted Siklus terbaru Live Snapshot Momentum and route health stay visible all day 100.0% stable Yesterday Winners 5 Update Window 2026-12-04 🏆 SM-*******301 menang bar</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>apk, bca, dana, deposit, gacor, link alternatif, ovo, qris, rtp, slot, wd, withdraw</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>8055 | Situs Slot Online Gacor Hari Ini Terpercaya &amp; Link Alternatif APK 8055 | 84 room slot DANA siap | Featured Games Top RTP titles with direct H5 access | Deposit Routes DANA Fast access route Ready Minimum Rp 10,000 | Withdraw Routes BCA Live payout range Online Minimum Rp 10,000 | Daftar dan login di 8055, situs slot gacor hari ini terpercaya di Indonesia. | rpvip1 adalah situs slot resmi berbahasa Indonesia untuk memeriksa domain, rute H5, dan APK sebelum masuk.</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/arenadebatalla/arenadebatalla.com_20261205_230139/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://arenadebatalla.com/install-center/ | Captured: 2026-12-05T23:01:39+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/arenadebatalla/arenadebatalla.com_20261205_230139/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://arenadebatalla-com.pages.dev/ | Captured: 2026-12-05T23:01:39+07:00</p></div>
   <p><strong>TLS SAN:</strong> arenadebatalla.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://arenadebatalla.com/install-center/</p>
+  <p><strong>Link Alternatif / Mirror:</strong> arenadebatalla.com, arenadebatalla-com.pages.dev, rpvip1web.online, x88vipweb.online, big11web.online, 8180slot.online, an777.online, baru01web.online, fc888web.online, qtgame.online, rvip1.online, vt38.online</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>arenadebatalla.com</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>Seed aktif HTTP 200 | favicon mmh3: 210580900</td></tr>
-<tr><td>arenadebatalla-com.pages.dev</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>judul_identik == arenadebatalla.com</td></tr></tbody>
+    <tbody><tr><td>arenadebatalla.com</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Seed utama 8055 (HTTP 200), NS hans/lauryn.ns.cloudflare.com, beacon CF 13fbf323..., Telegram @slot8055vip, tautan /install-center/.</td></tr>
+<tr><td>arenadebatalla-com.pages.dev</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror identik Cloudflare Pages (HTTP 200) memuat halaman 8055 + outbound link ke 10 situs jaringan H5/APK.</td></tr>
+<tr><td>rpvip1web.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;rpvip1 Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>x88vipweb.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;x88vip Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>big11web.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;big11 Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>8180slot.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;8180 Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>an777.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;an777 Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>baru01web.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;baru01 Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>fc888web.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;fc888 Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>qtgame.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;Slot Resmi qtgame&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>rvip1.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;rvip1 Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>vt38.online</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Mirror jaringan (HTTP 200), title &#x27;VT38 Slot Resmi&#x27;, tautan APK mediafiregame.link id=342432 v=5.3.21.apk.</td></tr>
+<tr><td>download.tqvgfyip.com</td><td>Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev &amp; menu APK/H5), Distribusi APK &amp; Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk), Infrastruktur &amp; Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)</td><td>Host distribusi APK langsung (/android/z7fsAv9KX_lKnWE2wSZVEh.apk, HTTP 200, 26.6 MB) hasil dekode payload xor_b64_rev pada /install-center/.</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>E-wallet</td><td>DANA</td><td></td><td>Deposit route, minimum Rp 10,000, &#x27;Route Mobile ready&#x27;</td></tr>
+<tr><td>E-wallet</td><td>Linkaja</td><td></td><td>Deposit route, &#x27;Bonus 1% +1%&#x27;, minimum Rp 10,000</td></tr>
+<tr><td>Bank</td><td>BCA</td><td></td><td>Withdraw route, minimum Rp 10,000, &#x27;Range High limit&#x27;</td></tr>
+<tr><td>Bank</td><td>Danamon</td><td></td><td>Withdraw route, minimum Rp 10,000, &#x27;Range High limit&#x27;</td></tr>
+<tr><td>E-wallet/QRIS/USDT/VA</td><td>OVO, QRIS, USDT, VA</td><td></td><td>Disebut pada baris &#x27;8055 DANA Linkaja OVO QRIS USDT VA&#x27; tanpa detail batas transaksi</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/arenadebatalla/arenadebatalla.com_20261205_230139/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://rpvip1web.online/ | Captured: 2026-12-05T23:01:39+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
     
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://arenadebatalla.com/&quot;, &quot;status&quot;: 200}]</td></tr>
-    <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td></td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://arenadebatalla.com/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://arenadebatalla.com/ -&gt; /install-center/ (payload xor_b64_rev key 98) -&gt; https://download.tqvgfyip.com/android/z7fsAv9KX_lKnWE2wSZVEh.apk (HTTP 200)<br/>https://arenadebatalla-com.pages.dev/ -&gt; rpvip1web.online, x88vipweb.online, big11web.online, 8180slot.online</div></td></tr>
+    <tr><th>APK / App Store</th><td>Teridentifikasi pada override</td></tr>
+    <tr><th>Klaim Legal</th><td>8055 adalah platform hiburan digital terkemuka di Indonesia yang menyediakan akses permainan slot online aman dengan sistem transparan.; Ada layanan pelanggan 24 jam dan lisensi resmi buat menjaga keamanan member; Link alternatif disediakan oleh 8055 sebagai solusi anti blokir.; Tim support kami tersedia 24 jam penuh.; 8055 · Adult access only.</td></tr>
   </table>
 
   <div class="page-break"></div>
   <h2>7. Laporan Tindakan, Baseline Efek & Penutup <span class="marker">[SEC:ACTION]</span></h2>
   <table>
     <thead><tr><th>Jalur</th><th>Tujuan</th><th>Ref ID / Tiket</th><th>Status</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada tindakan/tiket abuse yang dicatat.</td></tr></tbody>
+    <tbody><tr><td></td><td></td><td><code>SUB-000031-ISP-104.21.83.233</code></td><td></td></tr>
+<tr><td></td><td></td><td><code>NameCheap, Inc. (abuse@namecheap.com)</code></td><td></td></tr></tbody>
   </table>
   <p><strong>Baseline saat submit:</strong> DNS aktif, domain mengembalikan HTTP 200 saat pengambilan awal.</p>
 </body>

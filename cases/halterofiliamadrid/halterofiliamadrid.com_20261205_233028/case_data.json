@@ -25,7 +25,7 @@
     "registrar": "NameCheap, Inc.",
     "abuse_email": "abuse@namecheap.com",
     "created": "2026-11-21T16:25:19Z",
-    "updated": "2026-12-05T16:30:13Z",
+    "updated": "2026-12-06T02:24:43Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/halterofiliamadrid.com"
   },
   "tls_sans": [
@@ -92,7 +92,11 @@
         "rtp",
         "slot",
         "wd",
-        "withdraw"
+        "withdraw",
+        "tulip189",
+        "slot qris",
+        "slot dana",
+        "slot thailand"
       ],
       "favicon_url": "https://www.halterofiliamadrid.com/img/new-tulip189.webp",
       "candidate_links": [
@@ -105,9 +109,96 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\halterofiliamadrid\\halterofiliamadrid.com_20261205_233028\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\halterofiliamadrid\\halterofiliamadrid.com_20261205_233028\\screenshots\\home_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\halterofiliamadrid\\halterofiliamadrid.com_20261205_233028\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\halterofiliamadrid\\halterofiliamadrid.com_20261205_233028\\screenshots\\ads_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\halterofiliamadrid\\halterofiliamadrid.com_20261205_233028\\screenshots\\rtp_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Domain halterofiliamadrid.com menampilkan judul dan konten yang secara eksplisit menyebut 'Slot Dana Gacor Deposit Qris Thailand' serta elemen toko Samsung palsu (Galaxy Z Fold7, Galaxy S25 FE) yang di-cloaking untuk promosi slot TULIP189.\", \"verbatim_quotes\": [\"TULIP189 x HALTEROFILIAMADRID | Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin\", \"BELANJA BERDASARKAN KATEGORI TULIP189 Jelajahi Toko Toko SLOT THAILAND Seluler SLOT QRIS SLOT QRIS SLOT88 RESMI SLOT DANA SLOT MAXWIN SLOT88 BOOMING SITE SLOT GACOR RESMI\", \"TULIP189 x HALTEROFILIAMADRID merupakan platform link top situs akun slot dengan informasi gacor deposit, dana, payment qris, booming site thailand hari ini, serta pembahasan fitur dan istilah gampang maxwin.\", \"Minimal Deposit Rp 20.000 Layanan Dukungan 24 Jam Nonstop Platform Slot88\", \"BONUS NEW MEMBER 100% Link Situs Slot Dana Hari Ini Gampang Maxwin Live RTP & Pola Gacor Akurat 98% Deposit Withdraw Instant 1 Detik\", \"TULIP189 merupakan platform permainan slot dana deposit qris yang menghadirkan berbagai pilihan game hari ini gampang maxwin dengan fitur beragam dan tampilan modern.\", \"Berbagai nominal transaksi tersedia, mulai dari depo 5k hingga depo 10k. Selain itu, tersedia metode pembayaran praktis seperti deposit pulsa, deposit qris, deposit dana, deposit gopay, dan metode transaksi lainnya.\"], \"judol_elements\": {\"promo_keywords\": [\"slot\", \"gacor\", \"maxwin\", \"bonus new member\", \"link alternatif\", \"slot dana\", \"slot qris\", \"slot thailand\", \"rtp\", \"deposit\", \"withdraw\", \"wd\"], \"rtp_mentions\": [\"Live RTP & Pola Gacor Akurat 98%\", \"LIVE RTP SLOT GACOR HARI INI Update otomatis...\", \"Tersedia informasi live slot rtp qris sebagai referensi tambahan untuk mengenali karakteristik permainan.\"], \"togel_markets\": [], \"deposit_wd_cues\": [\"Minimal Deposit Rp 20.000\", \"Minimal Withdraw 50.000 Ribu\", \"Deposit Withdraw Instant 1 Detik\", \"deposit pulsa, deposit qris, deposit dana, deposit gopay\"]}, \"payment_instruments\": [{\"method\": \"QRIS\", \"detail\": \"deposit qris\", \"account_name\": \"\", \"notes\": \"Disebut pada judul dan konten: 'deposit qris', 'SLOT QRIS'\"}, {\"method\": \"DANA\", \"detail\": \"deposit dana\", \"account_name\": \"\", \"notes\": \"Disebut pada judul dan konten: 'Slot Dana', 'deposit dana'\"}, {\"method\": \"GoPay\", \"detail\": \"deposit gopay\", \"account_name\": \"\", \"notes\": \"Disebut pada konten: 'deposit gopay'\"}, {\"method\": \"Pulsa\", \"detail\": \"deposit pulsa\", \"account_name\": \"\", \"notes\": \"Disebut pada konten: 'deposit pulsa'\"}], \"legal_claims\": [], \"dossier_summary_id\": \"Halterofiliamadrid.com menampilkan judul 'TULIP189 x HALTEROFILIAMADRID | Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin' dan memakai tampilan toko Samsung (Galaxy Z Fold7, Galaxy S25 FE, Galaxy Tab S11) meski kontennya promosi slot. Halaman mencantumkan minimal deposit Rp 20.000, minimal withdraw 50.000, bonus new member 100%, serta klaim Live RTP & Pola Gacor Akurat 98%. Metode pembayaran yang disebut meliputi deposit pulsa, QRIS, DANA, dan GoPay. Tidak ditemukan klaim legalitas formal pada kutipan teks.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Domain halterofiliamadrid.com menampilkan judul dan konten yang secara eksplisit menyebut 'Slot Dana Gacor Deposit Qris Thailand' serta elemen toko Samsung palsu (Galaxy Z Fold7, Galaxy S25 FE) yang di-cloaking untuk promosi slot TULIP189.",
+      "verbatim_quotes": [
+        "TULIP189 x HALTEROFILIAMADRID | Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin",
+        "BELANJA BERDASARKAN KATEGORI TULIP189 Jelajahi Toko Toko SLOT THAILAND Seluler SLOT QRIS SLOT QRIS SLOT88 RESMI SLOT DANA SLOT MAXWIN SLOT88 BOOMING SITE SLOT GACOR RESMI",
+        "TULIP189 x HALTEROFILIAMADRID merupakan platform link top situs akun slot dengan informasi gacor deposit, dana, payment qris, booming site thailand hari ini, serta pembahasan fitur dan istilah gampang maxwin.",
+        "Minimal Deposit Rp 20.000 Layanan Dukungan 24 Jam Nonstop Platform Slot88",
+        "BONUS NEW MEMBER 100% Link Situs Slot Dana Hari Ini Gampang Maxwin Live RTP & Pola Gacor Akurat 98% Deposit Withdraw Instant 1 Detik",
+        "TULIP189 merupakan platform permainan slot dana deposit qris yang menghadirkan berbagai pilihan game hari ini gampang maxwin dengan fitur beragam dan tampilan modern.",
+        "Berbagai nominal transaksi tersedia, mulai dari depo 5k hingga depo 10k. Selain itu, tersedia metode pembayaran praktis seperti deposit pulsa, deposit qris, deposit dana, deposit gopay, dan metode transaksi lainnya."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "slot",
+          "gacor",
+          "maxwin",
+          "bonus new member",
+          "link alternatif",
+          "slot dana",
+          "slot qris",
+          "slot thailand",
+          "rtp",
+          "deposit",
+          "withdraw",
+          "wd"
+        ],
+        "rtp_mentions": [
+          "Live RTP & Pola Gacor Akurat 98%",
+          "LIVE RTP SLOT GACOR HARI INI Update otomatis...",
+          "Tersedia informasi live slot rtp qris sebagai referensi tambahan untuk mengenali karakteristik permainan."
+        ],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "Minimal Deposit Rp 20.000",
+          "Minimal Withdraw 50.000 Ribu",
+          "Deposit Withdraw Instant 1 Detik",
+          "deposit pulsa, deposit qris, deposit dana, deposit gopay"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "QRIS",
+          "detail": "deposit qris",
+          "account_name": "",
+          "notes": "Disebut pada judul dan konten: 'deposit qris', 'SLOT QRIS'"
+        },
+        {
+          "method": "DANA",
+          "detail": "deposit dana",
+          "account_name": "",
+          "notes": "Disebut pada judul dan konten: 'Slot Dana', 'deposit dana'"
+        },
+        {
+          "method": "GoPay",
+          "detail": "deposit gopay",
+          "account_name": "",
+          "notes": "Disebut pada konten: 'deposit gopay'"
+        },
+        {
+          "method": "Pulsa",
+          "detail": "deposit pulsa",
+          "account_name": "",
+          "notes": "Disebut pada konten: 'deposit pulsa'"
+        }
+      ],
+      "legal_claims": [],
+      "dossier_summary_id": "Halterofiliamadrid.com menampilkan judul 'TULIP189 x HALTEROFILIAMADRID | Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin' dan memakai tampilan toko Samsung (Galaxy Z Fold7, Galaxy S25 FE, Galaxy Tab S11) meski kontennya promosi slot. Halaman mencantumkan minimal deposit Rp 20.000, minimal withdraw 50.000, bonus new member 100%, serta klaim Live RTP & Pola Gacor Akurat 98%. Metode pembayaran yang disebut meliputi deposit pulsa, QRIS, DANA, dan GoPay. Tidak ditemukan klaim legalitas formal pada kutipan teks."
+    },
+    "usage": {
+      "completion_tokens": 988,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 5530,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 6518
+    },
+    "timestamp": "2026-12-06T09:25:38+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

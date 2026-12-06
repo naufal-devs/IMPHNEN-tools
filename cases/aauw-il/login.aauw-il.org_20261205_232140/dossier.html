@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,25 +25,31 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000056</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>login.aauw-il.org</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:21:40+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs login.aauw-il.org teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:21:40+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Subdomain login.aauw-il.org (HTTP 200, Cloudflare NS alec/katelyn) menyalahgunakan domain .org untuk menjalankan portal judi togel dan slot daring bermerek GRAB4D (&#x27;GRAB4D: Login &amp; Daftar Togel Online Resmi Hadiah 4D x9800&#x27;). Dari beranda seed ditemukan tautan langsung ke grab4d-official.cam (Meta Pixel 1169284460940315 &amp; 878490418013085, Kwai Pixel nlav11187, serta Android APK grab4d.apk HTTP 200 ukuran 20.647.696 byte), bingurl.org/grab4d, dan gr4.apk. Penelusuran lanjut mengunci amp.grab4dofficial.lat, grab4dofficial.org (NS kembar arely/sullivan bersama grab4d-official.cam), assetsimg.store/uploads/grab4d/ (NS kembar skip/zoe bersama grab4dofficial.lat), serta grablivepools.asia sehingga terbentuk klaster aktif 6 anggota non-seed (7 eTLD+1 unik bersama seed).</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
-    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
-<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">8</th><th>Cap klaster: 8/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">22</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -57,31 +63,62 @@
   &quot;submission_id&quot;: &quot;SUB-000056&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;login.aauw-il.org&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:21:40+07:00&quot;,
   &quot;claims&quot;: [
     {
       &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
-      &quot;evidence_page&quot;: 3
-    },
-    {
-      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
-      &quot;evidence_page&quot;: 3
-    },
-    {
-      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
       &quot;evidence_page&quot;: 4
     },
     {
+      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
+      &quot;evidence_page&quot;: 4
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
+      &quot;evidence_page&quot;: 4
+    },
+    {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
+      &quot;evidence_page&quot;: 9
+    },
+    {
       &quot;item_code&quot;: &quot;ADS_STORE&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;evidence_page&quot;: 9
     },
     {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
+      &quot;evidence_page&quot;: 9
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;amp.grab4dofficial.lat&quot;,
+    &quot;assetsimg.store&quot;,
+    &quot;bingurl.org&quot;,
+    &quot;grab4d-official.cam&quot;,
+    &quot;grab4dofficial.org&quot;,
+    &quot;grablivepools.asia&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
     &quot;headless-chromium&quot;,
@@ -89,7 +126,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -99,11 +136,11 @@
   <table>
     <tr><th style="width:25%">URL Final & Status</th><td><code>https://login.aauw-il.org/</code> (HTTP 200)</td></tr>
     <tr><th>SHA-256 Body</th><td><code>a7af921551c1a1d0c1696106a621f093149d88467b5d74e2c97a60b890753718</code></td></tr>
-    <tr><th>DNS A / NS</th><td>A: 104.21.86.191, 172.67.136.27<br/>NS: </td></tr>
-    <tr><th>Registrar / Abuse</th><td> | </td></tr>
+    <tr><th>DNS A / NS</th><td>A: 104.21.86.191, 172.67.136.27<br/>NS: alec.ns.cloudflare.com., katelyn.ns.cloudflare.com.</td></tr>
+    <tr><th>Registrar / Abuse</th><td>Cloudflare, Inc. | registry-abuse@cloudflare.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-1429911324</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/aauw-il/login.aauw-il.org_20261205_232140/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://login.aauw-il.org/ | Captured: 2026-12-05T23:21:40+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/aauw-il/login.aauw-il.org_20261205_232140/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://login.aauw-il.org/ | Captured: 2026-12-05T23:21:40+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:21:45 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=utf-8&quot;,
@@ -128,37 +165,49 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>GRAB4D: Login &amp; Daftar Togel Online Resmi Hadiah 4D x9800</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, bri, dana, deposit, gacor, gopay, habanero, mandiri, ovo, pg soft, pragmatic, qris, rtp, slot, togel, wd, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>GRAB4D: Login &amp; Daftar Togel Online Resmi Hadiah 4D x9800 GRAB4D Login &amp; Daftar Togel Online Resmi — Bandar Togel Terpercaya Hadiah 4D x9800 GRAB4D TOTO TOGEL RESMI DAFTAR VIP+ 🐉 Selamat datang di GRAB4D — Bandar Toto Togel Online Resmi Hadiah Terbesar 4D x9800 · Minimal Bet 100 Perak · Live Draw Transparan 13+ Pasaran · Withdraw Kilat 24 Jam Nonstop. Menangkan Sekarang Juga!! 🐉 LIVE DRAW SEDANG BERLANGSUNG 🐉 KLAIM HADIAH X9800 SEKARANG ▶ Login ★ Daftar ⭐ Hasil Live Draw Terbaru GRAB POOLS RESULT HARI INI 0 2 8 4 ●NEW SYDNEY POOLS RESULT HARI INI 2 3 9 4 ●NEW JAPAN RESULT HARI INI 0 1 2 9 ●NEW</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, bri, dana, deposit, gacor, gopay, habanero, mandiri, ovo, pg soft, pragmatic, qris, rtp, slot, togel, wd, withdraw, grab4d, 4d, daftar, login, apk, gli, 18+</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>GRAB4D: Login &amp; Daftar Togel Online Resmi Hadiah 4D x9800 | Selamat datang di GRAB4D — Bandar Toto Togel Online Resmi Hadiah Terbesar 4D x9800 · Minimal Bet 100 Perak · Live Draw Transparan 13+ Pasaran · Withdraw Kilat 24 Jam Nonstop | Hadiah Full Dibayar 4D x9800 · 3D x980 · 2D x98 — berapapun menangnya, dibayar lunas tanpa potongan | Minimal bet di GRAB4D cuma Rp100 alias 100 perak per line, jadi ramah untuk modal kecil | GRAB4D menyediakan 13+ pasaran resmi — termasuk Grab Pools eksklusif, Singapore, Hong Kong, Sydney, Japan, Korea, China, Vietnam, Malaysia, dan Cambodia</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/aauw-il/login.aauw-il.org_20261205_232140/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://grab4d-official.cam/ | Captured: 2026-12-05T23:21:40+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/aauw-il/login.aauw-il.org_20261205_232140/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://amp.grab4dofficial.lat/ | Captured: 2026-12-05T23:21:40+07:00</p></div>
   <p><strong>TLS SAN:</strong> login.aauw-il.org</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://bingurl.org/grab4d</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://login.aauw-il.org/, https://grab4d-official.cam/, https://grab4dofficial.org/, https://amp.grab4dofficial.lat/, https://bingurl.org/grab4d, https://grablivepools.asia/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>login.aauw-il.org</td><td></td><td>favicon mmh3: -1429911324 | TLS SAN: login.aauw-il.org</td></tr></tbody>
+    <tbody><tr><td>login.aauw-il.org</td><td>tautan_eksplisit_grab4d_official_cam_amp_grab4dofficial_lat_dan_bingurl_org, ns_kembar_arely_sullivan_dan_skip_zoe_registrar_namecheap, meta_pixel_1169284460940315_878490418013085_dan_kwai_pixel_nlav11187, distribusi_apk_grab4d_apk_dan_gr4_apk_bermerek_grab4d</td><td>Seed aktif HTTP 200 (Cloudflare Registrar, NS alec/katelyn.ns.cloudflare.com); judul &#x27;GRAB4D: Login &amp; Daftar Togel Online Resmi Hadiah 4D x9800&#x27;; menautkan grab4d-official.cam, bingurl.org/grab4d, gr4.apk</td></tr>
+<tr><td>grab4d-official.cam</td><td>tautan_eksplisit_grab4d_official_cam_amp_grab4dofficial_lat_dan_bingurl_org, ns_kembar_arely_sullivan_dan_skip_zoe_registrar_namecheap, meta_pixel_1169284460940315_878490418013085_dan_kwai_pixel_nlav11187, distribusi_apk_grab4d_apk_dan_gr4_apk_bermerek_grab4d</td><td>HTTP 200 (NameCheap, NS identik arely/sullivan.ns.cloudflare.com dengan grab4dofficial.org); ditautkan langsung dari seed; Meta Pixel 1169284460940315 &amp; 878490418013085, Kwai Pixel nlav11187, grab4d.apk (20.647.696 byte), amp.grab4dofficial.lat &amp; grab4dofficial.org</td></tr>
+<tr><td>grab4dofficial.org</td><td>tautan_eksplisit_grab4d_official_cam_amp_grab4dofficial_lat_dan_bingurl_org, ns_kembar_arely_sullivan_dan_skip_zoe_registrar_namecheap, meta_pixel_1169284460940315_878490418013085_dan_kwai_pixel_nlav11187, distribusi_apk_grab4d_apk_dan_gr4_apk_bermerek_grab4d</td><td>HTTP 200 (NameCheap, NS identik arely/sullivan.ns.cloudflare.com bersama grab4d-official.cam); ditautkan langsung oleh grab4d-official.cam dan AMP amp.grab4dofficial.lat</td></tr>
+<tr><td>amp.grab4dofficial.lat</td><td>tautan_eksplisit_grab4d_official_cam_amp_grab4dofficial_lat_dan_bingurl_org, ns_kembar_arely_sullivan_dan_skip_zoe_registrar_namecheap, meta_pixel_1169284460940315_878490418013085_dan_kwai_pixel_nlav11187, distribusi_apk_grab4d_apk_dan_gr4_apk_bermerek_grab4d</td><td>HTTP 200 (NameCheap, NS identik skip/zoe.ns.cloudflare.com bersama assetsimg.store); judul identik &#x27;Grab4D Daftar Situs Online Terbaik &amp; Bandar Terpercaya&#x27;; memuat assetsimg.store/uploads/grab4d/ &amp; bingurl.org/grab4d</td></tr>
+<tr><td>bingurl.org</td><td>tautan_eksplisit_grab4d_official_cam_amp_grab4dofficial_lat_dan_bingurl_org, ns_kembar_arely_sullivan_dan_skip_zoe_registrar_namecheap, meta_pixel_1169284460940315_878490418013085_dan_kwai_pixel_nlav11187, distribusi_apk_grab4d_apk_dan_gr4_apk_bermerek_grab4d</td><td>Shortlink khusus GRAB4D (/grab4d, NameCheap — konsisten dengan grab4d-official.cam/org/lat; NS arvind/eloise.ns.cloudflare.com) tertanam bersama di seed login.aauw-il.org, grab4d-official.cam, &amp; AMP amp.grab4dofficial.lat</td></tr>
+<tr><td>assetsimg.store</td><td>tautan_eksplisit_grab4d_official_cam_amp_grab4dofficial_lat_dan_bingurl_org, ns_kembar_arely_sullivan_dan_skip_zoe_registrar_namecheap, meta_pixel_1169284460940315_878490418013085_dan_kwai_pixel_nlav11187, distribusi_apk_grab4d_apk_dan_gr4_apk_bermerek_grab4d</td><td>HTTP 200 (/uploads/grab4d/bannergrab4d.png, favicon-grab4d.png, logo-grab4d.png); berbagi NS kembar persis skip/zoe.ns.cloudflare.com dengan amp.grab4dofficial.lat</td></tr>
+<tr><td>grablivepools.asia</td><td>tautan_eksplisit_grab4d_official_cam_amp_grab4dofficial_lat_dan_bingurl_org, ns_kembar_arely_sullivan_dan_skip_zoe_registrar_namecheap, meta_pixel_1169284460940315_878490418013085_dan_kwai_pixel_nlav11187, distribusi_apk_grab4d_apk_dan_gr4_apk_bermerek_grab4d</td><td>HTTP 200 (NameCheap, NS cosmos/nova.dns-parking.com); situs livedraw terafiliasi yang tertaut langsung dari portal grab4d-official.cam</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>Bank</td><td>BCA, BNI, BRI, Mandiri</td><td></td><td>Disebut sebagai bank lokal untuk deposit</td></tr>
+<tr><td>E-wallet</td><td>DANA, OVO, GoPay</td><td></td><td>Disebut sebagai e-wallet populer</td></tr>
+<tr><td>QRIS</td><td>QRIS yang terverifikasi otomatis</td><td></td><td></td></tr>
+<tr><td>Pulsa</td><td>togel deposit pulsa</td><td></td><td>Untuk transaksi dari pulsa HP</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/aauw-il/login.aauw-il.org_20261205_232140/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://grab4d-official.cam/ | Captured: 2026-12-05T23:21:40+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
-    <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
-    
+    <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: 1169284460940315, 878490418013085</td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>Meta Pixel 1169284460940315, Meta Pixel 878490418013085, Kwai Pixel s1.kwai.net/kos/s101/nlav11187/pixel/events.js, https://bingurl.org/grab4d</td></tr>
     <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://login.aauw-il.org/&quot;, &quot;status&quot;: 200}]</td></tr>
-    <tr><th>APK / App Store</th><td>https://apk-depot.s3.ap-northeast-1.amazonaws.com/gr4.apk</td></tr>
-    <tr><th>Klaim Legal</th><td>Badge/deklarasi batas usia 18+ terpampang di halaman publik; Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>APK / App Store</th><td>https://dk4jo88env94i.cloudfront.net/grab4d.apk (HTTP 200 terverifikasi, 20.647.696 byte, tertaut di grab4d-official.cam), https://apk-depot.s3.ap-northeast-1.amazonaws.com/gr4.apk (tertanam di login.aauw-il.org)</td></tr>
+    <tr><th>Klaim Legal</th><td>badge 18+; GLI; Copyright tanpa badan hukum maupun nomor izin; © 2026 GRAB4D — HAK CIPTA DILINDUNGI 18+</td></tr>
   </table>
 
   <div class="page-break"></div>

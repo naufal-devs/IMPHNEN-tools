@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,26 +25,32 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000051</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>stasiunplay.live</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:18:01+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs stasiunplay.live teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:18:01+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Situs stasiunplay.live (HTTP 200, NameCheap, Cloudflare NS candy/henry) mengoperasikan portal judi slot, sbobet, idnlive, poker, dan togel daring bermerek Stasiunplay (&#x27;Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya&#x27;). Melalui penelusuran rel=canonical (stsynplay.com -&gt; 302 ebklp12345.stsnply.net), rel=amphtml (stasiun.mpmeraung.com -&gt; 302 8pbvlfz2.masukstasiun.com), shortlink kampanye go.onelink.fit (/zonastasiun/ -&gt; 302 zonastasiunplayinfo.xyz; /stasiunplay-skorupdate -&gt; 302 skorupdate.com/collabs/stasiunplay/), serta host aset khusus klewekamp.online &amp; landingsplash.xyz, terbukti klaster terdiri atas 8 domain anggota non-seed di cluster_claim (total 9 eTLD+1 unik bersama seed). Situs juga mengedarkan biner Android aktif stasiunplay.apk (HTTP 200, 5.064.887 byte) serta memajang klaim PAGCOR/BMM/GLI tanpa badan hukum maupun nomor lisensi sah.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
-    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
-<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
-<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 8</td></tr></tbody>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">9</th><th>Cap klaster: 9/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">25</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -58,16 +64,16 @@
   &quot;submission_id&quot;: &quot;SUB-000051&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;stasiunplay.live&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:18:01+07:00&quot;,
   &quot;claims&quot;: [
     {
       &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;evidence_page&quot;: 4
     },
     {
       &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;evidence_page&quot;: 4
     },
     {
       &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
@@ -75,18 +81,51 @@
     },
     {
       &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;evidence_page&quot;: 4
     },
     {
       &quot;item_code&quot;: &quot;LINK_ALT&quot;,
       &quot;evidence_page&quot;: 6
     },
     {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
+      &quot;evidence_page&quot;: 9
+    },
+    {
       &quot;item_code&quot;: &quot;ADS_STORE&quot;,
-      &quot;evidence_page&quot;: 8
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
+      &quot;evidence_page&quot;: 9
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;8pbvlfz2.masukstasiun.com&quot;,
+    &quot;ebklp12345.stsnply.net&quot;,
+    &quot;klewekamp.online&quot;,
+    &quot;landingsplash.xyz&quot;,
+    &quot;skorupdate.com&quot;,
+    &quot;stasiun.mpmeraung.com&quot;,
+    &quot;stsynplay.com&quot;,
+    &quot;zonastasiunplayinfo.xyz&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
     &quot;headless-chromium&quot;,
@@ -94,7 +133,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -108,7 +147,7 @@
     <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-245859221</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/stasiunplay/stasiunplay.live_20261205_231801/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://stasiunplay.live/ | Captured: 2026-12-05T23:18:01+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/stasiunplay/stasiunplay.live_20261205_231801/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://stasiunplay.live/ | Captured: 2026-12-05T23:18:01+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:18:05 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=utf-8&quot;,
@@ -134,37 +173,51 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, dana, deposit, gacor, gopay, habanero, link alternatif, mandiri, ovo, pragmatic, qris, rtp, slot, togel, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya Download APK Live Chat Hubungi Kami Lupa Kata Sandi? Daftar Indonesia English Beranda Sportbook E-Sport Promo Slots Promo IDNLIVE Promo arcade Poker togel Live Casino Tangkas Tembak Ikan Referral Promosi Info : Selamat datang di Stasiunplay - Situs game Online Uang Asli Terlengkap &amp; Terpercaya di Indonesia! ✅ | Cashback Mixparlay 100% | Dan Nikmati juga Promo - Promo lain nya hanya di Stasiunplay! JADWAL BANK OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE Senin - Minggu : TIDAK ADA OFFLINE S</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, dana, deposit, gacor, gopay, habanero, link alternatif, mandiri, ovo, pragmatic, qris, rtp, slot, togel, withdraw, stasiunplay, sbobet, casino, poker, idnlive, apk, pagcor, bmm, gli</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya | Selamat datang di Stasiunplay - Situs game Online Uang Asli Terlengkap &amp; Terpercaya di Indonesia! | Dengan minimal deposit Rp.10.000 kalian sudah bisa bermain serta mendapatkan kesempatan jackpot dari banyak game di sini, mulai dari slot online , togel, casino, dan lainnya. | untuk slot rata-rata RTP winrate pada situs game slot online ini mencapai 98% membuat game menjadi mudah gacor atau jackpot. | Stasiunplay adalah situs taruhan online resmi yang memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs | Deposit Minimal: Rp10.000. Withdraw Minimal: Rp25.000. | Bank Transfer: BCA, Mandiri, BNI, dan lainnya. | E-Wallet: Dana, OVO, Gopay, dan LinkAja. | QRIS: Lakukan pembayaran lebih praktis dengan QRIS , yang mendukung berbagai e-wallet dan aplikasi perbankan dalam satu kode QR universal.</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/stasiunplay/stasiunplay.live_20261205_231801/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://ebklp12345.stsnply.net/ | Captured: 2026-12-05T23:18:01+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/stasiunplay/stasiunplay.live_20261205_231801/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://8pbvlfz2.masukstasiun.com/ | Captured: 2026-12-05T23:18:01+07:00</p></div>
   <p><strong>TLS SAN:</strong> *.stasiunplay.live, stasiunplay.live</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://stasiunplay.live/page/link-alternatif, https://stasiunplay.live/page/rtp-slot-gacor, https://stasiunplay.live/register</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://stasiunplay.live/, https://stsynplay.com/, https://ebklp12345.stsnply.net/, https://stasiun.mpmeraung.com/, https://8pbvlfz2.masukstasiun.com/, https://go.onelink.fit/zonastasiun/, https://zonastasiunplayinfo.xyz/, https://go.onelink.fit/stasiunplay-skorupdate, https://skorupdate.com/collabs/stasiunplay/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>stasiunplay.live</td><td></td><td>GA: G-TDHCZ7P63Q | favicon mmh3: -245859221 | TLS SAN: *.stasiunplay.live, stasiunplay.live</td></tr></tbody>
+    <tbody><tr><td>stasiunplay.live</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>Seed aktif HTTP 200 (NameCheap, NS candy/henry.ns.cloudflare.com); judul &#x27;Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya&#x27;; rel=canonical ke stsynplay.com &amp; amphtml ke stasiun.mpmeraung.com</td></tr>
+<tr><td>stsynplay.com</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>Target eksplisit rel=canonical dari seed (NameCheap, NS eva/noel.ns.cloudflare.com); HTTP 302 -&gt; https://ebklp12345.stsnply.net/ (judul Stasiunplay identik, berbagi klewekamp.online &amp; stasiunplay.apk)</td></tr>
+<tr><td>ebklp12345.stsnply.net</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>HTTP 200; tujuan langsung redirect 302 dari stsynplay.com dengan konten mirror utama Stasiunplay (juga memiliki subdomain leoet13820.stsnply.net)</td></tr>
+<tr><td>stasiun.mpmeraung.com</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>Target eksplisit rel=amphtml dari seed (NameCheap, NS etta/tony.ns.cloudflare.com); HTTP 302 -&gt; https://8pbvlfz2.masukstasiun.com/</td></tr>
+<tr><td>8pbvlfz2.masukstasiun.com</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>HTTP 200; tujuan langsung 302 dari AMP stasiun.mpmeraung.com yang memuat aset ikon &amp; bank milik klewekamp.online</td></tr>
+<tr><td>klewekamp.online</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>NameCheap (NS aida/thaddeus.ns.cloudflare.com); menghosting aset navigasi/sosial/bank Stasiunplay (/uploads/tele_icon1.gif, wa_icon1.gif, skore_update889999.gif) untuk seed, canonical &amp; AMP</td></tr>
+<tr><td>landingsplash.xyz</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>NameCheap (NS dimitris/lucy.ns.cloudflare.com); menghosting banner promosi khusus /banner/image/Stasiunplay/GIF tertanam langsung pada seed &amp; canonical</td></tr>
+<tr><td>zonastasiunplayinfo.xyz</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>HTTP 200; domain informasi mirror resmi tujuan HTTP 302 langsung dari tautan pelacak https://go.onelink.fit/zonastasiun/ di HTML seed</td></tr>
+<tr><td>skorupdate.com</td><td>rel_canonical_stsynplay_amphtml_mpmeraung_dan_302_stsnply_masukstasiun, shortlink_go_onelink_fit_ke_zonastasiunplayinfo_dan_skorupdate, shared_asset_host_klewekamp_online_dan_landingsplash_xyz_stasiunplay, registrar_konsisten_namecheap_dan_distribusi_stasiunplay_apk</td><td>HTTP 200 (/collabs/stasiunplay/); halaman kolaborasi promosi resmi tujuan HTTP 302 langsung dari tautan https://go.onelink.fit/stasiunplay-skorupdate di HTML seed</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>Bank</td><td>BCA, Mandiri, BNI, dan lainnya</td><td></td><td>Disebut sebagai metode deposit; tidak ada nomor rekening spesifik dalam teks.</td></tr>
+<tr><td>E-wallet</td><td>Dana, OVO, Gopay, dan LinkAja</td><td></td><td>Disebut sebagai metode deposit.</td></tr>
+<tr><td>QRIS</td><td>kode QR universal</td><td></td><td>Mendukung berbagai e-wallet dan aplikasi perbankan.</td></tr>
+<tr><td>Virtual Account</td><td>Tersedia melalui jaringan bank besar di Indonesia</td><td></td><td>Disebut sebagai metode deposit.</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/stasiunplay/stasiunplay.live_20261205_231801/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://skorupdate.com/collabs/stasiunplay/ | Captured: 2026-12-05T23:18:01+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA: G-TDHCZ7P63Q | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
-    
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://stasiunplay.live/&quot;, &quot;status&quot;: 200}]</td></tr>
-    <tr><th>APK / App Store</th><td>https://apk.spvbo.com/stasiunplay.apk</td></tr>
-    <tr><th>Klaim Legal</th><td></td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>https://go.onelink.fit/stasiunplay-skorupdate, https://go.onelink.fit/zonastasiun/, https://landingsplash.xyz/banner/image/Stasiunplay/GIF</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://stasiunplay.live/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://stsynplay.com/ -&gt; 302 https://ebklp12345.stsnply.net/ (HTTP 200 mirror utama Stasiunplay, 2 hop)<br/>https://stasiun.mpmeraung.com/ -&gt; 302 https://8pbvlfz2.masukstasiun.com/ (HTTP 200 mirror AMP Stasiunplay, 2 hop)<br/>https://go.onelink.fit/zonastasiun/ -&gt; 302 https://zonastasiunplayinfo.xyz/ (HTTP 200 tautan kampanye di beranda seed, 2 hop)<br/>https://go.onelink.fit/stasiunplay-skorupdate -&gt; 302 https://skorupdate.com/collabs/stasiunplay/ (HTTP 200 tautan kampanye di beranda seed, 2 hop)</div></td></tr>
+    <tr><th>APK / App Store</th><td>https://apk.spvbo.com/stasiunplay.apk (HTTP 200 terverifikasi, ukuran 5.064.887 byte, tertaut langsung dari stasiunplay.live &amp; stsynplay.com)</td></tr>
+    <tr><th>Klaim Legal</th><td>memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs; lisensi resmi dari PAGCOR dan BMM Testlabs</td></tr>
   </table>
 
   <div class="page-break"></div>

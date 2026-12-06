@@ -1,17 +1,48 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "tautan_eksplisit_titi4d_net_titi4d_dotnet4_co_dan_rtppuncaktiti_vip",
+    "ns_kembar_darl_rosa_dan_art_oaklyn_registrar_namecheap",
+    "meta_pixel_1649852169915283_dan_livechat_14119581_identik",
+    "ekosistem_amp_dapoerling_dan_myforlder_jalur_utamatiti"
   ],
   "cluster_domains": [
     "baru.titisupport.com",
-    "rtppuncaktiti.vip"
+    "titi4d.net",
+    "titi4d-dotnet4.co",
+    "rtppuncaktiti.vip",
+    "dapoerling.com",
+    "myforlder.com"
   ],
   "cluster_domain_details": {
-    "baru.titisupport.com": "Seed aktif HTTP 200 | meta_pixel: 1649852169915283 | favicon mmh3: 1935694484",
-    "rtppuncaktiti.vip": "Tautan domain tersemat langsung di beranda baru.titisupport.com"
+    "baru.titisupport.com": "Seed aktif HTTP 200 (NameCheap, NS darl/rosa.ns.cloudflare.com); judul 'TITI4D: Link Alternatif SBOBET & Situs Judi Bola Mix Parlay', Meta Pixel 1649852169915283, LiveChat 14119581",
+    "titi4d.net": "HTTP 200 (NameCheap, berbagi NS darl/rosa.ns.cloudflare.com dgn titisupport.com); memuat judul, Meta Pixel 1649852169915283, dan LiveChat 14119581 identik dgn seed",
+    "titi4d-dotnet4.co": "HTTP 200 (/amp/, berbagi NS Cloudflare art/oaklyn dgn dapoerling.com & myforlder.com); halaman AMP resmi TITI4D menautkan dapoerling.com/titi/, dapoerling.com/utamatiti/, rtppuncaktiti.vip/titirtp/, titi4d.net",
+    "rtppuncaktiti.vip": "HTTP 200 (/titirtp/, NameCheap, NS nadia/ray.ns.cloudflare.com); portal BOCORAN RTP TITI4D tertaut dari seed & AMP, menautkan myforlder.com/utamatiti/",
+    "dapoerling.com": "HTTP 200 (/titi/ & /utamatiti/, NameCheap, berbagi NS art/oaklyn dgn titi4d-dotnet4.co & myforlder.com); landing link alternatif khusus TITI4D tertaut dari AMP",
+    "myforlder.com": "Path /utamatiti/ (NameCheap, berbagi NS kembar art/oaklyn dgn dapoerling.com & titi4d-dotnet4.co); tertaut langsung di rtppuncaktiti.vip/titirtp/"
   },
+  "mirror_domains": [
+    "https://baru.titisupport.com/",
+    "https://titi4d.net/",
+    "https://titi4d-dotnet4.co/amp/",
+    "https://rtppuncaktiti.vip/titirtp/",
+    "https://dapoerling.com/titi/"
+  ],
+  "affiliate_trackers": [
+    "Meta Pixel 1649852169915283 (identik di seed & titi4d.net)",
+    "LiveChat License 14119581 (direct.lc.chat/14119581/ identik)",
+    "Telegram CS https://t.me/tiatiti4d",
+    "Audit pelacak: GA, GTM, dan Google AdSense tidak ditemukan pada DOM seed maupun titi4d.net"
+  ],
+  "apk_or_store": false,
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Footer mencantumkan 'PERATURAN | HUBUNGI KAMI | KEBIJAKAN PRIVASI | PERSETUJUAN COOKIES' dan hak cipta '© 2015 - 2026 Copyright TITI4D. All Rights Reserved.' serta klaim 'Bandar Togel Terpercaya Min Bet 100 Perak'.",
+    "Tidak ditemukan badan hukum berizin, nomor pendaftaran PSE resmi, maupun otoritas perjudian yang sah."
+  ],
+  "legal_inconsistent": false,
+  "judol_shot_url": "https://rtppuncaktiti.vip/titirtp/",
+  "cluster_shot_url": "https://titi4d-dotnet4.co/amp/",
+  "ads_shot_url": "https://titi4d.net/",
+  "summary": "Situs TITI4D pada baru.titisupport.com (HTTP 200 aktif) secara eksplisit menawarkan judi bola SBOBET/Mix Parlay, togel online ('Bandar Togel Terpercaya Min Bet 100 Perak', 20+ pasaran termasuk SINGAPORE, TOTO WUHAN, SYDNEY, HONGKONG), slot online (Pragmatic Play, PG Soft, Habanero, JILI), live casino, serta saluran deposit bank lokal, e-wallet (DANA/OVO/ShopeePay/GOPAY/LinkAja), dan pulsa Telkomsel/Axiata (kontak WhatsApp CS disamarkan). Audit teknis memetakan klaster 6 domain eTLD+1 terafiliasi: baru.titisupport.com & titi4d.net berbagi NS darl/rosa serta Meta Pixel 1649852169915283 dan LiveChat 14119581 identik; AMP titi4d-dotnet4.co terhubung ke rtppuncaktiti.vip/titirtp/, dapoerling.com/titi/, dan myforlder.com/utamatiti/ (ketiganya berbagi NS Cloudflare art/oaklyn dan registrar NameCheap)."
 }

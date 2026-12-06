@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,14 +25,14 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000036</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>iamhumanfilm.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:03:56+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs iamhumanfilm.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:03:56+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Domain iamhumanfilm.com (HTTP 200 aktif, Network Solutions, LLC, NS addilyn/apollo.ns.cloudflare.com) melakukan brand cloaking menggunakan tiruan situs Samsung Indonesia untuk mempromosikan perjudian slot online RAJABANDOT (&#x27;SLOT GACOR - Agen Situs Slot 88 Resmi &amp; Link RTP Slot 777 Hari Ini&#x27;). Halaman menyematkan amphtml ke https://iamhumanbandot.pages.dev/ (HTTP 200, berbagi judul identik serta memuat aset iamhumanfilm.com/rajabandot-pimz-sadega.png dan dragon.webp), yang seterusnya mengarahkan pengguna via shortlink HTTP 302 https://sedap.me/hoki2 menuju https://rajabandotstar17.com/register (CV. Rumahweb Indonesia, tercatat diblokir kategori Gambling pada jejaring ISP lokal).</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
@@ -41,10 +41,15 @@
 <tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
 <tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">8</th><th>Cap klaster: 8/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">22</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -58,7 +63,7 @@
   &quot;submission_id&quot;: &quot;SUB-000036&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;iamhumanfilm.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:03:56+07:00&quot;,
   &quot;claims&quot;: [
     {
@@ -78,16 +83,38 @@
       &quot;evidence_page&quot;: 3
     },
     {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
       &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
       &quot;evidence_page&quot;: 5
     },
     {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
       &quot;evidence_page&quot;: 7
     }
   ],
   &quot;cluster_claim&quot;: [
-    &quot;iamhumanbandot.pages.dev&quot;
+    &quot;iamhumanbandot.pages.dev&quot;,
+    &quot;rajabandotstar17.com&quot;,
+    &quot;sedap.me&quot;
   ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
@@ -96,7 +123,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -110,7 +137,7 @@
     <tr><th>Registrar / Abuse</th><td>Network Solutions, LLC | domain.operations@web.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-1534848946</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/iamhumanfilm/iamhumanfilm.com_20261205_230356/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://iamhumanfilm.com/ | Captured: 2026-12-05T23:03:56+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/iamhumanfilm/iamhumanfilm.com_20261205_230356/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://iamhumanfilm.com/ | Captured: 2026-12-05T23:03:56+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:04:01 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=UTF-8&quot;,
@@ -135,38 +162,43 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>SLOT GACOR - Agen Situs Slot 88 Resmi &amp; Link RTP Slot 777 Hari Ini</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bca, deposit, gacor, pg soft, pragmatic, rtp, slot, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>SLOT GACOR - Agen Situs Slot 88 Resmi &amp; Link RTP Slot 777 Hari Ini Skip to content Pilih lokasi dan bahasa Anda. Indonesia / Bahasa Indonesia UK / English Other Countries Lanjutkan Tutup Cari Cari Troli Number of Products : Login Buka Menu Saya Navigation KemBalik papan Cari FEATURED Galaxy Z Fold7 BARU Galaxy S25 FE Galaxy Tab S11 Galaxy Watch Ultra Galaxy Buds3 FE QLED 4K TV Crystal UHD 4K TV The Frame TV Q-series Soundbar Odyssey OLED G5 Bespoke AI Refrigerator 641L Front-load Washer &amp; Dryer Vacuum Cleaner Stick WindFree™ Ultra AC Previous Next SHOP BY CATEGORY Slot Gacor situs slot gacor h</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bca, deposit, gacor, pg soft, pragmatic, rtp, slot, withdraw, rajabandot, slot gacor, slot 88, slot 777, demo slot</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>SLOT GACOR - Agen Situs Slot 88 Resmi &amp; Link RTP Slot 777 Hari Ini | SLOT GACOR adalah bandar slot gacor dengan Slot88 resmi, RTP Slot 88 dan RTP Live Slot hari ini. | Temukan informasi slot gacor hari ini, pembaruan RTP Live Slot, pilihan Slot88, Slot777, serta akses link slot gacor dalam satu halaman yang responsif dan mudah digunakan. | WINRATE SLOT88 92.48% | RTP LIVE SLOT 96.72% | JACKPOT TERBARU PEMAIN JACKPOT 1.284 | SLOT GACOR GAME POPULER 128+ | RTP bukan jaminan kemenangan. Tetapkan batas waktu serta modal dan bermainlah secara bertanggung jawab. | Penilaian Pengguna 1.680.168 | Sistem Pembayaran SEMUA BANK | Layanan Support 24/7 | Platform Mobile &amp; Desktop</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/iamhumanfilm/iamhumanfilm.com_20261205_230356/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://iamhumanbandot.pages.dev/ | Captured: 2026-12-05T23:03:56+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/iamhumanfilm/iamhumanfilm.com_20261205_230356/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://iamhumanbandot.pages.dev/ | Captured: 2026-12-05T23:03:56+07:00</p></div>
   <p><strong>TLS SAN:</strong> *.iamhumanfilm.com, iamhumanfilm.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://iamhumanbandot.pages.dev/, https://iamhumanfilm.com/, https://www.samsung.com/id/mobile/, https://www.samsung.com/id/smartphones/, https://www.samsung.com/id/smartphones/galaxy-s25/buy/?modelCode=SM-S731BDBCXID, https://www.samsung.com/id/smartphones/galaxy-z-fold7/buy/</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://iamhumanfilm.com/, https://iamhumanbandot.pages.dev/, https://sedap.me/hoki2, https://rajabandotstar17.com/register</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>iamhumanfilm.com</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>Seed aktif HTTP 200 | favicon mmh3: -1534848946</td></tr>
-<tr><td>iamhumanbandot.pages.dev</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>judul_identik == iamhumanfilm.com</td></tr></tbody>
+    <tbody><tr><td>iamhumanfilm.com</td><td>tautan_amphtml_iamhumanbandot_pages_dev_dan_aset_rajabandot_bersama, rantai_redirect_302_sedap_me_hoki2_menuju_rajabandotstar17_com, brand_cloaking_template_toko_samsung_dan_favicon_mmh3_minus1534848946</td><td>Seed aktif HTTP 200 (Network Solutions, LLC, NS addilyn/apollo.ns.cloudflare.com); menyamar sbg etalase Samsung Indonesia sambil mempromosikan &#x27;SLOT GACOR - Agen Situs Slot 88 Resmi&#x27; / RAJABANDOT dan menyertakan amphtml -&gt; iamhumanbandot.pages.dev</td></tr>
+<tr><td>iamhumanbandot.pages.dev</td><td>tautan_amphtml_iamhumanbandot_pages_dev_dan_aset_rajabandot_bersama, rantai_redirect_302_sedap_me_hoki2_menuju_rajabandotstar17_com, brand_cloaking_template_toko_samsung_dan_favicon_mmh3_minus1534848946</td><td>Halaman AMP resmi HTTP 200 dengan judul identik; memuat aset langsung iamhumanfilm.com/rajabandot-pimz-sadega.png, dragon.webp, serta tautan shortlink https://sedap.me/hoki2</td></tr>
+<tr><td>sedap.me</td><td>tautan_amphtml_iamhumanbandot_pages_dev_dan_aset_rajabandot_bersama, rantai_redirect_302_sedap_me_hoki2_menuju_rajabandotstar17_com, brand_cloaking_template_toko_samsung_dan_favicon_mmh3_minus1534848946</td><td>Shortlink aktif HTTP 302 (/hoki2, NS raphaela/weston.ns.cloudflare.com) yang tertanam di AMP iamhumanbandot.pages.dev dan mengalihkan langsung ke https://rajabandotstar17.com/register</td></tr>
+<tr><td>rajabandotstar17.com</td><td>tautan_amphtml_iamhumanbandot_pages_dev_dan_aset_rajabandot_bersama, rantai_redirect_302_sedap_me_hoki2_menuju_rajabandotstar17_com, brand_cloaking_template_toko_samsung_dan_favicon_mmh3_minus1534848946</td><td>Domain registrasi RAJABANDOT (CV. Rumahweb Indonesia, NS alberto/nelly.ns.cloudflare.com); tujuan 302 langsung dari sedap.me/hoki2 dan terdeteksi berstatus blokir kategori Gambling di jejaring ISP lokal</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>Bank</td><td>SEMUA BANK</td><td></td><td>Tidak ada nomor rekening atau nama pemilik yang disebut eksplisit di teks.</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/iamhumanfilm/iamhumanfilm.com_20261205_230356/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://iamhumanbandot.pages.dev/ | Captured: 2026-12-05T23:03:56+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
-    
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://iamhumanfilm.com/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>Shortlink tracking / registrasi tertanam di AMP: https://sedap.me/hoki2 -&gt; rajabandotstar17.com/register, Audit pelacak: GA4/UA, Google Tag Manager, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM seed maupun halaman AMP (berbeda dari akun Adobe Launch milik halaman Samsung asli yang disalin).</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://iamhumanfilm.com/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://sedap.me/hoki2 (302) -&gt; https://rajabandotstar17.com/register</div></td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td>Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Klaim Legal</th><td>Halaman meniru antarmuka dan tautan resmi Samsung Indonesia (shop.samsung.com, account.samsung.com) sekaligus mengklaim &#x27;Agen Situs Slot 88 Resmi&#x27; untuk merek RAJABANDOT tanpa badan hukum maupun nomor izin yang sah.</td></tr>
   </table>
 
   <div class="page-break"></div>

@@ -14,25 +14,25 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
 <body>
-  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000074 | Tim MEKARA</div>
+  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000164 | Tim MEKARA</div>
   <h1>Dossier Temuan: halterofiliamadrid.com</h1>
   <table class="meta">
-    <tr><th style="width:24%">Submission ID</th><td>SUB-000074</td></tr>
+    <tr><th style="width:24%">Submission ID</th><td>SUB-000164</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>halterofiliamadrid.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:30:28+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs halterofiliamadrid.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:30:28+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Domain halterofiliamadrid.com (www.halterofiliamadrid.com, HTTP 200 aktif, NameCheap, NS ada/bruce.ns.cloudflare.com) melakukan brand cloaking menggunakan tiruan halaman toko Samsung Indonesia (/tulip/css/samsung/style*.css &amp; tautan shop.samsung.com/id/cart) untuk mempromosikan situs judi slot daring TULIP189 (&#x27;Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin&#x27;). Halaman mengarahkan amphtml ke estetiktulip.halterofiliamadrid.com (HTTP 200) yang menautkan funnel https://hey.link/tulip189.resmi serta menanamkan GTM-MF22MZFN. Karena seluruh subdomain berbagi eTLD+1 halterofiliamadrid.com tanpa domain klaster lain yang terkonfirmasi aktif, submission ini ditempatkan secara independen (02_independen) tanpa mengklaim klaster lintas-domain.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
@@ -41,9 +41,14 @@
 <tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">7</th><th>Cap klaster: 7/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">19</th><th>Cap klaster: 19/20</th></tr>
     </tfoot>
   </table>
 
@@ -54,10 +59,10 @@
   <div class="page-break"></div>
   <h2>1. Blok Terstruktur (claims.json) <span class="marker">[SEC:CLAIMS]</span></h2>
   <pre>{
-  &quot;submission_id&quot;: &quot;SUB-000074&quot;,
+  &quot;submission_id&quot;: &quot;SUB-000164&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;halterofiliamadrid.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:30:28+07:00&quot;,
   &quot;claims&quot;: [
     {
@@ -77,7 +82,27 @@
       &quot;evidence_page&quot;: 3
     },
     {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
       &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
       &quot;evidence_page&quot;: 7
     }
   ],
@@ -89,7 +114,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -103,7 +128,7 @@
     <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>310405996</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/halterofiliamadrid/halterofiliamadrid.com_20261205_233028/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://www.halterofiliamadrid.com/ | Captured: 2026-12-05T23:30:28+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/halterofiliamadrid/halterofiliamadrid.com_20261205_233028/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://www.halterofiliamadrid.com/ | Captured: 2026-12-05T23:30:28+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:30:33 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html&quot;,
@@ -124,37 +149,43 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>TULIP189 x HALTEROFILIAMADRID | Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bonus new member, dana, deposit, gacor, gopay, link alternatif, maxwin, ovo, qris, rtp, slot, wd, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>TULIP189 x HALTEROFILIAMADRID | Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin Lewati ke konten Cari Cari Troli Jumlah Produk : 0 Masuk Buka Menu Saya Navigasi Kembali Cari UNGGULAN Galaxy Z Fold7 BARU Galaxy S25 FE Galaxy Tab S11 Galaxy Watch Ultra Galaxy Buds3 FE QLED 4K TV Crystal UHD 4K TV The Frame TV Q-series Soundbar Odyssey OLED G5 Bespoke AI Refrigerator 641L Front-load Washer &amp; Dryer Vacuum Cleaner Stick WindFreeâ¢ Ultra AC Sebelumnya Berikutnya BELANJA BERDASARKAN KATEGORI TULIP189 Jelajahi Toko Toko SLOT THAILAND Seluler SLOT QRIS SLOT QRIS SLOT88 RE</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bonus new member, dana, deposit, gacor, gopay, link alternatif, maxwin, ovo, qris, rtp, slot, wd, withdraw, tulip189, slot qris, slot dana, slot thailand</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>TULIP189 x HALTEROFILIAMADRID | Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin | BELANJA BERDASARKAN KATEGORI TULIP189 Jelajahi Toko Toko SLOT THAILAND Seluler SLOT QRIS SLOT QRIS SLOT88 RESMI SLOT DANA SLOT MAXWIN SLOT88 BOOMING SITE SLOT GACOR RESMI | TULIP189 x HALTEROFILIAMADRID merupakan platform link top situs akun slot dengan informasi gacor deposit, dana, payment qris, booming site thailand hari ini, serta pembahasan fitur dan istilah gampang maxwin. | Minimal Deposit Rp 20.000 Layanan Dukungan 24 Jam Nonstop Platform Slot88 | BONUS NEW MEMBER 100% Link Situs Slot Dana Hari Ini Gampang Maxwin Live RTP &amp; Pola Gacor Akurat 98% Deposit Withdraw Instant 1 Detik | TULIP189 merupakan platform permainan slot dana deposit qris yang menghadirkan berbagai pilihan game hari ini gampang maxwin dengan fitur beragam dan tampilan modern. | Berbagai nominal transaksi tersedia, mulai dari depo 5k hingga depo 10k. Selain itu, tersedia metode pembayaran praktis seperti deposit pulsa, deposit qris, deposit dana, deposit gopay, dan metode transaksi lainnya.</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/halterofiliamadrid/halterofiliamadrid.com_20261205_233028/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://estetiktulip.halterofiliamadrid.com/ | Captured: 2026-12-05T23:30:28+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/halterofiliamadrid/halterofiliamadrid.com_20261205_233028/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://estetiktulip.halterofiliamadrid.com/ | Captured: 2026-12-05T23:30:28+07:00</p></div>
   <p><strong>TLS SAN:</strong> *.halterofiliamadrid.com, halterofiliamadrid.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://estetiktulip.halterofiliamadrid.com, https://www.halterofiliamadrid.com, https://www.halterofiliamadrid.com/id/mypage/myproducts/, https://www.halterofiliamadrid.com/id/mypage/wishlist</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://www.halterofiliamadrid.com/, https://estetiktulip.halterofiliamadrid.com/, https://hey.link/tulip189.resmi</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>halterofiliamadrid.com</td><td></td><td>GTM: GTM-MF22MZFN | favicon mmh3: 310405996 | TLS SAN: *.halterofiliamadrid.com, halterofiliamadrid.com</td></tr></tbody>
+    <tbody><tr><td>halterofiliamadrid.com</td><td>brand_cloaking_tampilan_toko_samsung_untuk_promosi_tulip189, amphtml_estetiktulip_halterofiliamadrid_com_dan_hey_link_tulip189_resmi, pelacak_google_tag_manager_gtm_mf22mzfn</td><td>Seed aktif HTTP 200 (NameCheap, NS Cloudflare ada/bruce.ns.cloudflare.com); canonical www.halterofiliamadrid.com &amp; AMP estetiktulip.halterofiliamadrid.com; meng-cloning tampilan Samsung Indonesia untuk memasarkan slot TULIP189, SLOT QRIS, SLOT DANA &amp; menyertakan GTM-MF22MZFN</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>QRIS</td><td>deposit qris</td><td></td><td>Disebut pada judul dan konten: &#x27;deposit qris&#x27;, &#x27;SLOT QRIS&#x27;</td></tr>
+<tr><td>DANA</td><td>deposit dana</td><td></td><td>Disebut pada judul dan konten: &#x27;Slot Dana&#x27;, &#x27;deposit dana&#x27;</td></tr>
+<tr><td>GoPay</td><td>deposit gopay</td><td></td><td>Disebut pada konten: &#x27;deposit gopay&#x27;</td></tr>
+<tr><td>Pulsa</td><td>deposit pulsa</td><td></td><td>Disebut pada konten: &#x27;deposit pulsa&#x27;</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/halterofiliamadrid/halterofiliamadrid.com_20261205_233028/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://estetiktulip.halterofiliamadrid.com/ | Captured: 2026-12-05T23:30:28+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: GTM-MF22MZFN</td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
-    
-    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://halterofiliamadrid.com/&quot;, &quot;status&quot;: 301}, {&quot;url&quot;: &quot;https://www.halterofiliamadrid.com/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://halterofiliamadrid.com/ (301) -&gt; https://www.halterofiliamadrid.com/ (200)</div></td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>Google Tag Manager GTM-MF22MZFN (tertanam pada www.halterofiliamadrid.com), Funnel tautan keluar AMP: https://hey.link/tulip189.resmi, Audit pelacak: GA4, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM halaman.</td></tr>
+    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://halterofiliamadrid.com/&quot;, &quot;status&quot;: 301}, {&quot;url&quot;: &quot;https://www.halterofiliamadrid.com/&quot;, &quot;status&quot;: 200}]</td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td></td></tr>
+    <tr><th>Klaim Legal</th><td>Halaman meniru antarmuka toko resmi Samsung Indonesia (tautan shop.samsung.com/id/cart, CSS /tulip/css/samsung/style*.css, menu /id/info/privacy/) sekaligus mempromosikan merek judol &#x27;TULIP189&#x27; (&#x27;Slot Dana Gacor Deposit Qris Thailand&#x27;).; Tidak mencantumkan badan hukum berizin, nomor izin PSE, ataupun otoritas resmi.</td></tr>
   </table>
 
   <div class="page-break"></div>

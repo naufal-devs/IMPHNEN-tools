@@ -25,7 +25,7 @@
     "registrar": "Network Solutions, LLC",
     "abuse_email": "domain.operations@web.com",
     "created": "2018-06-13T18:47:49Z",
-    "updated": "2026-12-05T16:03:43Z",
+    "updated": "2026-12-06T03:04:14Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/iamhumanfilm.com"
   },
   "tls_sans": [
@@ -84,7 +84,12 @@
         "pragmatic",
         "rtp",
         "slot",
-        "withdraw"
+        "withdraw",
+        "rajabandot",
+        "slot gacor",
+        "slot 88",
+        "slot 777",
+        "demo slot"
       ],
       "favicon_url": "https://imgsaya4.io/images/2026/05/28/kepalabandoticonbaru.png",
       "candidate_links": [
@@ -99,9 +104,82 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\iamhumanfilm\\iamhumanfilm.com_20261205_230356\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\iamhumanfilm\\iamhumanfilm.com_20261205_230356\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\iamhumanfilm\\iamhumanfilm.com_20261205_230356\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\iamhumanfilm\\iamhumanfilm.com_20261205_230356\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\iamhumanfilm\\iamhumanfilm.com_20261205_230356\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Judul dan konten halaman didominasi istilah judi slot ('SLOT GACOR', 'Slot88', 'Slot777', 'RTP Live Slot') meski tampilan meniru shop.samsung.com; tidak ada angka rekening atau pasar togel yang disebut eksplisit.\", \"verbatim_quotes\": [\"SLOT GACOR - Agen Situs Slot 88 Resmi & Link RTP Slot 777 Hari Ini\", \"SLOT GACOR adalah bandar slot gacor dengan Slot88 resmi, RTP Slot 88 dan RTP Live Slot hari ini.\", \"Temukan informasi slot gacor hari ini, pembaruan RTP Live Slot, pilihan Slot88, Slot777, serta akses link slot gacor dalam satu halaman yang responsif dan mudah digunakan.\", \"WINRATE SLOT88 92.48%\", \"RTP LIVE SLOT 96.72%\", \"JACKPOT TERBARU PEMAIN JACKPOT 1.284\", \"SLOT GACOR GAME POPULER 128+\", \"RTP bukan jaminan kemenangan. Tetapkan batas waktu serta modal dan bermainlah secara bertanggung jawab.\", \"Penilaian Pengguna 1.680.168\", \"Sistem Pembayaran SEMUA BANK\", \"Layanan Support 24/7\", \"Platform Mobile & Desktop\"], \"judol_elements\": {\"promo_keywords\": [\"SLOT GACOR\", \"Slot88\", \"Slot777\", \"RTP Live Slot\", \"link slot gacor\", \"bandar slot gacor\", \"situs slot gacor hari ini\", \"demo slot\"], \"rtp_mentions\": [\"RTP LIVE SLOT 96.72%\", \"RTP LIVE 97.88%\", \"RTP LIVE 96.72%\", \"RTP LIVE 96.55%\", \"RTP LIVE 96.48%\", \"RTP LIVE 95.91%\", \"RTP LIVE 95.76%\"], \"togel_markets\": [], \"deposit_wd_cues\": [\"Sistem Pembayaran SEMUA BANK\", \"Batas Modal Sesi (Rp)\", \"Status Kontrol Modal\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"SEMUA BANK\", \"account_name\": \"\", \"notes\": \"Tidak ada nomor rekening atau nama pemilik yang disebut eksplisit di teks.\"}], \"legal_claims\": [], \"dossier_summary_id\": \"iamhumanfilm.com menampilkan judul 'SLOT GACOR - Agen Situs Slot 88 Resmi & Link RTP Slot 777 Hari Ini' dengan konten promosi judi slot (Slot88, Slot777, RTP Live Slot) meski antarmuka meniru shop.samsung.com. Halaman memuat statistik seperti Winrate Slot88 92.48%, RTP Live Slot 96.72%, dan 128+ game populer, serta menyebut sistem pembayaran 'SEMUA BANK' dan dukungan 24/7. Tidak ditemukan nomor rekening, nama pemilik, maupun pasar togel yang disebut eksplisit dalam teks.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Judul dan konten halaman didominasi istilah judi slot ('SLOT GACOR', 'Slot88', 'Slot777', 'RTP Live Slot') meski tampilan meniru shop.samsung.com; tidak ada angka rekening atau pasar togel yang disebut eksplisit.",
+      "verbatim_quotes": [
+        "SLOT GACOR - Agen Situs Slot 88 Resmi & Link RTP Slot 777 Hari Ini",
+        "SLOT GACOR adalah bandar slot gacor dengan Slot88 resmi, RTP Slot 88 dan RTP Live Slot hari ini.",
+        "Temukan informasi slot gacor hari ini, pembaruan RTP Live Slot, pilihan Slot88, Slot777, serta akses link slot gacor dalam satu halaman yang responsif dan mudah digunakan.",
+        "WINRATE SLOT88 92.48%",
+        "RTP LIVE SLOT 96.72%",
+        "JACKPOT TERBARU PEMAIN JACKPOT 1.284",
+        "SLOT GACOR GAME POPULER 128+",
+        "RTP bukan jaminan kemenangan. Tetapkan batas waktu serta modal dan bermainlah secara bertanggung jawab.",
+        "Penilaian Pengguna 1.680.168",
+        "Sistem Pembayaran SEMUA BANK",
+        "Layanan Support 24/7",
+        "Platform Mobile & Desktop"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "SLOT GACOR",
+          "Slot88",
+          "Slot777",
+          "RTP Live Slot",
+          "link slot gacor",
+          "bandar slot gacor",
+          "situs slot gacor hari ini",
+          "demo slot"
+        ],
+        "rtp_mentions": [
+          "RTP LIVE SLOT 96.72%",
+          "RTP LIVE 97.88%",
+          "RTP LIVE 96.72%",
+          "RTP LIVE 96.55%",
+          "RTP LIVE 96.48%",
+          "RTP LIVE 95.91%",
+          "RTP LIVE 95.76%"
+        ],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "Sistem Pembayaran SEMUA BANK",
+          "Batas Modal Sesi (Rp)",
+          "Status Kontrol Modal"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "SEMUA BANK",
+          "account_name": "",
+          "notes": "Tidak ada nomor rekening atau nama pemilik yang disebut eksplisit di teks."
+        }
+      ],
+      "legal_claims": [],
+      "dossier_summary_id": "iamhumanfilm.com menampilkan judul 'SLOT GACOR - Agen Situs Slot 88 Resmi & Link RTP Slot 777 Hari Ini' dengan konten promosi judi slot (Slot88, Slot777, RTP Live Slot) meski antarmuka meniru shop.samsung.com. Halaman memuat statistik seperti Winrate Slot88 92.48%, RTP Live Slot 96.72%, dan 128+ game populer, serta menyebut sistem pembayaran 'SEMUA BANK' dan dukungan 24/7. Tidak ditemukan nomor rekening, nama pemilik, maupun pasar togel yang disebut eksplisit dalam teks."
+    },
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 5291,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 6006
+    },
+    "timestamp": "2026-12-06T10:05:16+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

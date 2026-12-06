@@ -14,17 +14,19 @@
       "2606:4700:3031::6815:3c6f",
       "2606:4700:3033::ac43:c3e5"
     ],
-    "NS": [],
+    "NS": [
+      "darl.ns.cloudflare.com.",
+      "rosa.ns.cloudflare.com."
+    ],
     "MX": [],
     "TXT": []
   },
   "rdap": {
-    "registrar": null,
-    "abuse_email": null,
-    "created": null,
-    "updated": null,
-    "raw_url": "https://rdap.org/domain/baru.titisupport.com",
-    "error": "HTTP 403"
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-01-29T10:55:49Z",
+    "updated": "2026-12-06T01:56:28Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/titisupport.com"
   },
   "tls_sans": [
     "baru.titisupport.com"
@@ -89,7 +91,12 @@
         "pragmatic",
         "slot",
         "togel",
-        "withdraw"
+        "withdraw",
+        "titi4d",
+        "sbobet",
+        "mix parlay",
+        "rtp",
+        "maxwin"
       ],
       "favicon_url": "https://baru.titisupport.com/favicon.png",
       "candidate_links": [
@@ -194,9 +201,102 @@
     }
   },
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\titisupport\\baru.titisupport.com_20261205_232522\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\titisupport\\baru.titisupport.com_20261205_232522\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\titisupport\\baru.titisupport.com_20261205_232522\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\titisupport\\baru.titisupport.com_20261205_232522\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\titisupport\\baru.titisupport.com_20261205_232522\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks memuat klaim eksplisit 'Bandar Togel Terpercaya Min Bet 100 Perak', daftar pasar togel dengan hasil angka, pasaran bola (SBOBET/mix parlay), serta menu Deposit/Withdraw dan metode bank/e-wallet.\", \"verbatim_quotes\": [\"Selamat Datang di Situs Titi4D. Bandar Togel Terpercaya Min Bet 100 Perak\", \"titi4d.net ? TITI4D: Link Alternatif SBOBET & Situs Judi Bola Mix Parlay Ekslusif Babak Final Hari Ini\", \"TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang\", \"Togel Result SINGAPORE 5635 05-12-2026\", \"© 2015 - 2026 Copyright TITI4D. All Rights Reserved.\"], \"judol_elements\": {\"promo_keywords\": [\"Link Alternatif SBOBET\", \"Situs Judi Bola Mix Parlay Ekslusif\", \"Bandar Togel Terpercaya\", \"Min Bet 100 Perak\", \"BET NOW\", \"Mainkan Sekarang\"], \"rtp_mentions\": [], \"togel_markets\": [\"SINGAPORE\", \"NAGOYA\", \"SENEGAL\", \"TOTO WUHAN\", \"TOTO MACAU\", \"KENTUCKY MID\", \"KENTUCKY EVE\", \"CAROLINADAY\", \"CAROLINA EVE\", \"BULLSEYE\", \"FLORIDA EVE\", \"NEWYORK MID\", \"PCSO\", \"CAMBODIA\", \"SYDNEY\", \"CHINA\", \"JAPAN\", \"TAIWAN\", \"HONGKONG\", \"CALIFORNIA\", \"MALAYSIA\", \"HK SIANG\"], \"deposit_wd_cues\": [\"Deposit Withdraw\", \"Pilih Bank BCA Mandiri BNI BRI CIMB Danamon Permata OCBC DKI SUMUT BSI NEO JAGO SeaBank Mestika Sinarmas Jenius DANA OVO ShopeePay GOPAY LinkAja BluBCA Superbank Lain-lain\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, Mestika, Sinarmas, BluBCA, Superbank\", \"account_name\": \"\", \"notes\": \"Daftar bank pada form pendaftaran dan footer 'Bank Lokal'\"}, {\"method\": \"E-wallet\", \"detail\": \"Jenius, DANA, OVO, ShopeePay, GOPAY, LinkAja\", \"account_name\": \"\", \"notes\": \"Tercantum pada form pendaftaran dan bagian 'E Money & Pulsa'\"}, {\"method\": \"Pulsa\", \"detail\": \"Telkomsel, Axiata\", \"account_name\": \"\", \"notes\": \"Tercantum pada bagian 'E Money & Pulsa'\"}], \"legal_claims\": [\"Bandar Togel Terpercaya Min Bet 100 Perak\", \"© 2015 - 2026 Copyright TITI4D. All Rights Reserved.\"], \"dossier_summary_id\": \"TITI4D (titi4d.net) adalah situs judi online yang memposisikan diri sebagai 'Bandar Togel Terpercaya Min Bet 100 Perak' dan menawarkan link alternatif SBOBET serta judi bola mix parlay. Halaman menampilkan daftar pasar togel (antara lain SINGAPORE, TOTO MACAU, SYDNEY, HONGKONG) beserta hasil angka bertanggal 05-12-2026, serta jadwal pertandingan sepak bola dengan tombol 'BET NOW'. Tersedia menu Deposit/Withdraw dan pilihan pembayaran bank lokal maupun e-wallet (DANA, OVO, ShopeePay, GOPAY, LinkAja). Situs mencantumkan hak cipta '© 2015 - 2026 Copyright TITI4D. All Rights Reserved.'\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat klaim eksplisit 'Bandar Togel Terpercaya Min Bet 100 Perak', daftar pasar togel dengan hasil angka, pasaran bola (SBOBET/mix parlay), serta menu Deposit/Withdraw dan metode bank/e-wallet.",
+      "verbatim_quotes": [
+        "Selamat Datang di Situs Titi4D. Bandar Togel Terpercaya Min Bet 100 Perak",
+        "titi4d.net ? TITI4D: Link Alternatif SBOBET & Situs Judi Bola Mix Parlay Ekslusif Babak Final Hari Ini",
+        "TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang",
+        "Togel Result SINGAPORE 5635 05-12-2026",
+        "© 2015 - 2026 Copyright TITI4D. All Rights Reserved."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Link Alternatif SBOBET",
+          "Situs Judi Bola Mix Parlay Ekslusif",
+          "Bandar Togel Terpercaya",
+          "Min Bet 100 Perak",
+          "BET NOW",
+          "Mainkan Sekarang"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "SINGAPORE",
+          "NAGOYA",
+          "SENEGAL",
+          "TOTO WUHAN",
+          "TOTO MACAU",
+          "KENTUCKY MID",
+          "KENTUCKY EVE",
+          "CAROLINADAY",
+          "CAROLINA EVE",
+          "BULLSEYE",
+          "FLORIDA EVE",
+          "NEWYORK MID",
+          "PCSO",
+          "CAMBODIA",
+          "SYDNEY",
+          "CHINA",
+          "JAPAN",
+          "TAIWAN",
+          "HONGKONG",
+          "CALIFORNIA",
+          "MALAYSIA",
+          "HK SIANG"
+        ],
+        "deposit_wd_cues": [
+          "Deposit Withdraw",
+          "Pilih Bank BCA Mandiri BNI BRI CIMB Danamon Permata OCBC DKI SUMUT BSI NEO JAGO SeaBank Mestika Sinarmas Jenius DANA OVO ShopeePay GOPAY LinkAja BluBCA Superbank Lain-lain"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, Mestika, Sinarmas, BluBCA, Superbank",
+          "account_name": "",
+          "notes": "Daftar bank pada form pendaftaran dan footer 'Bank Lokal'"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "Jenius, DANA, OVO, ShopeePay, GOPAY, LinkAja",
+          "account_name": "",
+          "notes": "Tercantum pada form pendaftaran dan bagian 'E Money & Pulsa'"
+        },
+        {
+          "method": "Pulsa",
+          "detail": "Telkomsel, Axiata",
+          "account_name": "",
+          "notes": "Tercantum pada bagian 'E Money & Pulsa'"
+        }
+      ],
+      "legal_claims": [
+        "Bandar Togel Terpercaya Min Bet 100 Perak",
+        "© 2015 - 2026 Copyright TITI4D. All Rights Reserved."
+      ],
+      "dossier_summary_id": "TITI4D (titi4d.net) adalah situs judi online yang memposisikan diri sebagai 'Bandar Togel Terpercaya Min Bet 100 Perak' dan menawarkan link alternatif SBOBET serta judi bola mix parlay. Halaman menampilkan daftar pasar togel (antara lain SINGAPORE, TOTO MACAU, SYDNEY, HONGKONG) beserta hasil angka bertanggal 05-12-2026, serta jadwal pertandingan sepak bola dengan tombol 'BET NOW'. Tersedia menu Deposit/Withdraw dan pilihan pembayaran bank lokal maupun e-wallet (DANA, OVO, ShopeePay, GOPAY, LinkAja). Situs mencantumkan hak cipta '© 2015 - 2026 Copyright TITI4D. All Rights Reserved.'"
+    },
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 5063,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 6005
+    },
+    "timestamp": "2026-12-06T09:20:02+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

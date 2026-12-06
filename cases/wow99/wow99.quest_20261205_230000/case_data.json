@@ -84,7 +84,13 @@
         "rtp",
         "slot",
         "togel",
-        "withdraw"
+        "withdraw",
+        "wow99",
+        "slot88",
+        "daftar",
+        "login",
+        "ovo",
+        "bca"
       ],
       "favicon_url": "https://dash.takenupload.org/6a904fbce7fbb",
       "candidate_links": [
@@ -97,9 +103,88 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wow99\\wow99.quest_20261205_230000\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wow99\\wow99.quest_20261205_230000\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wow99\\wow99.quest_20261205_230000\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wow99\\wow99.quest_20261205_230000\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wow99\\wow99.quest_20261205_230000\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\":\"judol\",\"confidence_reason\":\"Teks memuat judul dan konten eksplisit 'WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome', menyebut 'Slot88 gacor', 'jackpot slot', 'RTP', 'maxwin', serta pasaran togel 'TOGEL MACAU TOGEL HK SG POOLS CAMBODIA POOLS', dan klaim 'Proses 1 Detik Anti Lemot'.\",\"verbatim_quotes\":[\"WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome\",\"WOW99 hadir sebagai pilihan utama bagi para pecinta permainan yang ingin merasakan sensasi Slot88 gacor dengan peluang menang melimpah\",\"Bagi Anda yang berburu keberuntungan lewat jackpot slot, WOW99 menawarkan berbagai mesin slot modern dengan progresif jackpot bernilai tinggi\",\"TOGEL MACAU TOGEL HK SG POOLS CAMBODIA POOLS KELUARAN TOGEL\",\"WOW99 ⚡ Situs Game Online Terpercaya | Proses 1 Detik Anti Lemot 2026\",\"Winrate & RTP Maxwin\",\"Kemudahan transaksi 24 jam penuh melalui integrasi e-wallet, perbankan lokal, hingga dompet digital\",\"WOW99 menerima berbagai metode perbankan nasional hingga e-wallet 24 jam dengan proses langsung bebas biaya tambahan\"],\"judol_elements\":{\"promo_keywords\":[\"Slot88 gacor\",\"jackpot slot\",\"progresif jackpot\",\"maxwin\",\"JP tertinggi\",\"Situs Game Online Terpercaya\",\"Proses 1 Detik Anti Lemot\"],\"rtp_mentions\":[\"Winrate & RTP Maxwin\",\"Update RTP live presisi dan koleksi permainan sangat lengkap\",\"WOW99 menyajikan deretan pilihan game dengan tingkat RTP tinggi yang optimal untuk memaksimalkan peluang kemenangan member\"],\"togel_markets\":[\"TOGEL MACAU\",\"TOGEL HK\",\"SG POOLS\",\"CAMBODIA POOLS\"],\"deposit_wd_cues\":[\"Transaksi Kilat & Otomatis\",\"WOW99 menghadirkan pemrosesan deposit dan penarikan dana serba cepat tanpa antrean panjang\",\"Deposit dan penarikan saldo diproses secara kilat dalam hitungan detik\",\"Mengapa WOW99 dikenal dengan pemrosesan kilat 1 detik?\"]},\"payment_instruments\":[{\"method\":\"E-wallet/dompet digital\",\"detail\":\"\",\"account_name\":\"\",\"notes\":\"Disebut sebagai 'integrasi e-wallet, perbankan lokal, hingga dompet digital' tanpa nama penyedia spesifik\"},{\"method\":\"Bank lokal\",\"detail\":\"\",\"account_name\":\"\",\"notes\":\"Disebut 'perbankan lokal' dan 'metode perbankan nasional' tanpa nomor rekening atau nama bank spesifik\"}],\"legal_claims\":[\"Copyright tanpa badan hukum maupun nomor izin resmi + peniruan toko Vijay Sales\",\"WOW99 2026 © LUFFY88\",\"1 Year Brand Warranty 1 Year Product Warranty | 6 Months Warranty on In-Box Accessories\"],\"dossier_summary_id\":\"WOW99.quest menampilkan halaman bergaya portal slot dengan judul 'WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome' dan klaim 'Situs Game Online Terpercaya | Proses 1 Detik Anti Lemot 2026'. Konten memuat elemen judi seperti Slot88 gacor, jackpot progresif, RTP/maxwin, serta pasaran togel Macau, HK, SG Pools, dan Cambodia Pools. Transaksi disebut mendukung e-wallet, perbankan lokal, dan dompet digital 24 jam, namun tidak ditemukan nomor rekening atau nama pemilik akun spesifik. Halaman juga memuat penanda '© LUFFY88' dan template toko elektronik Vijay Sales.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat judul dan konten eksplisit 'WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome', menyebut 'Slot88 gacor', 'jackpot slot', 'RTP', 'maxwin', serta pasaran togel 'TOGEL MACAU TOGEL HK SG POOLS CAMBODIA POOLS', dan klaim 'Proses 1 Detik Anti Lemot'.",
+      "verbatim_quotes": [
+        "WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome",
+        "WOW99 hadir sebagai pilihan utama bagi para pecinta permainan yang ingin merasakan sensasi Slot88 gacor dengan peluang menang melimpah",
+        "Bagi Anda yang berburu keberuntungan lewat jackpot slot, WOW99 menawarkan berbagai mesin slot modern dengan progresif jackpot bernilai tinggi",
+        "TOGEL MACAU TOGEL HK SG POOLS CAMBODIA POOLS KELUARAN TOGEL",
+        "WOW99 ⚡ Situs Game Online Terpercaya | Proses 1 Detik Anti Lemot 2026",
+        "Winrate & RTP Maxwin",
+        "Kemudahan transaksi 24 jam penuh melalui integrasi e-wallet, perbankan lokal, hingga dompet digital",
+        "WOW99 menerima berbagai metode perbankan nasional hingga e-wallet 24 jam dengan proses langsung bebas biaya tambahan"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Slot88 gacor",
+          "jackpot slot",
+          "progresif jackpot",
+          "maxwin",
+          "JP tertinggi",
+          "Situs Game Online Terpercaya",
+          "Proses 1 Detik Anti Lemot"
+        ],
+        "rtp_mentions": [
+          "Winrate & RTP Maxwin",
+          "Update RTP live presisi dan koleksi permainan sangat lengkap",
+          "WOW99 menyajikan deretan pilihan game dengan tingkat RTP tinggi yang optimal untuk memaksimalkan peluang kemenangan member"
+        ],
+        "togel_markets": [
+          "TOGEL MACAU",
+          "TOGEL HK",
+          "SG POOLS",
+          "CAMBODIA POOLS"
+        ],
+        "deposit_wd_cues": [
+          "Transaksi Kilat & Otomatis",
+          "WOW99 menghadirkan pemrosesan deposit dan penarikan dana serba cepat tanpa antrean panjang",
+          "Deposit dan penarikan saldo diproses secara kilat dalam hitungan detik",
+          "Mengapa WOW99 dikenal dengan pemrosesan kilat 1 detik?"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "E-wallet/dompet digital",
+          "detail": "",
+          "account_name": "",
+          "notes": "Disebut sebagai 'integrasi e-wallet, perbankan lokal, hingga dompet digital' tanpa nama penyedia spesifik"
+        },
+        {
+          "method": "Bank lokal",
+          "detail": "",
+          "account_name": "",
+          "notes": "Disebut 'perbankan lokal' dan 'metode perbankan nasional' tanpa nomor rekening atau nama bank spesifik"
+        }
+      ],
+      "legal_claims": [
+        "Copyright tanpa badan hukum maupun nomor izin resmi + peniruan toko Vijay Sales",
+        "WOW99 2026 © LUFFY88",
+        "1 Year Brand Warranty 1 Year Product Warranty | 6 Months Warranty on In-Box Accessories"
+      ],
+      "dossier_summary_id": "WOW99.quest menampilkan halaman bergaya portal slot dengan judul 'WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome' dan klaim 'Situs Game Online Terpercaya | Proses 1 Detik Anti Lemot 2026'. Konten memuat elemen judi seperti Slot88 gacor, jackpot progresif, RTP/maxwin, serta pasaran togel Macau, HK, SG Pools, dan Cambodia Pools. Transaksi disebut mendukung e-wallet, perbankan lokal, dan dompet digital 24 jam, namun tidak ditemukan nomor rekening atau nama pemilik akun spesifik. Halaman juga memuat penanda '© LUFFY88' dan template toko elektronik Vijay Sales."
+    },
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 4380,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 5279
+    },
+    "timestamp": "2026-12-06T08:27:01+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

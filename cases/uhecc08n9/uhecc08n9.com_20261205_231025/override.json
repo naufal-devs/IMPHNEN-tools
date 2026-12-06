@@ -1,16 +1,63 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "konfigurasi_tenantId_5454772_dan_branding_BW888_COM",
+    "favicon_mmh3_minus133811903_dan_ikon_app_icon_5454772_icon_png",
+    "rantai_rotator_302_bw888_ke_lima_landing_domain_aktif"
   ],
   "cluster_domains": [
     "uhecc08n9.com",
+    "bw888.com",
+    "bw888x11.com",
     "bw888x21.com",
-    "bw888xc9.com"
+    "bw888x22.com",
+    "bw888xc9.com",
+    "ektwx5vb.com",
+    "kx3nor4kx7.com",
+    "yg7nimkbch.com",
+    "yll1fxve46.com"
   ],
   "cluster_domain_details": {
-    "uhecc08n9.com": "Seed aktif HTTP 200 | favicon mmh3: -133811903",
-    "bw888x21.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json",
-    "bw888xc9.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
-  }
+    "uhecc08n9.com": "Seed & landing aktif HTTP 200 (Realtime Register B.V.); tujuan 302 langsung bw888xc9.com; tenantId 5454772 (BW888.COM), favicon mmh3 -133811903 & ikon app-icon/5454772/icon.png",
+    "bw888.com": "Domain merek HTTP 200; 302 -> ektwx5vb.com; tenantId 5454772 & icon.png identik",
+    "bw888x11.com": "Seri bw888*; 302 -> yg7nimkbch.com; tenantId 5454772 & icon.png identik",
+    "bw888x21.com": "Seri bw888* (Dynadot Inc); 302 -> yll1fxve46.com; favicon mmh3 -133811903 identik",
+    "bw888x22.com": "Seri bw888*; 302 -> kx3nor4kx7.com; tenantId 5454772 & icon.png identik",
+    "bw888xc9.com": "Seri bw888*; 302 -> seed uhecc08n9.com secara langsung; favicon mmh3 -133811903 & icon.png identik",
+    "ektwx5vb.com": "Landing pool aktif HTTP 200 dari bw888.com; dirender penuh via CDP menunjukkan BW888.COM",
+    "kx3nor4kx7.com": "Landing pool aktif HTTP 200 dari bw888x22.com; dirender penuh via CDP menunjukkan BW888.COM",
+    "yg7nimkbch.com": "Landing pool aktif HTTP 200 dari bw888x11.com; dirender penuh via CDP menunjukkan BW888.COM",
+    "yll1fxve46.com": "Landing pool aktif HTTP 200 dari bw888x21.com; tenantId 5454772 identik"
+  },
+  "mirror_domains": [
+    "https://uhecc08n9.com/",
+    "https://bw888.com/",
+    "https://bw888x11.com/",
+    "https://bw888x21.com/",
+    "https://bw888x22.com/",
+    "https://bw888xc9.com/",
+    "https://ektwx5vb.com/",
+    "https://kx3nor4kx7.com/",
+    "https://yg7nimkbch.com/",
+    "https://yll1fxve46.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://bw888xc9.com/ (302) -> https://uhecc08n9.com/ (200)",
+    "https://bw888.com/ (302) -> https://ektwx5vb.com/ (200)",
+    "https://bw888x22.com/ (302) -> https://kx3nor4kx7.com/ (200)",
+    "https://bw888x11.com/ (302) -> https://yg7nimkbch.com/ (200)"
+  ],
+  "affiliate_trackers": [
+    "Audit pelacak: Google Analytics (GA4/UA), Google Tag Manager, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM SPA.",
+    "Identitas konfigurasi eksklusif window.__APP_CONFIG__: tenantId 5454772 (siteName BW888.COM, appIcon icon.png)"
+  ],
+  "apk_or_store": false,
+  "legal_claims": [
+    "BW888.COM dioperasikan oleh BW888 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao. BW888.COM beroperasi di bawah Master License dari Gaming Services Provider, N.V. Nomor Lisensi: GLH-OCCHKTW0666862023 1. Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://ektwx5vb.com/",
+  "cluster_shot_url": "https://kx3nor4kx7.com/",
+  "ads_shot_url": "https://yg7nimkbch.com/",
+  "summary": "Situs judi slot & kasino online BW888.COM pada seed uhecc08n9.com (HTTP 200 aktif, Realtime Register B.V.) menerima redirect 302 langsung dari bw888xc9.com serta menawarkan permainan slot/kasino (PG, PP, Jili, FastSpin, dll.) dan menu Deposit/Penarikan. Pembongkaran konfigurasi window.__APP_CONFIG__ dan penelusuran 302 membuktikan klaster eksklusif 10 domain tenantId 5454772: uhecc08n9.com, bw888.com, bw888x11/x21/x22/xc9.com, dan landing pool aktif ektwx5vb.com, kx3nor4kx7.com, yg7nimkbch.com, dan yll1fxve46.com dengan ikon app-icon/5454772/icon.png (-133811903) identik."
 }

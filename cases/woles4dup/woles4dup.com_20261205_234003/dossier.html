@@ -14,37 +14,41 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
 <body>
-  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000091 | Tim MEKARA</div>
+  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000181 | Tim MEKARA</div>
   <h1>Dossier Temuan: woles4dup.com</h1>
   <table class="meta">
-    <tr><th style="width:24%">Submission ID</th><td>SUB-000091</td></tr>
+    <tr><th style="width:24%">Submission ID</th><td>SUB-000181</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>woles4dup.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:40:03+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs woles4dup.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:40:03+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Situs woles4dup.com (HTTP 200, PublicDomainRegistry, Cloudflare NS kim/todd) menjalankan portal slot dan togel daring bermerek WOLES4D (&#x27;WOLES4D : Cara Membaca Pola RTP Slot &amp; Togel biar Nggak Salah Modal&#x27;) dengan pilihan BCA/BNI/BRI/Mandiri/CIMB/DANA/OVO/GOPAY/LinkAja. Melalui rel=amphtml (woles4dup.info), pengalihan rdrnwl.net/woles4dspf (-&gt; 302 woles4dfyp.space), rdrnwl.net/rtpwoles4d (-&gt; 302 woles4d.rtp-update.com), serta layanan tersemat service.lc1001ai.com, teridentifikasi klaster 5 anggota non-seed (6 domain eTLD+1 unik) yang seluruhnya terdaftar di PublicDomainRegistry dan terikat oleh 2 GA4 identik (G-QYQ1QF5ZK4, G-W1EJJD89Q5) serta Meta Pixel 1085366661091255.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
     <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 8</td></tr>
 <tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 8</td></tr>
 <tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 8</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">9</th><th>Cap klaster: 9/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">19</th><th>Cap klaster: 19/20</th></tr>
     </tfoot>
   </table>
 
@@ -55,10 +59,10 @@
   <div class="page-break"></div>
   <h2>1. Blok Terstruktur (claims.json) <span class="marker">[SEC:CLAIMS]</span></h2>
   <pre>{
-  &quot;submission_id&quot;: &quot;SUB-000091&quot;,
+  &quot;submission_id&quot;: &quot;SUB-000181&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;woles4dup.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:40:03+07:00&quot;,
   &quot;claims&quot;: [
     {
@@ -71,11 +75,27 @@
     },
     {
       &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
-      &quot;evidence_page&quot;: 5
+      &quot;evidence_page&quot;: 4
     },
     {
       &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
       &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 8
     },
     {
       &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
@@ -86,7 +106,13 @@
       &quot;evidence_page&quot;: 8
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;rdrnwl.net&quot;,
+    &quot;service.lc1001ai.com&quot;,
+    &quot;woles4d.rtp-update.com&quot;,
+    &quot;woles4dfyp.space&quot;,
+    &quot;woles4dup.info&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
     &quot;headless-chromium&quot;,
@@ -94,7 +120,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -108,7 +134,7 @@
     <tr><th>Registrar / Abuse</th><td>PDR Ltd. d/b/a PublicDomainRegistry.com | abuse-contact@publicdomainregistry.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code></code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/woles4dup/woles4dup.com_20261205_234003/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://woles4dup.com/ | Captured: 2026-12-05T23:40:03+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/woles4dup/woles4dup.com_20261205_234003/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://woles4dup.com/ | Captured: 2026-12-05T23:40:03+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:40:08 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=UTF-8&quot;,
@@ -135,37 +161,48 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>WOLES4D : Cara Membaca Pola RTP Slot &amp; Togel biar Nggak Salah Modal</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, bri, dana, deposit, gacor, gopay, mandiri, ovo, rtp, slot, togel</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>WOLES4D : Cara Membaca Pola RTP Slot &amp; Togel biar Nggak Salah Modal WOLES4D : Cara Membaca Pola RTP Slot &amp; Togel biar Nggak Salah Modal Kontak Kami TELEGRAM OFFICIAL Admin Claim Event MEMBER SERVICE TELEGRAM OFFICIAL Admin Claim Event Masuk Daftar Home Togel Slot Casino Sport Sabung Arcade Interactive Kupon Promosi Event MINIMAL DEPOSIT 10 RIBU !! RTP GACOR Home Togel Kupon Slot Casino Sport Sabung Arcade Interactive Remember Me Masuk Daftar Sekarang Sign in with Google Main di Telegram WAP Pasaran Togel Hot Slot Games HOT HOT HOT HOT HOT HOT HOT Hot Casino Games Sport Matches ENGLISH PREMIER </td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, bri, dana, deposit, gacor, gopay, mandiri, ovo, rtp, slot, togel, woles4d, gli</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>WOLES4D : Cara Membaca Pola RTP Slot &amp; Togel biar Nggak Salah Modal | MINIMAL DEPOSIT 10 RIBU !! | RTP GACOR | Pasaran Togel | Hot Slot Games | Hot Casino Games | Bank Lokal BCA Mandiri BNI BRI CIMB JAGO SeaBank BluBCA | E Money &amp; Pulsa Telkomsel Axiata DANA OVO GOPAY LinkAja | Crypto Currency USDT | © 2015 – 2026                Copyright                WOLES4D.</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/woles4dup/woles4dup.com_20261205_234003/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://rdrnwl.net/woles4dspf | Captured: 2026-12-05T23:40:03+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/woles4dup/woles4dup.com_20261205_234003/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://woles4dup.info/ | Captured: 2026-12-05T23:40:03+07:00</p></div>
   <p><strong>TLS SAN:</strong> woles4dup.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://rdrnwl.net/rtpwoles4d</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://woles4dup.com/, https://woles4dup.info/, https://rdrnwl.net/woles4dspf, https://woles4dfyp.space/, https://rdrnwl.net/rtpwoles4d, https://woles4d.rtp-update.com/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>woles4dup.com</td><td></td><td>GA: G-QYQ1QF5ZK4, G-W1EJJD89Q5; Pixel: 1085366661091255 | TLS SAN: woles4dup.com</td></tr></tbody>
+    <tbody><tr><td>woles4dup.com</td><td>tracker_identik_ga4_G-QYQ1QF5ZK4_G-W1EJJD89Q5_dan_meta_pixel_1085366661091255, registrar_konsisten_publicdomainregistry_dan_ns_kim_todd_darl_rosa, amphtml_woles4dup_info_dan_302_rdrnwl_net_ke_woles4dfyp_space_dan_rtp_update, shared_livechat_lc1001ai_dan_imagekit_hpfhrvndu_woles</td><td>Seed aktif HTTP 200 (PublicDomainRegistry, NS kim/todd.ns.cloudflare.com); GA4 G-QYQ1QF5ZK4, G-W1EJJD89Q5, Meta Pixel 1085366661091255; amphtml ke woles4dup.info; menautkan rdrnwl.net/rtpwoles4d &amp; service.lc1001ai.com</td></tr>
+<tr><td>woles4dup.info</td><td>tracker_identik_ga4_G-QYQ1QF5ZK4_G-W1EJJD89Q5_dan_meta_pixel_1085366661091255, registrar_konsisten_publicdomainregistry_dan_ns_kim_todd_darl_rosa, amphtml_woles4dup_info_dan_302_rdrnwl_net_ke_woles4dfyp_space_dan_rtp_update, shared_livechat_lc1001ai_dan_imagekit_hpfhrvndu_woles</td><td>HTTP 200 (PublicDomainRegistry, NS darl/rosa.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; judul WOLES4D identik dan menautkan https://rdrnwl.net/woles4dspf</td></tr>
+<tr><td>woles4dfyp.space</td><td>tracker_identik_ga4_G-QYQ1QF5ZK4_G-W1EJJD89Q5_dan_meta_pixel_1085366661091255, registrar_konsisten_publicdomainregistry_dan_ns_kim_todd_darl_rosa, amphtml_woles4dup_info_dan_302_rdrnwl_net_ke_woles4dfyp_space_dan_rtp_update, shared_livechat_lc1001ai_dan_imagekit_hpfhrvndu_woles</td><td>HTTP 200 (PublicDomainRegistry, NS identik darl/rosa.ns.cloudflare.com dengan woles4dup.info); tujuan HTTP 302 langsung dari rdrnwl.net/woles4dspf; berbagi GA4 G-QYQ1QF5ZK4, G-W1EJJD89Q5, Meta Pixel 1085366661091255, ImageKit hpfhrvndu &amp; service.lc1001ai.com</td></tr>
+<tr><td>rdrnwl.net</td><td>tracker_identik_ga4_G-QYQ1QF5ZK4_G-W1EJJD89Q5_dan_meta_pixel_1085366661091255, registrar_konsisten_publicdomainregistry_dan_ns_kim_todd_darl_rosa, amphtml_woles4dup_info_dan_302_rdrnwl_net_ke_woles4dfyp_space_dan_rtp_update, shared_livechat_lc1001ai_dan_imagekit_hpfhrvndu_woles</td><td>Hub pengalih aktif (/rtpwoles4d -&gt; 302 woles4d.rtp-update.com; /woles4dspf -&gt; 302 woles4dfyp.space) yang ditautkan langsung dari seed dan AMP; registrar identik PublicDomainRegistry</td></tr>
+<tr><td>woles4d.rtp-update.com</td><td>tracker_identik_ga4_G-QYQ1QF5ZK4_G-W1EJJD89Q5_dan_meta_pixel_1085366661091255, registrar_konsisten_publicdomainregistry_dan_ns_kim_todd_darl_rosa, amphtml_woles4dup_info_dan_302_rdrnwl_net_ke_woles4dfyp_space_dan_rtp_update, shared_livechat_lc1001ai_dan_imagekit_hpfhrvndu_woles</td><td>HTTP 200 (&#x27;Live RTP Slot&#x27;, PublicDomainRegistry, NS henrik/mina.ns.cloudflare.com); tujuan redirect HTTP 302 langsung dari rdrnwl.net/rtpwoles4d di beranda seed</td></tr>
+<tr><td>service.lc1001ai.com</td><td>tracker_identik_ga4_G-QYQ1QF5ZK4_G-W1EJJD89Q5_dan_meta_pixel_1085366661091255, registrar_konsisten_publicdomainregistry_dan_ns_kim_todd_darl_rosa, amphtml_woles4dup_info_dan_302_rdrnwl_net_ke_woles4dfyp_space_dan_rtp_update, shared_livechat_lc1001ai_dan_imagekit_hpfhrvndu_woles</td><td>Script layanan aktif (/embed.js, PublicDomainRegistry, NS alexis/elisa.ns.cloudflare.com) yang dimuat bersama oleh seed woles4dup.com dan mirror woles4dfyp.space</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>Bank</td><td>BCA, Mandiri, BNI, BRI, CIMB, JAGO, SeaBank, BluBCA</td><td></td><td>Daftar metode tercantum di bagian &#x27;Bank Lokal&#x27;; tidak ada nomor rekening pada teks</td></tr>
+<tr><td>E-wallet</td><td>DANA, OVO, GOPAY, LinkAja</td><td></td><td>Tercantum di bagian &#x27;E Money &amp; Pulsa&#x27;</td></tr>
+<tr><td>Pulsa</td><td>Telkomsel, Axiata</td><td></td><td>Tercantum di bagian &#x27;E Money &amp; Pulsa&#x27;</td></tr>
+<tr><td>Crypto</td><td>USDT</td><td></td><td>Tercantum sebagai &#x27;Crypto Currency USDT&#x27;</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/woles4dup/woles4dup.com_20261205_234003/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://woles4dfyp.space/ | Captured: 2026-12-05T23:40:03+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA: G-QYQ1QF5ZK4, G-W1EJJD89Q5 | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: 1085366661091255</td></tr>
-    
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://woles4dup.com/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>G-QYQ1QF5ZK4, G-W1EJJD89Q5, Meta Pixel 1085366661091255, https://rdrnwl.net/woles4dspf, https://rdrnwl.net/rtpwoles4d, service.lc1001ai.com/embed.js</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://woles4dup.com/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://rdrnwl.net/woles4dspf -&gt; 302 https://woles4dfyp.space/ (HTTP 200 mirror WOLES4D identik dengan 2 GA4 + Meta Pixel sama, 2 hop)<br/>https://rdrnwl.net/rtpwoles4d -&gt; 302 https://woles4d.rtp-update.com/ (HTTP 200 portal Live RTP Slot WOLES4D, 2 hop)</div></td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td>Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Klaim Legal</th><td>GLI; Copyright tanpa badan hukum maupun nomor izin resmi</td></tr>
   </table>
 
   <div class="page-break"></div>

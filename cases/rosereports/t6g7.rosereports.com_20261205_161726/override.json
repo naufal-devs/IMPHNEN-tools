@@ -1,15 +1,64 @@
 {
   "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_favicon",
-    "apk_dan_infrastruktur"
+    "konfigurasi_tenantId_4554756_dan_branding_34R_vip",
+    "favicon_mmh3_1486990168_dan_ikon_s3_app_icon_4554756_identik",
+    "seri_penamaan_34r_com_34r11_hingga_34r99_dan_ns_penny_stan_registrar_dynadot"
   ],
   "cluster_domains": [
+    "t6g7.rosereports.com",
+    "34r.vip",
+    "34r.com",
+    "34r11.com",
     "34r22.com",
     "34r33.com",
     "34r44.com",
-    "t6g7.rosereports.com"
+    "34r55.com",
+    "34r66.com",
+    "34r77.com",
+    "34r88.com",
+    "34r99.com"
+  ],
+  "cluster_domain_details": {
+    "t6g7.rosereports.com": "Seed aktif HTTP 200 (Name.com, NS james/margot.ns.cloudflare.com); SPA '34R.vip' tenantId 4554756, favicon mmh3 1486990168 & ikon app-icon/4554756/.../33.png",
+    "34r.vip": "Domain merek utama HTTP 200; tenantId 4554756 & logo 34rrr.png identik dengan seed",
+    "34r.com": "Domain merek HTTP 200; tenantId 4554756 & aset app-icon/4554756/33.png identik",
+    "34r11.com": "Mirror aktif HTTP 200; tenantId 4554756 & aset app-icon/4554756/33.png identik",
+    "34r22.com": "Mirror aktif HTTP 200 (Dynadot Inc, NS penny/stan.ns.cloudflare.com); tenantId 4554756 & screenshot CDP 34R.vip identik",
+    "34r33.com": "Mirror aktif HTTP 200 (NS penny/stan.ns.cloudflare.com); tenantId 4554756 & screenshot CDP 34R.vip identik",
+    "34r44.com": "Mirror aktif HTTP 200 (NS penny/stan.ns.cloudflare.com); tenantId 4554756 & aset app-icon/4554756/33.png identik",
+    "34r55.com": "Mirror aktif HTTP 200 (NS penny/stan.ns.cloudflare.com); tenantId 4554756 & screenshot CDP 34R.vip identik",
+    "34r66.com": "Mirror aktif HTTP 200 (NS penny/stan.ns.cloudflare.com); tenantId 4554756 & aset app-icon/4554756/33.png identik",
+    "34r77.com": "Mirror aktif HTTP 200 (NS penny/stan.ns.cloudflare.com); tenantId 4554756 & aset app-icon/4554756/33.png identik",
+    "34r88.com": "Mirror aktif HTTP 200 (NS penny/stan.ns.cloudflare.com); tenantId 4554756 & aset app-icon/4554756/33.png identik",
+    "34r99.com": "Mirror aktif HTTP 200 (NS penny/stan.ns.cloudflare.com); tenantId 4554756 & aset app-icon/4554756/33.png identik"
+  },
+  "mirror_domains": [
+    "https://t6g7.rosereports.com/",
+    "https://34r.vip/",
+    "https://34r.com/",
+    "https://34r11.com/",
+    "https://34r22.com/",
+    "https://34r33.com/",
+    "https://34r44.com/",
+    "https://34r55.com/",
+    "https://34r66.com/",
+    "https://34r77.com/",
+    "https://34r88.com/",
+    "https://34r99.com/"
+  ],
+  "affiliate_trackers": [
+    "Audit pelacak: Google Analytics (GA4/UA), Google Tag Manager, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM SPA maupun sumber daya runtime.",
+    "Identitas konfigurasi eksklusif pada window.__APP_CONFIG__: tenantId 4554756 (siteName 34R.vip, siteLogo 34rrr.png)"
   ],
   "apk_or_store": false,
-  "apk_urls": []
+  "legal_claims": [
+    "Footer mengklaim: '34R.VIP dioperasikan oleh 34R N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.' serta 'Master License dari Gaming Services Provider, N.V. Nomor Lisensi: GLH-OCCHKTW0666862023', badge '18+', dan '©2026 34R.vip Seluruh hak cipta.'",
+    "Kontradiksi internal eksplisit: mencantumkan 'permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli' dan 'hiburan semata', padahal halaman aktif memasarkan 'DEPOSIT SEKARANG & NIKMATI BONUS SPESIAL HINGGA Rp6666K!' serta fitur Deposit & Penarikan uang asli."
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://34r22.com/",
+  "cluster_shot_url": "https://34r33.com/",
+  "ads_shot_url": "https://34r55.com/",
+  "summary": "Situs judi slot online 34R.VIP pada seed t6g7.rosereports.com (HTTP 200 aktif, Name.com) dirender melalui aplikasi SPA dengan penawaran eksplisit 'SLOT ONLINE GACOR & TERPERCAYA', bonus 'DEPOSIT SEKARANG & NIKMATI BONUS SPESIAL HINGGA Rp6666K!', menu Deposit/Penarikan/VIP, serta katalog provider slot (PG, PP/Pragmatic Play, Jili, FastSpin, Spribe, Evolution, Play'n GO, dll.). Pemeriksaan konfigurasi window.__APP_CONFIG__.domainInfo membuktikan klaster 12 domain eksklusif pada tenantId 4554756: t6g7.rosereports.com, 34r.vip, 34r.com, serta seri 34r11.com hingga 34r99.com (kedelapan seri 34r22..99 memakai NS Cloudflare identik penny/stan.ns.cloudflare.com dan ikon identik app-icon/4554756/.../33.png). Selain itu, klaim legalitas Curaçao (34R N.V. reg. 18662, GLH-OCCHKTW0666862023) kontradiktif dengan klausul 'permainan sosial/hiburan semata' sementara menawarkan deposit & penarikan uang asli."
 }

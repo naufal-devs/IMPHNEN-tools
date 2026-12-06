@@ -1,17 +1,51 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "tautan_canonical_universalstreetgames_mirror_pages_dev_dan_lnkshort_net",
+    "rantai_redirect_301_lnkshort_net_ke_gelasprofit_com_dan_gelasprofit_fit",
+    "meta_pixel_885388509470907_dan_livechat_18147276_identik"
   ],
   "cluster_domains": [
     "login-sbobet.universalstreetgames.com",
-    "login-sbobet-universalstreetgaming.pages.dev"
+    "login-sbobet-universalstreetgaming.pages.dev",
+    "lnkshort.net",
+    "gelasprofit.com",
+    "gelasprofit.fit",
+    "gelastogelup.com"
   ],
   "cluster_domain_details": {
-    "login-sbobet.universalstreetgames.com": "Seed aktif HTTP 200 | favicon mmh3: 1763325660",
-    "login-sbobet-universalstreetgaming.pages.dev": "judul_identik == login-sbobet.universalstreetgames.com"
+    "login-sbobet.universalstreetgames.com": "Seed aktif HTTP 200 (NameCheap, NS camilo/meilani.ns.cloudflare.com); canonical universalstreetgames.com; menautkan lnkshort.net/gelaslogin1 & gelaslogin2",
+    "login-sbobet-universalstreetgaming.pages.dev": "Mirror AMP HTTP 200 byte-identik (12.683 byte) dgn seed; judul & tautan lnkshort.net/gelaslogin1-2 identik",
+    "lnkshort.net": "Shortlink router resmi GELASTOGEL (NameCheap, NS michelle/yichun); /gelaslogin1 -> 301 gelasprofit.com/ & /gelaslogin2 -> 301 gelasprofit.fit/",
+    "gelasprofit.com": "Portal aktif HTTP 200 tujuan 301 lnkshort.net/gelaslogin1 (NameCheap, NS alberto/nelly); Meta Pixel 885388509470907 & LiveChat direct.lc.chat/18147276/",
+    "gelasprofit.fit": "Portal aktif HTTP 200 tujuan 301 lnkshort.net/gelaslogin2 (NameCheap, NS alberto/nelly); Meta Pixel 885388509470907 & LiveChat 18147276 identik dgn gelasprofit.com",
+    "gelastogelup.com": "Mirror aktif HTTP 200 GELASTOGEL tertaut langsung di portal gelasprofit.com & gelasprofit.fit"
   },
+  "mirror_domains": [
+    "https://login-sbobet.universalstreetgames.com/",
+    "https://login-sbobet-universalstreetgaming.pages.dev/",
+    "https://lnkshort.net/",
+    "https://gelasprofit.com/",
+    "https://gelasprofit.fit/",
+    "https://gelastogelup.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://lnkshort.net/gelaslogin1 (301) -> https://gelasprofit.com/ (200)",
+    "https://lnkshort.net/gelaslogin2 (301) -> https://gelasprofit.fit/ (200)"
+  ],
+  "affiliate_trackers": [
+    "Meta Pixel 885388509470907 (identik di gelasprofit.com & gelasprofit.fit)",
+    "LiveChat License 18147276 (direct.lc.chat/18147276/ identik di kedua portal)",
+    "Shortlink tracking https://lnkshort.net/gelaslogin1 & /gelaslogin2",
+    "Audit pelacak: GA4, GTM, dan Google AdSense tidak ditemukan pada DOM."
+  ],
+  "apk_or_store": false,
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman seed memajang klaim 'GELASTOGEL adalah link resmi agen bola' dan '© Copyright 2026 By GELASTOGEL' di atas domain cloaking universalstreetgames.com (yang menyalin aset teepublic.com), tanpa badan hukum maupun izin resmi."
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://login-sbobet-universalstreetgaming.pages.dev/",
+  "cluster_shot_url": "https://universalstreetgames.com/",
+  "ads_shot_url": "https://lnkshort.net/gelaslogin1",
+  "summary": "Subdomain login-sbobet.universalstreetgames.com (HTTP 200 aktif, NameCheap) mempromosikan situs judi bola SBOBET/Mix Parlay & togel GELASTOGEL ('HADIAH 4D X 10.000, MINIMAL DP RP 10.000') sekaligus menunjuk canonical ke domain cloaking universalstreetgames.com dan memiliki mirror byte-identik login-sbobet-universalstreetgaming.pages.dev. Ketiganya menautkan shortlink https://lnkshort.net/gelaslogin1 & /gelaslogin2 yang meredirect HTTP 301 menuju portal aktif gelasprofit.com dan gelasprofit.fit — keduanya berbagi Meta Pixel 885388509470907 dan LiveChat 18147276 identik."
 }

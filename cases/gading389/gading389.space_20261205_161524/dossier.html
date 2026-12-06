@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -31,8 +31,8 @@
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs gading389.space teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T16:15:24+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Situs gading389.space (HTTP 200, NameCheap, Cloudflare NS ashley/bruce) mengoperasikan portal judi daring slot, casino, poker, lotre, dan sportsbook bermerek GADING389 (&#x27;Bonus New Member 100% Di Awal&#x27;) dengan formulir pendaftaran /register yang menampilkan daftar 19 bank lokal (BCA, BNI, BRI, MANDIRI, CIMB, NEO, DANAMON, PERMATA, BSI, dll.) serta panduan setoran /info/faq-deposit. Domain ini menyematkan dua Meta Pixel aktif (2145949882935051 &amp; 2536660030184251), memuat aset gambar dari imbg.site (NameCheap), serta memajang badge 18+ tanpa badan hukum maupun nomor izin resmi.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
@@ -41,10 +41,11 @@
 <tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
 <tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>KLASTER_SIG1</code></td><td>Satu sinyal klaster (favicon/tracker/cert/APK/infra/pola seri)</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 6</td></tr>
-<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 8</td></tr></tbody>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 8</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 8</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">8</th><th>Cap klaster: 8/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">11</th><th>Cap klaster: 11/20</th></tr>
     </tfoot>
   </table>
 
@@ -78,15 +79,21 @@
       &quot;evidence_page&quot;: 3
     },
     {
-      &quot;item_code&quot;: &quot;KLASTER_SIG1&quot;,
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
       &quot;evidence_page&quot;: 6
     },
     {
       &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
       &quot;evidence_page&quot;: 8
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
+      &quot;evidence_page&quot;: 8
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;imbg.site&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;crt.sh&quot;,
     &quot;dnspython&quot;,
@@ -95,7 +102,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -109,7 +116,7 @@
     <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>2088148627</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gading389/gading389.space_20261205_161524/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://gading389.space/ | Captured: 2026-12-05T16:15:24+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gading389/gading389.space_20261205_161524/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://gading389.space/ | Captured: 2026-12-05T16:15:24+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 09:15:46 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=utf-8&quot;,
@@ -132,37 +139,41 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bonus new member, deposit, pragmatic, slot, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal HOME PERMAINAN HOT SLOTS HOT LIVE GAMES SPORTS CASINO P2P NEW LOTRE TEMBAK IKAN E-GAMES PROMOSI REFERRAL INFO HUBUNGI KAMI Bahasa Desktop View GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal LOGIN DAFTAR SLOTS HOT LIVE GAMES HOT SPORTS CASINO P2P LOTRE NEW TEMBAK IKAN E-GAMES GAME TERPOPULER JILI SUPER MAHJONG DELUXE PRAGMATIC PLAY Gates of Olympus Super Scatter PLAYSTAR Mahjong Ways 3+_Black limited F</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bonus new member, deposit, pragmatic, slot, withdraw, gading389, casino, poker, lottery, promosi, bonus, 18+</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal | HOME PERMAINAN HOT SLOTS HOT LIVE GAMES SPORTS CASINO P2P NEW LOTRE TEMBAK IKAN E-GAMES PROMOSI REFERRAL INFO HUBUNGI KAMI | Deposit Terakhir | Waktu rata-rata 1Mins WITHDRAW Average Refill Hour 1 Mins | Pengguna Online 216462 | @2026 GADING389. Seluruh hak cipta | 18+ | v1.55 | Bonus New Member 100%</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gading389/gading389.space_20261205_161524/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://gading389.space/promotion | Captured: 2026-12-05T16:15:24+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gading389/gading389.space_20261205_161524/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://gading389.space/register | Captured: 2026-12-05T16:15:24+07:00</p></div>
   <p><strong>TLS SAN:</strong> *.gading389.space, gading389.space</p>
   <p><strong>crt.sh:</strong> </p>
   <p><strong>Link Alternatif / Mirror:</strong> https://gading389.space/register</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>gading389.space</td><td>content_tracker</td><td>Pixel: 2145949882935051, 2536660030184251 | favicon mmh3: 2088148627 | TLS SAN: *.gading389.space, gading389.space</td></tr></tbody>
+    <tbody><tr><td>gading389.space</td><td>meta_pixel_2145949882935051_dan_2536660030184251, registrar_kembar_namecheap_gading389_space_dan_imbg_site</td><td>Seed aktif HTTP 200 (NameCheap, NS ashley/bruce.ns.cloudflare.com); judul &#x27;GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal&#x27;; Meta Pixel 2145949882935051 &amp; 2536660030184251; pilihan 19 bank lokal pada /register</td></tr>
+<tr><td>imbg.site</td><td>meta_pixel_2145949882935051_dan_2536660030184251, registrar_kembar_namecheap_gading389_space_dan_imbg_site</td><td>Domain host aset khusus (NameCheap — registrar sama dengan seed; NS anastasia/kurt.ns.cloudflare.com) yang melayani logo &amp; banner promosi GADING389 pada seluruh halaman /, /register, /promotion, /contact-us, /info/faq-deposit</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>Bank/E-wallet</td><td>BCA, BNI, BRI, MANDIRI, CIMB, NEO, DANAMON, PERMATA, BSI, MAYBANK, OCBC, UOB, BTN, BTPN, JAGO, BJB, MEGA, SEABANK, ALLO BANK</td><td></td><td>Daftar bank dari dropdown register; nama pemilik rekening tidak tercantum di teks</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gading389/gading389.space_20261205_161524/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://gading389.space/info/faq-deposit | Captured: 2026-12-05T16:15:24+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: 2145949882935051, 2536660030184251</td></tr>
-    
+    <tr><th>Pelacak Afiliasi / Postback</th><td>Meta Pixel 2145949882935051, Meta Pixel 2536660030184251</td></tr>
     <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://gading389.space/&quot;, &quot;status&quot;: 200}]</td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td></td></tr>
+    <tr><th>Klaim Legal</th><td>badge 18+; Copyright tanpa badan hukum maupun nomor izin resmi</td></tr>
   </table>
 
   <div class="page-break"></div>

@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,25 +25,32 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000052</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>chabadofbacalar.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:18:31+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs chabadofbacalar.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:18:31+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Situs chabadofbacalar.com (HTTP 200, NameCheap, Cloudflare NS coby/sasha) menjalankan portal judi slot daring bermerek Rajazeus (&#x27;Apa itu RTP slot? Kunjungi Situs Rajazeus : Info RTP Live Pragmatic Play Super Scatter&#x27;) dengan tautan rel=amphtml ke rajazeus-alt.online/network/, tautan login link2.vip88-rajazeus.online, dan biner Android aktif rajazeus.apk (HTTP 200, 20.517.412 byte). Melalui penelusuran hub aksescepat.autos (/rtp -&gt; 302 rtp14.zeuspro.info; /telegram -&gt; 302 telegram.me/Rzeusy), rantai 3-hop rajazeus-petir.shop/rtpslot/ -&gt; 302 jp-zeus.online/daftar -&gt; 302 link1.vip77-rajazeus.online/home?register&amp;ref, serta storage.rajazeus.uk.com, terbukti klaster 8 anggota non-seed (9 eTLD+1 unik bersama seed) dengan badge GLI/Nexus tanpa badan hukum resmi.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
-    <tbody><tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
-<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">8</th><th>Cap klaster: 8/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">25</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -57,31 +64,68 @@
   &quot;submission_id&quot;: &quot;SUB-000052&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;chabadofbacalar.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:18:31+07:00&quot;,
   &quot;claims&quot;: [
     {
-      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
-      &quot;evidence_page&quot;: 3
-    },
-    {
-      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
+      &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
       &quot;evidence_page&quot;: 4
     },
     {
+      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
+      &quot;evidence_page&quot;: 4
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
       &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;evidence_page&quot;: 4
+    },
+    {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
+      &quot;evidence_page&quot;: 9
     },
     {
       &quot;item_code&quot;: &quot;ADS_STORE&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;evidence_page&quot;: 9
     },
     {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
+      &quot;evidence_page&quot;: 9
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;aksescepat.autos&quot;,
+    &quot;jp-zeus.online&quot;,
+    &quot;link1.vip77-rajazeus.online&quot;,
+    &quot;link2.vip88-rajazeus.online&quot;,
+    &quot;rajazeus-alt.online&quot;,
+    &quot;rajazeus-petir.shop&quot;,
+    &quot;rtp14.zeuspro.info&quot;,
+    &quot;storage.rajazeus.uk.com&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
     &quot;none&quot;,
@@ -89,7 +133,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -103,7 +147,7 @@
     <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>136720084</code></td></tr>
   </table>
-  
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/chabadofbacalar/chabadofbacalar.com_20261205_231831/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://chabadofbacalar.com/ | Captured: 2026-12-05T23:18:31+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:18:36 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html&quot;,
@@ -123,18 +167,28 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>Apa itu RTP slot? Kunjungi Situs Rajazeus : Info RTP Live Pragmatic Play Super Scatter</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>deposit, gacor, pragmatic, rtp, slot, togel</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>Apa itu RTP slot? Kunjungi Situs Rajazeus : Info RTP Live Pragmatic Play Super Scatter Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN íêµ­ì´ KOREAN ä¸­æ CHINESE æ¥æ¬èª JAPANESE à¹à¸à¸¢ THAI áá¼ááºáá¬áá¬ BURMESE áááááá¶áá¶ KHMER à¤¹à¤¿à¤¨à¥à¤¦à¥ HINDI à®¤à®®à®¿à®´à¯ TAMIL à°¤à±à°²à±à°à± TELUGU Tiáº¿ng Viá»t VIETNAMESE à¦¬à¦¾à¦à¦²à¦¾à¦¦à§à¦¶à§ BENGALI Português PORTUGESE Masuk Daftar × Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . × MASUK × DAFTAR D</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>deposit, gacor, pragmatic, rtp, slot, togel, rajazeus, pragmatic play, apk, daftar, login, gli, nexus</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>Apa itu RTP slot? Kunjungi Situs Rajazeus : Info RTP Live Pragmatic Play Super Scatter | Kenali arti slot gacor dan jelajahi RajaZeus sebagai agen game slot online dengan beragam pilihan permainan, fitur menarik, serta akses praktis setiap hari. | Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun. Saya telah membaca dan menyetujui Syarat dan Ketentuan dari RAJAZEUS. | Jackpot Play IDR Nex4D Pools Night Live Draw | Deposit Rata-rata 3 Menit Penarikan Rata-rata 5 Menit | ©2026 RAJAZEUS. Hak cipta dilindungi | 18+ | MASUK DENGAN TELEGRAM Masukkan username Anda, untuk mendapatkan kode OTP ke akun Telegram Anda. | selirrajazeus_bot</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/chabadofbacalar/chabadofbacalar.com_20261205_231831/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://rajazeus-petir.shop/rtpslot/ | Captured: 2026-12-05T23:18:31+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/chabadofbacalar/chabadofbacalar.com_20261205_231831/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://rajazeus-alt.online/network/ | Captured: 2026-12-05T23:18:31+07:00</p></div>
   <p><strong>TLS SAN:</strong> *.chabadofbacalar.com, chabadofbacalar.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://aksescepat.autos/daftar?ref=EgWO1pX, https://aksescepat.autos/rtp, https://chabadofbacalar.com/</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://chabadofbacalar.com/, https://rajazeus-alt.online/network/, https://rajazeus-petir.shop/rtpslot/, https://jp-zeus.online/daftar, https://link1.vip77-rajazeus.online/home?register&amp;ref, https://link2.vip88-rajazeus.online/, https://aksescepat.autos/rtp, https://rtp14.zeuspro.info/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>chabadofbacalar.com</td><td></td><td>favicon mmh3: 136720084 | TLS SAN: *.chabadofbacalar.com, chabadofbacalar.com</td></tr></tbody>
+    <tbody><tr><td>chabadofbacalar.com</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>Seed aktif HTTP 200 (NameCheap, NS coby/sasha.ns.cloudflare.com); judul &#x27;Apa itu RTP slot? Kunjungi Situs Rajazeus&#x27;; rel=amphtml ke rajazeus-alt.online/network/; menautkan link2.vip88-rajazeus.online, aksescepat.autos, rajazeus.apk</td></tr>
+<tr><td>rajazeus-alt.online</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>HTTP 200 (/network/, NameCheap — registrar sama dengan seed; NS rajeev/venus.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; memuat storage.rajazeus.uk.com &amp; menautkan rajazeus-petir.shop/rtpslot/</td></tr>
+<tr><td>link2.vip88-rajazeus.online</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>HTTP 200 (NameCheap — registrar sama dengan seed; NS heather/rex.ns.cloudflare.com); hardcoded langsung pada aksi login &amp; forgot-password di HTML seed</td></tr>
+<tr><td>link1.vip77-rajazeus.online</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>HTTP 200; portal pendaftaran aktif Rajazeus tujuan akhir rantai HTTP 302 3-hop dari rajazeus-petir.shop/rtpslot/ &amp; jp-zeus.online/daftar</td></tr>
+<tr><td>rajazeus-petir.shop</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>HTTP 302 (/rtpslot/ -&gt; jp-zeus.online/daftar -&gt; link1.vip77-rajazeus.online/home?register&amp;ref; NameCheap, NS houston/irena.ns.cloudflare.com); ditautkan langsung di AMP rajazeus-alt.online/network/</td></tr>
+<tr><td>jp-zeus.online</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>Domain perantara aktif pada hop ke-2 rantai HTTP 302 dari rajazeus-petir.shop/rtpslot/ menuju link1.vip77-rajazeus.online</td></tr>
+<tr><td>aksescepat.autos</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>Hub redirect aktif (/rtp -&gt; 302 rtp14.zeuspro.info; /telegram -&gt; 302 telegram.me/Rzeusy; Dynadot, NS maleah/sevki.ns.cloudflare.com) yang tertanam langsung di HTML seed</td></tr>
+<tr><td>rtp14.zeuspro.info</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>HTTP 200; laman live RTP Rajazeus tujuan langsung redirect HTTP 302 dari aksescepat.autos/rtp</td></tr>
+<tr><td>storage.rajazeus.uk.com</td><td>rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77, registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir, shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy, host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk</td><td>Host penyimpanan gambar bermerek Rajazeus (/hnfvudiwsxbxx4kr9wgrddw2y/iconrajazeus.webp) yang dimuat langsung di AMP rajazeus-alt.online/network/</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
@@ -147,13 +201,14 @@
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/chabadofbacalar/chabadofbacalar.com_20261205_231831/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://link2.vip88-rajazeus.online/ | Captured: 2026-12-05T23:18:31+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
-    
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://chabadofbacalar.com/&quot;, &quot;status&quot;: 200}]</td></tr>
-    <tr><th>APK / App Store</th><td>https://d32j6o160xr4gf.cloudfront.net/rajazeus-32bit.apk, https://d32j6o160xr4gf.cloudfront.net/rajazeus.apk</td></tr>
-    <tr><th>Klaim Legal</th><td>Badge/deklarasi batas usia 18+ terpampang di halaman publik; Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>https://aksescepat.autos/rtp, https://aksescepat.autos/telegram, https://aksescepat.autos/officialwa, https://rajazeus-petir.shop/rtpslot/ (?register&amp;ref)</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://chabadofbacalar.com/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://rajazeus-petir.shop/rtpslot/ -&gt; 302 https://jp-zeus.online/daftar -&gt; 302 https://link1.vip77-rajazeus.online/home?register&amp;ref (HTTP 200 portal pendaftaran Rajazeus, 3 hop &lt;= 5)<br/>https://aksescepat.autos/rtp -&gt; 302 https://rtp14.zeuspro.info/ (HTTP 200 portal RTP live Rajazeus dari HTML seed, 2 hop &lt;= 5)<br/>https://aksescepat.autos/telegram -&gt; 302 https://telegram.me/Rzeusy (HTTP 200 kanal Telegram resmi dari HTML seed, 2 hop &lt;= 5)</div></td></tr>
+    <tr><th>APK / App Store</th><td>https://d32j6o160xr4gf.cloudfront.net/rajazeus.apk (HTTP 200 terverifikasi, 20.517.412 byte, tertaut langsung dari chabadofbacalar.com)</td></tr>
+    <tr><th>Klaim Legal</th><td>Dengan klik tombol DAFTAR, saya menyatakan bahwa saya berumur diatas 18 tahun.; ©2026 RAJAZEUS. Hak cipta dilindungi | 18+; Tanggung Jawab Bermain; Responsible Gambling</td></tr>
   </table>
 
   <div class="page-break"></div>

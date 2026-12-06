@@ -25,7 +25,7 @@
     "registrar": "NameCheap, Inc.",
     "abuse_email": "abuse@namecheap.com",
     "created": "2025-10-16T08:45:19Z",
-    "updated": "2026-12-05T16:31:13Z",
+    "updated": "2026-12-06T00:49:58Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/jamtrik.com"
   },
   "tls_sans": [
@@ -105,7 +105,8 @@
         "pragmatic",
         "qris",
         "slot",
-        "togel"
+        "togel",
+        "jamtoto"
       ],
       "favicon_url": "https://jamtrik.com/favicon.png",
       "candidate_links": []
@@ -208,9 +209,99 @@
     }
   },
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jamtrik\\jamtrik.com_20261205_233121\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jamtrik\\jamtrik.com_20261205_233121\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jamtrik\\jamtrik.com_20261205_233121\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jamtrik\\jamtrik.com_20261205_233121\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jamtrik\\jamtrik.com_20261205_233121\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Judul dan teks menyebut 'Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan', memuat pasar togel (SG METRO, SYDNEY 4D, SINGAPORE, HONGKONG, TOTOMACAU 1-6), daftar bank/e-wallet untuk deposit, serta copyright JAMTOTO tanpa badan hukum maupun nomor lisensi resmi.\", \"verbatim_quotes\": [\"Jamtoto - Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan\", \"Selamat Datang pada situs JAMTOTO | Tempat bermain mahjong ways dan pragmatic andalan pemain indonesia\", \"© 2015 - 2026 Copyright JAMTOTO. All Rights Reserved.\", \"copyright JAMTOTO tanpa badan hukum maupun nomor lisensi resmi\", \"Mirrors sharing G-51YK1DR742 + 13 Meta Pixels + LiveChat 11763000: jamtrik.com, jamtoto.com, masuk.jamistimewa.com\", \"NS darl/rosa.ns.cloudflare.com match: jamtrik.com, jamistimewa.com, fkupon.com (/widget2.php)\"], \"judol_elements\": {\"promo_keywords\": [\"gacor\", \"deposit\", \"qris\", \"slot\", \"togel\", \"mahjong ways\", \"pragmatic\"], \"rtp_mentions\": [], \"togel_markets\": [\"SG METRO\", \"SYDNEY 4D\", \"SYDNEY POOL\", \"SYDNEY LOTTO\", \"SINGAPORE\", \"MALAYSIA\", \"QATAR\", \"HONGKONG\", \"TOTO WUHAN\", \"HK SIANG\", \"TAIWAN\", \"TOTOMACAU 1\", \"TOTOMACAU 2\", \"TOTOMACAU 3\", \"TOTOMACAU 4\", \"TOTOMACAU 5\", \"TOTOMACAU 6\"], \"deposit_wd_cues\": [\"Deposit QRIS Tanpa Potongan\", \"Pilih Bank\", \"E Money & Pulsa\", \"QRIS Telkomsel Axiata\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BJB, PANIN, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, DBS, NOBU\", \"account_name\": \"\", \"notes\": \"Daftar metode pada form daftar dan bagian 'Bank Lokal'\"}, {\"method\": \"E-wallet\", \"detail\": \"Jenius, DANA, OVO, ShopeePay, GOPAY, LinkAja, Sakuku, AstraPay\", \"account_name\": \"\", \"notes\": \"Daftar pada form daftar dan bagian 'E Money & Pulsa'\"}, {\"method\": \"QRIS\", \"detail\": \"QRIS\", \"account_name\": \"\", \"notes\": \"Disebut pada judul 'Deposit QRIS Tanpa Potongan' dan bagian 'E Money & Pulsa'\"}], \"legal_claims\": [\"copyright JAMTOTO tanpa badan hukum maupun nomor lisensi resmi\"], \"dossier_summary_id\": \"jamtrik.com menampilkan situs bermerek JAMTOTO yang memposisikan diri sebagai 'Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan' dengan kanal togel, slot, live casino, sport, arcade, sabung, dan interactive. Halaman memuat 17 pasar togel (antara lain SG METRO, SYDNEY 4D, SINGAPORE, HONGKONG, TOTOMACAU 1-6) beserta hasil angka harian, serta daftar bank lokal, e-wallet, dan QRIS untuk deposit. Situs mencantumkan '© 2015 - 2026 Copyright JAMTOTO' namun tanpa badan hukum maupun nomor lisensi resmi. Domain jamtrik.com terhubung dengan jamtoto.com dan masuk.jamistimewa.com melalui kesamaan ID Google Analytics G-51YK1DR742, 13 Meta Pixels, dan LiveChat 11763000, serta berbagi nameserver Cloudflare dengan jamistimewa.com dan fkupon.com.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Judul dan teks menyebut 'Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan', memuat pasar togel (SG METRO, SYDNEY 4D, SINGAPORE, HONGKONG, TOTOMACAU 1-6), daftar bank/e-wallet untuk deposit, serta copyright JAMTOTO tanpa badan hukum maupun nomor lisensi resmi.",
+      "verbatim_quotes": [
+        "Jamtoto - Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan",
+        "Selamat Datang pada situs JAMTOTO | Tempat bermain mahjong ways dan pragmatic andalan pemain indonesia",
+        "© 2015 - 2026 Copyright JAMTOTO. All Rights Reserved.",
+        "copyright JAMTOTO tanpa badan hukum maupun nomor lisensi resmi",
+        "Mirrors sharing G-51YK1DR742 + 13 Meta Pixels + LiveChat 11763000: jamtrik.com, jamtoto.com, masuk.jamistimewa.com",
+        "NS darl/rosa.ns.cloudflare.com match: jamtrik.com, jamistimewa.com, fkupon.com (/widget2.php)"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "gacor",
+          "deposit",
+          "qris",
+          "slot",
+          "togel",
+          "mahjong ways",
+          "pragmatic"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "SG METRO",
+          "SYDNEY 4D",
+          "SYDNEY POOL",
+          "SYDNEY LOTTO",
+          "SINGAPORE",
+          "MALAYSIA",
+          "QATAR",
+          "HONGKONG",
+          "TOTO WUHAN",
+          "HK SIANG",
+          "TAIWAN",
+          "TOTOMACAU 1",
+          "TOTOMACAU 2",
+          "TOTOMACAU 3",
+          "TOTOMACAU 4",
+          "TOTOMACAU 5",
+          "TOTOMACAU 6"
+        ],
+        "deposit_wd_cues": [
+          "Deposit QRIS Tanpa Potongan",
+          "Pilih Bank",
+          "E Money & Pulsa",
+          "QRIS Telkomsel Axiata"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BJB, PANIN, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, DBS, NOBU",
+          "account_name": "",
+          "notes": "Daftar metode pada form daftar dan bagian 'Bank Lokal'"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "Jenius, DANA, OVO, ShopeePay, GOPAY, LinkAja, Sakuku, AstraPay",
+          "account_name": "",
+          "notes": "Daftar pada form daftar dan bagian 'E Money & Pulsa'"
+        },
+        {
+          "method": "QRIS",
+          "detail": "QRIS",
+          "account_name": "",
+          "notes": "Disebut pada judul 'Deposit QRIS Tanpa Potongan' dan bagian 'E Money & Pulsa'"
+        }
+      ],
+      "legal_claims": [
+        "copyright JAMTOTO tanpa badan hukum maupun nomor lisensi resmi"
+      ],
+      "dossier_summary_id": "jamtrik.com menampilkan situs bermerek JAMTOTO yang memposisikan diri sebagai 'Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan' dengan kanal togel, slot, live casino, sport, arcade, sabung, dan interactive. Halaman memuat 17 pasar togel (antara lain SG METRO, SYDNEY 4D, SINGAPORE, HONGKONG, TOTOMACAU 1-6) beserta hasil angka harian, serta daftar bank lokal, e-wallet, dan QRIS untuk deposit. Situs mencantumkan '© 2015 - 2026 Copyright JAMTOTO' namun tanpa badan hukum maupun nomor lisensi resmi. Domain jamtrik.com terhubung dengan jamtoto.com dan masuk.jamistimewa.com melalui kesamaan ID Google Analytics G-51YK1DR742, 13 Meta Pixels, dan LiveChat 11763000, serta berbagi nameserver Cloudflare dengan jamistimewa.com dan fkupon.com."
+    },
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 4585,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 5553
+    },
+    "timestamp": "2026-12-06T07:50:16+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

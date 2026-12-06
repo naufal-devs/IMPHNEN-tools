@@ -2,7 +2,7 @@
   "submission_id": "SUB-000021",
   "team": "MEKARA",
   "seed_domain": "lymediseasesupportnetwork.org",
-  "category_claim": "tidak_yakin",
+  "category_claim": "judol",
   "found_at": "2026-12-05T22:56:24+07:00",
   "claims": [
     {
@@ -22,16 +22,48 @@
       "evidence_page": 3
     },
     {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5
+    },
+    {
       "item_code": "KLASTER_SIG2",
       "evidence_page": 5
     },
     {
+      "item_code": "KLASTER_3",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 8
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 8
+    },
+    {
       "item_code": "LEGAL_CLAIM",
-      "evidence_page": 7
+      "evidence_page": 8
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 8
     }
   ],
   "cluster_claim": [
-    "mainjd388.top"
+    "388.digital",
+    "akunfreechip.net",
+    "asialc.com",
+    "gaskeun.top",
+    "janganbang.top",
+    "play2l.com",
+    "png2l.club",
+    "s1.eventspinjudi388.top",
+    "savedhandsfoundation.org"
   ],
   "tools_used": [
     "dnspython",
@@ -40,7 +72,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

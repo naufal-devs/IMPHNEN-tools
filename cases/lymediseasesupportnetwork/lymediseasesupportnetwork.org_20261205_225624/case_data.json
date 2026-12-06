@@ -82,7 +82,12 @@
         "link alternatif",
         "pg soft",
         "pragmatic",
-        "withdraw"
+        "withdraw",
+        "judi388",
+        "slot88",
+        "judol",
+        "dadu",
+        "18+"
       ],
       "favicon_url": "https://lymediseasesupportnetwork.org/img/favicon.png",
       "candidate_links": [
@@ -92,9 +97,65 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\lymediseasesupportnetwork\\lymediseasesupportnetwork.org_20261205_225624\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\lymediseasesupportnetwork\\lymediseasesupportnetwork.org_20261205_225624\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\lymediseasesupportnetwork\\lymediseasesupportnetwork.org_20261205_225624\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\lymediseasesupportnetwork\\lymediseasesupportnetwork.org_20261205_225624\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\lymediseasesupportnetwork\\lymediseasesupportnetwork.org_20261205_225624\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks judul dan isi secara eksplisit menyebut 'JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan' serta menyebut deposit/withdraw dan provider slot seperti Pragmatic Play dan PG Soft.\", \"verbatim_quotes\": [\"JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan\", \"JUDI388 adala situs raja judi yang juga menyediakan permainan slot88 dengan link alternatif judol yang menjamin kemudahan akses kapan saja.\", \"transaksi di jaman modern ini juga kian mudah dengan menggunakan sistem instan yang tidak perlu melakukan antrian pada proses deposit maupun withdraw\", \"Kami Tidak Pernah Memberikan Nomor Rekening Berbeda Dengan Yang Tertera Di Menu Depost !\", \"© 2021 JUDI388. All rights reserved | 18+\"], \"judol_elements\": {\"promo_keywords\": [\"Bonus\", \"Promo\", \"JACKPOT\", \"NEW GAMES\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"deposit\", \"withdraw\", \"Menu Depost\", \"transaksi instan\"]}, \"payment_instruments\": [{\"method\": \"Tidak disebutkan\", \"detail\": \"\", \"account_name\": \"\", \"notes\": \"Teks hanya menyebut 'Nomor Rekening' tanpa nomor atau nama pemilik rekening spesifik.\"}], \"legal_claims\": [\"18+\"], \"dossier_summary_id\": \"Domain lymediseasesupportnetwork.org menampilkan halaman berjudul JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan. Situs mempromosikan permainan slot88, link alternatif judol, serta sistem transaksi instan untuk deposit dan withdraw. Terdapat peringatan agar berhati-hati terhadap oknum yang mengatasnamakan JUDI388 terkait nomor rekening. Halaman mencantumkan badge 18+ dan hak cipta © 2021 JUDI388.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks judul dan isi secara eksplisit menyebut 'JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan' serta menyebut deposit/withdraw dan provider slot seperti Pragmatic Play dan PG Soft.",
+      "verbatim_quotes": [
+        "JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan",
+        "JUDI388 adala situs raja judi yang juga menyediakan permainan slot88 dengan link alternatif judol yang menjamin kemudahan akses kapan saja.",
+        "transaksi di jaman modern ini juga kian mudah dengan menggunakan sistem instan yang tidak perlu melakukan antrian pada proses deposit maupun withdraw",
+        "Kami Tidak Pernah Memberikan Nomor Rekening Berbeda Dengan Yang Tertera Di Menu Depost !",
+        "© 2021 JUDI388. All rights reserved | 18+"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Bonus",
+          "Promo",
+          "JACKPOT",
+          "NEW GAMES"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "deposit",
+          "withdraw",
+          "Menu Depost",
+          "transaksi instan"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Tidak disebutkan",
+          "detail": "",
+          "account_name": "",
+          "notes": "Teks hanya menyebut 'Nomor Rekening' tanpa nomor atau nama pemilik rekening spesifik."
+        }
+      ],
+      "legal_claims": [
+        "18+"
+      ],
+      "dossier_summary_id": "Domain lymediseasesupportnetwork.org menampilkan halaman berjudul JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan. Situs mempromosikan permainan slot88, link alternatif judol, serta sistem transaksi instan untuk deposit dan withdraw. Terdapat peringatan agar berhati-hati terhadap oknum yang mengatasnamakan JUDI388 terkait nomor rekening. Halaman mencantumkan badge 18+ dan hak cipta © 2021 JUDI388."
+    },
+    "usage": {
+      "completion_tokens": 487,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1608,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 2095
+    },
+    "timestamp": "2026-12-06T08:09:16+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

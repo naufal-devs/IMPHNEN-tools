@@ -77,13 +77,22 @@
       },
       "nmid_candidates": [],
       "apk_urls": [
-        "https://apk-bank.s3.ap-southeast-1.amazonaws.com/SLOT88.apk"
+        "https://apk-bank.s3.ap-southeast-1.amazonaws.com/SLOT88.apk",
+        "https://d32j6o160xr4gf.cloudfront.net/samurai555.apk"
       ],
       "keywords_found": [
         "deposit",
         "gacor",
         "maxwin",
-        "slot"
+        "slot",
+        "slot88",
+        "slot777",
+        "jackpot",
+        "sbobet",
+        "daftar",
+        "login",
+        "apk",
+        "samurai555"
       ],
       "favicon_url": "https://www.chilliesredhill.co.uk/img/favicon.webp",
       "candidate_links": [
@@ -207,8 +216,78 @@
       }
     }
   },
-  "screenshots": {},
-  "ai_analysis": null,
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\radio-taxi\\radio-taxi.es_20261205_232234\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\radio-taxi\\radio-taxi.es_20261205_232234\\screenshots\\rtp_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\radio-taxi\\radio-taxi.es_20261205_232234\\screenshots\\ads_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\radio-taxi\\radio-taxi.es_20261205_232234\\screenshots\\link_alternatif_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\":\"judol\",\"confidence_reason\":\"Teks memuat judul dan konten bertema slot online dengan istilah 'slot gacor', 'Slot777', 'Slot88', 'jackpot', 'maxwin', serta menu 'Slots', 'Live Casino', 'Togel' tidak disebut namun ada 'SINGAPORE 4D' dan 'Live Draw', plus ajakan 'Daftar Sekarang' dan 'Masuk dengan Telegram'.\",\"verbatim_quotes\":[\"SAMURAI555: Link Slot Gacor Slot777 & Slot88 APK Jackpot Maxwin\",\"Temukan informasi SAMURAI555 seputar slot gacor, Slot777, Slot88, dan APK slot online. Jelajahi pilihan game, fitur jackpot, serta panduan akses terbaru.\",\"Jackpot Play IDR SINGAPORE 4D Live Draw Rab, 24-Sep-2025 00.00.00\",\"Belum punya akun? Daftar Sekarang Masuk dengan Telegram\",\"Unduh aplikasi gratis SLOT88 APK Nikmati berbagai permainan dalam satu genggaman\",\"©2026 SLOT88. Hak cipta dilindungi | 18+\",\"© COPYRIGHT 2026 VAN GIO\"],\"judol_elements\":{\"promo_keywords\":[\"slot gacor\",\"Slot777\",\"Slot88\",\"jackpot\",\"maxwin\",\"APK slot online\",\"Hot Games\",\"Slots\",\"Live Casino\",\"Crash Game\",\"Arcade\",\"E-Sports\",\"Sabung Ayam\",\"Promosi\"],\"rtp_mentions\":[],\"togel_markets\":[\"SINGAPORE 4D\"],\"deposit_wd_cues\":[\"DEPOSIT Rata-Rata Waktu\",\"PENARIKAN Rata-Rata Waktu\",\"TARUHAN SLOT\",\"TARUHAN LIVE KASINO\",\"TARUHAN OLAHRAGA\"]},\"payment_instruments\":[],\"legal_claims\":[\"GLI\",\"MGA\",\"Nexus\",\"©2026 SLOT88. Hak cipta dilindungi | 18+\",\"© COPYRIGHT 2026 VAN GIO\"],\"dossier_summary_id\":\"Domain radio-taxi.es melakukan redirect 301 ke www.chilliesredhill.co.uk dan menampilkan situs bertema slot online bermerek SAMURAI555 dengan judul 'SAMURAI555: Link Slot Gacor Slot777 & Slot88 APK Jackpot Maxwin'. Halaman memuat menu permainan seperti Slots, Live Casino, Olahraga, Crash Game, Arcade, E-Sports, dan Sabung Ayam, serta menampilkan 'SINGAPORE 4D Live Draw' dan daftar pemenang mesin slot dalam IDR. Tersedia unduhan APK SLOT88 dan samurai555.apk, serta klaim legal berupa badge GLI, MGA, Nexus tanpa nomor lisensi yang terlihat pada kutipan. Tidak ditemukan nomor rekening atau instrumen pembayaran eksplisit dalam teks yang diberikan.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat judul dan konten bertema slot online dengan istilah 'slot gacor', 'Slot777', 'Slot88', 'jackpot', 'maxwin', serta menu 'Slots', 'Live Casino', 'Togel' tidak disebut namun ada 'SINGAPORE 4D' dan 'Live Draw', plus ajakan 'Daftar Sekarang' dan 'Masuk dengan Telegram'.",
+      "verbatim_quotes": [
+        "SAMURAI555: Link Slot Gacor Slot777 & Slot88 APK Jackpot Maxwin",
+        "Temukan informasi SAMURAI555 seputar slot gacor, Slot777, Slot88, dan APK slot online. Jelajahi pilihan game, fitur jackpot, serta panduan akses terbaru.",
+        "Jackpot Play IDR SINGAPORE 4D Live Draw Rab, 24-Sep-2025 00.00.00",
+        "Belum punya akun? Daftar Sekarang Masuk dengan Telegram",
+        "Unduh aplikasi gratis SLOT88 APK Nikmati berbagai permainan dalam satu genggaman",
+        "©2026 SLOT88. Hak cipta dilindungi | 18+",
+        "© COPYRIGHT 2026 VAN GIO"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "slot gacor",
+          "Slot777",
+          "Slot88",
+          "jackpot",
+          "maxwin",
+          "APK slot online",
+          "Hot Games",
+          "Slots",
+          "Live Casino",
+          "Crash Game",
+          "Arcade",
+          "E-Sports",
+          "Sabung Ayam",
+          "Promosi"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "SINGAPORE 4D"
+        ],
+        "deposit_wd_cues": [
+          "DEPOSIT Rata-Rata Waktu",
+          "PENARIKAN Rata-Rata Waktu",
+          "TARUHAN SLOT",
+          "TARUHAN LIVE KASINO",
+          "TARUHAN OLAHRAGA"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "GLI",
+        "MGA",
+        "Nexus",
+        "©2026 SLOT88. Hak cipta dilindungi | 18+",
+        "© COPYRIGHT 2026 VAN GIO"
+      ],
+      "dossier_summary_id": "Domain radio-taxi.es melakukan redirect 301 ke www.chilliesredhill.co.uk dan menampilkan situs bertema slot online bermerek SAMURAI555 dengan judul 'SAMURAI555: Link Slot Gacor Slot777 & Slot88 APK Jackpot Maxwin'. Halaman memuat menu permainan seperti Slots, Live Casino, Olahraga, Crash Game, Arcade, E-Sports, dan Sabung Ayam, serta menampilkan 'SINGAPORE 4D Live Draw' dan daftar pemenang mesin slot dalam IDR. Tersedia unduhan APK SLOT88 dan samurai555.apk, serta klaim legal berupa badge GLI, MGA, Nexus tanpa nomor lisensi yang terlihat pada kutipan. Tidak ditemukan nomor rekening atau instrumen pembayaran eksplisit dalam teks yang diberikan."
+    },
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 2928,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 3597
+    },
+    "timestamp": "2026-12-06T06:58:31+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

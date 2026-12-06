@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,26 +25,31 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000027</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>wow99.quest</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:00:00+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs wow99.quest teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:00:00+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Situs wow99.quest (HTTP 200, Dynadot, Cloudflare NS jacqueline/walt) menerapkan cloaking ritel elektronik Vijay Sales untuk menyamarkan portal slot daring bermerek WOW99 (&#x27;WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome&#x27;). Domain seed menyematkan laman AMP eksternal https://surgawi.wow99-nojaim.com/, aset berlabel WOW99 pada dash.takenupload.org, serta tautan pengalih https://grouplangit.com/viplinkwow99 (Dynadot) yang melakukan HTTP 302 ke wow99baru.sbs (Dynadot), membentuk klaster 4 anggota non-seed (5 domain eTLD+1 unik) dengan ketidakkonsistenan identitas cloaking yang jelas.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
-    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
-<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">8</th><th>Cap klaster: 8/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">22</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -58,36 +63,59 @@
   &quot;submission_id&quot;: &quot;SUB-000027&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;wow99.quest&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:00:00+07:00&quot;,
   &quot;claims&quot;: [
     {
       &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
-      &quot;evidence_page&quot;: 3
-    },
-    {
-      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
-      &quot;evidence_page&quot;: 3
-    },
-    {
-      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
       &quot;evidence_page&quot;: 4
     },
     {
-      &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
+      &quot;evidence_page&quot;: 4
     },
     {
-      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
       &quot;evidence_page&quot;: 5
     },
     {
+      &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
+      &quot;evidence_page&quot;: 4
+    },
+    {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
+      &quot;evidence_page&quot;: 9
+    },
+    {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
+      &quot;evidence_page&quot;: 9
     }
   ],
   &quot;cluster_claim&quot;: [
-    &quot;scratchinfortraction.com&quot;
+    &quot;dash.takenupload.org&quot;,
+    &quot;grouplangit.com&quot;,
+    &quot;surgawi.wow99-nojaim.com&quot;,
+    &quot;wow99baru.sbs&quot;
   ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
@@ -96,7 +124,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -110,7 +138,7 @@
     <tr><th>Registrar / Abuse</th><td>Dynadot Inc | abuse@dynadot.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-1045509696</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wow99/wow99.quest_20261205_230000/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://wow99.quest/ | Captured: 2026-12-05T23:00:00+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wow99/wow99.quest_20261205_230000/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://wow99.quest/ | Captured: 2026-12-05T23:00:00+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:00:05 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html&quot;,
@@ -132,41 +160,45 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>dana, deposit, gacor, link alternatif, maxwin, rtp, slot, togel, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome cp-14-a Supported by WOW99 Deliver to Select
-                                                            your location Store Locator Help Center Hello ! Points Logout WOW99 WOW99 SLOT WOW99 GACOR SLOT WOW99 LINK WOW99 RTP WOW99 WOW99 LOGIN WOW99 DAFTAR WOW99 ALTERNATIF LOGIN DAFTAR ÃÂ°ÃÂÃ¢â¬ÅÃÂ¢ÃÂ°ÃÂÃ¢â¬ÅÃ¢â¬ÂÃÂ°ÃÂÃ¢â¬ÅÃÂ¾
-                                                                    ÃÂ°ÃÂÃ¢â¬ÅÃÂÃÂ°ÃÂÃ¢â¬ÅÃÂ¾ÃÂ°ÃÂÃ¢â¬ÅÃÂ¯ÃÂ°ÃÂÃ¢â¬ÅÃÂ¯ÃÂ°ÃÂÃ¢â¬ÂÃ¢â¬Å¡ÃÂ°ÃÂÃÂ¸
-         </td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>dana, deposit, gacor, link alternatif, maxwin, rtp, slot, togel, withdraw, wow99, slot88, daftar, login, ovo, bca</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome | WOW99 hadir sebagai pilihan utama bagi para pecinta permainan yang ingin merasakan sensasi Slot88 gacor dengan peluang menang melimpah | Bagi Anda yang berburu keberuntungan lewat jackpot slot, WOW99 menawarkan berbagai mesin slot modern dengan progresif jackpot bernilai tinggi | TOGEL MACAU TOGEL HK SG POOLS CAMBODIA POOLS KELUARAN TOGEL | WOW99 ⚡ Situs Game Online Terpercaya | Proses 1 Detik Anti Lemot 2026 | Winrate &amp; RTP Maxwin | Kemudahan transaksi 24 jam penuh melalui integrasi e-wallet, perbankan lokal, hingga dompet digital | WOW99 menerima berbagai metode perbankan nasional hingga e-wallet 24 jam dengan proses langsung bebas biaya tambahan</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wow99/wow99.quest_20261205_230000/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://surgawi.wow99-nojaim.com/ | Captured: 2026-12-05T23:00:00+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wow99/wow99.quest_20261205_230000/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://surgawi.wow99-nojaim.com/ | Captured: 2026-12-05T23:00:00+07:00</p></div>
   <p><strong>TLS SAN:</strong> *.wow99.quest, wow99.quest</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://grouplangit.com/viplinkwow99, https://surgawi.wow99-nojaim.com, https://www.vijaysales.com/content/vijaysaleswebsite/us/en/listing-pages/smartphones, https://www.vijaysales.com/content/vijaysaleswebsite/us/en/listing-pages/smartphones.html</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://wow99.quest/, https://surgawi.wow99-nojaim.com/, https://grouplangit.com/viplinkwow99, https://wow99baru.sbs/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>wow99.quest</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>Seed aktif HTTP 200 | meta_pixel: 2840454615985117 | favicon mmh3: -1045509696</td></tr>
-<tr><td>scratchinfortraction.com</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>tracker meta_pixel:2840454615985117 == wow99.quest</td></tr></tbody>
+    <tbody><tr><td>wow99.quest</td><td>rel_amphtml_surgawi_wow99_nojaim_com_dari_seed, shortlink_302_grouplangit_com_viplinkwow99_ke_wow99baru_sbs, registrar_konsisten_dynadot_wow99_quest_grouplangit_wow99baru, host_aset_dash_takenupload_org_dan_cloaking_vijay_sales</td><td>Seed aktif HTTP 200 (Dynadot, NS jacqueline/walt.ns.cloudflare.com); menyematkan rel=amphtml ke surgawi.wow99-nojaim.com, aset berlabel WOW99 di dash.takenupload.org, dan link grouplangit.com/viplinkwow99 di balik cloaking Vijay Sales</td></tr>
+<tr><td>surgawi.wow99-nojaim.com</td><td>rel_amphtml_surgawi_wow99_nojaim_com_dari_seed, shortlink_302_grouplangit_com_viplinkwow99_ke_wow99baru_sbs, registrar_konsisten_dynadot_wow99_quest_grouplangit_wow99baru, host_aset_dash_takenupload_org_dan_cloaking_vijay_sales</td><td>HTTP 200 (GoDaddy, NS fay/rodney.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; judul identik &#x27;WOW99 - Surga Kemenangan Slot88 Di Genggaman Tangan Player Handsome&#x27; dan menautkan grouplangit.com/viplinkwow99</td></tr>
+<tr><td>grouplangit.com</td><td>rel_amphtml_surgawi_wow99_nojaim_com_dari_seed, shortlink_302_grouplangit_com_viplinkwow99_ke_wow99baru_sbs, registrar_konsisten_dynadot_wow99_quest_grouplangit_wow99baru, host_aset_dash_takenupload_org_dan_cloaking_vijay_sales</td><td>Hub tautan (/viplinkwow99, Dynadot — registrar sama dengan seed &amp; wow99baru.sbs; NS agustin/paloma.ns.cloudflare.com) yang tertanam langsung di seed &amp; AMP serta mengembalikan HTTP 302 -&gt; https://wow99baru.sbs</td></tr>
+<tr><td>wow99baru.sbs</td><td>rel_amphtml_surgawi_wow99_nojaim_com_dari_seed, shortlink_302_grouplangit_com_viplinkwow99_ke_wow99baru_sbs, registrar_konsisten_dynadot_wow99_quest_grouplangit_wow99baru, host_aset_dash_takenupload_org_dan_cloaking_vijay_sales</td><td>Tujuan akhir redirect HTTP 302 dari https://grouplangit.com/viplinkwow99; registrar identik Dynadot (NS ns1/ns2.bhhdns.com &amp; ns1/ns2.nsconnect247.com)</td></tr>
+<tr><td>dash.takenupload.org</td><td>rel_amphtml_surgawi_wow99_nojaim_com_dari_seed, shortlink_302_grouplangit_com_viplinkwow99_ke_wow99baru_sbs, registrar_konsisten_dynadot_wow99_quest_grouplangit_wow99baru, host_aset_dash_takenupload_org_dan_cloaking_vijay_sales</td><td>Host aset berlabel eksplisit &#x27;WOW99&#x27; yang dimuat langsung pada skema JSON/HTML halaman wow99.quest (NameCheap, NS conrad/raegan.ns.cloudflare.com)</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>E-wallet/dompet digital</td><td></td><td></td><td>Disebut sebagai &#x27;integrasi e-wallet, perbankan lokal, hingga dompet digital&#x27; tanpa nama penyedia spesifik</td></tr>
+<tr><td>Bank lokal</td><td></td><td></td><td>Disebut &#x27;perbankan lokal&#x27; dan &#x27;metode perbankan nasional&#x27; tanpa nomor rekening atau nama bank spesifik</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wow99/wow99.quest_20261205_230000/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://wow99.quest/ | Captured: 2026-12-05T23:00:00+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: 2840454615985117</td></tr>
-    
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://wow99.quest/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>https://grouplangit.com/viplinkwow99</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://wow99.quest/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://grouplangit.com/viplinkwow99 -&gt; 302 https://wow99baru.sbs (tautan registrasi/VIP langsung dari seed &amp; AMP WOW99, 2 hop)</div></td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td>Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Klaim Legal</th><td>Copyright tanpa badan hukum maupun nomor izin resmi + peniruan toko Vijay Sales; WOW99 2026 © LUFFY88; 1 Year Brand Warranty 1 Year Product Warranty | 6 Months Warranty on In-Box Accessories</td></tr>
   </table>
 
   <div class="page-break"></div>

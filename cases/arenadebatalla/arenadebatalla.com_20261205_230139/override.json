@@ -1,14 +1,75 @@
 {
-  "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+  "mirror_domains": [
+    "arenadebatalla.com",
+    "arenadebatalla-com.pages.dev",
+    "rpvip1web.online",
+    "x88vipweb.online",
+    "big11web.online",
+    "8180slot.online",
+    "an777.online",
+    "baru01web.online",
+    "fc888web.online",
+    "qtgame.online",
+    "rvip1.online",
+    "vt38.online"
   ],
   "cluster_domains": [
     "arenadebatalla.com",
-    "arenadebatalla-com.pages.dev"
+    "arenadebatalla-com.pages.dev",
+    "rpvip1web.online",
+    "x88vipweb.online",
+    "big11web.online",
+    "8180slot.online",
+    "an777.online",
+    "baru01web.online",
+    "fc888web.online",
+    "qtgame.online",
+    "rvip1.online",
+    "vt38.online",
+    "download.tqvgfyip.com"
+  ],
+  "signal_classes": [
+    "Hyperlink Landing Klaster (10 domain white-label ditautkan langsung dari arenadebatalla-com.pages.dev & menu APK/H5)",
+    "Distribusi APK & Payload Terobfuskasi (xor_b64_rev ke download.tqvgfyip.com + parameter mediafiregame id=342432 v5.3.21.apk)",
+    "Infrastruktur & Identitas Bersama (Cloudflare Pages, NS Cloudflare hans/lauryn, kanal Telegram @slot8055vip, beacon 13fbf323dedf44649017fadb78e68a3a)"
   ],
   "cluster_domain_details": {
-    "arenadebatalla.com": "Seed aktif HTTP 200 | favicon mmh3: 210580900",
-    "arenadebatalla-com.pages.dev": "judul_identik == arenadebatalla.com"
-  }
+    "arenadebatalla.com": "Seed utama 8055 (HTTP 200), NS hans/lauryn.ns.cloudflare.com, beacon CF 13fbf323..., Telegram @slot8055vip, tautan /install-center/.",
+    "arenadebatalla-com.pages.dev": "Mirror identik Cloudflare Pages (HTTP 200) memuat halaman 8055 + outbound link ke 10 situs jaringan H5/APK.",
+    "download.tqvgfyip.com": "Host distribusi APK langsung (/android/z7fsAv9KX_lKnWE2wSZVEh.apk, HTTP 200, 26.6 MB) hasil dekode payload xor_b64_rev pada /install-center/.",
+    "rpvip1web.online": "Mirror jaringan (HTTP 200), title 'rpvip1 Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "x88vipweb.online": "Mirror jaringan (HTTP 200), title 'x88vip Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "big11web.online": "Mirror jaringan (HTTP 200), title 'big11 Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "8180slot.online": "Mirror jaringan (HTTP 200), title '8180 Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "an777.online": "Mirror jaringan (HTTP 200), title 'an777 Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "baru01web.online": "Mirror jaringan (HTTP 200), title 'baru01 Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "fc888web.online": "Mirror jaringan (HTTP 200), title 'fc888 Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "qtgame.online": "Mirror jaringan (HTTP 200), title 'Slot Resmi qtgame', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "rvip1.online": "Mirror jaringan (HTTP 200), title 'rvip1 Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk.",
+    "vt38.online": "Mirror jaringan (HTTP 200), title 'VT38 Slot Resmi', tautan APK mediafiregame.link id=342432 v=5.3.21.apk."
+  },
+  "payment_claims": [],
+  "payment_evidence": [],
+  "affiliate_trackers": [],
+  "apk_or_store": [
+    "https://arenadebatalla.com/install-center/ -> decode xor_b64_rev -> https://download.tqvgfyip.com/android/z7fsAv9KX_lKnWE2wSZVEh.apk (HTTP 200, 26.6 MB)",
+    "Jaringan H5/APK klaster memakai distribusi mediafiregame.link/?b=...&id=342432&t=apk&v=5.3.21.apk"
+  ],
+  "ads_redirect_hops": [
+    "https://arenadebatalla.com/ -> /install-center/ (payload xor_b64_rev key 98) -> https://download.tqvgfyip.com/android/z7fsAv9KX_lKnWE2wSZVEh.apk (HTTP 200)",
+    "https://arenadebatalla-com.pages.dev/ -> rpvip1web.online, x88vipweb.online, big11web.online, 8180slot.online"
+  ],
+  "actions": [
+    {
+      "item_code": "ACT_TAKEDOWN_ISP",
+      "ref_id": "SUB-000031-ISP-104.21.83.233"
+    },
+    {
+      "item_code": "ACT_ABUSE_REGISTRAR",
+      "ref_id": "NameCheap, Inc. (abuse@namecheap.com)"
+    }
+  ],
+  "judol_shot_url": "https://arenadebatalla.com/install-center/",
+  "cluster_shot_url": "https://arenadebatalla-com.pages.dev/",
+  "ads_shot_url": "https://rpvip1web.online/"
 }

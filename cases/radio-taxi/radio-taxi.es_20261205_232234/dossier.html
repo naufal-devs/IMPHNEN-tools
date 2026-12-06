@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,25 +25,30 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000058</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>radio-taxi.es</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:22:34+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs radio-taxi.es teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:22:34+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Domain seed radio-taxi.es melakukan redirect HTTP 301 permanen menuju https://www.chilliesredhill.co.uk/ (Dynadot, dibuat 5 Desember 2026 10:46Z) yang mengoperasikan situs judi slot daring berbahasa Indonesia bermerek SAMURAI555 (&#x27;SAMURAI555: Link Slot Gacor Slot777 &amp; Slot88 APK Jackpot Maxwin&#x27;) dengan laman AMP /slot/. Melalui penelusuran tautan AMP samuraijalan.site (/daftar -&gt; 301 samurai555jp.top/?register; /login -&gt; 301 samurai555jp.top/), berbagi API jp-api2.namesvr.dev, registrar identik Dynadot, serta tautan antar-portal, teridentifikasi klaster aktif minimal 6 domain eTLD+1 (5 domain anggota non-seed di cluster_claim: www.chilliesredhill.co.uk, samuraijalan.site, samurai555jp.top, samurai555.space, samurai555top.biz). Situs juga mendistribusikan biner Android aktif samurai555.apk (HTTP 200, 21.019.780 byte di CloudFront) serta memajang klaim legal inkonsisten (GLI/MGA/NEXUS/Copyright 2026 SAMURAI555 tanpa badan hukum maupun nomor lisensi sah).</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
-    <tbody><tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
 <tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
 <tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">10</th><th>Cap klaster: 10/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">21</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -57,9 +62,13 @@
   &quot;submission_id&quot;: &quot;SUB-000058&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;radio-taxi.es&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:22:34+07:00&quot;,
   &quot;claims&quot;: [
+    {
+      &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
+      &quot;evidence_page&quot;: 3
+    },
     {
       &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
       &quot;evidence_page&quot;: 3
@@ -67,6 +76,18 @@
     {
       &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
       &quot;evidence_page&quot;: 4
+    },
+    {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 5
     },
     {
       &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
@@ -79,9 +100,19 @@
     {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
       &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
+      &quot;evidence_page&quot;: 7
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;chilliesredhill.co.uk&quot;,
+    &quot;samurai555.space&quot;,
+    &quot;samurai555jp.top&quot;,
+    &quot;samurai555top.biz&quot;,
+    &quot;samuraijalan.site&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
     &quot;none&quot;,
@@ -89,7 +120,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -103,7 +134,7 @@
     <tr><th>Registrar / Abuse</th><td> | </td></tr>
     <tr><th>Favicon mmh3</th><td><code>-101275999</code></td></tr>
   </table>
-  
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/radio-taxi/radio-taxi.es_20261205_232234/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://www.chilliesredhill.co.uk/ | Captured: 2026-12-05T23:22:34+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:22:39 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html&quot;,
@@ -124,18 +155,25 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>SAMURAI555: Link Slot Gacor Slot777 &amp; Slot88 APK Jackpot Maxwin</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>deposit, gacor, maxwin, slot</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>SAMURAI555: Link Slot Gacor Slot777 &amp; Slot88 APK Jackpot Maxwin Main di Telegram ENGLISH ENGLISH BHS INDONESIA INDONESIAN íêµ­ì´ KOREAN ä¸­æ CHINESE æ¥æ¬èª JAPANESE à¹à¸à¸¢ THAI áá¼ááºáá¬áá¬ BURMESE áááááá¶áá¶ KHMER à¤¹à¤¿à¤¨à¥à¤¦à¥ HINDI à®¤à®®à®¿à®´à¯ TAMIL à°¤à±à°²à±à°à± TELUGU Tiáº¿ng Viá»t VIETNAMESE à¦¬à¦¾à¦à¦²à¦¾à¦¦à§à¦¶à§ BENGALI Português PORTUGESE Masuk Daftar Ã Lupa Kata Sandi? Jika Anda tidak lagi memiliki akses ke email atau nomor telepon yang terhubung ke akun Anda, hubungi Customer Support . Ã MASUK Nama Pengguna Kata Sandi Lupa K</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>deposit, gacor, maxwin, slot, slot88, slot777, jackpot, sbobet, daftar, login, apk, samurai555</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>SAMURAI555: Link Slot Gacor Slot777 &amp; Slot88 APK Jackpot Maxwin | Temukan informasi SAMURAI555 seputar slot gacor, Slot777, Slot88, dan APK slot online. Jelajahi pilihan game, fitur jackpot, serta panduan akses terbaru. | Jackpot Play IDR SINGAPORE 4D Live Draw Rab, 24-Sep-2025 00.00.00 | Belum punya akun? Daftar Sekarang Masuk dengan Telegram | Unduh aplikasi gratis SLOT88 APK Nikmati berbagai permainan dalam satu genggaman | ©2026 SLOT88. Hak cipta dilindungi | 18+ | © COPYRIGHT 2026 VAN GIO</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/radio-taxi/radio-taxi.es_20261205_232234/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://www.chilliesredhill.co.uk/slot/ | Captured: 2026-12-05T23:22:34+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/radio-taxi/radio-taxi.es_20261205_232234/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://www.chilliesredhill.co.uk/slot/ | Captured: 2026-12-05T23:22:34+07:00</p></div>
   <p><strong>TLS SAN:</strong> *.radio-taxi.es, radio-taxi.es</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://www.chilliesredhill.co.uk/slot/</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://radio-taxi.es/, https://www.chilliesredhill.co.uk/, https://www.chilliesredhill.co.uk/slot/, https://samuraijalan.site/daftar, https://samuraijalan.site/login, https://samurai555jp.top/, https://samurai555.space/, https://samurai555top.biz/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>radio-taxi.es</td><td></td><td>favicon mmh3: -101275999 | TLS SAN: *.radio-taxi.es, radio-taxi.es</td></tr></tbody>
+    <tbody><tr><td>radio-taxi.es</td><td>http_301_chain_radio_taxi_es_chilliesredhill_samuraijalan_samurai555jp, shared_api_jp_api2_namesvr_dev_dan_cdn_nexus_cloudfront, registrar_kembar_dynadot_dan_judul_identik_samurai555, distribusi_apk_samurai555_dan_slot88_terverifikasi</td><td>Seed aktif (NS brianna/miles.ns.cloudflare.com); mengembalikan HTTP 301 permanen langsung menuju https://www.chilliesredhill.co.uk/ (portal slot SAMURAI555)</td></tr>
+<tr><td>www.chilliesredhill.co.uk</td><td>http_301_chain_radio_taxi_es_chilliesredhill_samuraijalan_samurai555jp, shared_api_jp_api2_namesvr_dev_dan_cdn_nexus_cloudfront, registrar_kembar_dynadot_dan_judul_identik_samurai555, distribusi_apk_samurai555_dan_slot88_terverifikasi</td><td>HTTP 200 (Dynadot, created 2026-12-05T10:46Z, NS daisy/joaquin.ns.cloudflare.com); tujuan langsung 301 seed; judul &#x27;SAMURAI555: Link Slot Gacor Slot777 &amp; Slot88 APK Jackpot Maxwin&#x27;; memuat AMP /slot/, jp-api2.namesvr.dev, dan SLOT88.apk</td></tr>
+<tr><td>samuraijalan.site</td><td>http_301_chain_radio_taxi_es_chilliesredhill_samuraijalan_samurai555jp, shared_api_jp_api2_namesvr_dev_dan_cdn_nexus_cloudfront, registrar_kembar_dynadot_dan_judul_identik_samurai555, distribusi_apk_samurai555_dan_slot88_terverifikasi</td><td>Domain perantara aktif (NameCheap, NS elisa/garret.ns.cloudflare.com) yang ditautkan langsung pada AMP https://www.chilliesredhill.co.uk/slot/; /daftar mengembalikan HTTP 301 -&gt; https://samurai555jp.top/?register dan /login -&gt; HTTP 301 -&gt; https://samurai555jp.top/</td></tr>
+<tr><td>samurai555jp.top</td><td>http_301_chain_radio_taxi_es_chilliesredhill_samuraijalan_samurai555jp, shared_api_jp_api2_namesvr_dev_dan_cdn_nexus_cloudfront, registrar_kembar_dynadot_dan_judul_identik_samurai555, distribusi_apk_samurai555_dan_slot88_terverifikasi</td><td>HTTP 200 (Dynadot, registrar sama dengan chilliesredhill.co.uk; NS mark/melinda.ns.cloudflare.com); tujuan akhir 301 samuraijalan.site; judul &#x27;SAMURAI555 : Situs Judi Bola Win Sbobet Dan Live Casino&#x27;; berbagi jp-api2.namesvr.dev dan menyematkan https://d32j6o160xr4gf.cloudfront.net/samurai555.apk (21.019.780 byte)</td></tr>
+<tr><td>samurai555.space</td><td>http_301_chain_radio_taxi_es_chilliesredhill_samuraijalan_samurai555jp, shared_api_jp_api2_namesvr_dev_dan_cdn_nexus_cloudfront, registrar_kembar_dynadot_dan_judul_identik_samurai555, distribusi_apk_samurai555_dan_slot88_terverifikasi</td><td>HTTP 200 (NameCheap, NS lady/norm.ns.cloudflare.com); ditautkan langsung dari samurai555jp.top; judul dan mesin Nexus identik (&#x27;SAMURAI555 : Situs Judi Bola Win Sbobet Dan Live Casino&#x27;, badge GLI/NEXUS)</td></tr>
+<tr><td>samurai555top.biz</td><td>http_301_chain_radio_taxi_es_chilliesredhill_samuraijalan_samurai555jp, shared_api_jp_api2_namesvr_dev_dan_cdn_nexus_cloudfront, registrar_kembar_dynadot_dan_judul_identik_samurai555, distribusi_apk_samurai555_dan_slot88_terverifikasi</td><td>HTTP 200 (Dynadot, NS hank/lauryn.ns.cloudflare.com); registrar sama dengan chilliesredhill.co.uk &amp; samurai555jp.top serta ditautkan langsung di daftar mirror samurai555jp.top</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
@@ -148,13 +186,14 @@
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/radio-taxi/radio-taxi.es_20261205_232234/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://radio-taxi.es/ | Captured: 2026-12-05T23:22:34+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
     
-    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://radio-taxi.es/&quot;, &quot;status&quot;: 301}, {&quot;url&quot;: &quot;https://www.chilliesredhill.co.uk/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://radio-taxi.es/ (301) -&gt; https://www.chilliesredhill.co.uk/ (200)</div></td></tr>
-    <tr><th>APK / App Store</th><td>https://apk-bank.s3.ap-southeast-1.amazonaws.com/SLOT88.apk</td></tr>
-    <tr><th>Klaim Legal</th><td>Badge/deklarasi batas usia 18+ terpampang di halaman publik; Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://radio-taxi.es/&quot;, &quot;status&quot;: 301}, {&quot;url&quot;: &quot;https://www.chilliesredhill.co.uk/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://radio-taxi.es/ -&gt; 301 https://www.chilliesredhill.co.uk/ (HTTP 200 portal slot SAMURAI555, 2 hop)<br/>https://samuraijalan.site/daftar -&gt; 301 https://samurai555jp.top/?register (HTTP 200, ditautkan langsung dari AMP /slot/, 2 hop)<br/>https://samuraijalan.site/login -&gt; 301 https://samurai555jp.top/ (HTTP 200 portal utama SAMURAI555, 2 hop)</div></td></tr>
+    <tr><th>APK / App Store</th><td>https://d32j6o160xr4gf.cloudfront.net/samurai555.apk (HTTP 200, 21019780 bytes, application/octet-stream), https://apk-bank.s3.ap-southeast-1.amazonaws.com/SLOT88.apk (tertanam langsung pada HTML chilliesredhill.co.uk)</td></tr>
+    <tr><th>Klaim Legal</th><td>GLI; MGA; Nexus; ©2026 SLOT88. Hak cipta dilindungi | 18+; © COPYRIGHT 2026 VAN GIO</td></tr>
   </table>
 
   <div class="page-break"></div>

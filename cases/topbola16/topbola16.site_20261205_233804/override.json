@@ -1,18 +1,47 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "tracker_ga_G_VS784E6NH3_dan_meta_pixel_2045433276281851",
+    "ns_cloudflare_apollo_nova",
+    "rel_canonical_topbolaku_dan_http_301_topbola18",
+    "tautan_dom_topbolapromo_dan_amptopbola"
   ],
   "cluster_domains": [
     "topbola16.site",
-    "login.topbola17.com"
+    "topbolaku.com",
+    "topbola18.com",
+    "topbolapromo.com",
+    "amptopbola.pages.dev"
   ],
   "cluster_domain_details": {
-    "topbola16.site": "Seed aktif HTTP 200 | google_analytics: G-VS784E6NH3; meta_pixel: 2045433276281851 | favicon mmh3: -929131577",
-    "login.topbola17.com": "Tautan domain tersemat langsung di beranda topbola16.site"
+    "topbola16.site": "Seed HTTP 200; NS apollo/nova.ns.cloudflare.com; favicon mmh3 -929131577; GA G-VS784E6NH3, Pixel 2045433276281851; rel=canonical https://topbolaku.com/; menautkan topbolapromo.com & amptopbola.pages.dev",
+    "topbolaku.com": "HTTP 200; target eksplisit rel=canonical dari seed; judul identik 'Topbola | Agen Mix Parlay | Judi Bola Terpercaya'; GA G-VS784E6NH3 & Pixel 2045433276281851 identik; tujuan 301 topbola18.com",
+    "topbola18.com": "HTTP 301 -> https://topbolaku.com/ (HTTP 200); NS identik apollo/nova.ns.cloudflare.com; ditautkan langsung dari AMP amptopbola.pages.dev; membawa GA G-VS784E6NH3 & Pixel 2045433276281851 identik",
+    "topbolapromo.com": "HTTP 200 ('PROMO TOPBOLA'); NS identik apollo/nova.ns.cloudflare.com; ditautkan langsung dari HTML beranda topbola16.site & topbolaku.com; memuat rebrand.ly/top-masuk & rebrand.ly/top-cs-wa",
+    "amptopbola.pages.dev": "HTTP 200 (Cloudflare Pages, 'TopBola - Situs Taruhan Sepak Bola Terbesar'); ditautkan langsung dari HTML beranda topbola16.site & topbolaku.com; menautkan topbola18.com & rebrand.ly/top-masuk"
   },
+  "mirror_domains": [
+    "https://topbola16.site/",
+    "https://topbolaku.com/",
+    "https://topbola18.com/",
+    "https://topbolapromo.com/",
+    "https://amptopbola.pages.dev/"
+  ],
+  "ads_redirect_hops": [
+    "https://topbola18.com/ -> 301 https://topbolaku.com/ (HTTP 200, mirror utama dengan GA G-VS784E6NH3 & Pixel 2045433276281851 identik, 2 hop)"
+  ],
+  "affiliate_trackers": [
+    "G-VS784E6NH3",
+    "Meta Pixel 2045433276281851",
+    "TikTok Analytics analytics.tiktok.com",
+    "rebrand.ly/top-masuk",
+    "rebrand.ly/top-cs-wa"
+  ],
   "legal_claims": [
-    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Badge batas usia '18+' terpampang eksplisit pada footer HTML (<li><span>18+</span></li>) bersama deklarasi 'Copyright Topbola 2020. all right reserved' tanpa identitas badan hukum maupun nomor lisensi regulator"
+  ],
+  "judol_shot_url": "https://topbolapromo.com/",
+  "cluster_shot_url": "https://amptopbola.pages.dev/",
+  "ads_shot_url": "https://topbolaku.com/",
+  "summary": "Situs topbola16.site (HTTP 200, NameCheap, Cloudflare NS apollo/nova, favicon mmh3 -929131577) mengoperasikan portal judi bola, togel, poker, dan slot daring bermerek Topbola ('Topbola | Agen Mix Parlay | Judi Bola Terpercaya') dengan kanal DANA, OVO, dan GOPAY serta badge 18+ di footer. Domain ini mengarah melalui rel=canonical ke https://topbolaku.com/ (serta rantai HTTP 301 https://topbola18.com/ -> https://topbolaku.com/) dan menautkan langsung laman promo topbolapromo.com serta AMP amptopbola.pages.dev, sambil berbagi GA G-VS784E6NH3, Meta Pixel 2045433276281851, dan TikTok Analytics."
 }

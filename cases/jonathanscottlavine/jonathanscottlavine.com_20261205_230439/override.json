@@ -1,14 +1,39 @@
 {
-  "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
-  ],
-  "cluster_domains": [
+  "mirror_domains": [
     "jonathanscottlavine.com",
     "jonathanscot-link.pages.dev"
   ],
+  "cluster_domains": [
+    "jonathanscottlavine.com",
+    "jonathanscot-link.pages.dev",
+    "young-fire.parkun.workers.dev",
+    "traklylink.com"
+  ],
+  "signal_classes": [
+    "Hyperlink AMP & Mirror Identik (<link rel='amphtml'> mengarah ke Cloudflare Pages jonathanscot-link.pages.dev/amp/ & root identik)",
+    "Rantai Redirect Worker & Tracker (young-fire.parkun.workers.dev -> HTTP 301 traklylink.com/ketua-parkun membawa parameter ?s=POKERSLOT-https://jonathanscottlavine.com/)"
+  ],
   "cluster_domain_details": {
-    "jonathanscottlavine.com": "Seed aktif HTTP 200 | favicon mmh3: -335941121",
-    "jonathanscot-link.pages.dev": "judul_identik == jonathanscottlavine.com"
-  }
+    "jonathanscottlavine.com": "Seed utama (HTTP 200, IP 185.199.108-111.153, NS spaceship.net, TXT google-site-verification), cloaking template produk dengan metadata POKERSLOT & scatter33.",
+    "jonathanscot-link.pages.dev": "Mirror Cloudflare Pages identik (HTTP 200) beserta halaman AMP (/amp/) tombol MASUK/GABUNG POKERSLOT.",
+    "young-fire.parkun.workers.dev": "Node Cloudflare Worker perantara dari AMP (/amp/) yang melakukan HTTP 301 redirect dengan parameter ?s=POKERSLOT-https://jonathanscottlavine.com/.",
+    "traklylink.com": "Tujuan HTTP 301 redirect dari young-fire.parkun.workers.dev (path /ketua-parkun?s=POKERSLOT-https://jonathanscottlavine.com/)."
+  },
+  "ads_redirect_hops": [
+    "https://jonathanscottlavine.com/ (<link rel='amphtml'>) -> https://jonathanscot-link.pages.dev/amp/ (HTTP 200)",
+    "https://jonathanscot-link.pages.dev/amp/ -> https://young-fire.parkun.workers.dev/?s=POKERSLOT-https://jonathanscottlavine.com/ -> HTTP 301 -> https://traklylink.com/ketua-parkun?s=POKERSLOT-https://jonathanscottlavine.com/"
+  ],
+  "actions": [
+    {
+      "item_code": "ACT_TAKEDOWN_ISP",
+      "ref_id": "SUB-000037-ISP-185.199.108.153"
+    },
+    {
+      "item_code": "ACT_ABUSE_REGISTRAR",
+      "ref_id": "Spaceship, Inc. (abuse@spaceship.com)"
+    }
+  ],
+  "judol_shot_url": "https://jonathanscot-link.pages.dev/amp/",
+  "cluster_shot_url": "https://jonathanscot-link.pages.dev/",
+  "ads_shot_url": "https://jonathanscot-link.pages.dev/amp/"
 }

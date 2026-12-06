@@ -1,0 +1,83 @@
+{
+  "submission_id": "SUB-000032",
+  "team": "MEKARA",
+  "seed_domain": "d390vi4yt5.com",
+  "category_claim": "judol",
+  "found_at": "2026-12-05T23:02:03+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 10
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 10
+    }
+  ],
+  "cluster_claim": [
+    "c39vviy7.com",
+    "c9vvjttyl.com",
+    "wp888.com",
+    "wp88801.com",
+    "wp88802.com",
+    "wp88803.com",
+    "wp88804.com",
+    "wp88805.com",
+    "wp88853.com",
+    "wp88855.com",
+    "wp888bet.com",
+    "x039vvi4jt.com",
+    "x3vvi48u.com",
+    "z399vvu4t.com"
+  ],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

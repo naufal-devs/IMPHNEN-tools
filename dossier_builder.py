@@ -6,6 +6,7 @@ import argparse
 import html as html_lib
 import json
 import subprocess
+import tempfile
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Any
@@ -359,22 +360,27 @@ def _render_html(
 
 
 def _print_html_to_pdf(html_path: Path, pdf_path: Path) -> None:
-    browser = find_browser_executable()
+    chrome = Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
+    browser = str(chrome) if chrome.exists() else find_browser_executable()
     if not browser:
         raise RuntimeError("Microsoft Edge atau Google Chrome tidak ditemukan untuk render PDF.")
     pdf_abs = pdf_path.resolve()
     pdf_abs.parent.mkdir(parents=True, exist_ok=True)
     if pdf_abs.exists():
         pdf_abs.unlink()
-    cmd = [
-        browser,
-        "--headless",
-        "--disable-gpu",
-        "--no-pdf-header-footer",
-        f"--print-to-pdf={pdf_abs}",
-        html_path.resolve().as_uri(),
-    ]
-    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=45)
+    with tempfile.TemporaryDirectory() as user_dir:
+        cmd = [
+            browser,
+            "--headless=new",
+            "--disable-gpu",
+            "--no-first-run",
+            "--no-default-browser-check",
+            "--no-pdf-header-footer",
+            f"--user-data-dir={user_dir}",
+            f"--print-to-pdf={pdf_abs}",
+            html_path.resolve().as_uri(),
+        ]
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
     if proc.returncode != 0 or not pdf_abs.exists() or pdf_abs.stat().st_size == 0:
         raise RuntimeError(f"Gagal render PDF: {proc.stderr or proc.stdout}")
 

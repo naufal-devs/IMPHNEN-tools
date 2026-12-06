@@ -1,5 +1,40 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "tautan_amphtml_win_solution_html_menuju_ayuka_me_mwsutama",
+    "rantai_redirect_302_ayuka_me_mwsutama_ke_thismawar_name",
+    "brand_cloaking_kompas_com_dan_pemblokiran_kategori_gambling_thismawar_name"
+  ],
+  "cluster_domains": [
+    "slot88kecil.com",
+    "ayuka.me",
+    "thismawar.name"
+  ],
+  "cluster_domain_details": {
+    "slot88kecil.com": "Seed aktif HTTP 200 (NameCheap, NS destiny/melnicoff.ns.cloudflare.com); melakukan brand cloaking memakai template Kompas.com sambil memasarkan MAWARSLOT / SBOBET dan menautkan amphtml /win-solution.html -> ayuka.me/mwsutama",
+    "ayuka.me": "Shortlink router aktif HTTP 302 (/mwsutama, NS cody/monroe.ns.cloudflare.com) yang tertanam langsung di halaman AMP slot88kecil.com/win-solution.html dan mengarah ke https://thismawar.name/",
+    "thismawar.name": "Domain target registrasi/portal MAWARSLOT (NameCheap, NS bhhdns.com / nsconnect247.com); tujuan redirect HTTP 302 langsung dari ayuka.me/mwsutama dan terdeteksi berstatus blokir kategori Gambling di jejaring ISP lokal"
+  },
+  "mirror_domains": [
+    "https://slot88kecil.com/",
+    "https://slot88kecil.com/win-solution.html",
+    "https://ayuka.me/mwsutama",
+    "https://thismawar.name/"
+  ],
+  "ads_redirect_hops": [
+    "https://ayuka.me/mwsutama (302) -> https://thismawar.name/"
+  ],
+  "affiliate_trackers": [
+    "Shortlink tracking MAWARSLOT tertanam di AMP: https://ayuka.me/mwsutama -> https://thismawar.name/",
+    "Catatan audit DOM: skrip GTM-PT7PC4 & Meta Pixel 423063207362401 di DOM berasal dari salinan markup Kompas.com yang di-cloning (bukan milik operator judol), tidak ditemukan GA4/AdSense khusus milik MAWARSLOT."
+  ],
+  "apk_or_store": false,
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman meniru identitas media resmi Kompas.com (tautan account.kompas.com, profil PT Kompas Cyber Media / IFCN) sekaligus mengklaim 'MAWARSLOT merupakan portal resmi untuk akses situs judi bola ... provider SBOBET' tanpa badan hukum maupun otoritas perjudian resmi."
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://slot88kecil.com/win-solution.html",
+  "cluster_shot_url": "https://slot88kecil.com/win-solution.html",
+  "ads_shot_url": "https://thismawar.name/",
+  "summary": "Domain slot88kecil.com (HTTP 200 aktif, NameCheap, NS destiny/melnicoff.ns.cloudflare.com) menyamar menggunakan salinan antarmuka media Kompas.com untuk mempromosikan situs perjudian bola online MAWARSLOT ('Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya'). Halaman menyertakan amphtml menuju slot88kecil.com/win-solution.html dengan tombol DAFTAR/LOGIN ke shortlink https://ayuka.me/mwsutama, yang meredirect HTTP 302 langsung menuju https://thismawar.name/ (NameCheap, NS bhhdns/nsconnect247, terdeteksi diblokir kategori Gambling oleh ISP lokal)."
 }

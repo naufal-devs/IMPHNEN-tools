@@ -25,7 +25,7 @@
     "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
     "abuse_email": "abuse-contact@publicdomainregistry.com",
     "created": "2026-10-02T19:45:22Z",
-    "updated": "2026-12-05T16:39:58Z",
+    "updated": "2026-12-06T00:56:58Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/woles4dup.com"
   },
   "tls_sans": [
@@ -94,7 +94,9 @@
         "ovo",
         "rtp",
         "slot",
-        "togel"
+        "togel",
+        "woles4d",
+        "gli"
       ],
       "favicon_url": "https://woles4dup.com/favicon.png",
       "candidate_links": [
@@ -104,9 +106,95 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\woles4dup\\woles4dup.com_20261205_234003\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\woles4dup\\woles4dup.com_20261205_234003\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\woles4dup\\woles4dup.com_20261205_234003\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\woles4dup\\woles4dup.com_20261205_234003\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\woles4dup\\woles4dup.com_20261205_234003\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Halaman menampilkan elemen judi online eksplisit: menu Togel/Slot/Casino, promo 'MINIMAL DEPOSIT 10 RIBU !!', 'RTP GACOR', pasaran togel, serta daftar bank dan e-money untuk transaksi.\", \"verbatim_quotes\": [\"WOLES4D : Cara Membaca Pola RTP Slot & Togel biar Nggak Salah Modal\", \"MINIMAL DEPOSIT 10 RIBU !!\", \"RTP GACOR\", \"Pasaran Togel\", \"Hot Slot Games\", \"Hot Casino Games\", \"Bank Lokal BCA Mandiri BNI BRI CIMB JAGO SeaBank BluBCA\", \"E Money & Pulsa Telkomsel Axiata DANA OVO GOPAY LinkAja\", \"Crypto Currency USDT\", \"© 2015 – 2026                Copyright                WOLES4D.\"], \"judol_elements\": {\"promo_keywords\": [\"MINIMAL DEPOSIT 10 RIBU !!\", \"RTP GACOR\", \"Promosi\", \"Event\", \"Kupon\"], \"rtp_mentions\": [\"RTP GACOR\", \"Cara Membaca Pola RTP Slot & Togel\"], \"togel_markets\": [\"Pasaran Togel\"], \"deposit_wd_cues\": [\"MINIMAL DEPOSIT 10 RIBU !!\", \"Bank Lokal\", \"E Money & Pulsa\", \"Crypto Currency USDT\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"BCA, Mandiri, BNI, BRI, CIMB, JAGO, SeaBank, BluBCA\", \"account_name\": \"\", \"notes\": \"Daftar metode tercantum di bagian 'Bank Lokal'; tidak ada nomor rekening pada teks\"}, {\"method\": \"E-wallet\", \"detail\": \"DANA, OVO, GOPAY, LinkAja\", \"account_name\": \"\", \"notes\": \"Tercantum di bagian 'E Money & Pulsa'\"}, {\"method\": \"Pulsa\", \"detail\": \"Telkomsel, Axiata\", \"account_name\": \"\", \"notes\": \"Tercantum di bagian 'E Money & Pulsa'\"}, {\"method\": \"Crypto\", \"detail\": \"USDT\", \"account_name\": \"\", \"notes\": \"Tercantum sebagai 'Crypto Currency USDT'\"}], \"legal_claims\": [\"GLI\", \"Copyright tanpa badan hukum maupun nomor izin resmi\"], \"dossier_summary_id\": \"WOLES4D (woles4dup.com) adalah situs dengan judul 'Cara Membaca Pola RTP Slot & Togel biar Nggak Salah Modal' yang menampilkan menu Togel, Slot, Casino, Sport, Sabung, dan Arcade. Situs mempromosikan 'MINIMAL DEPOSIT 10 RIBU !!' dan 'RTP GACOR' serta mencantumkan 'Pasaran Togel'. Metode transaksi yang terdaftar mencakup bank lokal (BCA, Mandiri, BNI, BRI, CIMB, JAGO, SeaBank, BluBCA), e-money (DANA, OVO, GOPAY, LinkAja), pulsa (Telkomsel, Axiata), dan crypto USDT. Halaman mencantumkan badge 'GLI' dan hak cipta '© 2015 – 2026 Copyright WOLES4D' tanpa nomor izin resmi yang terlihat pada teks.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Halaman menampilkan elemen judi online eksplisit: menu Togel/Slot/Casino, promo 'MINIMAL DEPOSIT 10 RIBU !!', 'RTP GACOR', pasaran togel, serta daftar bank dan e-money untuk transaksi.",
+      "verbatim_quotes": [
+        "WOLES4D : Cara Membaca Pola RTP Slot & Togel biar Nggak Salah Modal",
+        "MINIMAL DEPOSIT 10 RIBU !!",
+        "RTP GACOR",
+        "Pasaran Togel",
+        "Hot Slot Games",
+        "Hot Casino Games",
+        "Bank Lokal BCA Mandiri BNI BRI CIMB JAGO SeaBank BluBCA",
+        "E Money & Pulsa Telkomsel Axiata DANA OVO GOPAY LinkAja",
+        "Crypto Currency USDT",
+        "© 2015 – 2026                Copyright                WOLES4D."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "MINIMAL DEPOSIT 10 RIBU !!",
+          "RTP GACOR",
+          "Promosi",
+          "Event",
+          "Kupon"
+        ],
+        "rtp_mentions": [
+          "RTP GACOR",
+          "Cara Membaca Pola RTP Slot & Togel"
+        ],
+        "togel_markets": [
+          "Pasaran Togel"
+        ],
+        "deposit_wd_cues": [
+          "MINIMAL DEPOSIT 10 RIBU !!",
+          "Bank Lokal",
+          "E Money & Pulsa",
+          "Crypto Currency USDT"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "BCA, Mandiri, BNI, BRI, CIMB, JAGO, SeaBank, BluBCA",
+          "account_name": "",
+          "notes": "Daftar metode tercantum di bagian 'Bank Lokal'; tidak ada nomor rekening pada teks"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "DANA, OVO, GOPAY, LinkAja",
+          "account_name": "",
+          "notes": "Tercantum di bagian 'E Money & Pulsa'"
+        },
+        {
+          "method": "Pulsa",
+          "detail": "Telkomsel, Axiata",
+          "account_name": "",
+          "notes": "Tercantum di bagian 'E Money & Pulsa'"
+        },
+        {
+          "method": "Crypto",
+          "detail": "USDT",
+          "account_name": "",
+          "notes": "Tercantum sebagai 'Crypto Currency USDT'"
+        }
+      ],
+      "legal_claims": [
+        "GLI",
+        "Copyright tanpa badan hukum maupun nomor izin resmi"
+      ],
+      "dossier_summary_id": "WOLES4D (woles4dup.com) adalah situs dengan judul 'Cara Membaca Pola RTP Slot & Togel biar Nggak Salah Modal' yang menampilkan menu Togel, Slot, Casino, Sport, Sabung, dan Arcade. Situs mempromosikan 'MINIMAL DEPOSIT 10 RIBU !!' dan 'RTP GACOR' serta mencantumkan 'Pasaran Togel'. Metode transaksi yang terdaftar mencakup bank lokal (BCA, Mandiri, BNI, BRI, CIMB, JAGO, SeaBank, BluBCA), e-money (DANA, OVO, GOPAY, LinkAja), pulsa (Telkomsel, Axiata), dan crypto USDT. Halaman mencantumkan badge 'GLI' dan hak cipta '© 2015 – 2026 Copyright WOLES4D' tanpa nomor izin resmi yang terlihat pada teks."
+    },
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1803,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 2596
+    },
+    "timestamp": "2026-12-06T07:57:06+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

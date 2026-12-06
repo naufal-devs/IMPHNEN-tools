@@ -6,25 +6,21 @@
     "reason": "HTTP 200 aktif"
   },
   "dns": {
-    "A": [
-      "104.21.61.254",
-      "172.67.217.119"
+    "A": [],
+    "AAAA": [],
+    "NS": [
+      "darl.ns.cloudflare.com.",
+      "rosa.ns.cloudflare.com."
     ],
-    "AAAA": [
-      "2606:4700:3031::ac43:d977",
-      "2606:4700:3032::6815:3dfe"
-    ],
-    "NS": [],
     "MX": [],
     "TXT": []
   },
   "rdap": {
-    "registrar": null,
-    "abuse_email": null,
-    "created": null,
-    "updated": null,
-    "raw_url": "https://rdap.org/domain/login8.gacoan88jp.com",
-    "error": "HTTP 403"
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-02-12T09:39:23Z",
+    "updated": "2026-12-06T01:43:58Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/gacoan88jp.com"
   },
   "tls_sans": [
     "login8.gacoan88jp.com"
@@ -93,7 +89,10 @@
         "pragmatic",
         "slot",
         "togel",
-        "withdraw"
+        "withdraw",
+        "gacoan88",
+        "rtp",
+        "gli"
       ],
       "favicon_url": "https://login8.gacoan88jp.com/favicon.png",
       "candidate_links": [
@@ -198,9 +197,94 @@
     }
   },
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gacoan88jp\\login8.gacoan88jp.com_20261205_233357\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gacoan88jp\\login8.gacoan88jp.com_20261205_233357\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gacoan88jp\\login8.gacoan88jp.com_20261205_233357\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gacoan88jp\\login8.gacoan88jp.com_20261205_233357\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\gacoan88jp\\login8.gacoan88jp.com_20261205_233357\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\":\"judol\",\"confidence_reason\":\"Teks memuat elemen judi online eksplisit: kata \\\"Togel dan Slot Online Terpercaya\\\", \\\"Jackpot Terbesar\\\", \\\"Di Jamin MAXWIN\\\", daftar provider slot/casino, pasar togel, serta menu Deposit/Withdraw dan daftar bank/e-wallet.\",\"verbatim_quotes\":[\"Selamat datang di GACOAN88 Togel dan Slot Online Terpercaya, Dengan Jackpot Terbesar,Di Jamin MAXWIN,  Proses Transaksi Aman dan Cepat.\",\"Tersedia deposit pulsa online 24jam TANPA POTONGAN.\",\"TOGEL KUPON PRAGMATIC PLAY PG SOFT JILI MEGAWIN PRIME SIGMA PopOK ATG Games ASKMESLOT SHADY LADY HABANERO SPADEGAMING NOLIMIT CITY FASTSPIN JOKER MICROGAMING 5G GAMES HACKSAW GAMING NEXTSPIN PLAYSTAR PLAYTECH ADVANT PLAY COSMOPLAY CQ9 WOW GAMING LIVE22\",\"TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang\",\"© 2015 - 2026 Copyright GACOAN88. All Rights Reserved.\"],\"judol_elements\":{\"promo_keywords\":[\"MAXWIN\",\"Jackpot Terbesar\",\"Togel dan Slot Online Terpercaya\",\"deposit pulsa online 24jam TANPA POTONGAN\"],\"rtp_mentions\":[\"RtpGacoan88\"],\"togel_markets\":[\"TOTO WUHAN\",\"HK SIANG\",\"SG METRO\",\"SYDNEY\",\"SINGAPORE\",\"QATAR\",\"HONGKONG\",\"MALAYSIA\"],\"deposit_wd_cues\":[\"Deposit Withdraw\",\"Pilih Bank\",\"E Money & Pulsa\",\"Crypto Currency USDT\"]},\"payment_instruments\":[{\"method\":\"Bank\",\"detail\":\"BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BJB, PANIN, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, Maybank, BluBCA, Superbank, Allobank\",\"account_name\":\"\",\"notes\":\"Daftar bank disebut di teks; tidak ada nomor rekening atau nama pemilik yang tercantum\"},{\"method\":\"E-wallet\",\"detail\":\"DANA, OVO, ShopeePay, GOPAY, LinkAja, Sakuku, AstraPay, Jenius\",\"account_name\":\"\",\"notes\":\"Disebut sebagai opsi pembayaran; tidak ada nomor akun tertera\"},{\"method\":\"Pulsa\",\"detail\":\"Telkomsel, Axiata\",\"account_name\":\"\",\"notes\":\"Teks menyebut \\\"deposit pulsa online 24jam TANPA POTONGAN\\\"\"},{\"method\":\"Crypto\",\"detail\":\"USDT\",\"account_name\":\"\",\"notes\":\"Tercantum pada bagian \\\"Crypto Currency USDT\\\"\"}],\"legal_claims\":[\"GLI tanpa badan hukum maupun nomor izin resmi\"],\"dossier_summary_id\":\"Gacoan88 (login8.gacoan88jp.com) menampilkan diri sebagai \\\"Togel dan Slot Online Terpercaya\\\" dengan klaim \\\"Jackpot Terbesar,Di Jamin MAXWIN\\\" dan \\\"deposit pulsa online 24jam TANPA POTONGAN\\\". Halaman memuat daftar provider slot/casino (Pragmatic Play, PG Soft, JILI, Habanero, dll.), pasar togel (TOTO WUHAN, HK SIANG, SG METRO, SYDNEY, SINGAPORE, QATAR, HONGKONG, MALAYSIA), serta menu Deposit/Withdraw. Opsi pembayaran mencakup bank lokal, e-wallet, pulsa, dan USDT, namun tidak ada nomor rekening atau nama pemilik yang dicantumkan. Catatan kanal menyebut \\\"GLI tanpa badan hukum maupun nomor izin resmi\\\".\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat elemen judi online eksplisit: kata \"Togel dan Slot Online Terpercaya\", \"Jackpot Terbesar\", \"Di Jamin MAXWIN\", daftar provider slot/casino, pasar togel, serta menu Deposit/Withdraw dan daftar bank/e-wallet.",
+      "verbatim_quotes": [
+        "Selamat datang di GACOAN88 Togel dan Slot Online Terpercaya, Dengan Jackpot Terbesar,Di Jamin MAXWIN,  Proses Transaksi Aman dan Cepat.",
+        "Tersedia deposit pulsa online 24jam TANPA POTONGAN.",
+        "TOGEL KUPON PRAGMATIC PLAY PG SOFT JILI MEGAWIN PRIME SIGMA PopOK ATG Games ASKMESLOT SHADY LADY HABANERO SPADEGAMING NOLIMIT CITY FASTSPIN JOKER MICROGAMING 5G GAMES HACKSAW GAMING NEXTSPIN PLAYSTAR PLAYTECH ADVANT PLAY COSMOPLAY CQ9 WOW GAMING LIVE22",
+        "TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang",
+        "© 2015 - 2026 Copyright GACOAN88. All Rights Reserved."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "MAXWIN",
+          "Jackpot Terbesar",
+          "Togel dan Slot Online Terpercaya",
+          "deposit pulsa online 24jam TANPA POTONGAN"
+        ],
+        "rtp_mentions": [
+          "RtpGacoan88"
+        ],
+        "togel_markets": [
+          "TOTO WUHAN",
+          "HK SIANG",
+          "SG METRO",
+          "SYDNEY",
+          "SINGAPORE",
+          "QATAR",
+          "HONGKONG",
+          "MALAYSIA"
+        ],
+        "deposit_wd_cues": [
+          "Deposit Withdraw",
+          "Pilih Bank",
+          "E Money & Pulsa",
+          "Crypto Currency USDT"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BJB, PANIN, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, Maybank, BluBCA, Superbank, Allobank",
+          "account_name": "",
+          "notes": "Daftar bank disebut di teks; tidak ada nomor rekening atau nama pemilik yang tercantum"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "DANA, OVO, ShopeePay, GOPAY, LinkAja, Sakuku, AstraPay, Jenius",
+          "account_name": "",
+          "notes": "Disebut sebagai opsi pembayaran; tidak ada nomor akun tertera"
+        },
+        {
+          "method": "Pulsa",
+          "detail": "Telkomsel, Axiata",
+          "account_name": "",
+          "notes": "Teks menyebut \"deposit pulsa online 24jam TANPA POTONGAN\""
+        },
+        {
+          "method": "Crypto",
+          "detail": "USDT",
+          "account_name": "",
+          "notes": "Tercantum pada bagian \"Crypto Currency USDT\""
+        }
+      ],
+      "legal_claims": [
+        "GLI tanpa badan hukum maupun nomor izin resmi"
+      ],
+      "dossier_summary_id": "Gacoan88 (login8.gacoan88jp.com) menampilkan diri sebagai \"Togel dan Slot Online Terpercaya\" dengan klaim \"Jackpot Terbesar,Di Jamin MAXWIN\" dan \"deposit pulsa online 24jam TANPA POTONGAN\". Halaman memuat daftar provider slot/casino (Pragmatic Play, PG Soft, JILI, Habanero, dll.), pasar togel (TOTO WUHAN, HK SIANG, SG METRO, SYDNEY, SINGAPORE, QATAR, HONGKONG, MALAYSIA), serta menu Deposit/Withdraw. Opsi pembayaran mencakup bank lokal, e-wallet, pulsa, dan USDT, namun tidak ada nomor rekening atau nama pemilik yang dicantumkan. Catatan kanal menyebut \"GLI tanpa badan hukum maupun nomor izin resmi\"."
+    },
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3673,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 4562
+    },
+    "timestamp": "2026-12-06T08:44:08+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

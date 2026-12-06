@@ -1,13 +1,54 @@
 {
-  "apk_or_store": true,
-  "apk_urls": [
-    "https://apk-bank.s3.ap-southeast-1.amazonaws.com/SLOT88.apk"
+  "category_claim": "judol",
+  "signal_classes": [
+    "http_301_chain_radio_taxi_es_chilliesredhill_samuraijalan_samurai555jp",
+    "shared_api_jp_api2_namesvr_dev_dan_cdn_nexus_cloudfront",
+    "registrar_kembar_dynadot_dan_judul_identik_samurai555",
+    "distribusi_apk_samurai555_dan_slot88_terverifikasi"
+  ],
+  "cluster_domains": [
+    "radio-taxi.es",
+    "www.chilliesredhill.co.uk",
+    "samuraijalan.site",
+    "samurai555jp.top",
+    "samurai555.space",
+    "samurai555top.biz"
+  ],
+  "cluster_domain_details": {
+    "radio-taxi.es": "Seed aktif (NS brianna/miles.ns.cloudflare.com); mengembalikan HTTP 301 permanen langsung menuju https://www.chilliesredhill.co.uk/ (portal slot SAMURAI555)",
+    "www.chilliesredhill.co.uk": "HTTP 200 (Dynadot, created 2026-12-05T10:46Z, NS daisy/joaquin.ns.cloudflare.com); tujuan langsung 301 seed; judul 'SAMURAI555: Link Slot Gacor Slot777 & Slot88 APK Jackpot Maxwin'; memuat AMP /slot/, jp-api2.namesvr.dev, dan SLOT88.apk",
+    "samuraijalan.site": "Domain perantara aktif (NameCheap, NS elisa/garret.ns.cloudflare.com) yang ditautkan langsung pada AMP https://www.chilliesredhill.co.uk/slot/; /daftar mengembalikan HTTP 301 -> https://samurai555jp.top/?register dan /login -> HTTP 301 -> https://samurai555jp.top/",
+    "samurai555jp.top": "HTTP 200 (Dynadot, registrar sama dengan chilliesredhill.co.uk; NS mark/melinda.ns.cloudflare.com); tujuan akhir 301 samuraijalan.site; judul 'SAMURAI555 : Situs Judi Bola Win Sbobet Dan Live Casino'; berbagi jp-api2.namesvr.dev dan menyematkan https://d32j6o160xr4gf.cloudfront.net/samurai555.apk (21.019.780 byte)",
+    "samurai555.space": "HTTP 200 (NameCheap, NS lady/norm.ns.cloudflare.com); ditautkan langsung dari samurai555jp.top; judul dan mesin Nexus identik ('SAMURAI555 : Situs Judi Bola Win Sbobet Dan Live Casino', badge GLI/NEXUS)",
+    "samurai555top.biz": "HTTP 200 (Dynadot, NS hank/lauryn.ns.cloudflare.com); registrar sama dengan chilliesredhill.co.uk & samurai555jp.top serta ditautkan langsung di daftar mirror samurai555jp.top"
+  },
+  "mirror_domains": [
+    "https://radio-taxi.es/",
+    "https://www.chilliesredhill.co.uk/",
+    "https://www.chilliesredhill.co.uk/slot/",
+    "https://samuraijalan.site/daftar",
+    "https://samuraijalan.site/login",
+    "https://samurai555jp.top/",
+    "https://samurai555.space/",
+    "https://samurai555top.biz/"
   ],
   "ads_redirect_hops": [
-    "https://radio-taxi.es/ (301) -> https://www.chilliesredhill.co.uk/ (200)"
+    "https://radio-taxi.es/ -> 301 https://www.chilliesredhill.co.uk/ (HTTP 200 portal slot SAMURAI555, 2 hop)",
+    "https://samuraijalan.site/daftar -> 301 https://samurai555jp.top/?register (HTTP 200, ditautkan langsung dari AMP /slot/, 2 hop)",
+    "https://samuraijalan.site/login -> 301 https://samurai555jp.top/ (HTTP 200 portal utama SAMURAI555, 2 hop)"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://d32j6o160xr4gf.cloudfront.net/samurai555.apk (HTTP 200, 21019780 bytes, application/octet-stream)",
+    "https://apk-bank.s3.ap-southeast-1.amazonaws.com/SLOT88.apk (tertanam langsung pada HTML chilliesredhill.co.uk)"
   ],
   "legal_claims": [
-    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman situs yang diperiksa memajang badge/teks 'GLI', 'MGA', 'NEXUS', dan '© Copyright 2026 SAMURAI555' tanpa mencantumkan identitas badan hukum pengelola maupun nomor izin regulator perjudian yang dapat diverifikasi",
+    "Ketidakkonsistenan identitas & domisili domain (cloaking/domain hijacking): domain radio-taxi.es (.es Spanyol) melakukan redirect HTTP 301 ke www.chilliesredhill.co.uk (domain restoran Inggris baru didaftarkan 2026-12-05T10:46Z di Dynadot) untuk menyajikan situs judi slot berbahasa Indonesia SAMURAI555"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://www.chilliesredhill.co.uk/slot/",
+  "cluster_shot_url": "https://www.chilliesredhill.co.uk/slot/",
+  "ads_shot_url": "https://radio-taxi.es/",
+  "summary": "Domain seed radio-taxi.es melakukan redirect HTTP 301 permanen menuju https://www.chilliesredhill.co.uk/ (Dynadot, dibuat 5 Desember 2026 10:46Z) yang mengoperasikan situs judi slot daring berbahasa Indonesia bermerek SAMURAI555 ('SAMURAI555: Link Slot Gacor Slot777 & Slot88 APK Jackpot Maxwin') dengan laman AMP /slot/. Melalui penelusuran tautan AMP samuraijalan.site (/daftar -> 301 samurai555jp.top/?register; /login -> 301 samurai555jp.top/), berbagi API jp-api2.namesvr.dev, registrar identik Dynadot, serta tautan antar-portal, teridentifikasi klaster aktif minimal 6 domain eTLD+1 (5 domain anggota non-seed di cluster_claim: www.chilliesredhill.co.uk, samuraijalan.site, samurai555jp.top, samurai555.space, samurai555top.biz). Situs juga mendistribusikan biner Android aktif samurai555.apk (HTTP 200, 21.019.780 byte di CloudFront) serta memajang klaim legal inkonsisten (GLI/MGA/NEXUS/Copyright 2026 SAMURAI555 tanpa badan hukum maupun nomor lisensi sah)."
 }

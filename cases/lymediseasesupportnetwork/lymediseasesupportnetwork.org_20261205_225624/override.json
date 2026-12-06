@@ -1,18 +1,64 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "ns_kembar_becky_kaiser_godaddy_adam_simone_algin_yolanda_namesilo",
+    "rel_amphtml_savedhandsfoundation_org_dan_tautan_gaskeun_s1_eventspinjudi388",
+    "tracker_ga4_G-140Q259PC9_livechat_19151518_dan_asialc_site_E2svyPZvu0td",
+    "shortlink_301_302_siven_sh_fbjudi388_dan_telejudi388"
   ],
   "cluster_domains": [
     "lymediseasesupportnetwork.org",
-    "mainjd388.top"
+    "www.savedhandsfoundation.org",
+    "gaskeun.top",
+    "s1.eventspinjudi388.top",
+    "akunfreechip.net",
+    "janganbang.top",
+    "388.digital",
+    "png2l.club",
+    "play2l.com",
+    "asialc.com"
   ],
   "cluster_domain_details": {
-    "lymediseasesupportnetwork.org": "Seed aktif HTTP 200 | google_analytics: G-140Q259PC9 | favicon mmh3: 1915526844",
-    "mainjd388.top": "tracker google_analytics:G-140Q259PC9 == lymediseasesupportnetwork.org | judul_identik == lymediseasesupportnetwork.org"
+    "lymediseasesupportnetwork.org": "Seed aktif HTTP 200 (GoDaddy, NS becky/kaiser.ns.cloudflare.com); judul 'JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan'; GA4 G-140Q259PC9; rel=amphtml ke www.savedhandsfoundation.org/amp/",
+    "www.savedhandsfoundation.org": "HTTP 200 (/amp/); target eksplisit rel=amphtml dari seed; GoDaddy + NS identik becky/kaiser.ns.cloudflare.com bersama seed; berbagi asialc.com/chat/site_E2svyPZvu0td & menautkan gaskeun.top/re/daftar-judi388oce",
+    "gaskeun.top": "HTTP 200 (/re/daftar-judi388oce) ditautkan langsung dari AMP; NameSilo,LLC dengan pasangan Cloudflare NS identik adam/simone.ns.cloudflare.com bersama janganbang.top & akunfreechip.net",
+    "akunfreechip.net": "HTTP 200 (/dadu-keberuntungan/) tertanam langsung di HTML seed; NameSilo,LLC + NS identik adam/simone.ns.cloudflare.com bersama janganbang.top & gaskeun.top",
+    "janganbang.top": "HTTP 200 (/livescore/judi388.php & /pasaran/judi388.php) tertanam di seed; NameSilo,LLC + NS identik adam/simone.ns.cloudflare.com bersama akunfreechip.net & gaskeun.top",
+    "388.digital": "Menghosting aset /aset/lucky-spin-judi388.gif & /aset/tele-judi.gif di HTML seed; NameSilo,LLC + NS identik algin/yolanda.ns.cloudflare.com bersama png2l.club",
+    "png2l.club": "Menghosting /img/Homepage/judi388.jpg & banner di HTML seed; NameSilo,LLC + NS identik algin/yolanda.ns.cloudflare.com bersama 388.digital",
+    "s1.eventspinjudi388.top": "HTTP 200 portal event spin khusus JUDI388 tertaut langsung di seed; registrar NameSilo,LLC (NS amanda/logan.ns.cloudflare.com)",
+    "play2l.com": "Host banner permainan untuk seed (NameSilo,LLC, NS chloe/fred.ns.cloudflare.com)",
+    "asialc.com": "Host widget livechat (/chat/site_E2svyPZvu0td) yang dimuat bersama oleh seed & AMP savedhandsfoundation.org; registrar NameSilo,LLC"
   },
+  "mirror_domains": [
+    "https://lymediseasesupportnetwork.org/",
+    "https://www.savedhandsfoundation.org/amp/",
+    "https://gaskeun.top/re/daftar-judi388oce",
+    "https://s1.eventspinjudi388.top/",
+    "https://akunfreechip.net/dadu-keberuntungan/",
+    "https://janganbang.top/livescore/judi388.php",
+    "https://siven.sh/fbjudi388",
+    "https://siven.sh/telejudi388"
+  ],
+  "ads_redirect_hops": [
+    "http://siven.sh/fbjudi388 -> 301 https://siven.sh/fbjudi388 -> 302 https://www.facebook.com/fbjudi388 (HTTP 200 tautan kampanye tertanam di HTML seed, 3 hop <= 5)",
+    "https://siven.sh/telejudi388 -> 302 https://t.me/judi388 (HTTP 200 kanal Telegram resmi JUDI388 tertanam di HTML seed, 2 hop <= 5)"
+  ],
+  "affiliate_trackers": [
+    "G-140Q259PC9",
+    "LiveChat direct.lc.chat/19151518",
+    "asialc.com/chat/site_E2svyPZvu0td",
+    "https://gaskeun.top/re/daftar-judi388oce",
+    "https://siven.sh/fbjudi388",
+    "https://siven.sh/telejudi388"
+  ],
   "legal_claims": [
-    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman situs yang diperiksa memajang badge batas usia '18+' dan klaim situs resmi JUDI388 tanpa mencantumkan identitas badan hukum pengelola maupun nomor izin penyelenggaraan yang sah",
+    "Ketidakkonsistenan identitas domain (penyalahgunaan domain organisasi kesehatan/amal): domain yayasan kesehatan AS lymediseasesupportnetwork.org (created 2012) & savedhandsfoundation.org dipakai mengoperasikan portal judi slot daring berbahasa Indonesia JUDI388"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://s1.eventspinjudi388.top/",
+  "cluster_shot_url": "https://www.savedhandsfoundation.org/amp/",
+  "ads_shot_url": "https://akunfreechip.net/dadu-keberuntungan/",
+  "summary": "Domain organisasi lymediseasesupportnetwork.org (HTTP 200, GoDaddy, Cloudflare NS becky/kaiser) mengoperasikan portal judi daring JUDI388 ('JUDI388: Situs Raja Judi Dan Link Alternatif Judol Penyedia Slot88 Transaksi Instan') dengan laman AMP lintas-domain https://www.savedhandsfoundation.org/amp/ (GoDaddy & NS kembar persis becky/kaiser). Penelusuran aset, skrip, widget, serta DNS NS mengunci klaster 9 anggota non-seed (10 eTLD+1 unik) yang terhubung lewat 3 pasangan Cloudflare NS kembar identik (becky/kaiser; adam/simone pada gaskeun.top, akunfreechip.net & janganbang.top; algin/yolanda pada 388.digital & png2l.club), GA4 G-140Q259PC9, LiveChat 19151518 & asialc.com, rantai 301/302 siven.sh, serta inkonsistensi penggunaan domain non-profit medis untuk situs judol berbadge 18+ tanpa badan hukum resmi."
 }

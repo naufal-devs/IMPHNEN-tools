@@ -1,17 +1,62 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "ns_kembar_amy_cody_dan_arturo_mary_registrar_namecheap",
+    "rel_canonical_amanbola_me_amphtml_beranibola_dan_302_link2026fifa",
+    "livechat_20008169_dan_chatinst_dpwdstarted_sk_2d3f19a1_identik",
+    "kode_merek_mbl_mbl888_pada_auto247_img2026fifa_devpromombl_axlzoom"
   ],
   "cluster_domains": [
     "77amanbola.xyz",
-    "amanbola.me"
+    "www.amanbola.me",
+    "amanbola.beranibola.com",
+    "auto247.site",
+    "devpromombl.pages.dev",
+    "link2026fifa.com",
+    "mblcuan77.click",
+    "amanbola2.vip",
+    "img2026fifa.com",
+    "axlzoom.com"
   ],
   "cluster_domain_details": {
-    "77amanbola.xyz": "Seed aktif HTTP 200 | favicon mmh3: 69859176",
-    "amanbola.me": "judul_identik == 77amanbola.xyz"
+    "77amanbola.xyz": "Seed aktif HTTP 200 (NameCheap, NS edna/memphis.ns.cloudflare.com); judul 'AMANBOLA | Taruhan Bola Online, Mix Parlay & Live Betting 2026'; LiveChat 20008169; chatinst sk=2d3f19a1; rel=canonical www.amanbola.me & amphtml amanbola.beranibola.com",
+    "www.amanbola.me": "HTTP 200 (target eksplisit rel=canonical dari seed); judul identik, LiveChat 20008169 identik, chatinst sk=2d3f19a1 identik, menautkan amanbola.beranibola.com, auto247.site/label/mbl, img2026fifa.com/images/mbl/",
+    "amanbola.beranibola.com": "HTTP 200 (NameCheap, target eksplisit rel=amphtml seed); NS identik amy/cody.ns.cloudflare.com dengan img2026fifa.com & link2026fifa.com; berbagi LiveChat 20008169, axlzoom.com, auto247.site/label/mbl, link2026fifa.com",
+    "auto247.site": "HTTP 200 (/label/mbl/ tujuan 301 auto247.site/label/mbl); NameCheap + NS identik arturo/mary.ns.cloudflare.com bersama axlzoom.com; menyematkan https://devpromombl.pages.dev",
+    "devpromombl.pages.dev": "HTTP 200 ('PROMO AMANBOLA', Cloudflare Pages) yang tertanam langsung di hub https://auto247.site/label/mbl/",
+    "link2026fifa.com": "Hub redirect resmi dari AMP beranibola (/files/mbl/main/ -> 302 mblcuan77.click; /files/mbl2/main/ -> 302 amanbola2.vip); NameCheap + NS identik amy/cody.ns.cloudflare.com dengan beranibola.com & img2026fifa.com",
+    "mblcuan77.click": "HTTP 200; judul identik 'AMANBOLA | Taruhan Bola Online, Mix Parlay & Live Betting 2026' sebagai tujuan redirect HTTP 302 langsung dari link2026fifa.com/files/mbl/main/",
+    "amanbola2.vip": "HTTP 200 ('AMANBOLA2 | Situs Judi Bola Resmi & Mix Parlay Online Terpercaya') tujuan redirect HTTP 302 langsung dari link2026fifa.com/files/mbl2/main/",
+    "img2026fifa.com": "Host aset khusus /images/mbl/ di HTML seed & amanbola.me; NameCheap + NS identik amy/cody.ns.cloudflare.com bersama beranibola.com & link2026fifa.com",
+    "axlzoom.com": "Host aset khusus mbl888 (/google/mbl888.jpg, /icon/mbl888.png) di HTML AMP amanbola.beranibola.com; NameCheap + NS identik arturo/mary.ns.cloudflare.com bersama auto247.site"
   },
+  "mirror_domains": [
+    "https://77amanbola.xyz/",
+    "https://www.amanbola.me/",
+    "https://amanbola.beranibola.com/",
+    "https://auto247.site/label/mbl/",
+    "https://devpromombl.pages.dev/",
+    "https://link2026fifa.com/files/mbl/main/",
+    "https://mblcuan77.click/",
+    "https://link2026fifa.com/files/mbl2/main/",
+    "https://amanbola2.vip/"
+  ],
+  "ads_redirect_hops": [
+    "https://link2026fifa.com/files/mbl/main/ -> 302 https://mblcuan77.click/ (HTTP 200 portal utama AMANBOLA, 2 hop)",
+    "https://link2026fifa.com/files/mbl2/main/ -> 302 https://amanbola2.vip/ (HTTP 200 portal resmi AMANBOLA2, 2 hop)",
+    "https://auto247.site/label/mbl -> 301 https://auto247.site/label/mbl/ (HTTP 200 penyemat PROMO AMANBOLA devpromombl.pages.dev, 2 hop)"
+  ],
+  "affiliate_trackers": [
+    "LiveChat direct.lc.chat/20008169/1",
+    "chatinst.com/dpwdstarted?sk=2d3f19a1-b5b4-486a-ab51-b7c047dcb570",
+    "kode kampanye mbl/mbl888 (auto247.site/label/mbl, link2026fifa.com/files/mbl/main/, devpromombl.pages.dev)"
+  ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman situs yang diperiksa memajang badge/teks 'BMM', 'MGA', 'license', dan 'Copyright' AMANBOLA tanpa mencantumkan nomor lisensi regulator perjudian yang dapat diverifikasi maupun identitas badan hukum pengelola"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://amanbola.beranibola.com/",
+  "cluster_shot_url": "https://www.amanbola.me/",
+  "ads_shot_url": "https://devpromombl.pages.dev/",
+  "summary": "Situs 77amanbola.xyz (HTTP 200, NameCheap, Cloudflare NS edna/memphis) menjalankan portal taruhan bola dan mix parlay AMANBOLA ('AMANBOLA | Taruhan Bola Online, Mix Parlay & Live Betting 2026') yang terhubung via rel=canonical ke www.amanbola.me dan rel=amphtml ke amanbola.beranibola.com. Melalui penelusuran hub link2026fifa.com (/files/mbl/main/ -> 302 mblcuan77.click; /files/mbl2/main/ -> 302 amanbola2.vip), auto247.site/label/mbl/ (-> devpromombl.pages.dev), img2026fifa.com, axlzoom.com, dua pasangan NS Cloudflare kembar (amy/cody pada beranibola.com, img2026fifa.com, link2026fifa.com; arturo/mary pada auto247.site & axlzoom.com), LiveChat 20008169 serta chatinst sk=2d3f19a1, terbukti klaster 9 anggota non-seed (10 eTLD+1 unik bersama seed). Situs juga memajang badge BMM/MGA tanpa badan hukum maupun nomor izin resmi."
 }

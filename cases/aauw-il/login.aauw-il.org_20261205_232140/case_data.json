@@ -14,17 +14,21 @@
       "2606:4700:3032::6815:56bf",
       "2606:4700:3032::ac43:881b"
     ],
-    "NS": [],
+    "NS": [
+      "alec.ns.cloudflare.com.",
+      "katelyn.ns.cloudflare.com."
+    ],
     "MX": [],
-    "TXT": []
+    "TXT": [
+      "google-site-verification=T-AJay3L3zBp7s9io2Bi7DNWKUcsp7wsR3YwaCG8daA"
+    ]
   },
   "rdap": {
-    "registrar": null,
-    "abuse_email": null,
-    "created": null,
-    "updated": null,
-    "raw_url": "https://rdap.org/domain/login.aauw-il.org",
-    "error": "HTTP 403"
+    "registrar": "Cloudflare, Inc.",
+    "abuse_email": "registry-abuse@cloudflare.com",
+    "created": "2026-07-24T07:19:46.664Z",
+    "updated": "2026-12-06T01:40:34.073Z",
+    "raw_url": "https://rdap.publicinterestregistry.org/rdap/domain/aauw-il.org"
   },
   "tls_sans": [
     "login.aauw-il.org"
@@ -69,11 +73,15 @@
         "google_analytics": [],
         "google_tag_manager": [],
         "google_adsense": [],
-        "meta_pixel": []
+        "meta_pixel": [
+          "1169284460940315",
+          "878490418013085"
+        ]
       },
       "nmid_candidates": [],
       "apk_urls": [
-        "https://apk-depot.s3.ap-northeast-1.amazonaws.com/gr4.apk"
+        "https://apk-depot.s3.ap-northeast-1.amazonaws.com/gr4.apk",
+        "https://dk4jo88env94i.cloudfront.net/grab4d.apk"
       ],
       "keywords_found": [
         "bca",
@@ -93,7 +101,14 @@
         "slot",
         "togel",
         "wd",
-        "withdraw"
+        "withdraw",
+        "grab4d",
+        "4d",
+        "daftar",
+        "login",
+        "apk",
+        "gli",
+        "18+"
       ],
       "favicon_url": "https://login.aauw-il.org/favicon.svg",
       "candidate_links": [
@@ -103,9 +118,112 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\aauw-il\\login.aauw-il.org_20261205_232140\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\aauw-il\\login.aauw-il.org_20261205_232140\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\aauw-il\\login.aauw-il.org_20261205_232140\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\aauw-il\\login.aauw-il.org_20261205_232140\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\aauw-il\\login.aauw-il.org_20261205_232140\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\":\"judol\",\"confidence_reason\":\"Teks secara eksplisit menyebut 'Togel Online Resmi', 'Bandar Togel Terpercaya', hadiah '4D x9800', 13+ pasaran live draw, minimal bet 100 perak, dan withdraw 24 jam — indikator kuat situs judi online (togel).\",\"verbatim_quotes\":[\"GRAB4D: Login & Daftar Togel Online Resmi Hadiah 4D x9800\",\"Selamat datang di GRAB4D — Bandar Toto Togel Online Resmi Hadiah Terbesar 4D x9800 · Minimal Bet 100 Perak · Live Draw Transparan 13+ Pasaran · Withdraw Kilat 24 Jam Nonstop\",\"Hadiah Full Dibayar 4D x9800 · 3D x980 · 2D x98 — berapapun menangnya, dibayar lunas tanpa potongan\",\"Minimal bet di GRAB4D cuma Rp100 alias 100 perak per line, jadi ramah untuk modal kecil\",\"GRAB4D menyediakan 13+ pasaran resmi — termasuk Grab Pools eksklusif, Singapore, Hong Kong, Sydney, Japan, Korea, China, Vietnam, Malaysia, dan Cambodia\"],\"judol_elements\":{\"promo_keywords\":[\"GRAB4D\",\"TOTO TOGEL RESMI\",\"DAFTAR VIP+\",\"KLAIM HADIAH X9800\",\"Mega Gacor Season 4\",\"Festival Piala Dunia\",\"Daily Gacor Wins\",\"lucky spin\",\"Game Gacor Hari Ini\"],\"rtp_mentions\":[\"RTP 97.4% Mahjong Ways 2\",\"RTP 98.6% Mahjong Wins 3\",\"RTP 98.2% Gates of Olympus 1000\",\"RTP 96.7% Starlight Princess 1000\",\"RTP 96.3% Sweet Bonanza x1000\",\"RTP 95.8% Lucky Neko\"],\"togel_markets\":[\"Grab Pools\",\"Sydney\",\"Japan\",\"Korea\",\"China\",\"Vietnam\",\"Malaysia\",\"Cambodia\",\"Singapore\",\"Hong Kong\",\"Taiwan\",\"Macau\",\"Mongolia\"],\"deposit_wd_cues\":[\"Withdraw Kilat 24 Jam Nonstop\",\"Withdraw diproses hitungan menit via bank lokal, e-wallet, dan QRIS 24 jam\",\"Deposit bisa lewat bank lokal (BCA, BNI, BRI, Mandiri), e-wallet populer (DANA, OVO, GoPay), QRIS yang terverifikasi otomatis, sampai togel deposit pulsa\",\"layanan 24 jam via live chat, Telegram, serta WhatsApp\"]},\"payment_instruments\":[{\"method\":\"Bank\",\"detail\":\"BCA, BNI, BRI, Mandiri\",\"account_name\":\"\",\"notes\":\"Disebut sebagai bank lokal untuk deposit\"},{\"method\":\"E-wallet\",\"detail\":\"DANA, OVO, GoPay\",\"account_name\":\"\",\"notes\":\"Disebut sebagai e-wallet populer\"},{\"method\":\"QRIS\",\"detail\":\"QRIS yang terverifikasi otomatis\",\"account_name\":\"\",\"notes\":\"\"},{\"method\":\"Pulsa\",\"detail\":\"togel deposit pulsa\",\"account_name\":\"\",\"notes\":\"Untuk transaksi dari pulsa HP\"}],\"legal_claims\":[\"badge 18+\",\"GLI\",\"Copyright tanpa badan hukum maupun nomor izin\",\"© 2026 GRAB4D — HAK CIPTA DILINDUNGI 18+\"],\"dossier_summary_id\":\"login.aauw-il.org menampilkan situs togel online bermerek GRAB4D dengan klaim 'Login & Daftar Togel Online Resmi Hadiah 4D x9800'. Situs mencantumkan 13+ pasaran (Grab Pools, Singapore, Hong Kong, Sydney, Japan, Korea, China, Vietnam, Malaysia, Cambodia, Taiwan, Macau, Mongolia), minimal bet Rp100, dan withdraw 24 jam. Deposit disebut via bank lokal (BCA, BNI, BRI, Mandiri), e-wallet (DANA, OVO, GoPay), QRIS, dan pulsa. Tidak ditemukan nomor rekening spesifik; klaim legal hanya badge 18+ dan GLI tanpa nomor izin.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks secara eksplisit menyebut 'Togel Online Resmi', 'Bandar Togel Terpercaya', hadiah '4D x9800', 13+ pasaran live draw, minimal bet 100 perak, dan withdraw 24 jam — indikator kuat situs judi online (togel).",
+      "verbatim_quotes": [
+        "GRAB4D: Login & Daftar Togel Online Resmi Hadiah 4D x9800",
+        "Selamat datang di GRAB4D — Bandar Toto Togel Online Resmi Hadiah Terbesar 4D x9800 · Minimal Bet 100 Perak · Live Draw Transparan 13+ Pasaran · Withdraw Kilat 24 Jam Nonstop",
+        "Hadiah Full Dibayar 4D x9800 · 3D x980 · 2D x98 — berapapun menangnya, dibayar lunas tanpa potongan",
+        "Minimal bet di GRAB4D cuma Rp100 alias 100 perak per line, jadi ramah untuk modal kecil",
+        "GRAB4D menyediakan 13+ pasaran resmi — termasuk Grab Pools eksklusif, Singapore, Hong Kong, Sydney, Japan, Korea, China, Vietnam, Malaysia, dan Cambodia"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "GRAB4D",
+          "TOTO TOGEL RESMI",
+          "DAFTAR VIP+",
+          "KLAIM HADIAH X9800",
+          "Mega Gacor Season 4",
+          "Festival Piala Dunia",
+          "Daily Gacor Wins",
+          "lucky spin",
+          "Game Gacor Hari Ini"
+        ],
+        "rtp_mentions": [
+          "RTP 97.4% Mahjong Ways 2",
+          "RTP 98.6% Mahjong Wins 3",
+          "RTP 98.2% Gates of Olympus 1000",
+          "RTP 96.7% Starlight Princess 1000",
+          "RTP 96.3% Sweet Bonanza x1000",
+          "RTP 95.8% Lucky Neko"
+        ],
+        "togel_markets": [
+          "Grab Pools",
+          "Sydney",
+          "Japan",
+          "Korea",
+          "China",
+          "Vietnam",
+          "Malaysia",
+          "Cambodia",
+          "Singapore",
+          "Hong Kong",
+          "Taiwan",
+          "Macau",
+          "Mongolia"
+        ],
+        "deposit_wd_cues": [
+          "Withdraw Kilat 24 Jam Nonstop",
+          "Withdraw diproses hitungan menit via bank lokal, e-wallet, dan QRIS 24 jam",
+          "Deposit bisa lewat bank lokal (BCA, BNI, BRI, Mandiri), e-wallet populer (DANA, OVO, GoPay), QRIS yang terverifikasi otomatis, sampai togel deposit pulsa",
+          "layanan 24 jam via live chat, Telegram, serta WhatsApp"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "BCA, BNI, BRI, Mandiri",
+          "account_name": "",
+          "notes": "Disebut sebagai bank lokal untuk deposit"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "DANA, OVO, GoPay",
+          "account_name": "",
+          "notes": "Disebut sebagai e-wallet populer"
+        },
+        {
+          "method": "QRIS",
+          "detail": "QRIS yang terverifikasi otomatis",
+          "account_name": "",
+          "notes": ""
+        },
+        {
+          "method": "Pulsa",
+          "detail": "togel deposit pulsa",
+          "account_name": "",
+          "notes": "Untuk transaksi dari pulsa HP"
+        }
+      ],
+      "legal_claims": [
+        "badge 18+",
+        "GLI",
+        "Copyright tanpa badan hukum maupun nomor izin",
+        "© 2026 GRAB4D — HAK CIPTA DILINDUNGI 18+"
+      ],
+      "dossier_summary_id": "login.aauw-il.org menampilkan situs togel online bermerek GRAB4D dengan klaim 'Login & Daftar Togel Online Resmi Hadiah 4D x9800'. Situs mencantumkan 13+ pasaran (Grab Pools, Singapore, Hong Kong, Sydney, Japan, Korea, China, Vietnam, Malaysia, Cambodia, Taiwan, Macau, Mongolia), minimal bet Rp100, dan withdraw 24 jam. Deposit disebut via bank lokal (BCA, BNI, BRI, Mandiri), e-wallet (DANA, OVO, GoPay), QRIS, dan pulsa. Tidak ditemukan nomor rekening spesifik; klaim legal hanya badge 18+ dan GLI tanpa nomor izin."
+    },
+    "usage": {
+      "completion_tokens": 944,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3721,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 4665
+    },
+    "timestamp": "2026-12-06T08:40:33+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

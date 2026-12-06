@@ -2,7 +2,7 @@
   "submission_id": "SUB-000038",
   "team": "MEKARA",
   "seed_domain": "login-sbobet.universalstreetgames.com",
-  "category_claim": "tidak_yakin",
+  "category_claim": "judol",
   "found_at": "2026-12-05T23:06:02+07:00",
   "claims": [
     {
@@ -14,6 +14,14 @@
       "evidence_page": 3
     },
     {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 3
+    },
+    {
       "item_code": "LINK_ALT",
       "evidence_page": 5
     },
@@ -22,11 +30,31 @@
       "evidence_page": 5
     },
     {
+      "item_code": "KLASTER_3",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 7
+    },
+    {
       "item_code": "LEGAL_CLAIM",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
       "evidence_page": 7
     }
   ],
   "cluster_claim": [
+    "gelasprofit.com",
+    "gelasprofit.fit",
+    "gelastogelup.com",
+    "lnkshort.net",
     "login-sbobet-universalstreetgaming.pages.dev"
   ],
   "tools_used": [
@@ -36,7 +64,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,14 +25,14 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000044</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>wallet77.net</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:11:16+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs wallet77.net teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:11:16+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Situs WALLET77 pada wallet77.net (HTTP 200 aktif, NameSilo, LLC) mempromosikan portal akses permainan/RTP Slot (&#x27;WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital&#x27;) dengan tombol MASUK/DAFTAR ke https://magdalenas.top/ dan tag amphtml ke https://wallet77net-paitoangka.pages.dev/ (HTTP 200 dengan judul &amp; tautan identik). Penelusuran HTTP membuktikan https://magdalenas.top/ (NameSilo, LLC) mengembalikan redirect 302 langsung menuju https://jitu99.makeup/ (juga terdaftar di NameSilo, LLC).</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
@@ -41,10 +41,14 @@
 <tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
 <tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 8</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 8</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 8</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">8</th><th>Cap klaster: 8/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">19</th><th>Cap klaster: 19/20</th></tr>
     </tfoot>
   </table>
 
@@ -58,7 +62,7 @@
   &quot;submission_id&quot;: &quot;SUB-000044&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;wallet77.net&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:11:16+07:00&quot;,
   &quot;claims&quot;: [
     {
@@ -78,15 +82,33 @@
       &quot;evidence_page&quot;: 3
     },
     {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
       &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
       &quot;evidence_page&quot;: 5
     },
     {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 8
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
+      &quot;evidence_page&quot;: 8
+    },
+    {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;evidence_page&quot;: 8
     }
   ],
   &quot;cluster_claim&quot;: [
+    &quot;jitu99.makeup&quot;,
+    &quot;magdalenas.top&quot;,
     &quot;wallet77net-paitoangka.pages.dev&quot;
   ],
   &quot;tools_used&quot;: [
@@ -96,7 +118,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -110,7 +132,7 @@
     <tr><th>Registrar / Abuse</th><td>NameSilo, LLC | abuse@namesilo.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-2020653135</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wallet77/wallet77.net_20261205_231116/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://wallet77.net/ | Captured: 2026-12-05T23:11:16+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wallet77/wallet77.net_20261205_231116/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://wallet77.net/ | Captured: 2026-12-05T23:11:16+07:00</p></div>
   <pre>{
   &quot;Server&quot;: &quot;nginx&quot;,
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:11:21 GMT&quot;,
@@ -125,19 +147,23 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>rtp, slot</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital Tentang Kami Artikel Pilihan Tips Dan Wawasan Daftar Masuk Menu Beranda Tentang Kami Artikel Pilihan Tips Dan Wawasan Pertanyaan Umum Pusat Bantuan Hubungi Kami Daftar Masuk Beranda Informasi WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital WALLET77 Detail Tentang Akses MASUK DAFTAR Akses Resmi WALLET77 Navigasi jelas Tampilan responsif Akses terpusat BUKA AKSES Informasi WALLET77 Nama Situs WALLET77 Informasi Pelajari konteks pembahasan RTP Slot serta perhatikan keterbatasan informasi </td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>rtp, slot, wallet77, rtp slot, daftar, masuk, jitu99</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital | RTP atau return to player merujuk pada persentase teoretis yang menggambarkan seberapa besar dari total taruhan yang diperkirakan kembali kepada pemain dalam jangka panjang. | RTP bukan jaminan hasil per sesi. | Waspadai informasi yang menjanjikan keuntungan tanpa risiko. | Sikapi sebagai bagian dari penelusuran informasi, tetap kritis, dan bandingkan dengan sumber lain tanpa menerima klaim secara mentah. | Copyright © 2026 — WALLET77</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wallet77/wallet77.net_20261205_231116/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://wallet77net-paitoangka.pages.dev/ | Captured: 2026-12-05T23:11:16+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wallet77/wallet77.net_20261205_231116/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://wallet77net-paitoangka.pages.dev/ | Captured: 2026-12-05T23:11:16+07:00</p></div>
   <p><strong>TLS SAN:</strong> wallet77.net, www.wallet77.net</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://magdalenas.top/</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://wallet77.net/, https://wallet77net-paitoangka.pages.dev/, https://magdalenas.top/, https://jitu99.makeup/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>wallet77.net</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>Seed aktif HTTP 200 | favicon mmh3: -2020653135</td></tr>
-<tr><td>wallet77net-paitoangka.pages.dev</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>judul_identik == wallet77.net</td></tr></tbody>
+    <tbody><tr><td>wallet77.net</td><td>tautan_amphtml_wallet77net_paitoangka_pages_dev_dan_magdalenas_top, rantai_redirect_302_magdalenas_top_menuju_jitu99_makeup, registrar_kembar_namesilo_llc_lintas_domain_klaster</td><td>Seed aktif HTTP 200 (NameSilo, LLC, NS ns1/ns2.mariapilar56.com); judul &#x27;WALLET77 - Menelusuri RTP Slot&#x27;; canonical &amp; amphtml menunjuk wallet77net-paitoangka.pages.dev serta menautkan tombol DAFTAR/MASUK ke magdalenas.top/</td></tr>
+<tr><td>wallet77net-paitoangka.pages.dev</td><td>tautan_amphtml_wallet77net_paitoangka_pages_dev_dan_magdalenas_top, rantai_redirect_302_magdalenas_top_menuju_jitu99_makeup, registrar_kembar_namesilo_llc_lintas_domain_klaster</td><td>Mirror AMP aktif HTTP 200 dengan judul identik serta menautkan aset &amp; magdalenas.top/ yang sama dengan seed</td></tr>
+<tr><td>magdalenas.top</td><td>tautan_amphtml_wallet77net_paitoangka_pages_dev_dan_magdalenas_top, rantai_redirect_302_magdalenas_top_menuju_jitu99_makeup, registrar_kembar_namesilo_llc_lintas_domain_klaster</td><td>Router redirect HTTP 302 (NameSilo, LLC, NS delilah/zac.ns.cloudflare.com) yang tertanam langsung di wallet77.net &amp; AMP, mengarah ke https://jitu99.makeup/</td></tr>
+<tr><td>jitu99.makeup</td><td>tautan_amphtml_wallet77net_paitoangka_pages_dev_dan_magdalenas_top, rantai_redirect_302_magdalenas_top_menuju_jitu99_makeup, registrar_kembar_namesilo_llc_lintas_domain_klaster</td><td>Domain portal tujuan HTTP 302 langsung dari magdalenas.top/ (terdaftar di NameSilo, LLC, NS gfrault2.hostarmada.net)</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
@@ -150,13 +176,14 @@
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/wallet77/wallet77.net_20261205_231116/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://wallet77net-paitoangka.pages.dev/ | Captured: 2026-12-05T23:11:16+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
-    
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://wallet77.net/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>Funnel tautan keluar router: https://magdalenas.top/ -&gt; https://jitu99.makeup/, Audit pelacak: Google Analytics (GA4/UA), Google Tag Manager, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM wallet77.net maupun halaman AMP.</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://wallet77.net/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://magdalenas.top/ (302) -&gt; https://jitu99.makeup/</div></td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td>Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Klaim Legal</th><td>Halaman menampilkan menu &#x27;Tentang Kami | Pusat Bantuan | Hubungi Kami | Daftar | Masuk&#x27; untuk merek WALLET77 / RTP Slot tanpa mencantumkan badan hukum, izin usaha, maupun penyelenggara resmi.</td></tr>
   </table>
 
   <div class="page-break"></div>

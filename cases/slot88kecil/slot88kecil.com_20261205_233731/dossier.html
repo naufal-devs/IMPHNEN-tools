@@ -14,25 +14,25 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
 <body>
-  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000087 | Tim MEKARA</div>
+  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000177 | Tim MEKARA</div>
   <h1>Dossier Temuan: slot88kecil.com</h1>
   <table class="meta">
-    <tr><th style="width:24%">Submission ID</th><td>SUB-000087</td></tr>
+    <tr><th style="width:24%">Submission ID</th><td>SUB-000177</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>slot88kecil.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:37:31+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs slot88kecil.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:37:31+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Domain slot88kecil.com (HTTP 200 aktif, NameCheap, NS destiny/melnicoff.ns.cloudflare.com) menyamar menggunakan salinan antarmuka media Kompas.com untuk mempromosikan situs perjudian bola online MAWARSLOT (&#x27;Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya&#x27;). Halaman menyertakan amphtml menuju slot88kecil.com/win-solution.html dengan tombol DAFTAR/LOGIN ke shortlink https://ayuka.me/mwsutama, yang meredirect HTTP 302 langsung menuju https://thismawar.name/ (NameCheap, NS bhhdns/nsconnect247, terdeteksi diblokir kategori Gambling oleh ISP lokal).</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
@@ -41,10 +41,15 @@
 <tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
 <tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">9</th><th>Cap klaster: 9/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">22</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -55,10 +60,10 @@
   <div class="page-break"></div>
   <h2>1. Blok Terstruktur (claims.json) <span class="marker">[SEC:CLAIMS]</span></h2>
   <pre>{
-  &quot;submission_id&quot;: &quot;SUB-000087&quot;,
+  &quot;submission_id&quot;: &quot;SUB-000177&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;slot88kecil.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:37:31+07:00&quot;,
   &quot;claims&quot;: [
     {
@@ -78,15 +83,38 @@
       &quot;evidence_page&quot;: 3
     },
     {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 7
+    },
+    {
       &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
       &quot;evidence_page&quot;: 7
     },
     {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
       &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
+      &quot;evidence_page&quot;: 7
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;ayuka.me&quot;,
+    &quot;thismawar.name&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
     &quot;headless-chromium&quot;,
@@ -94,7 +122,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -108,7 +136,7 @@
     <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-265756710</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/slot88kecil/slot88kecil.com_20261205_233731/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://slot88kecil.com/ | Captured: 2026-12-05T23:37:31+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/slot88kecil/slot88kecil.com_20261205_233731/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://slot88kecil.com/ | Captured: 2026-12-05T23:37:31+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:37:35 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=UTF-8&quot;,
@@ -135,18 +163,22 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>dana, link alternatif, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya Otomatis Mode Gelap Mode Terang Login Gabung MAWARSLOT Konten yang disimpan Konten yang disukai Atur Minat Berikan Masukanmu SUBSCRIBE MAWARSLOT News Nasional Global Megapolitan Regional Pemilu Hype Konsultasi Hukum Cek Fakta Surat Pembaca Indeks Kilas Daerah Kilas Korporasi Kilas Kementerian Sorot Politik Kilas Badan Negara Kelana Indonesia Kalbe Health Corner Kilas Parlemen Kilas BUMN Nusaraya Sumatera Utara Sumatera Selatan Sumatera Barat Riau Lampung Banten Yogyakarta Jawa Barat Jawa Tengah Jawa Timur Kalimantan</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>dana, link alternatif, withdraw, mawarslot, judi bola, sbobet, slot88</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya | Selamat datang di pusat informasi MAWARSLOT yang kini hadir sebagai portal resmi Situs Judi Bola Piala Dunia paling terpercaya di Indonesia. | MAWARSLOT bekerja sama secara eksklusif dengan provider SBOBET terpercaya untuk menyajikan pasaran bola terlengkap dan sistem permainan yang sangat transparan bagi semua member. | Kami menyajikan berbagai jenis taruhan mulai dari Handicap, Over Under, hingga Mix Parlay dengan odds yang sangat kompetitif bagi seluruh member setia. | Tim layanan pelanggan profesional kami juga bersiaga selama 24 jam nonstop untuk memastikan proses transaksi Anda berjalan lancar tanpa hambatan. | nikmati pengalaman terbaik bermain judi bola SBOBET dengan proses penarikan dana yang sangat cepat dan terpercaya setiap harinya. | Anda bisa mendapatkan akses link login terbaru yang aman dan terverifikasi melalui portal resmi MAWARSLOT. | Mainkan Judi Bola bersama provider SBOBET Terpercaya melalui link alternatif Mawarslot yang aman dan terverifikasi untuk kenyamanan taruhan Anda.</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/slot88kecil/slot88kecil.com_20261205_233731/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://slot88kecil.com/win-solution.html | Captured: 2026-12-05T23:37:31+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/slot88kecil/slot88kecil.com_20261205_233731/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://slot88kecil.com/win-solution.html | Captured: 2026-12-05T23:37:31+07:00</p></div>
   <p><strong>TLS SAN:</strong> *.slot88kecil.com, slot88kecil.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://account.kompas.com/login/a29tcGFz/aHR0cHM6Ly93d3cua29tcGFzLmNvbS9qYXdhLWJhcmF0L3JlYWQvMjAyNS8wOS8wNC8xNzIwMDAzODgva29tcG9sLWNvc21hcy1kaXBlY2F0LXRpZGFrLWhvcm1hdC1wZXJuYWgtdGVyc2VyZXQta2FzdXMtcGVueWlyYW1hbg==, https://slot88kecil.com/#, https://slot88kecil.com/win-solution.html</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://slot88kecil.com/, https://slot88kecil.com/win-solution.html, https://ayuka.me/mwsutama, https://thismawar.name/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>slot88kecil.com</td><td></td><td>GTM: GTM-PT7PC4; Pixel: 423063207362401 | favicon mmh3: -265756710 | TLS SAN: *.slot88kecil.com, slot88kecil.com</td></tr></tbody>
+    <tbody><tr><td>slot88kecil.com</td><td>tautan_amphtml_win_solution_html_menuju_ayuka_me_mwsutama, rantai_redirect_302_ayuka_me_mwsutama_ke_thismawar_name, brand_cloaking_kompas_com_dan_pemblokiran_kategori_gambling_thismawar_name</td><td>Seed aktif HTTP 200 (NameCheap, NS destiny/melnicoff.ns.cloudflare.com); melakukan brand cloaking memakai template Kompas.com sambil memasarkan MAWARSLOT / SBOBET dan menautkan amphtml /win-solution.html -&gt; ayuka.me/mwsutama</td></tr>
+<tr><td>ayuka.me</td><td>tautan_amphtml_win_solution_html_menuju_ayuka_me_mwsutama, rantai_redirect_302_ayuka_me_mwsutama_ke_thismawar_name, brand_cloaking_kompas_com_dan_pemblokiran_kategori_gambling_thismawar_name</td><td>Shortlink router aktif HTTP 302 (/mwsutama, NS cody/monroe.ns.cloudflare.com) yang tertanam langsung di halaman AMP slot88kecil.com/win-solution.html dan mengarah ke https://thismawar.name/</td></tr>
+<tr><td>thismawar.name</td><td>tautan_amphtml_win_solution_html_menuju_ayuka_me_mwsutama, rantai_redirect_302_ayuka_me_mwsutama_ke_thismawar_name, brand_cloaking_kompas_com_dan_pemblokiran_kategori_gambling_thismawar_name</td><td>Domain target registrasi/portal MAWARSLOT (NameCheap, NS bhhdns.com / nsconnect247.com); tujuan redirect HTTP 302 langsung dari ayuka.me/mwsutama dan terdeteksi berstatus blokir kategori Gambling di jejaring ISP lokal</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
@@ -159,13 +191,14 @@
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/slot88kecil/slot88kecil.com_20261205_233731/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://thismawar.name/ | Captured: 2026-12-05T23:37:31+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: GTM-PT7PC4</td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: 423063207362401</td></tr>
-    
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://slot88kecil.com/&quot;, &quot;status&quot;: 200}]</td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>Shortlink tracking MAWARSLOT tertanam di AMP: https://ayuka.me/mwsutama -&gt; https://thismawar.name/, Catatan audit DOM: skrip GTM-PT7PC4 &amp; Meta Pixel 423063207362401 di DOM berasal dari salinan markup Kompas.com yang di-cloning (bukan milik operator judol), tidak ditemukan GA4/AdSense khusus milik MAWARSLOT.</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://slot88kecil.com/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://ayuka.me/mwsutama (302) -&gt; https://thismawar.name/</div></td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td>Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Klaim Legal</th><td>Sebagai platform yang telah terverifikasi, kami berkomitmen menyediakan akses login terbaru bagi seluruh penggemar olahraga sepak bola yang ingin merayakan kemeriahan turnamen besar antar negara tahun 2026.; setiap proses pendaftaran akun baru telah dilengkapi dengan fitur Protection+ yang menjamin akun Anda aman terverifikasi; Dengan dukungan teknologi enkripsi terbaru, Anda bisa melakukan login serta menikmati berbagai fasilitas taruhan olahraga tanpa perlu khawatir mengenai kebocoran data pribadi di jagat maya saat ini.</td></tr>
   </table>
 
   <div class="page-break"></div>

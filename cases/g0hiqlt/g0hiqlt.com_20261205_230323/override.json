@@ -1,16 +1,82 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "konfigurasi_tenantId_5232594_dan_branding_8HHH_net_FLogo_png",
+    "favicon_mmh3_721516314_identik_lintas_domain",
+    "rantai_rotator_302_seri_8hhh_ke_enam_landing_domain_aktif"
   ],
   "cluster_domains": [
     "g0hiqlt.com",
+    "8hhh.com",
+    "8hhh1.com",
+    "8hhh2.com",
+    "8hhh3.com",
+    "8hhh4.com",
     "8hhh5.com",
-    "8hhh6.com"
+    "8hhh6.com",
+    "8hhh7.com",
+    "8hhh9.com",
+    "8hhh88.com",
+    "f18nn50.com",
+    "g2zjuo0.com",
+    "sl4ttwb.com",
+    "ubkv5di.com",
+    "yw2e08b.com"
   ],
   "cluster_domain_details": {
-    "g0hiqlt.com": "Seed aktif HTTP 200 | favicon mmh3: 721516314",
-    "8hhh5.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json",
-    "8hhh6.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
-  }
+    "g0hiqlt.com": "Seed & landing pool aktif HTTP 200 (tujuan 302 langsung 8hhh5.com & 8hhh6.com); tenantId 5232594 (8HHH.net), favicon mmh3 721516314 & ikon app-icon/5232594/FLogo.png",
+    "8hhh.com": "Domain merek seri 8hhh; 302 -> ubkv5di.com; tenantId 5232594 & FLogo.png identik",
+    "8hhh1.com": "Seri 8hhh*; 302 -> sl4ttwb.com; tenantId 5232594 & FLogo.png identik",
+    "8hhh2.com": "Seri 8hhh*; 302 -> g2zjuo0.com; tenantId 5232594 & FLogo.png identik",
+    "8hhh3.com": "Seri 8hhh*; 302 -> f18nn50.com; tenantId 5232594 & FLogo.png identik",
+    "8hhh4.com": "Seri 8hhh*; 302 -> f18nn50.com; tenantId 5232594 & FLogo.png identik",
+    "8hhh5.com": "Seri 8hhh*; 302 -> seed g0hiqlt.com secara langsung; favicon mmh3 721516314 & FLogo.png identik",
+    "8hhh6.com": "Seri 8hhh*; 302 -> seed g0hiqlt.com secara langsung; favicon mmh3 721516314 & FLogo.png identik",
+    "8hhh7.com": "Seri 8hhh*; 302 -> g2zjuo0.com; tenantId 5232594 & FLogo.png identik",
+    "8hhh9.com": "Seri 8hhh*; 302 -> g2zjuo0.com; tenantId 5232594 & FLogo.png identik",
+    "8hhh88.com": "Seri 8hhh*; 302 -> yw2e08b.com; tenantId 5232594 & FLogo.png identik",
+    "f18nn50.com": "Landing pool aktif HTTP 200 dari 8hhh3/4.com; dirender penuh via CDP menunjukkan 8HHH.net",
+    "g2zjuo0.com": "Landing pool aktif HTTP 200 dari 8hhh2/7/9.com; dirender penuh via CDP menunjukkan 8HHH.net",
+    "sl4ttwb.com": "Landing pool aktif HTTP 200 dari 8hhh1.com; dirender penuh via CDP menunjukkan 8HHH.net",
+    "ubkv5di.com": "Landing pool aktif HTTP 200 dari 8hhh.com; tenantId 5232594",
+    "yw2e08b.com": "Landing pool aktif HTTP 200 dari 8hhh88.com; tenantId 5232594"
+  },
+  "mirror_domains": [
+    "https://g0hiqlt.com/",
+    "https://8hhh.com/",
+    "https://8hhh1.com/",
+    "https://8hhh2.com/",
+    "https://8hhh3.com/",
+    "https://8hhh4.com/",
+    "https://8hhh5.com/",
+    "https://8hhh6.com/",
+    "https://8hhh7.com/",
+    "https://8hhh9.com/",
+    "https://8hhh88.com/",
+    "https://f18nn50.com/",
+    "https://g2zjuo0.com/",
+    "https://sl4ttwb.com/",
+    "https://ubkv5di.com/",
+    "https://yw2e08b.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://8hhh5.com/ & https://8hhh6.com/ (302) -> https://g0hiqlt.com/ (200)",
+    "https://8hhh3.com/ & https://8hhh4.com/ (302) -> https://f18nn50.com/ (200)",
+    "https://8hhh2.com/, 8hhh7.com/, 8hhh9.com/ (302) -> https://g2zjuo0.com/ (200)",
+    "https://8hhh1.com/ (302) -> https://sl4ttwb.com/ (200)"
+  ],
+  "affiliate_trackers": [
+    "Audit pelacak: Google Analytics (GA4/UA), Google Tag Manager, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM SPA.",
+    "Identitas konfigurasi eksklusif window.__APP_CONFIG__: tenantId 5232594 (siteName 8HHH.net, appIcon FLogo.png)"
+  ],
+  "apk_or_store": false,
+  "legal_claims": [
+    "Footer mengklaim: '8HHH.net dioperasikan oleh 8HHH N.V., perusahaan terdaftar dengan nomor registrasi 18662 yang beralamat di Zuikertuintjeweg Z/N, Zuikertuin Tower, Curaçao', Master License Gaming Services Provider N.V. Nomor Lisensi: GLH-OCCHKTW0666862023, badge 18+, dan '©2026 8HHH.net Seluruh hak cipta.'",
+    "Kontradiksi internal: klausul menyebut layanan 'ditujukan sebagai hiburan' dan 'permainan sosial', sementara halaman aktif memasarkan 'platform slot & casino online terpercaya', 'Bonus VIP hingga 226.000K', 'Hujan Bonus hingga 77.777K', serta menu Deposit/Penarikan uang asli."
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://f18nn50.com/",
+  "cluster_shot_url": "https://g2zjuo0.com/",
+  "ads_shot_url": "https://sl4ttwb.com/",
+  "summary": "Situs judi slot & kasino online 8HHH.net pada seed g0hiqlt.com (HTTP 200 aktif) merupakan tujuan redirect 302 langsung dari 8hhh5.com dan 8hhh6.com, menampilkan promosi 'Bonus VIP hingga 226.000K', 'Hujan Bonus hingga 77.777K', 19+ provider slot/kasino (PG, PP, Jili, FastSpin, Spribe, Evolution, Play'n GO, dll.), dan menu Deposit/Penarikan. Analisis window.__APP_CONFIG__ serta penelusuran redirect 302 membuktikan klaster eksklusif 16 domain tenantId 5232594: seri 8hhh.com, 8hhh1..7/9/88.com serta 6 landing pool aktif (g0hiqlt.com, f18nn50.com, g2zjuo0.com, sl4ttwb.com, ubkv5di.com, yw2e08b.com) dengan favicon mmh3 721516314 dan ikon FLogo.png identik. Klaim lisensi Curaçao (8HHH N.V. reg. 18662, GLH-OCCHKTW0666862023) bertentangan dengan klaim 'hiburan / permainan sosial'."
 }

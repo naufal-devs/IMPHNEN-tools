@@ -1,17 +1,63 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "tautan_amphtml_wisslot_pages_dev_kotekote_xyz_dan_capcipcup_space",
+    "rantai_redirect_301_burungtapir_xyz_gwin_ke_gendutwin_global",
+    "ns_kembar_uma_will_dan_deborah_troy_registrar_namecheap",
+    "tiga_meta_pixel_gendutwin_dan_tiktok_pixel"
   ],
   "cluster_domains": [
     "wisslot.com",
-    "wisslot.pages.dev"
+    "wisslot.pages.dev",
+    "kotekote.xyz",
+    "capcipcup.space",
+    "burungtapir.xyz",
+    "gendutwin.global",
+    "gendutwin.space",
+    "gendutwinsatu.online",
+    "gendutsatu.pages.dev",
+    "payamekarfarmayan.com"
   ],
   "cluster_domain_details": {
-    "wisslot.com": "Seed aktif HTTP 200 | google_tag_manager: GTM-KFBPZ6R | favicon mmh3: -787180814",
-    "wisslot.pages.dev": "Tautan domain tersemat langsung di beranda wisslot.com"
+    "wisslot.com": "Seed aktif HTTP 200 (NameCheap, NS uma/will.ns.cloudflare.com); menyamar template ubuy.com (296KB HTML) untuk SEO GENDUTWIN Slot Maxwin; amphtml -> wisslot.pages.dev; aset gendutemas.kotekote.xyz & img.capcipcup.space",
+    "wisslot.pages.dev": "Mirror AMP aktif HTTP 200 (9.092 byte) dgn judul identik; memakai aset sama dari gendutemas.kotekote.xyz & capcipcup.space serta menautkan https://burungtapir.xyz/gwin",
+    "kotekote.xyz": "Host aset eksklusif GENDUTWIN (gendutemas.kotekote.xyz/img/gwinlogo.png, gwinfav.png); NameCheap & berbagi NS kembar persis uma/will.ns.cloudflare.com dgn seed wisslot.com & payamekarfarmayan.com",
+    "capcipcup.space": "Host aset banner (img.capcipcup.space/i/09b2e591382f.png, NameCheap, NS aaron/jacqueline) tertanam bersama di seed wisslot.com & AMP wisslot.pages.dev",
+    "burungtapir.xyz": "Shortlink router (/gwin, NameCheap) tertaut di AMP wisslot.pages.dev dan me-redirect HTTP 301 langsung ke https://gendutwin.global/register",
+    "gendutwin.global": "Portal utama GENDUTWIN HTTP 200 (NameCheap, NS deborah/troy); tujuan 301 burungtapir.xyz/gwin; memuat 3 Meta Pixel + TikTok Pixel serta menautkan gendutwin.space, gendutwinsatu.online, gendutsatu.pages.dev, payamekarfarmayan.com",
+    "gendutwin.space": "Portal mirror HTTP 200 (80.933 byte, NameCheap, berbagi NS kembar persis deborah/troy dgn gendutwin.global); tertaut langsung dari gendutwin.global",
+    "gendutwinsatu.online": "Portal mirror HTTP 200 identik (80.933 byte, NameCheap, berbagi NS kembar deborah/troy dgn gendutwin.global/.space); tertaut di gendutwin.global",
+    "gendutsatu.pages.dev": "Mirror AMP aktif HTTP 200 (26.497 byte, 'GENDUTWIN Slot QRIS Tanpa Potongan'); tertaut langsung di portal gendutwin.global",
+    "payamekarfarmayan.com": "Halaman promo 'GENDUTWIN Pola Zeus Hari Ini Anti Rungkad' HTTP 200 (99.896 byte, NameCheap, berbagi NS kembar persis uma/will dgn wisslot.com & kotekote.xyz); tertaut langsung di gendutwin.global"
   },
+  "mirror_domains": [
+    "https://wisslot.com/",
+    "https://wisslot.pages.dev/",
+    "https://kotekote.xyz/",
+    "https://capcipcup.space/",
+    "https://burungtapir.xyz/",
+    "https://gendutwin.global/",
+    "https://gendutwin.space/",
+    "https://gendutwinsatu.online/",
+    "https://gendutsatu.pages.dev/",
+    "https://payamekarfarmayan.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://burungtapir.xyz/gwin (301) -> https://gendutwin.global/register (200)"
+  ],
+  "affiliate_trackers": [
+    "Meta Pixel 1156560390177968, 4310344042443503, 847418555127999 (tertanam di portal tujuan gendutwin.global)",
+    "TikTok Pixel analytics.tiktok.com (tertanam di gendutwin.global)",
+    "Shortlink tracking https://burungtapir.xyz/gwin -> gendutwin.global/register",
+    "Catatan DOM: skrip GTM-KFBPZ6R pd HTML wisslot.com berasal dari salinan template ubuy.com yang di-cloning (GA4/AdSense tidak ditemukan)."
+  ],
+  "apk_or_store": false,
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman seed wisslot.com menyalin markup toko ubuy.com (d3ulwu8fab47va.cloudfront.net) untuk promosi 'GENDUTWIN Slot New Member 100', sedangkan portal GENDUTWIN tidak mencantumkan badan hukum maupun izin resmi."
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://payamekarfarmayan.com/",
+  "cluster_shot_url": "https://wisslot.pages.dev/",
+  "ads_shot_url": "https://gendutwin.global/",
+  "summary": "Domain wisslot.com (NameCheap, NS uma/will.ns.cloudflare.com) menggunakan brand cloaking halaman Ubuy.com untuk SEO judi slot 'GENDUTWIN Slot New Member 100 Gates of Olympus 1000 Maxwin' serta menunjuk amphtml ke wisslot.pages.dev. Penelusuran DOM dan redirect 301 memetakan klaster 10 domain GENDUTWIN: wisslot.com, wisslot.pages.dev, kotekote.xyz (berbagi NS uma/will), capcipcup.space, burungtapir.xyz/gwin (301 ke gendutwin.global/register), gendutwin.global (3 Meta Pixel + TikTok Pixel), gendutwin.space & gendutwinsatu.online (NS kembar deborah/troy), gendutsatu.pages.dev, serta payamekarfarmayan.com (NS kembar uma/will)."
 }

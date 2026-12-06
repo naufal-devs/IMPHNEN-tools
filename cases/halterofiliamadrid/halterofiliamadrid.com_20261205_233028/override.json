@@ -1,5 +1,34 @@
 {
-  "ads_redirect_hops": [
-    "https://halterofiliamadrid.com/ (301) -> https://www.halterofiliamadrid.com/ (200)"
-  ]
+  "category_claim": "judol",
+  "signal_classes": [
+    "brand_cloaking_tampilan_toko_samsung_untuk_promosi_tulip189",
+    "amphtml_estetiktulip_halterofiliamadrid_com_dan_hey_link_tulip189_resmi",
+    "pelacak_google_tag_manager_gtm_mf22mzfn"
+  ],
+  "cluster_domains": [
+    "halterofiliamadrid.com"
+  ],
+  "cluster_domain_details": {
+    "halterofiliamadrid.com": "Seed aktif HTTP 200 (NameCheap, NS Cloudflare ada/bruce.ns.cloudflare.com); canonical www.halterofiliamadrid.com & AMP estetiktulip.halterofiliamadrid.com; meng-cloning tampilan Samsung Indonesia untuk memasarkan slot TULIP189, SLOT QRIS, SLOT DANA & menyertakan GTM-MF22MZFN"
+  },
+  "mirror_domains": [
+    "https://www.halterofiliamadrid.com/",
+    "https://estetiktulip.halterofiliamadrid.com/",
+    "https://hey.link/tulip189.resmi"
+  ],
+  "affiliate_trackers": [
+    "Google Tag Manager GTM-MF22MZFN (tertanam pada www.halterofiliamadrid.com)",
+    "Funnel tautan keluar AMP: https://hey.link/tulip189.resmi",
+    "Audit pelacak: GA4, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM halaman."
+  ],
+  "apk_or_store": false,
+  "legal_claims": [
+    "Halaman meniru antarmuka toko resmi Samsung Indonesia (tautan shop.samsung.com/id/cart, CSS /tulip/css/samsung/style*.css, menu /id/info/privacy/) sekaligus mempromosikan merek judol 'TULIP189' ('Slot Dana Gacor Deposit Qris Thailand').",
+    "Tidak mencantumkan badan hukum berizin, nomor izin PSE, ataupun otoritas resmi."
+  ],
+  "legal_inconsistent": true,
+  "cluster_shot_url": "https://estetiktulip.halterofiliamadrid.com/",
+  "ads_shot_url": "https://estetiktulip.halterofiliamadrid.com/",
+  "summary": "Domain halterofiliamadrid.com (www.halterofiliamadrid.com, HTTP 200 aktif, NameCheap, NS ada/bruce.ns.cloudflare.com) melakukan brand cloaking menggunakan tiruan halaman toko Samsung Indonesia (/tulip/css/samsung/style*.css & tautan shop.samsung.com/id/cart) untuk mempromosikan situs judi slot daring TULIP189 ('Link Situs Akun Slot Dana Gacor Deposit Qris Thailand Hari Ini Gampang Maxwin'). Halaman mengarahkan amphtml ke estetiktulip.halterofiliamadrid.com (HTTP 200) yang menautkan funnel https://hey.link/tulip189.resmi serta menanamkan GTM-MF22MZFN. Karena seluruh subdomain berbagi eTLD+1 halterofiliamadrid.com tanpa domain klaster lain yang terkonfirmasi aktif, submission ini ditempatkan secara independen (02_independen) tanpa mengklaim klaster lintas-domain.",
+  "judol_shot_url": "https://estetiktulip.halterofiliamadrid.com/"
 }

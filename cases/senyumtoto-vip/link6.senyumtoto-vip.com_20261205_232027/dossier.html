@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,25 +25,33 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000054</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>link6.senyumtoto-vip.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:20:27+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs link6.senyumtoto-vip.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:20:27+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Situs link6.senyumtoto-vip.com (HTTP 200, NameCheap, Cloudflare NS alberto/nelly) menjalankan portal judi live casino, IDNLIVE, slot, dan togel daring bermerek SENYUMTOTO (&#x27;SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru&#x27;). Penelusuran rel=canonical (senyumtoto.com), rel=amphtml (amp.senyumtotonih.com), rantai redirect 4-hop (senyumtotod2.com -&gt; senyumtotokl4.com -&gt; senyumtotov5.com -&gt; senyumtoto.com), shortlink altgo.link/rtpsenyumtoto (-&gt; rtp4.prediksi-senyumtoto.xyz), shortlink AMP senyumkali.link (-&gt; link4.senyumtoto-masuk.com &amp; senyumtotod10.com), serta 2 pasangan Cloudflare NS kembar (alberto/nelly pada senyumtoto-vip.com &amp; senyumtotod2.com; kate/mark pada senyumtotonih.com &amp; prediksi-senyumtoto.xyz) membuktikan klaster aktif 10 domain anggota di cluster_claim (total 11 eTLD+1 unik bersama seed). Domain juga memajang skrip Stape GTM (hskhlmno.apd.stape.io), mendistribusikan file senyumtoto.apk (HTTP 200, 5.053.144 byte), serta menampilkan badge 18+ tanpa badan hukum resmi.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
-    <tbody><tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
-<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
-<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>KLASTER_10</code></td><td>&gt;=10 domain terverifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 6</td></tr>
+<tr><td><code>ADS_REDIRECT</code></td><td>Rantai redirect iklan ke mirror terdokumentasi (&lt;=5 hop)</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>ADS_STORE</code></td><td>APK atau Play Store listing teridentifikasi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 9</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 9</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">9</th><th>Cap klaster: 9/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">28</th><th>Cap klaster: 20/20</th></tr>
     </tfoot>
   </table>
 
@@ -57,31 +65,74 @@
   &quot;submission_id&quot;: &quot;SUB-000054&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;link6.senyumtoto-vip.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:20:27+07:00&quot;,
   &quot;claims&quot;: [
     {
+      &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
+      &quot;evidence_page&quot;: 4
+    },
+    {
       &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
-      &quot;evidence_page&quot;: 3
+      &quot;evidence_page&quot;: 4
     },
     {
       &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
       &quot;evidence_page&quot;: 4
     },
     {
       &quot;item_code&quot;: &quot;LINK_ALT&quot;,
-      &quot;evidence_page&quot;: 5
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_10&quot;,
+      &quot;evidence_page&quot;: 6
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_REDIRECT&quot;,
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
+      &quot;evidence_page&quot;: 9
     },
     {
       &quot;item_code&quot;: &quot;ADS_STORE&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;evidence_page&quot;: 9
     },
     {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;evidence_page&quot;: 9
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
+      &quot;evidence_page&quot;: 9
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;amp.senyumtotonih.com&quot;,
+    &quot;carisituskami.com&quot;,
+    &quot;link4.senyumtoto-masuk.com&quot;,
+    &quot;rtp4.prediksi-senyumtoto.xyz&quot;,
+    &quot;senyumkali.link&quot;,
+    &quot;senyumtoto.com&quot;,
+    &quot;senyumtotod10.com&quot;,
+    &quot;senyumtotod2.com&quot;,
+    &quot;senyumtotokl4.com&quot;,
+    &quot;senyumtotov5.com&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
     &quot;none&quot;,
@@ -89,7 +140,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -99,11 +150,11 @@
   <table>
     <tr><th style="width:25%">URL Final & Status</th><td><code>https://link6.senyumtoto-vip.com/</code> (HTTP 200)</td></tr>
     <tr><th>SHA-256 Body</th><td><code>c6682567f5f47c611967a244926adaf06364f68d21c637c859964692d3618c89</code></td></tr>
-    <tr><th>DNS A / NS</th><td>A: 207.89.22.10, 207.89.22.11<br/>NS: </td></tr>
-    <tr><th>Registrar / Abuse</th><td> | </td></tr>
+    <tr><th>DNS A / NS</th><td>A: 104.21.5.37, 172.67.132.237<br/>NS: alberto.ns.cloudflare.com., nelly.ns.cloudflare.com.</td></tr>
+    <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-1145928233</code></td></tr>
   </table>
-  
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/senyumtoto-vip/link6.senyumtoto-vip.com_20261205_232027/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://link6.senyumtoto-vip.com/ | Captured: 2026-12-05T23:20:27+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:20:31 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=UTF-8&quot;,
@@ -131,37 +182,51 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>dana, deposit, gacor, qris, rtp, slot, togel</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru Chat dengan kami LOGIN Info Terkini: Selamat Datang Di SENYUMTOTO Situs Slot Paling Gacor, Togel Online &amp; IDN Live Casino Terpercaya Cara Bermain History Nomor Buku Mimpi Referral Hubungi Kami Lupa Password Promosi Daftar Hasil Terakhir Berita Terakhir JADWAL PASARAN 08-11-2024 14:18:06 RTP SLOT SENYUMTOTO 24-03-2024 12:44:27 PROMO SENYUMTOTO 22-03-2024 02:34:48 Jadwal Bank Bank Online ( ) / Bank Gangguan ( ) / Bank Offline ( ) SENYUMTOTO | Situs Toto Togel Online Resmi &amp; Bandar Slot Online Terbaik No.1 Di Indonesia Selamat data</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>dana, deposit, gacor, qris, rtp, slot, togel, senyumtoto, livecasino, idnlive, apk, 18+</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru | Selamat Datang Di SENYUMTOTO Situs Slot Paling Gacor, Togel Online &amp; IDN Live Casino Terpercaya | SENYUMTOTO | Situs Toto Togel Online Resmi &amp; Bandar Slot Online Terbaik No.1 Di Indonesia | Mulai dari slot online, toto togel, live casino, hingga sportsbook, semua tersedia dalam satu tempat | Permainan ini dikenal dengan berbagai jenis taruhan seperti 2D, 3D, dan 4D | RTP SLOT SENYUMTOTO 24-03-2024 12:44:27 | JADWAL PASARAN 08-11-2024 14:18:06 | Download Aplikasi Download dan Klaim Freechip | © Copyright 2014 - 2026 SENYUMTOTO . All Rights Reserved.</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/senyumtoto-vip/link6.senyumtoto-vip.com_20261205_232027/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://rtp4.prediksi-senyumtoto.xyz/ | Captured: 2026-12-05T23:20:27+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/senyumtoto-vip/link6.senyumtoto-vip.com_20261205_232027/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://amp.senyumtotonih.com/ | Captured: 2026-12-05T23:20:27+07:00</p></div>
   <p><strong>TLS SAN:</strong> link6.senyumtoto-vip.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://altgo.link/rtpsenyumtoto, https://link6.senyumtoto-vip.com/news/10257, https://link6.senyumtoto-vip.com/register, https://senyumkali.link/rtp-senyumtoto</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://link6.senyumtoto-vip.com/, https://senyumtoto.com/, https://amp.senyumtotonih.com/, https://altgo.link/rtpsenyumtoto, https://rtp4.prediksi-senyumtoto.xyz/, https://senyumtotod2.com/, https://senyumkali.link/senyumtoto-login, https://link4.senyumtoto-masuk.com/, https://senyumkali.link/senyumtoto-daftar, https://carisituskami.com/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>link6.senyumtoto-vip.com</td><td></td><td>favicon mmh3: -1145928233 | TLS SAN: link6.senyumtoto-vip.com</td></tr></tbody>
+    <tbody><tr><td>link6.senyumtoto-vip.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>Seed aktif HTTP 200 (NameCheap, NS alberto/nelly.ns.cloudflare.com); judul &#x27;SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru&#x27;; rel=canonical ke senyumtoto.com &amp; amphtml ke amp.senyumtotonih.com</td></tr>
+<tr><td>senyumtoto.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>HTTP 200 (NameCheap, NS fish/malcolm.ns.cloudflare.com); target eksplisit rel=canonical dari seed dan tujuan akhir rantai 301 senyumtotod2 -&gt; senyumtotokl4 -&gt; senyumtotov5 -&gt; senyumtoto.com</td></tr>
+<tr><td>amp.senyumtotonih.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>HTTP 200 (NameCheap, NS kate/mark.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; berbagi imageurl.store/uploads/iu.a/senyumtoto &amp; menautkan senyumkali.link + senyumtotod2.com</td></tr>
+<tr><td>rtp4.prediksi-senyumtoto.xyz</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>HTTP 200; tujuan HTTP 301 altgo.link/rtpsenyumtoto dari beranda seed; memakai pasangan Cloudflare NS identik kate/mark.ns.cloudflare.com bersama senyumtotonih.com</td></tr>
+<tr><td>senyumtotod2.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>HTTP 301 -&gt; senyumtotokl4.com -&gt; senyumtotov5.com -&gt; senyumtoto.com; memakai pasangan Cloudflare NS identik alberto/nelly.ns.cloudflare.com bersama domain seed senyumtoto-vip.com</td></tr>
+<tr><td>senyumtotokl4.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>Domain perantara aktif dalam rantai redirect HTTP 301 senyumtotod2.com -&gt; senyumtotokl4.com -&gt; senyumtotov5.com -&gt; senyumtoto.com</td></tr>
+<tr><td>senyumtotov5.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>Domain perantara aktif hop ke-3 dalam rantai redirect HTTP 301 senyumtotod2.com -&gt; senyumtotokl4.com -&gt; senyumtotov5.com -&gt; senyumtoto.com</td></tr>
+<tr><td>senyumkali.link</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>Hub shortlink khusus AMP (/senyumtoto-login -&gt; 302 link4.senyumtoto-masuk.com; /senyumtoto-daftar -&gt; 302 senyumtotod10.com/register) tertanam langsung pada amp.senyumtotonih.com</td></tr>
+<tr><td>link4.senyumtoto-masuk.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>HTTP 200; mirror login aktif tujuan redirect HTTP 302 dari https://senyumkali.link/senyumtoto-login</td></tr>
+<tr><td>senyumtotod10.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>Domain registrasi tujuan redirect HTTP 302 langsung dari https://senyumkali.link/senyumtoto-daftar (/register)</td></tr>
+<tr><td>carisituskami.com</td><td>rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2, ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap, shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io, shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk</td><td>HTTP 200 (NameCheap); ditautkan langsung pada beranda seed link6.senyumtoto-vip.com &amp; canonical senyumtoto.com</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>QRIS</td><td>Deposit QRIS disebut pada judul halaman</td><td></td><td>Tidak ada nomor rekening atau nama pemilik yang tercantum di teks</td></tr>
+<tr><td>Bank</td><td>Bagian &#x27;Jadwal Bank&#x27; dengan kategori Bank Online / Bank Gangguan / Bank Offline</td><td></td><td>Nama bank tidak terisi dalam teks (kurung kosong)</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/senyumtoto-vip/link6.senyumtoto-vip.com_20261205_232027/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://senyumkali.link/senyumtoto-login | Captured: 2026-12-05T23:20:27+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
-    
-    <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://link6.senyumtoto-vip.com/&quot;, &quot;status&quot;: 200}]</td></tr>
-    <tr><th>APK / App Store</th><td>https://generator2.idns889.net/senyumtoto.apk</td></tr>
-    <tr><th>Klaim Legal</th><td>Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Pelacak Afiliasi / Postback</th><td>https://hskhlmno.apd.stape.io/db8g9hskhlmno.js?, https://altgo.link/rtpsenyumtoto, https://senyumkali.link/senyumtoto-login, https://senyumkali.link/senyumtoto-daftar, https://form.6mbr.com/?webname=link6.senyumtoto-vip.com&amp;lang=id</td></tr>
+    <tr><th>Redirect Hops</th><td><div><strong>Home:</strong> [{&quot;url&quot;: &quot;https://link6.senyumtoto-vip.com/&quot;, &quot;status&quot;: 200}]</div><div style='margin-top:4px;'><strong>Rantai Redirect Terverifikasi:</strong><br/>https://senyumtotod2.com/ -&gt; 301 https://senyumtotokl4.com/ -&gt; 301 https://senyumtotov5.com/ -&gt; 301 https://senyumtoto.com (HTTP 200, 4 hop &lt;= 5)<br/>https://altgo.link/rtpsenyumtoto -&gt; 301 https://rtp4.prediksi-senyumtoto.xyz/ (HTTP 200 RTP live SENYUMTOTO, 2 hop)<br/>https://senyumkali.link/senyumtoto-login -&gt; 302 https://link4.senyumtoto-masuk.com/ (HTTP 200 portal login SENYUMTOTO, 2 hop)<br/>https://senyumkali.link/senyumtoto-daftar -&gt; 302 https://senyumtotod10.com/register (ditautkan langsung di AMP senyumtotonih.com, 2 hop)</div></td></tr>
+    <tr><th>APK / App Store</th><td>https://generator2.idns889.net/senyumtoto.apk (HTTP 200 terverifikasi, ukuran 5.053.144 byte, tertaut langsung pada HTML seed)</td></tr>
+    <tr><th>Klaim Legal</th><td>Situs Toto Togel Online Resmi &amp; Bandar Slot Online Terbaik No.1 Di Indonesia; badge 18+, Copyright tanpa badan hukum maupun nomor izin resmi</td></tr>
   </table>
 
   <div class="page-break"></div>

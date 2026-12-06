@@ -1,41 +1,56 @@
 {
-  "submission_id": "SUB-000088",
+  "submission_id": "SUB-000178",
   "team": "MEKARA",
   "seed_domain": "topbola16.site",
-  "category_claim": "tidak_yakin",
-  "found_at": "2026-12-05T23:38:04+07:00",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T04:45:31+07:00",
   "claims": [
     {
       "item_code": "EVID_BASIC",
-      "evidence_page": 3
-    },
-    {
-      "item_code": "EVID_ACTIVE",
-      "evidence_page": 3
-    },
-    {
-      "item_code": "EVID_KEYWORD",
       "evidence_page": 5
     },
     {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 7
+    },
+    {
       "item_code": "EVID_FINGERPRINT",
-      "evidence_page": 3
+      "evidence_page": 5
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 8
     },
     {
       "item_code": "KLASTER_SIG2",
-      "evidence_page": 6
+      "evidence_page": 8
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 8
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 11
     },
     {
       "item_code": "ADS_AUDIT",
-      "evidence_page": 8
+      "evidence_page": 11
     },
     {
       "item_code": "LEGAL_CLAIM",
-      "evidence_page": 8
+      "evidence_page": 11
     }
   ],
   "cluster_claim": [
-    "login.topbola17.com"
+    "amptopbola.pages.dev",
+    "topbola18.com",
+    "topbolaku.com",
+    "topbolapromo.com"
   ],
   "tools_used": [
     "dnspython",
@@ -44,7 +59,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

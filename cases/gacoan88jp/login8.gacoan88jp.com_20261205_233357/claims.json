@@ -1,8 +1,8 @@
 {
-  "submission_id": "SUB-000080",
+  "submission_id": "SUB-000170",
   "team": "MEKARA",
   "seed_domain": "login8.gacoan88jp.com",
-  "category_claim": "tidak_yakin",
+  "category_claim": "judol",
   "found_at": "2026-12-05T23:33:57+07:00",
   "claims": [
     {
@@ -18,15 +18,41 @@
       "evidence_page": 4
     },
     {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 3
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 5
+    },
+    {
       "item_code": "ADS_AUDIT",
       "evidence_page": 7
     },
     {
       "item_code": "LEGAL_CLAIM",
       "evidence_page": 7
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 7
     }
   ],
-  "cluster_claim": [],
+  "cluster_claim": [
+    "24jamaktif.com",
+    "gacoan88.com",
+    "gacoan88mantap.com",
+    "gacoan88mobileee.com",
+    "gacoan88rtpmantap.pages.dev"
+  ],
   "tools_used": [
     "dnspython",
     "headless-chromium",
@@ -34,7 +60,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

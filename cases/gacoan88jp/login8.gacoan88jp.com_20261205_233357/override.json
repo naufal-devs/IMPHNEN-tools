@@ -1,5 +1,56 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "tautan_kanonik_gacoan88_com_amp_gacoan88mobileee_com_dan_redirect_302",
+    "ns_kembar_darl_rosa_cloudflare_dan_registrar_namecheap",
+    "lima_meta_pixel_identik_tiktok_pixel_dan_tawk_to_65a1465f8d261e1b5f526d19",
+    "portal_rtp_gacoan88rtpmantap_pages_dev_dan_shortlink_gacoan88mantap_24jamaktif"
+  ],
+  "cluster_domains": [
+    "login8.gacoan88jp.com",
+    "gacoan88.com",
+    "gacoan88mobileee.com",
+    "gacoan88mantap.com",
+    "login2.gacoan88jp.com",
+    "24jamaktif.com",
+    "gacoan88rtpmantap.pages.dev"
+  ],
+  "cluster_domain_details": {
+    "login8.gacoan88jp.com": "Seed aktif HTTP 200 (NameCheap, NS darl/rosa.ns.cloudflare.com); canonical ke gacoan88.com, amphtml ke gacoan88mobileee.com, memuat 5 Meta Pixel identik + gacoan88mantap.com/RtpGacoan88",
+    "gacoan88.com": "HTTP 200 (NameCheap, NS kim/todd.ns.cloudflare.com); target canonical seed, memuat 5 Meta Pixel persis sama + TikTok Pixel + Tawk.to 65a1465f8d261e1b5f526d19/1hjuvlq87",
+    "gacoan88mobileee.com": "HTTP 200 (NameCheap, berbagi NS kembar persis darl/rosa.ns.cloudflare.com dengan gacoan88jp.com); versi AMP resmi menautkan Tawk.to 65a1465f8d261e1b5f526d19, 24jamaktif.com/Gacoan88, dan gacoan88mantap.com/90HGaX",
+    "gacoan88mantap.com": "HTTP 302 (NameCheap, NS registrar-servers.com); /RtpGacoan88 -> 302 ke gacoan88rtpmantap.pages.dev dan /90HGaX -> 302 ke login2.gacoan88jp.com",
+    "login2.gacoan88jp.com": "HTTP 200; mirror login aktif satu zona gacoan88jp.com hasil redirect 302 dari 24jamaktif.com/Gacoan88 dan gacoan88mantap.com/90HGaX",
+    "24jamaktif.com": "HTTP 301/302 (NameCheap, NS newt/pam.ns.cloudflare.com); /Gacoan88 -> 301 /Gacoan88/ -> 302 langsung ke login2.gacoan88jp.com/",
+    "gacoan88rtpmantap.pages.dev": "HTTP 200; halaman RTP live Gacoan88 hasil redirect 302 langsung dari gacoan88mantap.com/RtpGacoan88"
+  },
+  "mirror_domains": [
+    "https://login8.gacoan88jp.com/",
+    "https://login2.gacoan88jp.com/",
+    "https://gacoan88.com/",
+    "https://gacoan88mobileee.com/",
+    "https://gacoan88rtpmantap.pages.dev/"
+  ],
+  "affiliate_trackers": [
+    "Meta Pixel 1514713043440798",
+    "Meta Pixel 1794712508405623",
+    "Meta Pixel 1937019670330560",
+    "Meta Pixel 2555315181629025",
+    "Meta Pixel 947386928401371",
+    "TikTok Pixel analytics.tiktok.com",
+    "Tawk.to Widget 65a1465f8d261e1b5f526d19/1hjuvlq87",
+    "https://gacoan88mantap.com/RtpGacoan88",
+    "https://gacoan88mantap.com/90HGaX",
+    "https://24jamaktif.com/Gacoan88"
+  ],
+  "apk_or_store": false,
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Menampilkan label GLI di halaman tanpa badan hukum maupun nomor izin resmi.",
+    "Menggunakan klaim promosi 'Togel dan Slot Online Terpercaya' serta 'Di Jamin MAXWIN' tanpa otoritas resmi."
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://gacoan88rtpmantap.pages.dev/",
+  "cluster_shot_url": "https://gacoan88mobileee.com/",
+  "ads_shot_url": "https://gacoan88.com/",
+  "summary": "Situs GACOAN88 pada login8.gacoan88jp.com (HTTP 200 aktif) secara eksplisit memasarkan layanan slot online, togel (TOTO WUHAN, HK SIANG, SG METRO, SYDNEY, SINGAPORE, QATAR, HONGKONG, MALAYSIA), live casino, sportbook, dan sabung ayam dengan klaim 'Di Jamin MAXWIN' serta 'deposit pulsa online 24jam TANPA POTONGAN' plus daftar kanal bank lokal, e-wallet (DANA/OVO/ShopeePay/GOPAY/LinkAja), pulsa, dan USDT. Penelusuran teknis menunjukkan keterhubungan infrastruktur klaster 7 domain: login8.gacoan88jp.com mengarah kanonik ke gacoan88.com dan amphtml ke gacoan88mobileee.com (berbagi NS Cloudflare kembar darl/rosa dengan gacoan88jp.com); ketiganya terikat lima Meta Pixel identik, TikTok Pixel, dan widget Tawk.to 65a1465f8d261e1b5f526d19, sementara gacoan88mantap.com dan 24jamaktif.com meredirect 302 ke login2.gacoan88jp.com serta gacoan88rtpmantap.pages.dev."
 }

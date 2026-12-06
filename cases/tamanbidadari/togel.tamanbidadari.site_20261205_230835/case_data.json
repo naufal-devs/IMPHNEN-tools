@@ -74,7 +74,10 @@
       "nmid_candidates": [],
       "apk_urls": [],
       "keywords_found": [
-        "togel"
+        "togel",
+        "toto",
+        "download apk",
+        "daftar"
       ],
       "favicon_url": "https://i.ibb.co.com/vCFJLfC9/favicon-bidadari22.png",
       "candidate_links": [
@@ -184,8 +187,63 @@
       }
     }
   },
-  "screenshots": {},
-  "ai_analysis": null,
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\tamanbidadari\\togel.tamanbidadari.site_20261205_230835\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\tamanbidadari\\togel.tamanbidadari.site_20261205_230835\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\tamanbidadari\\togel.tamanbidadari.site_20261205_230835\\screenshots\\rtp_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Halaman menampilkan antarmuka imitasi toko aplikasi dengan tombol 'DOWNLOAD APK', 'LOGIN', 'DAFTAR' dan teks eksplisit 'BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D'.\", \"verbatim_quotes\": [\"BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D, periode undian, dan cara memeriksa sumber hasil.\", \"Telusuri aplikasi & game\", \"4.9★ 500 Jt+ Unduhan\", \"Dewasa Umur 18+\", \"DOWNLOAD APK\", \"LOGIN\", \"DAFTAR\", \"Baca aturan permainan serta ketentuan pembayaran; riwayat angka tidak menjamin hasil berikutnya.\", \"Nama dan tanggal berikut merupakan data contoh, bukan testimoni pelanggan terverifikasi.\", \"© 2026. Seluruh hak cipta dilindungi. +18\"], \"judol_elements\": {\"promo_keywords\": [\"DOWNLOAD APK\", \"LOGIN\", \"DAFTAR\", \"4.9★ 500 Jt+ Unduhan\"], \"rtp_mentions\": [], \"togel_markets\": [\"2D\", \"3D\", \"4D\"], \"deposit_wd_cues\": [\"ketentuan pembayaran\"]}, \"payment_instruments\": [], \"legal_claims\": [], \"dossier_summary_id\": \"togel.tamanbidadari.site adalah domain aktif HTTPS 200 di balik Cloudflare NS (mira/neil.ns.cloudflare.com) dengan subdomain tematik 'togel'. Halaman menampilkan antarmuka imitasi toko aplikasi untuk brand BIDADARI22 dengan tombol 'DOWNLOAD APK', 'LOGIN', dan 'DAFTAR' yang mengarah ke https://lnkl.st/bidadari22-lp. Teks halaman menyatakan 'BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D'. Halaman juga memuat tiga ulasan contoh (Arga Pratama, Nadia Larasati, Fikri Ramadhan) yang secara eksplisit disebut 'data contoh, bukan testimoni pelanggan terverifikasi'.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Halaman menampilkan antarmuka imitasi toko aplikasi dengan tombol 'DOWNLOAD APK', 'LOGIN', 'DAFTAR' dan teks eksplisit 'BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D'.",
+      "verbatim_quotes": [
+        "BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D, periode undian, dan cara memeriksa sumber hasil.",
+        "Telusuri aplikasi & game",
+        "4.9★ 500 Jt+ Unduhan",
+        "Dewasa Umur 18+",
+        "DOWNLOAD APK",
+        "LOGIN",
+        "DAFTAR",
+        "Baca aturan permainan serta ketentuan pembayaran; riwayat angka tidak menjamin hasil berikutnya.",
+        "Nama dan tanggal berikut merupakan data contoh, bukan testimoni pelanggan terverifikasi.",
+        "© 2026. Seluruh hak cipta dilindungi. +18"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "DOWNLOAD APK",
+          "LOGIN",
+          "DAFTAR",
+          "4.9★ 500 Jt+ Unduhan"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "2D",
+          "3D",
+          "4D"
+        ],
+        "deposit_wd_cues": [
+          "ketentuan pembayaran"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [],
+      "dossier_summary_id": "togel.tamanbidadari.site adalah domain aktif HTTPS 200 di balik Cloudflare NS (mira/neil.ns.cloudflare.com) dengan subdomain tematik 'togel'. Halaman menampilkan antarmuka imitasi toko aplikasi untuk brand BIDADARI22 dengan tombol 'DOWNLOAD APK', 'LOGIN', dan 'DAFTAR' yang mengarah ke https://lnkl.st/bidadari22-lp. Teks halaman menyatakan 'BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D'. Halaman juga memuat tiga ulasan contoh (Arga Pratama, Nadia Larasati, Fikri Ramadhan) yang secara eksplisit disebut 'data contoh, bukan testimoni pelanggan terverifikasi'."
+    },
+    "usage": {
+      "completion_tokens": 524,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 849,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1373
+    },
+    "timestamp": "2026-12-06T11:47:38+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

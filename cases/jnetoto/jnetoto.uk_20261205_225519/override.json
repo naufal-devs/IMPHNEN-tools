@@ -1,17 +1,56 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "tracker_4x_ga_dan_meta_pixel_556364111565678",
+    "rel_canonical_adventskalenderheld_dan_301_les_voutes",
+    "shared_cdn_jnetoto_login_b_cdn_dan_freezingbite",
+    "cloaking_template_jewson_dan_shortlink_gojne"
   ],
   "cluster_domains": [
     "jnetoto.uk",
-    "icost-unimap-edu-my-index-php-about-us.pages.dev"
+    "adventskalenderheld.de",
+    "les-voutes.com",
+    "icost-unimap-edu-my-index-php-about-us.pages.dev",
+    "gojne.me",
+    "jnetotohour.com"
   ],
   "cluster_domain_details": {
-    "jnetoto.uk": "Seed aktif HTTP 200 | google_analytics: G-281Q3FQN79, G-7LM6LVNFEJ, G-JJGBBN191Z, G-KSM006YMZL | favicon mmh3: 134542937",
-    "icost-unimap-edu-my-index-php-about-us.pages.dev": "tracker google_analytics:G-281Q3FQN79 == jnetoto.uk | tracker google_analytics:G-7LM6LVNFEJ == jnetoto.uk | tracker google_analytics:G-JJGBBN191Z == jnetoto.uk"
+    "jnetoto.uk": "Seed HTTP 200; NS eloise/ethan.ns.cloudflare.com; favicon mmh3 134542937; GA G-281Q3FQN79, G-7LM6LVNFEJ, G-JJGBBN191Z, G-KSM006YMZL; Google Ads AW-758687637; Pixel 556364111565678; rel=canonical https://adventskalenderheld.de/; aset JNETOTO-LOGIN.b-cdn.net & freezingbite.com",
+    "adventskalenderheld.de": "Target eksplisit rel=canonical dari jnetoto.uk (HTTP 301 -> https://www.les-voutes.com/); sekaligus menghosting subdomain AMP aktif adv.adventskalenderheld.de (HTTP 200, LiveChat 13532091, menautkan gojne.me/dmasiv02)",
+    "les-voutes.com": "HTTP 200 (www.les-voutes.com) tujuan akhir redirect 301 dari adventskalenderheld.de; judul identik JNETOTO; berbagi seluruh 4 GA identik (G-281Q3FQN79/7LM6LVNFEJ/JJGBBN191Z/KSM006YMZL), JNETOTO-LOGIN.b-cdn.net, & freezingbite.com",
+    "icost-unimap-edu-my-index-php-about-us.pages.dev": "HTTP 200 (Cloudflare Pages, KAWIJITU Togel); berbagi seluruh 4 GA identik (G-281Q3FQN79/7LM6LVNFEJ/JJGBBN191Z/KSM006YMZL) dan template cloaking Jewson identik dengan jnetoto.uk",
+    "gojne.me": "Shortlink afiliasi https://gojne.me/dmasiv02 yang tertanam langsung di laman AMP adv.adventskalenderheld.de (HTTP 302 -> https://jnetotohour.com/register?referral_code=dmasiv02)",
+    "jnetotohour.com": "Domain registrasi target redirect 302 langsung dari https://gojne.me/dmasiv02 (/register?referral_code=dmasiv02)"
   },
+  "mirror_domains": [
+    "https://jnetoto.uk/",
+    "https://adv.adventskalenderheld.de/",
+    "https://adventskalenderheld.de/",
+    "https://www.les-voutes.com/",
+    "https://gojne.me/dmasiv02",
+    "https://jnetotohour.com/register?referral_code=dmasiv02",
+    "https://icost-unimap-edu-my-index-php-about-us.pages.dev/"
+  ],
+  "ads_redirect_hops": [
+    "https://adventskalenderheld.de/ -> 301 https://www.les-voutes.com/ (HTTP 200 mirror JNETOTO identik dengan 4x GA & BunnyCDN sama)",
+    "https://gojne.me/dmasiv02 -> 302 https://jnetotohour.com/register?referral_code=dmasiv02 (tautan daftar afiliasi dari AMP adv.adventskalenderheld.de)"
+  ],
+  "affiliate_trackers": [
+    "G-281Q3FQN79",
+    "G-7LM6LVNFEJ",
+    "G-JJGBBN191Z",
+    "G-KSM006YMZL",
+    "Google Ads AW-758687637",
+    "Meta Pixel 556364111565678",
+    "gojne.me/dmasiv02 (?referral_code=dmasiv02)",
+    "direct.lc.chat/13532091"
+  ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Menampilkan '© 2026 JNETOTO / DMASIV', klaim 'Brand Resmi JNETOTO', 'Copyright 2026 JNETOTO | Allrights reserved', sekaligus mencatut identitas perusahaan konstruksi Inggris 'STARK Building Materials UK Limited, Trading as Jewson, Registered in England No: 01647362, VAT Registered: GB 394 1212 63' beserta tautan Terms & conditions"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://adv.adventskalenderheld.de/",
+  "cluster_shot_url": "https://www.les-voutes.com/",
+  "ads_shot_url": "https://icost-unimap-edu-my-index-php-about-us.pages.dev/",
+  "summary": "Situs jnetoto.uk (HTTP 200, Namecheap, Cloudflare NS eloise/ethan, favicon mmh3 134542937) menjalankan portal judi slot dan togel online JNETOTO melalui cloaking template toko bangunan Inggris Jewson (STARK Building Materials UK Limited, Reg. 01647362) secara kontradiktif dengan merek 'JNETOTO - Bandar Slot Resmi / TOTO TOGEL SLOT GACOR' serta laman AMP terverifikasi https://adv.adventskalenderheld.de/ ('Minimal Deposit 5,000 IDR, Minimal Withdraw 20,000 IDR, Bank Online - AllBank - E-Wallet - SCAN QRIS', LiveChat 13532091, shortlink gojne.me/dmasiv02 -> 302 jnetotohour.com). Domain ini terhubung ke klaster aktif 6 domain lewat rel=canonical adventskalenderheld.de (301 -> www.les-voutes.com), aset JNETOTO-LOGIN.b-cdn.net & freezingbite.com, serta 4 ID GA identik (G-281Q3FQN79, G-7LM6LVNFEJ, G-JJGBBN191Z, G-KSM006YMZL), Google Ads AW-758687637, dan Meta Pixel 556364111565678."
 }

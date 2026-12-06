@@ -1,5 +1,54 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "tautan_eksplisit_paris123_koneksi_app_opung_link_dan_nenek_link",
+    "rantai_redirect_302_ke_rtpparis123kelapa_xyz_dan_paris123strike_xyz",
+    "pelacak_meta_pixel_1106891328632694_3171583343030648_ga4_g_8fq4p89pg8_dan_livechat_15785139"
+  ],
+  "cluster_domains": [
+    "paris123sukses.xyz",
+    "paris123.koneksi.app",
+    "opung.link",
+    "rtpparis123kelapa.xyz",
+    "nenek.link",
+    "paris123strike.xyz"
+  ],
+  "cluster_domain_details": {
+    "paris123sukses.xyz": "Seed aktif HTTP 200 (NameCheap, NS darl/rosa.ns.cloudflare.com); judul 'Paris123 - Agen Togel Online Juga Situs Slot Online Terbaik Di Indonesia'; Meta Pixel 1106891328632694 & 3171583343030648; menautkan paris123.koneksi.app dan opung.link/*",
+    "paris123.koneksi.app": "HTTP 200 (Namecheap, NS jaziel/kiki.ns.cloudflare.com); portal 'PARIS123 Official - VIP Portal' memuat GA4 G-8FQ4P89PG8",
+    "opung.link": "Shortlink router resmi PARIS123 (NAMECHEAP, NS sierra/tanner); /rtpparis123 -> 302 rtpparis123kelapa.xyz/, /teleparis123 -> 302 telegram.me/paris123ofc",
+    "rtpparis123kelapa.xyz": "Portal RTP live PARIS123 (NameCheap, NS aarav/alexia.ns.cloudflare.com); tujuan 302 langsung dari opung.link/rtpparis123; menautkan nenek.link/loginparis123 & nenek.link/lcparis123",
+    "nenek.link": "Shortlink router tertaut langsung dari portal RTP rtpparis123kelapa.xyz: /loginparis123 -> 302 paris123strike.xyz/ dan /lcparis123 -> 302 LiveChat 15785139",
+    "paris123strike.xyz": "Domain login aktif tujuan redirect HTTP 302 langsung dari nenek.link/loginparis123 pada portal RTP PARIS123"
+  },
+  "mirror_domains": [
+    "https://paris123sukses.xyz/",
+    "https://paris123.koneksi.app/",
+    "https://rtpparis123kelapa.xyz/",
+    "https://opung.link/rtpparis123",
+    "https://nenek.link/loginparis123"
+  ],
+  "ads_redirect_hops": [
+    "https://opung.link/rtpparis123 (302) -> https://rtpparis123kelapa.xyz/",
+    "https://nenek.link/loginparis123 (302) -> http://paris123strike.xyz/",
+    "https://nenek.link/lcparis123 (302) -> LiveChat Enterprise 15785139",
+    "https://opung.link/teleparis123 (302) -> https://telegram.me/paris123ofc"
+  ],
+  "affiliate_trackers": [
+    "Meta Pixel 1106891328632694 & 3171583343030648 (tertanam di paris123sukses.xyz)",
+    "Google Analytics 4 G-8FQ4P89PG8 (tertanam di paris123.koneksi.app)",
+    "LiveChat Enterprise License 15785139 (via nenek.link/lcparis123)",
+    "Telegram resmi https://telegram.me/PARIS123_bot & https://telegram.me/paris123ofc",
+    "Catatan audit: Google Tag Manager dan Google AdSense tidak ditemukan pada DOM."
+  ],
+  "apk_or_store": false,
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Footer menampilkan menu 'TENTANG KAMI | BANTUAN | PERATURAN | INFORMASI BANK | HUBUNGI KAMI | KEBIJAKAN PRIVASI | PERSETUJUAN COOKIES' serta hak cipta '© 2015 – 2026 Copyright PARIS123. All Rights Reserved.'.",
+    "Tidak ditemukan badan hukum, nomor pendaftaran PSE resmi, maupun otoritas perjudian yang sah."
+  ],
+  "legal_inconsistent": false,
+  "judol_shot_url": "https://rtpparis123kelapa.xyz/",
+  "cluster_shot_url": "https://paris123.koneksi.app/",
+  "ads_shot_url": "https://paris123.koneksi.app/",
+  "summary": "Situs PARIS123 pada paris123sukses.xyz (HTTP 200 aktif, NameCheap) memasarkan taruhan togel, slot online, live casino, sportbook, serta deposit bank lokal, QRIS, e-wallet (DANA/OVO/ShopeePay/GOPAY/LinkAja), pulsa, dan USDT. Penelusuran DOM dan rantai 302 membuktikan klaster 6 domain: paris123sukses.xyz (Meta Pixel 1106891328632694 & 3171583343030648) terhubung ke portal VIP https://paris123.koneksi.app/ (GA4 G-8FQ4P89PG8) dan opung.link/rtpparis123 -> 302 rtpparis123kelapa.xyz/, yang selanjutnya menautkan nenek.link/loginparis123 -> 302 paris123strike.xyz/ dan LiveChat 15785139."
 }

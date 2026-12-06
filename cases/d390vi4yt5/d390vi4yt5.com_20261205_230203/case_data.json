@@ -22,7 +22,7 @@
     "registrar": "Name.com, Inc.",
     "abuse_email": "abuse@name.com",
     "created": "2026-06-30T05:10:09Z",
-    "updated": "2026-12-05T16:01:58Z",
+    "updated": "2026-12-06T02:49:44Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/d390vi4yt5.com"
   },
   "tls_sans": [
@@ -66,9 +66,9 @@
     "content_sha256": "164d74ac36b3def9569e845fd47e41769dbeddd83a38cb1a135b7604ce1015a7",
     "favicon_mmh3": -1000792146,
     "signals": {
-      "title": "",
-      "text_length": 0,
-      "text_excerpt": "",
+      "title": "WP888.COM — SLOT ONLINE GACOR & TERPERCAYA",
+      "text_length": 690,
+      "text_excerpt": "WP888.COM Masuk Daftar BONUS HARI INI! DEPOSIT PERTAMA BONUS HINGGA RP6666K • CASHBACK KERUGIAN HARIAN HINGGA 30% • DEPOSIT & KLAIM SEKARANG! Populer: PG, PP, Jili, FASTSPIN, G759, FaChai, JDB, TOPPLAYER, CP, PLAYSON, Spribe, RUBYPLAY, PANDA, inout, POPOK, Evolution, PLAYNGO, KAGAMING, YELLOWBAT. Unduh aplikasi IOS Android. ©2026 WP888.COM Seluruh hak cipta. WP888.COM dioperasikan oleh WP888 N.V., nomor registrasi perusahaan 18662, berlokasi di Zuikertuintjeweg Z/N (Menara Zuikertuin), Curaçao, dan dilisensikan serta diatur oleh pemerintah Curaçao. Nomor Lisensi: GLH-OCCHKTW0666862023. 18+ hiburan semata / permainan sosial tidak menjamin hasil serupa dalam permainan uang sungguhan.",
       "trackers": {
         "google_analytics": [],
         "google_tag_manager": [],
@@ -77,7 +77,17 @@
       },
       "nmid_candidates": [],
       "apk_urls": [],
-      "keywords_found": [],
+      "keywords_found": [
+        "wp888",
+        "slot",
+        "casino",
+        "deposit",
+        "penarikan",
+        "cashback",
+        "pg",
+        "pp",
+        "jili"
+      ],
       "favicon_url": "https://d390vi4yt5.com/upload-buckets/s3/app-icon/6420371/app1.png",
       "candidate_links": []
     }
@@ -191,9 +201,62 @@
     }
   },
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\d390vi4yt5\\d390vi4yt5.com_20261205_230203\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\d390vi4yt5\\d390vi4yt5.com_20261205_230203\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\d390vi4yt5\\d390vi4yt5.com_20261205_230203\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\d390vi4yt5\\d390vi4yt5.com_20261205_230203\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\d390vi4yt5\\d390vi4yt5.com_20261205_230203\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks memuat kata 'SLOT' pada judul, istilah 'DEPOSIT', 'CASHBACK KERUGIAN', 'penarikan', serta daftar provider game populer seperti PG, PP, Jili, dan Spribe yang lazim pada situs judi online.\", \"verbatim_quotes\": [\"WP888.COM — SLOT ONLINE GACOR & TERPERCAYA\", \"WP888.COM Masuk Daftar BONUS HARI INI! DEPOSIT PERTAMA BONUS HINGGA RP6666K\", \"CASHBACK KERUGIAN HARIAN HINGGA 30%\", \"Populer: PG, PP, Jili, FASTSPIN, G759, FaChai, JDB, TOPPLAYER, CP, PLAYSON, Spribe, RUBYPLAY, PANDA, inout, POPOK, Evolution, PLAYNGO, KAGAMING, YELLOWBAT.\", \"WP888.COM dioperasikan oleh WP888 N.V., nomor registrasi perusahaan 18662, berlokasi di Zuikertuintjeweg Z/N (Menara Zuikertuin), Curaçao, dan dilisensikan serta diatur oleh pemerintah Curaçao.\", \"Nomor Lisensi: GLH-OCCHKTW0666862023.\", \"18+ hiburan semata / permainan sosial tidak menjamin hasil serupa dalam permainan uang sungguhan.\"], \"judol_elements\": {\"promo_keywords\": [\"BONUS HARI INI\", \"DEPOSIT PERTAMA BONUS HINGGA RP6666K\", \"CASHBACK KERUGIAN HARIAN HINGGA 30%\", \"DEPOSIT & KLAIM SEKARANG\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"DEPOSIT PERTAMA BONUS HINGGA RP6666K\", \"DEPOSIT & KLAIM SEKARANG\", \"penarikan\"]}, \"payment_instruments\": [], \"legal_claims\": [\"WP888.COM dioperasikan oleh WP888 N.V., nomor registrasi perusahaan 18662, berlokasi di Zuikertuintjeweg Z/N (Menara Zuikertuin), Curaçao, dan dilisensikan serta diatur oleh pemerintah Curaçao.\", \"Nomor Lisensi: GLH-OCCHKTW0666862023.\", \"18+ hiburan semata / permainan sosial tidak menjamin hasil serupa dalam permainan uang sungguhan.\"], \"dossier_summary_id\": \"WP888.COM adalah situs berjudul 'SLOT ONLINE GACOR & TERPERCAYA' yang menawarkan bonus deposit pertama hingga Rp6666K dan cashback kerugian harian hingga 30%. Halaman mencantumkan daftar provider game populer seperti PG, PP, Jili, Spribe, dan Evolution, serta menyediakan unduhan aplikasi iOS dan Android. Situs diklaim dioperasikan oleh WP888 N.V. dengan nomor registrasi perusahaan 18662 di Curaçao dan nomor lisensi GLH-OCCHKTW0666862023. Tidak ditemukan nomor rekening atau metode pembayaran eksplisit pada teks yang diberikan.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat kata 'SLOT' pada judul, istilah 'DEPOSIT', 'CASHBACK KERUGIAN', 'penarikan', serta daftar provider game populer seperti PG, PP, Jili, dan Spribe yang lazim pada situs judi online.",
+      "verbatim_quotes": [
+        "WP888.COM — SLOT ONLINE GACOR & TERPERCAYA",
+        "WP888.COM Masuk Daftar BONUS HARI INI! DEPOSIT PERTAMA BONUS HINGGA RP6666K",
+        "CASHBACK KERUGIAN HARIAN HINGGA 30%",
+        "Populer: PG, PP, Jili, FASTSPIN, G759, FaChai, JDB, TOPPLAYER, CP, PLAYSON, Spribe, RUBYPLAY, PANDA, inout, POPOK, Evolution, PLAYNGO, KAGAMING, YELLOWBAT.",
+        "WP888.COM dioperasikan oleh WP888 N.V., nomor registrasi perusahaan 18662, berlokasi di Zuikertuintjeweg Z/N (Menara Zuikertuin), Curaçao, dan dilisensikan serta diatur oleh pemerintah Curaçao.",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023.",
+        "18+ hiburan semata / permainan sosial tidak menjamin hasil serupa dalam permainan uang sungguhan."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "BONUS HARI INI",
+          "DEPOSIT PERTAMA BONUS HINGGA RP6666K",
+          "CASHBACK KERUGIAN HARIAN HINGGA 30%",
+          "DEPOSIT & KLAIM SEKARANG"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "DEPOSIT PERTAMA BONUS HINGGA RP6666K",
+          "DEPOSIT & KLAIM SEKARANG",
+          "penarikan"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "WP888.COM dioperasikan oleh WP888 N.V., nomor registrasi perusahaan 18662, berlokasi di Zuikertuintjeweg Z/N (Menara Zuikertuin), Curaçao, dan dilisensikan serta diatur oleh pemerintah Curaçao.",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023.",
+        "18+ hiburan semata / permainan sosial tidak menjamin hasil serupa dalam permainan uang sungguhan."
+      ],
+      "dossier_summary_id": "WP888.COM adalah situs berjudul 'SLOT ONLINE GACOR & TERPERCAYA' yang menawarkan bonus deposit pertama hingga Rp6666K dan cashback kerugian harian hingga 30%. Halaman mencantumkan daftar provider game populer seperti PG, PP, Jili, Spribe, dan Evolution, serta menyediakan unduhan aplikasi iOS dan Android. Situs diklaim dioperasikan oleh WP888 N.V. dengan nomor registrasi perusahaan 18662 di Curaçao dan nomor lisensi GLH-OCCHKTW0666862023. Tidak ditemukan nomor rekening atau metode pembayaran eksplisit pada teks yang diberikan."
+    },
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1061,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1799
+    },
+    "timestamp": "2026-12-06T09:50:11+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

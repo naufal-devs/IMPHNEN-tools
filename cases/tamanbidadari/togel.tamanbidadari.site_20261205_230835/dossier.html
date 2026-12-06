@@ -14,7 +14,7 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
@@ -25,24 +25,26 @@
     <tr><th style="width:24%">Submission ID</th><td>SUB-000042</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>togel.tamanbidadari.site</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:08:35+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs togel.tamanbidadari.site teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:08:35+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>togel.tamanbidadari.site adalah domain aktif HTTPS 200 di balik Cloudflare NS (mira/neil.ns.cloudflare.com) dengan subdomain tematik &#x27;togel&#x27;. Halaman menampilkan antarmuka imitasi toko aplikasi untuk brand BIDADARI22 dengan tombol &#x27;DOWNLOAD APK&#x27;, &#x27;LOGIN&#x27;, dan &#x27;DAFTAR&#x27; yang mengarah ke https://lnkl.st/bidadari22-lp. Teks halaman menyatakan &#x27;BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D&#x27;. Halaman juga memuat tiga ulasan contoh (Arga Pratama, Nadia Larasati, Fikri Ramadhan) yang secara eksplisit disebut &#x27;data contoh, bukan testimoni pelanggan terverifikasi&#x27;.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
     <thead><tr><th>item_code</th><th>Dasar Klaim</th><th>Kelas</th><th>Poin</th><th>Bukti</th></tr></thead>
-    <tbody><tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+    <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
 <tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
-<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_SIG1</code></td><td>Satu sinyal klaster (favicon/tracker/cert/APK/infra/pola seri)</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 5</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">6</th><th>Cap klaster: 6/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">7</th><th>Cap klaster: 7/20</th></tr>
     </tfoot>
   </table>
 
@@ -56,28 +58,36 @@
   &quot;submission_id&quot;: &quot;SUB-000042&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;togel.tamanbidadari.site&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:08:35+07:00&quot;,
   &quot;claims&quot;: [
     {
+      &quot;item_code&quot;: &quot;EVID_BASIC&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
       &quot;item_code&quot;: &quot;EVID_ACTIVE&quot;,
       &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;EVID_KEYWORD&quot;,
+      &quot;evidence_page&quot;: 4
     },
     {
       &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
       &quot;evidence_page&quot;: 3
     },
     {
-      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
       &quot;evidence_page&quot;: 5
     },
     {
-      &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
-      &quot;evidence_page&quot;: 7
+      &quot;item_code&quot;: &quot;KLASTER_SIG1&quot;,
+      &quot;evidence_page&quot;: 5
     }
   ],
   &quot;cluster_claim&quot;: [
-    &quot;tamanbidadari-site.pages.dev&quot;
+    &quot;lnkl.st&quot;
   ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
@@ -86,7 +96,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -100,7 +110,7 @@
     <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>-2061168660</code></td></tr>
   </table>
-  
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/tamanbidadari/togel.tamanbidadari.site_20261205_230835/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://togel.tamanbidadari.site/ | Captured: 2026-12-05T23:08:35+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:08:40 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=utf-8&quot;,
@@ -123,19 +133,21 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>BIDADARI22 ✨ Situs Togel dan Toto | Panduan Format Angka</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>togel</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>BIDADARI22 ✨ Situs Togel dan Toto | Panduan Format Angka Telusuri aplikasi &amp; game O BIDADARI22 Aplikasi Download 4.9★ 500 Jt+ Unduhan Dewasa Umur 18+ DOWNLOAD APK LOGIN DAFTAR Tentang BIDADARI22 BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D, periode undian, dan cara memeriksa sumber hasil. Baca aturan permainan serta ketentuan pembayaran; riwayat angka tidak menjamin hasil berikutnya. Contoh Ulasan Panduan BIDADARI22 Nama dan tanggal berikut merupakan data contoh, bukan testimoni pelanggan terverifikasi. B Arga Pratama 30 Oktober 2026 Panduan BIDADARI22 membantu menjelaskan pe</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>togel, toto, download apk, daftar</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>BIDADARI22 membahas togel dan toto, termasuk format 2D, 3D, 4D, periode undian, dan cara memeriksa sumber hasil. | Telusuri aplikasi &amp; game | 4.9★ 500 Jt+ Unduhan | Dewasa Umur 18+ | DOWNLOAD APK | LOGIN | DAFTAR | Baca aturan permainan serta ketentuan pembayaran; riwayat angka tidak menjamin hasil berikutnya. | Nama dan tanggal berikut merupakan data contoh, bukan testimoni pelanggan terverifikasi. | © 2026. Seluruh hak cipta dilindungi. +18</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/tamanbidadari/togel.tamanbidadari.site_20261205_230835/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://togel.tamanbidadari.site/ | Captured: 2026-12-05T23:08:35+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/tamanbidadari/togel.tamanbidadari.site_20261205_230835/screenshots/rtp_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://togel.tamanbidadari.site/ | Captured: 2026-12-05T23:08:35+07:00</p></div>
   <p><strong>TLS SAN:</strong> togel.tamanbidadari.site</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://lnkl.st/bidadari22-lp</p>
+  <p><strong>Link Alternatif / Mirror:</strong> togel.tamanbidadari.site, lnkl.st</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>togel.tamanbidadari.site</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>Seed aktif HTTP 200 | favicon mmh3: -2061168660</td></tr>
-<tr><td>tamanbidadari-site.pages.dev</td><td>content_tracker_atau_favicon_apk, mirror_atau_klaster_terverifikasi</td><td>judul_identik == togel.tamanbidadari.site</td></tr></tbody>
+    <tbody><tr><td>togel.tamanbidadari.site</td><td>Hyperlink Outbound (seluruh tombol DOWNLOAD APK, LOGIN, dan DAFTAR pada halaman BIDADARI22 mengarah ke https://lnkl.st/bidadari22-lp)</td><td>Landing imitasi store/aplikasi BIDADARI22 Situs Togel dan Toto (HTTP 200, Cloudflare NS mira/neil).</td></tr>
+<tr><td>lnkl.st</td><td>Hyperlink Outbound (seluruh tombol DOWNLOAD APK, LOGIN, dan DAFTAR pada halaman BIDADARI22 mengarah ke https://lnkl.st/bidadari22-lp)</td><td>Domain tautan tujuan (/bidadari22-lp) yang terpasang pada seluruh tombol DOWNLOAD APK, LOGIN, dan DAFTAR.</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
@@ -148,20 +160,22 @@
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: </td></tr>
     
     <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://togel.tamanbidadari.site/&quot;, &quot;status&quot;: 200}]</td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td>Badge/deklarasi batas usia 18+ terpampang di halaman publik; Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Klaim Legal</th><td></td></tr>
   </table>
 
   <div class="page-break"></div>
   <h2>7. Laporan Tindakan, Baseline Efek & Penutup <span class="marker">[SEC:ACTION]</span></h2>
   <table>
     <thead><tr><th>Jalur</th><th>Tujuan</th><th>Ref ID / Tiket</th><th>Status</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada tindakan/tiket abuse yang dicatat.</td></tr></tbody>
+    <tbody><tr><td></td><td></td><td><code>SUB-000042-ISP-172.66.44.166</code></td><td></td></tr>
+<tr><td></td><td></td><td><code>NameCheap, Inc. (abuse@namecheap.com)</code></td><td></td></tr></tbody>
   </table>
   <p><strong>Baseline saat submit:</strong> DNS aktif, domain mengembalikan HTTP 200 saat pengambilan awal.</p>
 </body>

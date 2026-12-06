@@ -25,7 +25,7 @@
     "registrar": "Dynadot Inc",
     "abuse_email": "abuse@dynadot.com",
     "created": "2025-02-11T08:04:06Z",
-    "updated": "2026-12-05T16:16:56Z",
+    "updated": "2026-12-06T00:08:14Z",
     "raw_url": "https://rdap.nic.vip/domain/menujusukses.vip"
   },
   "tls_sans": [
@@ -84,7 +84,15 @@
       "keywords_found": [
         "gacor",
         "slot",
-        "togel"
+        "togel",
+        "slot69",
+        "parlay",
+        "casino",
+        "daftar",
+        "login",
+        "apk",
+        "pagcor",
+        "infini88"
       ],
       "favicon_url": "https://cdn.robotaset.com/assets/tpl/ad47a513da/images/favicon.ico",
       "candidate_links": [
@@ -94,9 +102,69 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\menujusukses\\menujusukses.vip_20261205_231652\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\menujusukses\\menujusukses.vip_20261205_231652\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\menujusukses\\menujusukses.vip_20261205_231652\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\menujusukses\\menujusukses.vip_20261205_231652\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\menujusukses\\menujusukses.vip_20261205_231652\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Halaman menampilkan judul dan konten panduan bermain 'Situs Slot Gacor' dengan kategori permainan judi lengkap (Sports, Casino, Slot, Togel, Poker, Sabung Ayam, Tembak Ikan) serta ajakan 'Daftar atau masuk' dan tautan APK.\", \"verbatim_quotes\": [\"SLOT69: Panduan Bermain Situs Slot Gacor & Akses Masuk Utama Slot 69 Terbaru\", \"Temukan panduan SLOT69 tentang cara mengakses Slot 69 terbaru, mengenal kategori game slot gacor, memahami fitur permainan, dan menjaga keamanan akun.\", \"Kategori Permainan Sports Casino Slot Togel Poker Sabung Ayam Games Tembak Ikan\", \"Progressive Jackpot 17.964.874.170,95\", \"Hak Cipta © 2026 Slot69 . Semua hak dilindungi.\"], \"judol_elements\": {\"promo_keywords\": [\"gacor\", \"slot\", \"togel\", \"casino\", \"poker\", \"sabung ayam\", \"tembak ikan\", \"parlay\", \"promo\", \"referral\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"Transfer Saldo\", \"Saldo Dompet\", \"Saldo yang tersedia di wallet utama Anda.\", \"Masukkan jumlah yang ingin ditransfer dari wallet ke provider game.\"]}, \"payment_instruments\": [], \"legal_claims\": [\"PAGCOR\", \"MGA\", \"GLI\", \"BMM\", \"iTech Labs\", \"Infini88\"], \"dossier_summary_id\": \"Domain menujusukses.vip menampilkan halaman bertema SLOT69 dengan judul panduan bermain situs slot gacor dan akses masuk utama Slot 69 terbaru. Halaman memuat kategori permainan Sports, Casino, Slot, Togel, Poker, Sabung Ayam, Games, dan Tembak Ikan, serta menampilkan angka Progressive Jackpot 17.964.874.170,95. Terdapat elemen akun seperti Masuk, Daftar, Transfer Saldo, dan Saldo Dompet, serta tautan APK di https://linkapk.org/2025/Slot69.apk. Halaman juga mencantumkan badge legal PAGCOR, MGA, GLI, BMM, iTech Labs, dan Infini88.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Halaman menampilkan judul dan konten panduan bermain 'Situs Slot Gacor' dengan kategori permainan judi lengkap (Sports, Casino, Slot, Togel, Poker, Sabung Ayam, Tembak Ikan) serta ajakan 'Daftar atau masuk' dan tautan APK.",
+      "verbatim_quotes": [
+        "SLOT69: Panduan Bermain Situs Slot Gacor & Akses Masuk Utama Slot 69 Terbaru",
+        "Temukan panduan SLOT69 tentang cara mengakses Slot 69 terbaru, mengenal kategori game slot gacor, memahami fitur permainan, dan menjaga keamanan akun.",
+        "Kategori Permainan Sports Casino Slot Togel Poker Sabung Ayam Games Tembak Ikan",
+        "Progressive Jackpot 17.964.874.170,95",
+        "Hak Cipta © 2026 Slot69 . Semua hak dilindungi."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "gacor",
+          "slot",
+          "togel",
+          "casino",
+          "poker",
+          "sabung ayam",
+          "tembak ikan",
+          "parlay",
+          "promo",
+          "referral"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "Transfer Saldo",
+          "Saldo Dompet",
+          "Saldo yang tersedia di wallet utama Anda.",
+          "Masukkan jumlah yang ingin ditransfer dari wallet ke provider game."
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "PAGCOR",
+        "MGA",
+        "GLI",
+        "BMM",
+        "iTech Labs",
+        "Infini88"
+      ],
+      "dossier_summary_id": "Domain menujusukses.vip menampilkan halaman bertema SLOT69 dengan judul panduan bermain situs slot gacor dan akses masuk utama Slot 69 terbaru. Halaman memuat kategori permainan Sports, Casino, Slot, Togel, Poker, Sabung Ayam, Games, dan Tembak Ikan, serta menampilkan angka Progressive Jackpot 17.964.874.170,95. Terdapat elemen akun seperti Masuk, Daftar, Transfer Saldo, dan Saldo Dompet, serta tautan APK di https://linkapk.org/2025/Slot69.apk. Halaman juga mencantumkan badge legal PAGCOR, MGA, GLI, BMM, iTech Labs, dan Infini88."
+    },
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1536,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 2099
+    },
+    "timestamp": "2026-12-06T07:08:14+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

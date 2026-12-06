@@ -1,17 +1,71 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "tracker_identik_ga4_G-L1XLZP57Q6_gtm_N4FBL42_fb_1365934241608097_tiktok_D4FHCJJC77UEBGICQ9SG",
+    "ns_cloudflare_kembar_hera_jay_emily_randy_matias_tegan_namecheap",
+    "rel_canonical_linkbbm88_blog_amphtml_bolaparlay_team_dan_http_302_bbm88_io",
+    "shared_subinfra_bbm88_antipenipu_kontak_kami_gambar_site_hasilbola"
   ],
   "cluster_domains": [
     "bola.bbm88a.makeup",
-    "rtpbbm88.eurosbobet.lat"
+    "linkbbm88.blog",
+    "link.bolaparlay.team",
+    "bbm88.io",
+    "rtpbbm88.eurosbobet.lat",
+    "bbm88rtp.lat",
+    "bbm88rtp.sbs",
+    "bbm88.antipenipu.com",
+    "bbm88.kontak-kami.com",
+    "bbm88.gambar.site",
+    "hasilbola.id"
   ],
   "cluster_domain_details": {
-    "bola.bbm88a.makeup": "Seed aktif HTTP 200 | google_analytics: G-L1XLZP57Q6; google_tag_manager: GTM-N4FBL42; meta_pixel: 1365934241608097 | favicon mmh3: -493636106",
-    "rtpbbm88.eurosbobet.lat": "Tautan domain tersemat langsung di beranda bola.bbm88a.makeup"
+    "bola.bbm88a.makeup": "Seed aktif HTTP 200; NS hera/jay.ns.cloudflare.com (NameCheap); favicon mmh3 -493636106; GA4 G-L1XLZP57Q6, GTM-N4FBL42, Meta Pixel 1365934241608097, TikTok D4FHCJJC77UEBGICQ9SG; rel=canonical ke linkbbm88.blog & amphtml ke link.bolaparlay.team",
+    "linkbbm88.blog": "HTTP 200; target eksplisit rel=canonical dari seed; NS identik hera/jay.ns.cloudflare.com (Namecheap); 4 pelacak identik persis dengan seed (G-L1XLZP57Q6, GTM-N4FBL42, FB 1365934241608097, TikTok D4FHCJJC77UEBGICQ9SG); badge 18+, BMM, GLI, MGA",
+    "link.bolaparlay.team": "HTTP 200; target eksplisit rel=amphtml dari seed; NS emily/randy.ns.cloudflare.com (NameCheap); judul identik 'BBM88: Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi'",
+    "bbm88.io": "HTTP 302 -> https://bola.bbm88a.makeup/ (HTTP 200, tautan balik resmi dari bbm88rtp.lat); kelas ganda redirect HTTP + referensi domain dari klaster RTP",
+    "rtpbbm88.eurosbobet.lat": "Tautan tertanam di HTML seed & sidebar promo; NS emily/randy.ns.cloudflare.com (identik dengan bolaparlay.team & gambar.site); HTTP 302 -> https://bbm88rtp.lat/",
+    "bbm88rtp.lat": "HTTP 200 ('BBM88 RTP Live Slot'); NS matias/tegan.ns.cloudflare.com (NameCheap); tujuan redirect rtpbbm88.eurosbobet.lat dan menautkan bbm88.io & bbm88rtp.sbs",
+    "bbm88rtp.sbs": "HTTP 200 ('BBM88 RTP Live Slot'); NS identik matias/tegan.ns.cloudflare.com (NameCheap); tertaut langsung dari bbm88rtp.lat",
+    "bbm88.antipenipu.com": "HTTP 200; tertaut langsung dari seed & canonical linkbbm88.blog; menghosting /bbm88-bank-offline ('Powered by BBM88'), /promotion/id/promotion/newmember ('BBM88.COM', ref backend IP 216.83.47.16), /responsible.html, serta /HASILSCORE/ (HTTP 301 -> hasilbola.id)",
+    "bbm88.kontak-kami.com": "HTTP 200; hub kontak resmi (/Livechat, /Telegram, /Whatsapp, /Facebook, /Instagram, /Twitter) tertanam pada DOM menu seed & canonical linkbbm88.blog",
+    "bbm88.gambar.site": "CDN aset banner/tombol BBM88 (Bbm88-livebola.gif, button.png) tertanam langsung pada HTML seed; sekaligus berbagi NS identik emily/randy.ns.cloudflare.com & registrar NameCheap dengan link.bolaparlay.team dan rtpbbm88.eurosbobet.lat",
+    "hasilbola.id": "HTTP 200 ('Hasil Bola Tadi Malam'); tujuan eksplisit rantai HTTP 301 dari https://bbm88.antipenipu.com/HASILSCORE/ yang ditautkan langsung pada menu 'HASIL SKOR' di beranda seed & canonical linkbbm88.blog"
   },
+  "mirror_domains": [
+    "https://bola.bbm88a.makeup/",
+    "https://linkbbm88.blog/",
+    "https://link.bolaparlay.team/",
+    "https://bbm88.io/",
+    "https://rtpbbm88.eurosbobet.lat/",
+    "https://bbm88rtp.lat/",
+    "https://bbm88rtp.sbs/",
+    "https://bbm88.antipenipu.com/bbm88-bank-offline",
+    "https://bbm88.kontak-kami.com/Livechat",
+    "https://hasilbola.id/"
+  ],
+  "ads_redirect_hops": [
+    "https://bbm88.io/ -> 302 https://bola.bbm88a.makeup/ (HTTP 200, mirror utama yang langsung mengarahkan pengguna ke seed)",
+    "https://rtpbbm88.eurosbobet.lat/ -> 302 https://bbm88rtp.lat/ (HTTP 200, 'BBM88 RTP Live Slot', tersemat pada HTML seed)",
+    "https://bbm88.antipenipu.com/HASILSCORE/ -> 301 https://hasilbola.id/ (HTTP 200, tautan menu HASIL SKOR pada beranda seed)"
+  ],
+  "affiliate_trackers": [
+    "G-L1XLZP57Q6",
+    "GTM-N4FBL42",
+    "Meta Pixel 1365934241608097 (fbq track InitiateCheckout)",
+    "TikTok Pixel D4FHCJJC77UEBGICQ9SG (analytics.tiktok.com)",
+    "ubalive.satuduatiga123.com/api/v1/events",
+    "LiveHelpNow d=50880 / lhnid=41065",
+    "chatinst.com/dpwdstarted?sk=168d3764-beec-4d72-bb33-2bbf7b9b436b",
+    "https://t.ly/bonusbbm88"
+  ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Situs yang diperiksa mengklaim dalam teks halaman bahwa pihaknya 'mendapatkan lisensi resmi dari Sbobet88' serta memajang badge '18+', 'BMM', 'GLI', dan 'MGA' pada canonical linkbbm88.blog, namun tidak mencantumkan nomor lisensi regulator perjudian sah maupun identitas badan hukum pengelola",
+    "Ketidakkonsistenan klaim legalitas situs: pencantuman lisensi sepihak MGA/GLI/BMM/Sbobet88 dan footer '©2015 BBM88 / WL_Footer_bola_bbm88a_makeup' bertentangan dengan halaman promosi BBM88.COM di antipenipu.com yang mengarahkan pendaftaran ke IP mentah http://216.83.47.16/_view/Register1.aspx"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://bbm88.io/",
+  "cluster_shot_url": "https://link.bolaparlay.team/",
+  "ads_shot_url": "https://linkbbm88.blog/",
+  "summary": "Situs bola.bbm88a.makeup (HTTP 200, Cloudflare NS hera/jay, NameCheap, favicon mmh3 -493636106) mengoperasikan portal judi bola parlay, live casino, togel online, number game, dan poker daring bermerek BBM88 ('BBM88: Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi'). Melalui penelusuran rel=canonical (linkbbm88.blog), rel=amphtml (link.bolaparlay.team), rantai redirect HTTP 301/302 (bbm88.io -> bola.bbm88a.makeup; rtpbbm88.eurosbobet.lat -> bbm88rtp.lat; bbm88.antipenipu.com/HASILSCORE/ -> hasilbola.id), 3 pasangan Cloudflare NS identik, CDN/subinfra tertaut langsung (bbm88.gambar.site, bbm88.antipenipu.com, bbm88.kontak-kami.com, bbm88rtp.sbs), dan 4 pelacak periklanan identik (GA4 G-L1XLZP57Q6, GTM-N4FBL42, Meta Pixel 1365934241608097 InitiateCheckout, TikTok Pixel D4FHCJJC77UEBGICQ9SG), terbukti klaster BBM88 terdiri atas 10 domain anggota di cluster_claim (total 11 domain eTLD+1 unik bersama seed). Situs juga memajang informasi jadwal bank offline & e-wallet publik di bbm88.antipenipu.com serta menampilkan klaim legal inkonsisten (pengakuan sepihak situs mendapat 'lisensi resmi dari Sbobet88' bersama badge 18+/BMM/GLI/MGA tanpa badan hukum maupun nomor izin resmi)."
 }

@@ -1,5 +1,56 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_identik_ga4_G-51YK1DR742_dan_13_meta_pixel_jamtoto",
+    "ns_cloudflare_kembar_darl_rosa_jamtrik_jamistimewa_fkupon",
+    "rel_canonical_jamtoto_com_dan_amphtml_ampjamtoto2_com",
+    "livechat_11763000_dan_widget_fkupon_host_jam_indo_it_com"
+  ],
+  "cluster_domains": [
+    "jamtrik.com",
+    "jamtoto.com",
+    "ampjamtoto2.com",
+    "masuk.jamistimewa.com",
+    "fkupon.com",
+    "jam-indo.it.com"
+  ],
+  "cluster_domain_details": {
+    "jamtrik.com": "Seed aktif HTTP 200 (NameCheap, NS darl/rosa.ns.cloudflare.com); judul 'Jamtoto - Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan'; GA4 G-51YK1DR742, 13 Meta Pixel, LiveChat 11763000, rel=canonical ke jamtoto.com & amphtml ke ampjamtoto2.com",
+    "jamtoto.com": "HTTP 200 (NameCheap, NS kim/todd.ns.cloudflare.com); target eksplisit rel=canonical dari seed; judul identik; berbagi GA4 G-51YK1DR742, seluruh 13 Meta Pixel identik, LiveChat 11763000, fkupon.com & jam-indo.it.com",
+    "ampjamtoto2.com": "HTTP 200 (NameCheap, NS edna/zac.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; judul Jamtoto; berbagi LiveChat 11763000 identik dan menautkan langsung jamtoto.com serta masuk.jamistimewa.com",
+    "masuk.jamistimewa.com": "HTTP 200; mirror operasional identik yang ditautkan dari ampjamtoto2.com; berbagi GA4 G-51YK1DR742, 13 Meta Pixel, LiveChat 11763000, fkupon.com, serta Cloudflare NS darl/rosa.ns.cloudflare.com identik dengan seed",
+    "fkupon.com": "HTTP 200 (/widget2.php tertanam langsung di DOM seed, jamtoto.com & masuk.jamistimewa.com); memakai pasangan Cloudflare NS darl/rosa.ns.cloudflare.com identik dengan jamtrik.com & jamistimewa.com",
+    "jam-indo.it.com": "Host aset banner khusus JAMTOTO (/image/jamtoto-banner.png) yang dimuat langsung dari HTML jamtrik.com, jamtoto.com & masuk.jamistimewa.com"
+  },
+  "mirror_domains": [
+    "https://jamtrik.com/",
+    "https://jamtoto.com/",
+    "https://ampjamtoto2.com/",
+    "https://masuk.jamistimewa.com/"
+  ],
+  "affiliate_trackers": [
+    "G-51YK1DR742",
+    "Meta Pixel 1241402110274069",
+    "Meta Pixel 1360290322829479",
+    "Meta Pixel 1381963143171570",
+    "Meta Pixel 1726946128146757",
+    "Meta Pixel 2505888093136347",
+    "Meta Pixel 4366056493673974",
+    "Meta Pixel 591159893615347",
+    "Meta Pixel 600146982465375",
+    "Meta Pixel 605391588839157",
+    "Meta Pixel 630053389619702",
+    "Meta Pixel 657708053750947",
+    "Meta Pixel 721249217742226",
+    "Meta Pixel 787104196953790",
+    "LiveChat direct.lc.chat/11763000/",
+    "fkupon.com/widget2.php"
+  ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Meta tag dan halaman beranda mencantumkan deklarasi hak cipta '<meta name=\"copyright\" content=\"JAMTOTO\">' serta klaim 'Jamtoto - Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan' tanpa identitas badan hukum maupun nomor izin penyelenggaraan resmi"
+  ],
+  "judol_shot_url": "https://masuk.jamistimewa.com/",
+  "cluster_shot_url": "https://ampjamtoto2.com/",
+  "ads_shot_url": "https://jamtoto.com/",
+  "summary": "Situs jamtrik.com (HTTP 200, NameCheap, Cloudflare NS darl/rosa) menjalankan portal judi slot dan togel daring Pay4D bermerek JAMTOTO ('Jamtoto - Agen Slot Gacor Resmi Deposit QRIS Tanpa Potongan') yang menyediakan daftar pilihan bank lokal (BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BSI, JAGO, SeaBank, dll.) serta DANA/OVO/GOPAY/LinkAja. Penelusuran rel=canonical (jamtoto.com), rel=amphtml (ampjamtoto2.com), mirror masuk.jamistimewa.com, widget fkupon.com (NS kembar darl/rosa), serta host banner jam-indo.it.com membuktikan klaster aktif 5 anggota non-seed (6 domain eTLD+1 unik) yang terikat bersama oleh GA4 identik G-51YK1DR742, 13 ID Meta Pixel identik, dan LiveChat direct.lc.chat/11763000/."
 }

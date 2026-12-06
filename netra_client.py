@@ -12,7 +12,7 @@ from typing import Any
 
 import requests
 
-from constants import NETRA_BASE_URL, NETRA_MODEL
+from constants import NETRA_BASE_URL, NETRA_FALLBACK_URL, NETRA_MODEL
 
 WIB = timezone(timedelta(hours=7))
 TOOLKIT_DIR = Path(__file__).resolve().parent
@@ -97,7 +97,7 @@ class NetraClient:
         user_prompt: str,
         temperature: float = 0.2,
         max_tokens: int = 1600,
-        retries: int = 5,
+        retries: int = 8,
     ) -> dict[str, Any]:
         """Send chat completion request to Netra with 429 handling and audit logging."""
         url = f"{self.base_url}/chat/completions"
@@ -115,9 +115,12 @@ class NetraClient:
             "max_tokens": max_tokens,
         }
 
+        alt_base = NETRA_FALLBACK_URL if self.base_url != NETRA_FALLBACK_URL else NETRA_BASE_URL
         last_err: Exception | None = None
         for attempt in range(1, retries + 1):
             self._wait_for_slot()
+            cur_base = self.base_url if (attempt % 2 == 1) else alt_base
+            url = f"{cur_base}/chat/completions"
             ts_wib = datetime.now(WIB).isoformat(timespec="seconds")
             try:
                 resp = requests.post(url, headers=headers, json=payload, timeout=90)
@@ -135,20 +138,22 @@ class NetraClient:
                     continue
                 resp.raise_for_status()
                 data = resp.json()
+                if "choices" not in data or not data["choices"]:
+                    raise RuntimeError(f"Netra response missing 'choices': {str(data)[:220]}")
                 content = data["choices"][0]["message"]["content"]
                 usage = data.get("usage", {})
                 self._append_log({
                     "timestamp": ts_wib,
                     "task": task_name,
                     "model": self.model,
-                    "endpoint": self.base_url,
+                    "endpoint": cur_base,
                     "status": resp.status_code,
                     "usage": usage,
                     "prompt_preview": user_prompt[:220],
                     "response_preview": content[:220],
                 })
                 return {"content": content, "usage": usage, "timestamp": ts_wib, "model": self.model}
-            except requests.RequestException as exc:
+            except (requests.RequestException, RuntimeError, KeyError, IndexError, TypeError, ValueError) as exc:
                 last_err = exc
                 self._append_log({
                     "timestamp": ts_wib,

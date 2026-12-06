@@ -22,7 +22,7 @@
     "registrar": "Gname.com Pte. Ltd.",
     "abuse_email": "complaint@gname.com",
     "created": "2026-05-31T12:34:50Z",
-    "updated": "2026-12-05T16:03:13Z",
+    "updated": "2026-12-06T02:53:29Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/g0hiqlt.com"
   },
   "tls_sans": [
@@ -66,9 +66,9 @@
     "content_sha256": "8eeddad6b3e100352b98026a1a10b8093becc0471bbab361e9a26ecedbb8780d",
     "favicon_mmh3": 721516314,
     "signals": {
-      "title": "",
-      "text_length": 0,
-      "text_excerpt": "",
+      "title": "8HHH.net — Platform Slot & Casino Online Terpercaya",
+      "text_length": 843,
+      "text_excerpt": "8HHH.net Masuk Daftar. Check-in harian klaim bonus hingga 257K! Ajak teman bonus hingga 1.380.000K + komisi 5%! Bonus VIP hingga 226.000K! Hujan Bonus hingga 77.777K! Populer: PG, PP, Jili, FASTSPIN, TOPPLAYER, G759, FaChai, JDB, PLAYSON, CP, Spribe, PANDA, RUBYPLAY, POPOK, inout, PLAYNGO, YELLOWBAT, KAGAMING, Evolution. Unduh aplikasi IOS Android. ©2026 8HHH.net Seluruh hak cipta. 8HHH.net dioperasikan oleh 8HHH N.V., perusahaan terdaftar dengan nomor registrasi 18662 yang beralamat di Zuikertuintjeweg Z/N, Zuikertuin Tower, Curaçao, beroperasi berdasarkan Master License dari Gaming Services Provider N.V. dengan Nomor Lisensi: GLH-OCCHKTW0666862023. Layanan ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan sebagai hiburan; kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil pada permainan uang asli.",
       "trackers": {
         "google_analytics": [],
         "google_tag_manager": [],
@@ -77,7 +77,17 @@
       },
       "nmid_candidates": [],
       "apk_urls": [],
-      "keywords_found": [],
+      "keywords_found": [
+        "8hhh",
+        "slot",
+        "casino",
+        "deposit",
+        "penarikan",
+        "bonus",
+        "pg",
+        "pp",
+        "jili"
+      ],
       "favicon_url": "https://g0hiqlt.com/upload-buckets/s3/app-icon/5232594/FLogo.png",
       "candidate_links": []
     }
@@ -191,9 +201,62 @@
     }
   },
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\g0hiqlt\\g0hiqlt.com_20261205_230323\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\g0hiqlt\\g0hiqlt.com_20261205_230323\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\g0hiqlt\\g0hiqlt.com_20261205_230323\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\g0hiqlt\\g0hiqlt.com_20261205_230323\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\g0hiqlt\\g0hiqlt.com_20261205_230323\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut 'Platform Slot & Casino Online' pada judul, memuat kata 'slot', 'casino', 'deposit', 'penarikan', 'bonus', serta daftar provider game seperti PG, PP, Jili, dan mencantumkan lisensi Curaçao.\", \"verbatim_quotes\": [\"8HHH.net — Platform Slot & Casino Online Terpercaya\", \"8HHH.net Masuk Daftar. Check-in harian klaim bonus hingga 257K!\", \"Ajak teman bonus hingga 1.380.000K + komisi 5%!\", \"Bonus VIP hingga 226.000K! Hujan Bonus hingga 77.777K!\", \"Populer: PG, PP, Jili, FASTSPIN, TOPPLAYER, G759, FaChai, JDB, PLAYSON, CP, Spribe, PANDA, RUBYPLAY, POPOK, inout, PLAYNGO, YELLOWBAT, KAGAMING, Evolution.\", \"8HHH.net dioperasikan oleh 8HHH N.V., perusahaan terdaftar dengan nomor registrasi 18662 yang beralamat di Zuikertuintjeweg Z/N, Zuikertuin Tower, Curaçao, beroperasi berdasarkan Master License dari Gaming Services Provider N.V. dengan Nomor Lisensi: GLH-OCCHKTW0666862023.\", \"Layanan ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan sebagai hiburan; kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil pada permainan uang asli.\"], \"judol_elements\": {\"promo_keywords\": [\"bonus\", \"komisi 5%\", \"Bonus VIP\", \"Hujan Bonus\", \"Check-in harian\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"deposit\", \"penarikan\"]}, \"payment_instruments\": [], \"legal_claims\": [\"8HHH.net dioperasikan oleh 8HHH N.V., perusahaan terdaftar dengan nomor registrasi 18662 yang beralamat di Zuikertuintjeweg Z/N, Zuikertuin Tower, Curaçao\", \"beroperasi berdasarkan Master License dari Gaming Services Provider N.V. dengan Nomor Lisensi: GLH-OCCHKTW0666862023\", \"Layanan ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan sebagai hiburan\"], \"dossier_summary_id\": \"8HHH.net adalah situs slot dan casino online yang menyebut dirinya terpercaya dan menawarkan berbagai bonus, antara lain bonus check-in harian hingga 257K, bonus ajak teman hingga 1.380.000K plus komisi 5%, bonus VIP hingga 226.000K, dan hujan bonus hingga 77.777K. Situs mencantumkan provider populer seperti PG, PP, Jili, FASTSPIN, dan Evolution, serta menyediakan unduhan aplikasi iOS dan Android. Berdasarkan teks, 8HHH.net dioperasikan oleh 8HHH N.V. yang terdaftar dengan nomor registrasi 18662 di Curaçao dan beroperasi di bawah Master License Gaming Services Provider N.V. dengan Nomor Lisensi GLH-OCCHKTW0666862023. Situs juga menyatakan layanan hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan sebagai hiburan.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut 'Platform Slot & Casino Online' pada judul, memuat kata 'slot', 'casino', 'deposit', 'penarikan', 'bonus', serta daftar provider game seperti PG, PP, Jili, dan mencantumkan lisensi Curaçao.",
+      "verbatim_quotes": [
+        "8HHH.net — Platform Slot & Casino Online Terpercaya",
+        "8HHH.net Masuk Daftar. Check-in harian klaim bonus hingga 257K!",
+        "Ajak teman bonus hingga 1.380.000K + komisi 5%!",
+        "Bonus VIP hingga 226.000K! Hujan Bonus hingga 77.777K!",
+        "Populer: PG, PP, Jili, FASTSPIN, TOPPLAYER, G759, FaChai, JDB, PLAYSON, CP, Spribe, PANDA, RUBYPLAY, POPOK, inout, PLAYNGO, YELLOWBAT, KAGAMING, Evolution.",
+        "8HHH.net dioperasikan oleh 8HHH N.V., perusahaan terdaftar dengan nomor registrasi 18662 yang beralamat di Zuikertuintjeweg Z/N, Zuikertuin Tower, Curaçao, beroperasi berdasarkan Master License dari Gaming Services Provider N.V. dengan Nomor Lisensi: GLH-OCCHKTW0666862023.",
+        "Layanan ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan sebagai hiburan; kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil pada permainan uang asli."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "bonus",
+          "komisi 5%",
+          "Bonus VIP",
+          "Hujan Bonus",
+          "Check-in harian"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "deposit",
+          "penarikan"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "8HHH.net dioperasikan oleh 8HHH N.V., perusahaan terdaftar dengan nomor registrasi 18662 yang beralamat di Zuikertuintjeweg Z/N, Zuikertuin Tower, Curaçao",
+        "beroperasi berdasarkan Master License dari Gaming Services Provider N.V. dengan Nomor Lisensi: GLH-OCCHKTW0666862023",
+        "Layanan ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan sebagai hiburan"
+      ],
+      "dossier_summary_id": "8HHH.net adalah situs slot dan casino online yang menyebut dirinya terpercaya dan menawarkan berbagai bonus, antara lain bonus check-in harian hingga 257K, bonus ajak teman hingga 1.380.000K plus komisi 5%, bonus VIP hingga 226.000K, dan hujan bonus hingga 77.777K. Situs mencantumkan provider populer seperti PG, PP, Jili, FASTSPIN, dan Evolution, serta menyediakan unduhan aplikasi iOS dan Android. Berdasarkan teks, 8HHH.net dioperasikan oleh 8HHH N.V. yang terdaftar dengan nomor registrasi 18662 di Curaçao dan beroperasi di bawah Master License Gaming Services Provider N.V. dengan Nomor Lisensi GLH-OCCHKTW0666862023. Situs juga menyatakan layanan hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan sebagai hiburan."
+    },
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1111,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1888
+    },
+    "timestamp": "2026-12-06T09:54:11+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

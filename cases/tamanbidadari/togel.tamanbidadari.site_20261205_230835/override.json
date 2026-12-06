@@ -1,18 +1,31 @@
 {
-  "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+  "mirror_domains": [
+    "togel.tamanbidadari.site",
+    "lnkl.st"
   ],
   "cluster_domains": [
     "togel.tamanbidadari.site",
-    "tamanbidadari-site.pages.dev"
+    "lnkl.st"
+  ],
+  "signal_classes": [
+    "Hyperlink Outbound (seluruh tombol DOWNLOAD APK, LOGIN, dan DAFTAR pada halaman BIDADARI22 mengarah ke https://lnkl.st/bidadari22-lp)"
   ],
   "cluster_domain_details": {
-    "togel.tamanbidadari.site": "Seed aktif HTTP 200 | favicon mmh3: -2061168660",
-    "tamanbidadari-site.pages.dev": "judul_identik == togel.tamanbidadari.site"
+    "togel.tamanbidadari.site": "Landing imitasi store/aplikasi BIDADARI22 Situs Togel dan Toto (HTTP 200, Cloudflare NS mira/neil).",
+    "lnkl.st": "Domain tautan tujuan (/bidadari22-lp) yang terpasang pada seluruh tombol DOWNLOAD APK, LOGIN, dan DAFTAR."
   },
-  "legal_claims": [
-    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+  "apk_or_store": [],
+  "actions": [
+    {
+      "item_code": "ACT_TAKEDOWN_ISP",
+      "ref_id": "SUB-000042-ISP-172.66.44.166"
+    },
+    {
+      "item_code": "ACT_ABUSE_REGISTRAR",
+      "ref_id": "NameCheap, Inc. (abuse@namecheap.com)"
+    }
+  ],
+  "judol_shot_url": "https://togel.tamanbidadari.site/",
+  "cluster_shot_url": "https://togel.tamanbidadari.site/",
+  "ads_shot_url": "https://togel.tamanbidadari.site/"
 }

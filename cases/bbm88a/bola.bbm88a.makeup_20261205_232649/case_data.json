@@ -14,17 +14,19 @@
       "2606:4700:3031::6815:1299",
       "2606:4700:3034::ac43:b6a1"
     ],
-    "NS": [],
+    "NS": [
+      "hera.ns.cloudflare.com.",
+      "jay.ns.cloudflare.com."
+    ],
     "MX": [],
     "TXT": []
   },
   "rdap": {
-    "registrar": null,
-    "abuse_email": null,
-    "created": null,
-    "updated": null,
-    "raw_url": "https://rdap.org/domain/bola.bbm88a.makeup",
-    "error": "HTTP 403"
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2025-10-06T10:37:12.0Z",
+    "updated": "2026-11-24T19:34:18.0Z",
+    "raw_url": "https://rdap.centralnic.com/makeup/domain/bbm88a.makeup"
   },
   "tls_sans": [
     "*.bbm88a.makeup",
@@ -88,7 +90,15 @@
         "dana",
         "deposit",
         "link alternatif",
-        "togel"
+        "togel",
+        "judi",
+        "bola",
+        "parlay",
+        "sbobet",
+        "casino",
+        "poker",
+        "bca",
+        "18+"
       ],
       "favicon_url": "https://bola.bbm88a.makeup/Images/favicon.ico",
       "candidate_links": [
@@ -99,9 +109,80 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bbm88a\\bola.bbm88a.makeup_20261205_232649\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bbm88a\\bola.bbm88a.makeup_20261205_232649\\screenshots\\home_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bbm88a\\bola.bbm88a.makeup_20261205_232649\\screenshots\\link_alternatif_framed.png",
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bbm88a\\bola.bbm88a.makeup_20261205_232649\\screenshots\\deposit_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bbm88a\\bola.bbm88a.makeup_20261205_232649\\screenshots\\ads_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\bbm88a\\bola.bbm88a.makeup_20261205_232649\\screenshots\\rtp_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks secara eksplisit menyebut 'Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi' dan menawarkan sportsbook, live casino, togel online, number game, serta poker online dengan ajakan 'MAIN SEKARANG'.\", \"verbatim_quotes\": [\"BBM88: Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi\", \"Taruhan Sport dengan odds terlengkap dan terpercaya disini!\", \"Pengalaman yang tak terlupakan dengan game live kasino terbaik!\", \"Angka keburuntunganmu bisa membuatmu menjadi seorang jutawan!\", \"Mainkan 4 game Poker, Domino, Capsa, AduQ. Cukup dengan 1 user id.\", \"BBM88 sebagai agen judi bola resmi yang menyediakan akses login secara online mendapatkan lisensi resmi dari Sbobet88 untuk memasarkan pasaran sportsbook Piala Dunia.\", \"kemenangan Anda pasti dibayar penuh tanpa potongan apapun\", \"Jenis taruhan ini sangat digemari karena memungkinkan pemain untuk menggabungkan beberapa pertandingan ke dalam satu paket, sehingga potensi kemenangan bisa berlipat ganda dari modal awal.\"], \"judol_elements\": {\"promo_keywords\": [\"PROMOSI\", \"MAIN SEKARANG\", \"DAFTAR\", \"Register\", \"Live Chat\", \"link alternatif terupdate\"], \"rtp_mentions\": [], \"togel_markets\": [\"TOGEL ONLINE\", \"Hasil Togel Online\"], \"deposit_wd_cues\": [\"mulai dari deposit hingga penarikan dana\", \"PAKAI E-WALLET BEBAS BIAYA ADMIN, BBM88.COM\"]}, \"payment_instruments\": [{\"method\": \"Bank\", \"detail\": \"BCA, Mandiri, BRI, BNI, Danamon\", \"account_name\": \"\", \"notes\": \"Disebut pada tautan https://bbm88.antipenipu.com/bbm88-bank-offline\"}, {\"method\": \"E-wallet\", \"detail\": \"E-WALLET\", \"account_name\": \"\", \"notes\": \"Teks: 'PAKAI E-WALLET BEBAS BIAYA ADMIN, BBM88.COM'\"}], \"legal_claims\": [\"mendapatkan lisensi resmi dari Sbobet88\", \"mengantongi lisensi langsung dari Sbobet88\", \"agen sbobet88 piala dunia resmi\"], \"dossier_summary_id\": \"BBM88 dipromosikan sebagai situs judi bola parlay online dan agen resmi Sbobet88 untuk pasaran Piala Dunia. Halaman menawarkan sportsbook, live casino, togel online, number game, dan poker online dengan ajakan 'MAIN SEKARANG'. Klaim lisensi resmi dari Sbobet88 dan jaminan kemenangan dibayar penuh tanpa potongan disebutkan dalam teks. Metode pembayaran mencakup bank BCA, Mandiri, BRI, BNI, Danamon serta e-wallet.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks secara eksplisit menyebut 'Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi' dan menawarkan sportsbook, live casino, togel online, number game, serta poker online dengan ajakan 'MAIN SEKARANG'.",
+      "verbatim_quotes": [
+        "BBM88: Situs Judi Bola Parlay Online Agen Sbobet88 Piala Dunia Resmi",
+        "Taruhan Sport dengan odds terlengkap dan terpercaya disini!",
+        "Pengalaman yang tak terlupakan dengan game live kasino terbaik!",
+        "Angka keburuntunganmu bisa membuatmu menjadi seorang jutawan!",
+        "Mainkan 4 game Poker, Domino, Capsa, AduQ. Cukup dengan 1 user id.",
+        "BBM88 sebagai agen judi bola resmi yang menyediakan akses login secara online mendapatkan lisensi resmi dari Sbobet88 untuk memasarkan pasaran sportsbook Piala Dunia.",
+        "kemenangan Anda pasti dibayar penuh tanpa potongan apapun",
+        "Jenis taruhan ini sangat digemari karena memungkinkan pemain untuk menggabungkan beberapa pertandingan ke dalam satu paket, sehingga potensi kemenangan bisa berlipat ganda dari modal awal."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "PROMOSI",
+          "MAIN SEKARANG",
+          "DAFTAR",
+          "Register",
+          "Live Chat",
+          "link alternatif terupdate"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "TOGEL ONLINE",
+          "Hasil Togel Online"
+        ],
+        "deposit_wd_cues": [
+          "mulai dari deposit hingga penarikan dana",
+          "PAKAI E-WALLET BEBAS BIAYA ADMIN, BBM88.COM"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "BCA, Mandiri, BRI, BNI, Danamon",
+          "account_name": "",
+          "notes": "Disebut pada tautan https://bbm88.antipenipu.com/bbm88-bank-offline"
+        },
+        {
+          "method": "E-wallet",
+          "detail": "E-WALLET",
+          "account_name": "",
+          "notes": "Teks: 'PAKAI E-WALLET BEBAS BIAYA ADMIN, BBM88.COM'"
+        }
+      ],
+      "legal_claims": [
+        "mendapatkan lisensi resmi dari Sbobet88",
+        "mengantongi lisensi langsung dari Sbobet88",
+        "agen sbobet88 piala dunia resmi"
+      ],
+      "dossier_summary_id": "BBM88 dipromosikan sebagai situs judi bola parlay online dan agen resmi Sbobet88 untuk pasaran Piala Dunia. Halaman menawarkan sportsbook, live casino, togel online, number game, dan poker online dengan ajakan 'MAIN SEKARANG'. Klaim lisensi resmi dari Sbobet88 dan jaminan kemenangan dibayar penuh tanpa potongan disebutkan dalam teks. Metode pembayaran mencakup bank BCA, Mandiri, BRI, BNI, Danamon serta e-wallet."
+    },
+    "usage": {
+      "completion_tokens": 704,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 2540,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 3244
+    },
+    "timestamp": "2026-12-06T06:36:12+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

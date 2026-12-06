@@ -22,7 +22,7 @@
     "registrar": "Gransy, s.r.o.",
     "abuse_email": "abuse@regtons.com",
     "created": "2026-06-21T10:10:03Z",
-    "updated": "2026-12-05T16:00:13Z",
+    "updated": "2026-12-06T02:42:14Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/71h12.com"
   },
   "tls_sans": [
@@ -70,9 +70,9 @@
     "content_sha256": "4e03af189a6b65be41f6ec7cd072df98d6af00e94967a4f30c33ac643ed34f09",
     "favicon_mmh3": 934849895,
     "signals": {
-      "title": "",
-      "text_length": 0,
-      "text_excerpt": "",
+      "title": "71h.bet",
+      "text_length": 1384,
+      "text_excerpt": "Unduh app kami, menangkan hadiah super!\nPerbarui\n\nWelcome\n\n71h.bet\n\nMasuk\nDaftar\nABSEN HARIAN BONUS 257K！LOGIN • MAIN • KLAIM !\nBONUS AJAK TEMAN 138000K ! BAGIKAN LINK & DAPATKAN HINGGA 5% KOMISI !\nGAJI VIP HINGGA 226000K ! MAIN & KLAIM BONUS SETIAP HARI !\nHUJAN ANGPAO TERBESAR ! KLAIM BONUS HINGGA 77777K ! LOGIN SEKARANG !\n0.00\nK\nPopuler\nPG\nPP\nJili\nFASTSPIN\nFaChai\nG759\nJDB\nTOPPLAYER\nSpribe\nPANDA\nCP\nPOPOK\nPLAYSON\nRUBYPLAY\nPLAYNGO\ninout\nKAGAMING\nEvolution\nYELLOWBAT\nPopuler\nSemua\n100\nSemua\nUnduh aplikasi\nAplikasi\nCocok untuk IOS\nAplikasi\nCocok untuk Android\nMitra pengisian\nPenyedia\nHubungi Kami\nPengumuman Resmi\n\n71H.bet dioperasikan oleh 71H N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.\n\n71H.bet beroperasi di bawah Master License dari Gaming Services Provider, N.V.\nNomor Lisensi: GLH-OCCHKTW0666862023\n\n1. Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.\n2. Permainan ini mengandung pembelian dalam aplikasi (in-app purchases).\n3. Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan.\n\n©2026 71h.bet Seluruh hak cipta.\n00:18:00\nBeranda\nPromosi\nUndang\nDeposit\nProfil\nKode Keberuntungan\nBonus Harian\nPromosi\n\nJangan ingatkan lagi hari ini",
       "trackers": {
         "google_analytics": [],
         "google_tag_manager": [],
@@ -81,16 +81,89 @@
       },
       "nmid_candidates": [],
       "apk_urls": [],
-      "keywords_found": [],
+      "keywords_found": [
+        "71h.bet",
+        "slot",
+        "deposit",
+        "penarikan",
+        "vip",
+        "jackpot",
+        "pg",
+        "pp",
+        "jili"
+      ],
       "favicon_url": "https://gj2lme.com/upload-buckets/s3/app-icon/5471847/71Hfang.png",
       "candidate_links": []
     }
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\71h12\\71h12.com_20261205_230024\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\71h12\\71h12.com_20261205_230024\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\71h12\\71h12.com_20261205_230024\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\71h12\\71h12.com_20261205_230024\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\71h12\\71h12.com_20261205_230024\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks memuat kata 'slot' pada daftar keyword, penyedia game kasino seperti PG, PP, Jili, Spribe, Evolution, serta klaim lisensi Curaçao dan nomor lisensi, yang merupakan ciri khas situs judi online.\", \"verbatim_quotes\": [\"ABSEN HARIAN BONUS 257K！LOGIN • MAIN • KLAIM !\", \"BONUS AJAK TEMAN 138000K ! BAGIKAN LINK & DAPATKAN HINGGA 5% KOMISI !\", \"GAJI VIP HINGGA 226000K ! MAIN & KLAIM BONUS SETIAP HARI !\", \"HUJAN ANGPAO TERBESAR ! KLAIM BONUS HINGGA 77777K ! LOGIN SEKARANG !\", \"71H.bet dioperasikan oleh 71H N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.\", \"71H.bet beroperasi di bawah Master License dari Gaming Services Provider, N.V.\", \"Nomor Lisensi: GLH-OCCHKTW0666862023\", \"1. Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.\", \"2. Permainan ini mengandung pembelian dalam aplikasi (in-app purchases).\", \"3. Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan.\"], \"judol_elements\": {\"promo_keywords\": [\"ABSEN HARIAN BONUS 257K\", \"BONUS AJAK TEMAN 138000K\", \"KOMISI 5%\", \"GAJI VIP HINGGA 226000K\", \"HUJAN ANGPAO TERBESAR\", \"KLAIM BONUS HINGGA 77777K\", \"Bonus Harian\", \"Promosi\", \"Kode Keberuntungan\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"Deposit\", \"penarikan\"]}, \"payment_instruments\": [], \"legal_claims\": [\"71H.bet dioperasikan oleh 71H N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.\", \"71H.bet beroperasi di bawah Master License dari Gaming Services Provider, N.V.\", \"Nomor Lisensi: GLH-OCCHKTW0666862023\", \"Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.\", \"Permainan ini mengandung pembelian dalam aplikasi (in-app purchases).\", \"Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan.\"], \"dossier_summary_id\": \"71h12.com menampilkan merek 71h.bet dengan elemen promosi bonus harian, bonus ajak teman, gaji VIP, dan hujan angpao. Halaman mencantumkan penyedia permainan seperti PG, PP, Jili, Spribe, dan Evolution. Situs mengklaim dioperasikan oleh 71H N.V. dengan nomor registrasi perusahaan 18662 di Curaçao serta lisensi GLH-OCCHKTW0666862023 dari Gaming Services Provider, N.V. Tidak ditemukan nomor rekening atau metode pembayaran eksplisit pada teks ini.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat kata 'slot' pada daftar keyword, penyedia game kasino seperti PG, PP, Jili, Spribe, Evolution, serta klaim lisensi Curaçao dan nomor lisensi, yang merupakan ciri khas situs judi online.",
+      "verbatim_quotes": [
+        "ABSEN HARIAN BONUS 257K！LOGIN • MAIN • KLAIM !",
+        "BONUS AJAK TEMAN 138000K ! BAGIKAN LINK & DAPATKAN HINGGA 5% KOMISI !",
+        "GAJI VIP HINGGA 226000K ! MAIN & KLAIM BONUS SETIAP HARI !",
+        "HUJAN ANGPAO TERBESAR ! KLAIM BONUS HINGGA 77777K ! LOGIN SEKARANG !",
+        "71H.bet dioperasikan oleh 71H N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.",
+        "71H.bet beroperasi di bawah Master License dari Gaming Services Provider, N.V.",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023",
+        "1. Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.",
+        "2. Permainan ini mengandung pembelian dalam aplikasi (in-app purchases).",
+        "3. Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "ABSEN HARIAN BONUS 257K",
+          "BONUS AJAK TEMAN 138000K",
+          "KOMISI 5%",
+          "GAJI VIP HINGGA 226000K",
+          "HUJAN ANGPAO TERBESAR",
+          "KLAIM BONUS HINGGA 77777K",
+          "Bonus Harian",
+          "Promosi",
+          "Kode Keberuntungan"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "Deposit",
+          "penarikan"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "71H.bet dioperasikan oleh 71H N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.",
+        "71H.bet beroperasi di bawah Master License dari Gaming Services Provider, N.V.",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023",
+        "Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.",
+        "Permainan ini mengandung pembelian dalam aplikasi (in-app purchases).",
+        "Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan."
+      ],
+      "dossier_summary_id": "71h12.com menampilkan merek 71h.bet dengan elemen promosi bonus harian, bonus ajak teman, gaji VIP, dan hujan angpao. Halaman mencantumkan penyedia permainan seperti PG, PP, Jili, Spribe, dan Evolution. Situs mengklaim dioperasikan oleh 71H N.V. dengan nomor registrasi perusahaan 18662 di Curaçao serta lisensi GLH-OCCHKTW0666862023 dari Gaming Services Provider, N.V. Tidak ditemukan nomor rekening atau metode pembayaran eksplisit pada teks ini."
+    },
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1600,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 2451
+    },
+    "timestamp": "2026-12-06T09:43:12+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

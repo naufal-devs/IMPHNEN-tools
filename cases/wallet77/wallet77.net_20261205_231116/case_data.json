@@ -25,7 +25,7 @@
     "registrar": "NameSilo, LLC",
     "abuse_email": "abuse@namesilo.com",
     "created": "2026-09-05T09:49:47Z",
-    "updated": "2026-12-05T16:11:13Z",
+    "updated": "2026-12-06T03:50:44Z",
     "raw_url": "https://rdap.verisign.com/net/v1/domain/wallet77.net"
   },
   "tls_sans": [
@@ -68,7 +68,12 @@
       "apk_urls": [],
       "keywords_found": [
         "rtp",
-        "slot"
+        "slot",
+        "wallet77",
+        "rtp slot",
+        "daftar",
+        "masuk",
+        "jitu99"
       ],
       "favicon_url": "https://wallet77.net/img/favicon.png",
       "candidate_links": [
@@ -78,9 +83,59 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wallet77\\wallet77.net_20261205_231116\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wallet77\\wallet77.net_20261205_231116\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wallet77\\wallet77.net_20261205_231116\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wallet77\\wallet77.net_20261205_231116\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\wallet77\\wallet77.net_20261205_231116\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Halaman didominasi pembahasan 'RTP Slot' dan menyediakan tombol 'MASUK DAFTAR' serta 'Daftar Masuk', pola khas situs judi online; namun tidak ada angka nominal, nomor rekening, atau pasar togel yang disebutkan.\", \"verbatim_quotes\": [\"WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital\", \"RTP atau return to player merujuk pada persentase teoretis yang menggambarkan seberapa besar dari total taruhan yang diperkirakan kembali kepada pemain dalam jangka panjang.\", \"RTP bukan jaminan hasil per sesi.\", \"Waspadai informasi yang menjanjikan keuntungan tanpa risiko.\", \"Sikapi sebagai bagian dari penelusuran informasi, tetap kritis, dan bandingkan dengan sumber lain tanpa menerima klaim secara mentah.\", \"Copyright © 2026 — WALLET77\"], \"judol_elements\": {\"promo_keywords\": [\"MASUK\", \"DAFTAR\", \"Daftar Masuk\", \"BUKA AKSES\", \"Akses Resmi WALLET77\"], \"rtp_mentions\": [\"RTP Slot\", \"RTP atau return to player merujuk pada persentase teoretis yang menggambarkan seberapa besar dari total taruhan yang diperkirakan kembali kepada pemain dalam jangka panjang.\", \"RTP bukan jaminan hasil per sesi.\", \"RTP dihitung dari siklus panjang, sehingga hasil dalam sesi singkat bisa sangat berbeda dari angka teoretisnya.\"], \"togel_markets\": [], \"deposit_wd_cues\": []}, \"payment_instruments\": [], \"legal_claims\": [], \"dossier_summary_id\": \"wallet77.net menampilkan judul 'WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital' dan berulang kali membahas 'RTP Slot' sebagai persentase teoretis jangka panjang, bukan jaminan hasil per sesi. Halaman menyediakan tombol 'MASUK' dan 'DAFTAR' serta menu 'Daftar Masuk', indikasi pola situs judi online. Tidak ditemukan angka nominal, nomor rekening, metode pembayaran, atau pasar togel dalam teks. Teks menekankan kehati-hatian terhadap klaim 'keuntungan tanpa risiko' di media sosial.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Halaman didominasi pembahasan 'RTP Slot' dan menyediakan tombol 'MASUK DAFTAR' serta 'Daftar Masuk', pola khas situs judi online; namun tidak ada angka nominal, nomor rekening, atau pasar togel yang disebutkan.",
+      "verbatim_quotes": [
+        "WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital",
+        "RTP atau return to player merujuk pada persentase teoretis yang menggambarkan seberapa besar dari total taruhan yang diperkirakan kembali kepada pemain dalam jangka panjang.",
+        "RTP bukan jaminan hasil per sesi.",
+        "Waspadai informasi yang menjanjikan keuntungan tanpa risiko.",
+        "Sikapi sebagai bagian dari penelusuran informasi, tetap kritis, dan bandingkan dengan sumber lain tanpa menerima klaim secara mentah.",
+        "Copyright © 2026 — WALLET77"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "MASUK",
+          "DAFTAR",
+          "Daftar Masuk",
+          "BUKA AKSES",
+          "Akses Resmi WALLET77"
+        ],
+        "rtp_mentions": [
+          "RTP Slot",
+          "RTP atau return to player merujuk pada persentase teoretis yang menggambarkan seberapa besar dari total taruhan yang diperkirakan kembali kepada pemain dalam jangka panjang.",
+          "RTP bukan jaminan hasil per sesi.",
+          "RTP dihitung dari siklus panjang, sehingga hasil dalam sesi singkat bisa sangat berbeda dari angka teoretisnya."
+        ],
+        "togel_markets": [],
+        "deposit_wd_cues": []
+      },
+      "payment_instruments": [],
+      "legal_claims": [],
+      "dossier_summary_id": "wallet77.net menampilkan judul 'WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital' dan berulang kali membahas 'RTP Slot' sebagai persentase teoretis jangka panjang, bukan jaminan hasil per sesi. Halaman menyediakan tombol 'MASUK' dan 'DAFTAR' serta menu 'Daftar Masuk', indikasi pola situs judi online. Tidak ditemukan angka nominal, nomor rekening, metode pembayaran, atau pasar togel dalam teks. Teks menekankan kehati-hatian terhadap klaim 'keuntungan tanpa risiko' di media sosial."
+    },
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3032,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 3591
+    },
+    "timestamp": "2026-12-06T10:54:56+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

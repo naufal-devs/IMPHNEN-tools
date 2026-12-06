@@ -1,5 +1,52 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "tracker_identik_ga4_G-QYQ1QF5ZK4_G-W1EJJD89Q5_dan_meta_pixel_1085366661091255",
+    "registrar_konsisten_publicdomainregistry_dan_ns_kim_todd_darl_rosa",
+    "amphtml_woles4dup_info_dan_302_rdrnwl_net_ke_woles4dfyp_space_dan_rtp_update",
+    "shared_livechat_lc1001ai_dan_imagekit_hpfhrvndu_woles"
+  ],
+  "cluster_domains": [
+    "woles4dup.com",
+    "woles4dup.info",
+    "woles4dfyp.space",
+    "rdrnwl.net",
+    "woles4d.rtp-update.com",
+    "service.lc1001ai.com"
+  ],
+  "cluster_domain_details": {
+    "woles4dup.com": "Seed aktif HTTP 200 (PublicDomainRegistry, NS kim/todd.ns.cloudflare.com); GA4 G-QYQ1QF5ZK4, G-W1EJJD89Q5, Meta Pixel 1085366661091255; amphtml ke woles4dup.info; menautkan rdrnwl.net/rtpwoles4d & service.lc1001ai.com",
+    "woles4dup.info": "HTTP 200 (PublicDomainRegistry, NS darl/rosa.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; judul WOLES4D identik dan menautkan https://rdrnwl.net/woles4dspf",
+    "woles4dfyp.space": "HTTP 200 (PublicDomainRegistry, NS identik darl/rosa.ns.cloudflare.com dengan woles4dup.info); tujuan HTTP 302 langsung dari rdrnwl.net/woles4dspf; berbagi GA4 G-QYQ1QF5ZK4, G-W1EJJD89Q5, Meta Pixel 1085366661091255, ImageKit hpfhrvndu & service.lc1001ai.com",
+    "rdrnwl.net": "Hub pengalih aktif (/rtpwoles4d -> 302 woles4d.rtp-update.com; /woles4dspf -> 302 woles4dfyp.space) yang ditautkan langsung dari seed dan AMP; registrar identik PublicDomainRegistry",
+    "woles4d.rtp-update.com": "HTTP 200 ('Live RTP Slot', PublicDomainRegistry, NS henrik/mina.ns.cloudflare.com); tujuan redirect HTTP 302 langsung dari rdrnwl.net/rtpwoles4d di beranda seed",
+    "service.lc1001ai.com": "Script layanan aktif (/embed.js, PublicDomainRegistry, NS alexis/elisa.ns.cloudflare.com) yang dimuat bersama oleh seed woles4dup.com dan mirror woles4dfyp.space"
+  },
+  "mirror_domains": [
+    "https://woles4dup.com/",
+    "https://woles4dup.info/",
+    "https://rdrnwl.net/woles4dspf",
+    "https://woles4dfyp.space/",
+    "https://rdrnwl.net/rtpwoles4d",
+    "https://woles4d.rtp-update.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://rdrnwl.net/woles4dspf -> 302 https://woles4dfyp.space/ (HTTP 200 mirror WOLES4D identik dengan 2 GA4 + Meta Pixel sama, 2 hop)",
+    "https://rdrnwl.net/rtpwoles4d -> 302 https://woles4d.rtp-update.com/ (HTTP 200 portal Live RTP Slot WOLES4D, 2 hop)"
+  ],
+  "affiliate_trackers": [
+    "G-QYQ1QF5ZK4",
+    "G-W1EJJD89Q5",
+    "Meta Pixel 1085366661091255",
+    "https://rdrnwl.net/woles4dspf",
+    "https://rdrnwl.net/rtpwoles4d",
+    "service.lc1001ai.com/embed.js"
+  ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman situs yang diperiksa menampilkan badge 'GLI' serta deklarasi hak cipta WOLES4D tanpa mencantumkan nomor lisensi regulator maupun identitas badan hukum pengelola"
+  ],
+  "judol_shot_url": "https://rdrnwl.net/woles4dspf",
+  "cluster_shot_url": "https://woles4dup.info/",
+  "ads_shot_url": "https://woles4dfyp.space/",
+  "summary": "Situs woles4dup.com (HTTP 200, PublicDomainRegistry, Cloudflare NS kim/todd) menjalankan portal slot dan togel daring bermerek WOLES4D ('WOLES4D : Cara Membaca Pola RTP Slot & Togel biar Nggak Salah Modal') dengan pilihan BCA/BNI/BRI/Mandiri/CIMB/DANA/OVO/GOPAY/LinkAja. Melalui rel=amphtml (woles4dup.info), pengalihan rdrnwl.net/woles4dspf (-> 302 woles4dfyp.space), rdrnwl.net/rtpwoles4d (-> 302 woles4d.rtp-update.com), serta layanan tersemat service.lc1001ai.com, teridentifikasi klaster 5 anggota non-seed (6 domain eTLD+1 unik) yang seluruhnya terdaftar di PublicDomainRegistry dan terikat oleh 2 GA4 identik (G-QYQ1QF5ZK4, G-W1EJJD89Q5) serta Meta Pixel 1085366661091255."
 }

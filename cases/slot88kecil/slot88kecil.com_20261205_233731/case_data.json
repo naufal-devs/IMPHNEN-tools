@@ -25,7 +25,7 @@
     "registrar": "NameCheap, Inc.",
     "abuse_email": "abuse@namecheap.com",
     "created": "2026-05-05T03:52:58Z",
-    "updated": "2026-12-05T16:37:28Z",
+    "updated": "2026-12-06T03:42:59Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/slot88kecil.com"
   },
   "tls_sans": [
@@ -85,7 +85,11 @@
       "keywords_found": [
         "dana",
         "link alternatif",
-        "withdraw"
+        "withdraw",
+        "mawarslot",
+        "judi bola",
+        "sbobet",
+        "slot88"
       ],
       "favicon_url": "https://slot88kecil.com/assets/images/favicon.png",
       "candidate_links": [
@@ -97,9 +101,67 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slot88kecil\\slot88kecil.com_20261205_233731\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slot88kecil\\slot88kecil.com_20261205_233731\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slot88kecil\\slot88kecil.com_20261205_233731\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slot88kecil\\slot88kecil.com_20261205_233731\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\slot88kecil\\slot88kecil.com_20261205_233731\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Judul dan isi halaman secara eksplisit menyebut 'Situs Judi Bola', 'provider SBOBET', 'pasaran bola', 'Handicap, Over Under, hingga Mix Parlay', serta 'taruhan' dan 'withdraw', meski markup meniru portal berita Kompas.com.\", \"verbatim_quotes\": [\"MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya\", \"Selamat datang di pusat informasi MAWARSLOT yang kini hadir sebagai portal resmi Situs Judi Bola Piala Dunia paling terpercaya di Indonesia.\", \"MAWARSLOT bekerja sama secara eksklusif dengan provider SBOBET terpercaya untuk menyajikan pasaran bola terlengkap dan sistem permainan yang sangat transparan bagi semua member.\", \"Kami menyajikan berbagai jenis taruhan mulai dari Handicap, Over Under, hingga Mix Parlay dengan odds yang sangat kompetitif bagi seluruh member setia.\", \"Tim layanan pelanggan profesional kami juga bersiaga selama 24 jam nonstop untuk memastikan proses transaksi Anda berjalan lancar tanpa hambatan.\", \"nikmati pengalaman terbaik bermain judi bola SBOBET dengan proses penarikan dana yang sangat cepat dan terpercaya setiap harinya.\", \"Anda bisa mendapatkan akses link login terbaru yang aman dan terverifikasi melalui portal resmi MAWARSLOT.\", \"Mainkan Judi Bola bersama provider SBOBET Terpercaya melalui link alternatif Mawarslot yang aman dan terverifikasi untuk kenyamanan taruhan Anda.\"], \"judol_elements\": {\"promo_keywords\": [\"link alternatif\", \"login\", \"daftar\", \"pasaran bola\", \"odds\", \"live betting\", \"24 jam nonstop\", \"withdraw\", \"penarikan dana\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"proses penarikan dana yang sangat cepat dan terpercaya setiap harinya\", \"bantuan teknis saat melakukan proses withdraw atau penarikan dana\"]}, \"payment_instruments\": [], \"legal_claims\": [\"Sebagai platform yang telah terverifikasi, kami berkomitmen menyediakan akses login terbaru bagi seluruh penggemar olahraga sepak bola yang ingin merayakan kemeriahan turnamen besar antar negara tahun 2026.\", \"setiap proses pendaftaran akun baru telah dilengkapi dengan fitur Protection+ yang menjamin akun Anda aman terverifikasi\", \"Dengan dukungan teknologi enkripsi terbaru, Anda bisa melakukan login serta menikmati berbagai fasilitas taruhan olahraga tanpa perlu khawatir mengenai kebocoran data pribadi di jagat maya saat ini.\"], \"dossier_summary_id\": \"slot88kecil.com menampilkan halaman berjudul 'MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya' dengan markup yang meniru portal berita Kompas.com. Kontennya mempromosikan MAWARSLOT sebagai portal judi bola resmi bermitra dengan provider SBOBET, menyediakan pasaran Handicap, Over Under, dan Mix Parlay serta taruhan Piala Dunia 2026. Disebutkan layanan customer service 24 jam nonstop dan proses penarikan dana cepat. Tidak ditemukan angka RTP, pasar togel, maupun detail nomor rekening pada teks ini.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Judul dan isi halaman secara eksplisit menyebut 'Situs Judi Bola', 'provider SBOBET', 'pasaran bola', 'Handicap, Over Under, hingga Mix Parlay', serta 'taruhan' dan 'withdraw', meski markup meniru portal berita Kompas.com.",
+      "verbatim_quotes": [
+        "MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya",
+        "Selamat datang di pusat informasi MAWARSLOT yang kini hadir sebagai portal resmi Situs Judi Bola Piala Dunia paling terpercaya di Indonesia.",
+        "MAWARSLOT bekerja sama secara eksklusif dengan provider SBOBET terpercaya untuk menyajikan pasaran bola terlengkap dan sistem permainan yang sangat transparan bagi semua member.",
+        "Kami menyajikan berbagai jenis taruhan mulai dari Handicap, Over Under, hingga Mix Parlay dengan odds yang sangat kompetitif bagi seluruh member setia.",
+        "Tim layanan pelanggan profesional kami juga bersiaga selama 24 jam nonstop untuk memastikan proses transaksi Anda berjalan lancar tanpa hambatan.",
+        "nikmati pengalaman terbaik bermain judi bola SBOBET dengan proses penarikan dana yang sangat cepat dan terpercaya setiap harinya.",
+        "Anda bisa mendapatkan akses link login terbaru yang aman dan terverifikasi melalui portal resmi MAWARSLOT.",
+        "Mainkan Judi Bola bersama provider SBOBET Terpercaya melalui link alternatif Mawarslot yang aman dan terverifikasi untuk kenyamanan taruhan Anda."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "link alternatif",
+          "login",
+          "daftar",
+          "pasaran bola",
+          "odds",
+          "live betting",
+          "24 jam nonstop",
+          "withdraw",
+          "penarikan dana"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "proses penarikan dana yang sangat cepat dan terpercaya setiap harinya",
+          "bantuan teknis saat melakukan proses withdraw atau penarikan dana"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "Sebagai platform yang telah terverifikasi, kami berkomitmen menyediakan akses login terbaru bagi seluruh penggemar olahraga sepak bola yang ingin merayakan kemeriahan turnamen besar antar negara tahun 2026.",
+        "setiap proses pendaftaran akun baru telah dilengkapi dengan fitur Protection+ yang menjamin akun Anda aman terverifikasi",
+        "Dengan dukungan teknologi enkripsi terbaru, Anda bisa melakukan login serta menikmati berbagai fasilitas taruhan olahraga tanpa perlu khawatir mengenai kebocoran data pribadi di jagat maya saat ini."
+      ],
+      "dossier_summary_id": "slot88kecil.com menampilkan halaman berjudul 'MAWARSLOT: Portal Resmi Situs Judi Bola Piala Dunia Provider SBOBET Terpercaya' dengan markup yang meniru portal berita Kompas.com. Kontennya mempromosikan MAWARSLOT sebagai portal judi bola resmi bermitra dengan provider SBOBET, menyediakan pasaran Handicap, Over Under, dan Mix Parlay serta taruhan Piala Dunia 2026. Disebutkan layanan customer service 24 jam nonstop dan proses penarikan dana cepat. Tidak ditemukan angka RTP, pasar togel, maupun detail nomor rekening pada teks ini."
+    },
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3226,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 4031
+    },
+    "timestamp": "2026-12-06T10:43:47+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

@@ -1,11 +1,65 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "rel_amphtml_rajazeus_alt_online_dan_3hop_302_rajazeus_petir_jp_zeus_vip77",
+    "registrar_konsisten_namecheap_chabadofbacalar_rajazeus_alt_vip88_petir",
+    "shortlink_aksescepat_autos_rtp14_zeuspro_info_dan_telegram_Rzeusy",
+    "host_aset_storage_rajazeus_uk_com_dan_distribusi_rajazeus_apk"
+  ],
+  "cluster_domains": [
+    "chabadofbacalar.com",
+    "rajazeus-alt.online",
+    "link2.vip88-rajazeus.online",
+    "link1.vip77-rajazeus.online",
+    "rajazeus-petir.shop",
+    "jp-zeus.online",
+    "aksescepat.autos",
+    "rtp14.zeuspro.info",
+    "storage.rajazeus.uk.com"
+  ],
+  "cluster_domain_details": {
+    "chabadofbacalar.com": "Seed aktif HTTP 200 (NameCheap, NS coby/sasha.ns.cloudflare.com); judul 'Apa itu RTP slot? Kunjungi Situs Rajazeus'; rel=amphtml ke rajazeus-alt.online/network/; menautkan link2.vip88-rajazeus.online, aksescepat.autos, rajazeus.apk",
+    "rajazeus-alt.online": "HTTP 200 (/network/, NameCheap — registrar sama dengan seed; NS rajeev/venus.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; memuat storage.rajazeus.uk.com & menautkan rajazeus-petir.shop/rtpslot/",
+    "link2.vip88-rajazeus.online": "HTTP 200 (NameCheap — registrar sama dengan seed; NS heather/rex.ns.cloudflare.com); hardcoded langsung pada aksi login & forgot-password di HTML seed",
+    "rajazeus-petir.shop": "HTTP 302 (/rtpslot/ -> jp-zeus.online/daftar -> link1.vip77-rajazeus.online/home?register&ref; NameCheap, NS houston/irena.ns.cloudflare.com); ditautkan langsung di AMP rajazeus-alt.online/network/",
+    "jp-zeus.online": "Domain perantara aktif pada hop ke-2 rantai HTTP 302 dari rajazeus-petir.shop/rtpslot/ menuju link1.vip77-rajazeus.online",
+    "link1.vip77-rajazeus.online": "HTTP 200; portal pendaftaran aktif Rajazeus tujuan akhir rantai HTTP 302 3-hop dari rajazeus-petir.shop/rtpslot/ & jp-zeus.online/daftar",
+    "aksescepat.autos": "Hub redirect aktif (/rtp -> 302 rtp14.zeuspro.info; /telegram -> 302 telegram.me/Rzeusy; Dynadot, NS maleah/sevki.ns.cloudflare.com) yang tertanam langsung di HTML seed",
+    "rtp14.zeuspro.info": "HTTP 200; laman live RTP Rajazeus tujuan langsung redirect HTTP 302 dari aksescepat.autos/rtp",
+    "storage.rajazeus.uk.com": "Host penyimpanan gambar bermerek Rajazeus (/hnfvudiwsxbxx4kr9wgrddw2y/iconrajazeus.webp) yang dimuat langsung di AMP rajazeus-alt.online/network/"
+  },
+  "mirror_domains": [
+    "https://chabadofbacalar.com/",
+    "https://rajazeus-alt.online/network/",
+    "https://rajazeus-petir.shop/rtpslot/",
+    "https://jp-zeus.online/daftar",
+    "https://link1.vip77-rajazeus.online/home?register&ref",
+    "https://link2.vip88-rajazeus.online/",
+    "https://aksescepat.autos/rtp",
+    "https://rtp14.zeuspro.info/"
+  ],
+  "ads_redirect_hops": [
+    "https://rajazeus-petir.shop/rtpslot/ -> 302 https://jp-zeus.online/daftar -> 302 https://link1.vip77-rajazeus.online/home?register&ref (HTTP 200 portal pendaftaran Rajazeus, 3 hop <= 5)",
+    "https://aksescepat.autos/rtp -> 302 https://rtp14.zeuspro.info/ (HTTP 200 portal RTP live Rajazeus dari HTML seed, 2 hop <= 5)",
+    "https://aksescepat.autos/telegram -> 302 https://telegram.me/Rzeusy (HTTP 200 kanal Telegram resmi dari HTML seed, 2 hop <= 5)"
+  ],
+  "affiliate_trackers": [
+    "https://aksescepat.autos/rtp",
+    "https://aksescepat.autos/telegram",
+    "https://aksescepat.autos/officialwa",
+    "https://rajazeus-petir.shop/rtpslot/ (?register&ref)"
+  ],
   "apk_or_store": true,
   "apk_urls": [
-    "https://d32j6o160xr4gf.cloudfront.net/rajazeus-32bit.apk",
-    "https://d32j6o160xr4gf.cloudfront.net/rajazeus.apk"
+    "https://d32j6o160xr4gf.cloudfront.net/rajazeus.apk (HTTP 200 terverifikasi, 20.517.412 byte, tertaut langsung dari chabadofbacalar.com)"
   ],
   "legal_claims": [
-    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman situs yang diperiksa memajang badge/teks 'GLI' dan 'Nexus' serta klaim situs resmi Rajazeus tanpa mencantumkan nomor izin regulator perjudian maupun identitas badan hukum pengelola",
+    "Ketidakkonsistenan identitas & domisili (cloaking): domain chabadofbacalar.com dipakai mengoperasikan portal judol Pragmatic Play berbahasa Indonesia Rajazeus dengan distribusi APK eksternal rajazeus.apk dan rantai redirect 3-hop lintas domain tanpa izin resmi"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://rajazeus-petir.shop/rtpslot/",
+  "cluster_shot_url": "https://rajazeus-alt.online/network/",
+  "ads_shot_url": "https://link2.vip88-rajazeus.online/",
+  "summary": "Situs chabadofbacalar.com (HTTP 200, NameCheap, Cloudflare NS coby/sasha) menjalankan portal judi slot daring bermerek Rajazeus ('Apa itu RTP slot? Kunjungi Situs Rajazeus : Info RTP Live Pragmatic Play Super Scatter') dengan tautan rel=amphtml ke rajazeus-alt.online/network/, tautan login link2.vip88-rajazeus.online, dan biner Android aktif rajazeus.apk (HTTP 200, 20.517.412 byte). Melalui penelusuran hub aksescepat.autos (/rtp -> 302 rtp14.zeuspro.info; /telegram -> 302 telegram.me/Rzeusy), rantai 3-hop rajazeus-petir.shop/rtpslot/ -> 302 jp-zeus.online/daftar -> 302 link1.vip77-rajazeus.online/home?register&ref, serta storage.rajazeus.uk.com, terbukti klaster 8 anggota non-seed (9 eTLD+1 unik bersama seed) dengan badge GLI/Nexus tanpa badan hukum resmi."
 }

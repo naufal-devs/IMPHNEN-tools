@@ -1,9 +1,73 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "rel_canonical_senyumtoto_com_amphtml_senyumtotonih_com_dan_4hop_301_senyumtotod2",
+    "ns_cloudflare_kembar_alberto_nelly_dan_kate_mark_registrar_namecheap",
+    "shortlink_kampanye_altgo_link_senyumkali_link_dan_server_gtm_stape_io",
+    "shared_asset_host_imageurl_store_dan_distribusi_senyumtoto_apk"
+  ],
+  "cluster_domains": [
+    "link6.senyumtoto-vip.com",
+    "senyumtoto.com",
+    "amp.senyumtotonih.com",
+    "rtp4.prediksi-senyumtoto.xyz",
+    "senyumtotod2.com",
+    "senyumtotokl4.com",
+    "senyumtotov5.com",
+    "senyumkali.link",
+    "link4.senyumtoto-masuk.com",
+    "senyumtotod10.com",
+    "carisituskami.com"
+  ],
+  "cluster_domain_details": {
+    "link6.senyumtoto-vip.com": "Seed aktif HTTP 200 (NameCheap, NS alberto/nelly.ns.cloudflare.com); judul 'SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru'; rel=canonical ke senyumtoto.com & amphtml ke amp.senyumtotonih.com",
+    "senyumtoto.com": "HTTP 200 (NameCheap, NS fish/malcolm.ns.cloudflare.com); target eksplisit rel=canonical dari seed dan tujuan akhir rantai 301 senyumtotod2 -> senyumtotokl4 -> senyumtotov5 -> senyumtoto.com",
+    "amp.senyumtotonih.com": "HTTP 200 (NameCheap, NS kate/mark.ns.cloudflare.com); target eksplisit rel=amphtml dari seed; berbagi imageurl.store/uploads/iu.a/senyumtoto & menautkan senyumkali.link + senyumtotod2.com",
+    "rtp4.prediksi-senyumtoto.xyz": "HTTP 200; tujuan HTTP 301 altgo.link/rtpsenyumtoto dari beranda seed; memakai pasangan Cloudflare NS identik kate/mark.ns.cloudflare.com bersama senyumtotonih.com",
+    "senyumtotod2.com": "HTTP 301 -> senyumtotokl4.com -> senyumtotov5.com -> senyumtoto.com; memakai pasangan Cloudflare NS identik alberto/nelly.ns.cloudflare.com bersama domain seed senyumtoto-vip.com",
+    "senyumtotokl4.com": "Domain perantara aktif dalam rantai redirect HTTP 301 senyumtotod2.com -> senyumtotokl4.com -> senyumtotov5.com -> senyumtoto.com",
+    "senyumtotov5.com": "Domain perantara aktif hop ke-3 dalam rantai redirect HTTP 301 senyumtotod2.com -> senyumtotokl4.com -> senyumtotov5.com -> senyumtoto.com",
+    "senyumkali.link": "Hub shortlink khusus AMP (/senyumtoto-login -> 302 link4.senyumtoto-masuk.com; /senyumtoto-daftar -> 302 senyumtotod10.com/register) tertanam langsung pada amp.senyumtotonih.com",
+    "link4.senyumtoto-masuk.com": "HTTP 200; mirror login aktif tujuan redirect HTTP 302 dari https://senyumkali.link/senyumtoto-login",
+    "senyumtotod10.com": "Domain registrasi tujuan redirect HTTP 302 langsung dari https://senyumkali.link/senyumtoto-daftar (/register)",
+    "carisituskami.com": "HTTP 200 (NameCheap); ditautkan langsung pada beranda seed link6.senyumtoto-vip.com & canonical senyumtoto.com"
+  },
+  "mirror_domains": [
+    "https://link6.senyumtoto-vip.com/",
+    "https://senyumtoto.com/",
+    "https://amp.senyumtotonih.com/",
+    "https://altgo.link/rtpsenyumtoto",
+    "https://rtp4.prediksi-senyumtoto.xyz/",
+    "https://senyumtotod2.com/",
+    "https://senyumkali.link/senyumtoto-login",
+    "https://link4.senyumtoto-masuk.com/",
+    "https://senyumkali.link/senyumtoto-daftar",
+    "https://carisituskami.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://senyumtotod2.com/ -> 301 https://senyumtotokl4.com/ -> 301 https://senyumtotov5.com/ -> 301 https://senyumtoto.com (HTTP 200, 4 hop <= 5)",
+    "https://altgo.link/rtpsenyumtoto -> 301 https://rtp4.prediksi-senyumtoto.xyz/ (HTTP 200 RTP live SENYUMTOTO, 2 hop)",
+    "https://senyumkali.link/senyumtoto-login -> 302 https://link4.senyumtoto-masuk.com/ (HTTP 200 portal login SENYUMTOTO, 2 hop)",
+    "https://senyumkali.link/senyumtoto-daftar -> 302 https://senyumtotod10.com/register (ditautkan langsung di AMP senyumtotonih.com, 2 hop)"
+  ],
+  "affiliate_trackers": [
+    "https://hskhlmno.apd.stape.io/db8g9hskhlmno.js?",
+    "https://altgo.link/rtpsenyumtoto",
+    "https://senyumkali.link/senyumtoto-login",
+    "https://senyumkali.link/senyumtoto-daftar",
+    "https://form.6mbr.com/?webname=link6.senyumtoto-vip.com&lang=id"
+  ],
   "apk_or_store": true,
   "apk_urls": [
-    "https://generator2.idns889.net/senyumtoto.apk"
+    "https://generator2.idns889.net/senyumtoto.apk (HTTP 200 terverifikasi, ukuran 5.053.144 byte, tertaut langsung pada HTML seed)"
   ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Situs yang diperiksa memajang badge batas usia '18+' serta deklarasi 'Copyright' pada beranda tanpa mencantumkan identitas badan hukum pengelola maupun nomor izin regulator perjudian resmi",
+    "Ketidakkonsistenan legalitas: klaim portal resmi VIP bertolak belakang dengan penggunaan rantai pengalihan berlapis 4-hop antar-domain (senyumtotod2 -> senyumtotokl4 -> senyumtotov5 -> senyumtoto.com), pelacak server-side tersembunyi (apd.stape.io), serta distribusi Android APK eksternal senyumtoto.apk"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://rtp4.prediksi-senyumtoto.xyz/",
+  "cluster_shot_url": "https://amp.senyumtotonih.com/",
+  "ads_shot_url": "https://senyumkali.link/senyumtoto-login",
+  "summary": "Situs link6.senyumtoto-vip.com (HTTP 200, NameCheap, Cloudflare NS alberto/nelly) menjalankan portal judi live casino, IDNLIVE, slot, dan togel daring bermerek SENYUMTOTO ('SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru'). Penelusuran rel=canonical (senyumtoto.com), rel=amphtml (amp.senyumtotonih.com), rantai redirect 4-hop (senyumtotod2.com -> senyumtotokl4.com -> senyumtotov5.com -> senyumtoto.com), shortlink altgo.link/rtpsenyumtoto (-> rtp4.prediksi-senyumtoto.xyz), shortlink AMP senyumkali.link (-> link4.senyumtoto-masuk.com & senyumtotod10.com), serta 2 pasangan Cloudflare NS kembar (alberto/nelly pada senyumtoto-vip.com & senyumtotod2.com; kate/mark pada senyumtotonih.com & prediksi-senyumtoto.xyz) membuktikan klaster aktif 10 domain anggota di cluster_claim (total 11 eTLD+1 unik bersama seed). Domain juga memajang skrip Stape GTM (hskhlmno.apd.stape.io), mendistribusikan file senyumtoto.apk (HTTP 200, 5.053.144 byte), serta menampilkan badge 18+ tanpa badan hukum resmi."
 }

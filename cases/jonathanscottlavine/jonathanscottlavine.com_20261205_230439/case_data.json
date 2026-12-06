@@ -102,6 +102,7 @@
         "pragmatic",
         "qris",
         "rtp",
+        "sbobet",
         "slot",
         "togel",
         "wd",
@@ -109,19 +110,128 @@
       ],
       "favicon_url": "https://i.postimg.cc/1tYD5Jf5/Scatter33_Icon.png",
       "candidate_links": [
-        "https://jonathanscot-link.pages.dev/amp/",
         "https://jonathanscottlavine.com/",
-        "https://www.samsung.com/id/smartphones/",
-        "https://www.samsung.com/id/smartphones/galaxy-s25/buy/?modelCode=SM-S731BDBCXID",
-        "https://www.samsung.com/id/smartphones/galaxy-z-fold7/buy/"
+        "https://jonathanscot-link.pages.dev/",
+        "https://jonathanscot-link.pages.dev/amp/",
+        "https://young-fire.parkun.workers.dev/?s=POKERSLOT-https://jonathanscottlavine.com/",
+        "https://traklylink.com/ketua-parkun?s=POKERSLOT-https://jonathanscottlavine.com/"
       ]
     }
   },
-  "extra_pages": {},
-  "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jonathanscottlavine\\jonathanscottlavine.com_20261205_230439\\screenshots\\home_framed.png"
+  "extra_pages": {
+    "/link-alternatif": {
+      "requested_url": "https://jonathanscot-link.pages.dev/",
+      "final_url": "https://jonathanscot-link.pages.dev/",
+      "status_code": 200
+    }
   },
-  "ai_analysis": null,
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jonathanscottlavine\\jonathanscottlavine.com_20261205_230439\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jonathanscottlavine\\jonathanscottlavine.com_20261205_230439\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jonathanscottlavine\\jonathanscottlavine.com_20261205_230439\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\jonathanscottlavine\\jonathanscottlavine.com_20261205_230439\\screenshots\\ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Judul dan JSON-LD menyebut 'POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin' serta kata kunci scatter33, slot gacor, rtp, togel, sbobet; halaman dipenuhi istilah slot, togel, dan promo deposit.\", \"verbatim_quotes\": [\"POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin\", \"scatter33 slot gacor rtp togel sbobet\", \"SITUS DEPOSIT 25K BONUS 25K SITUS DEPOSIT 20 BONUS 20 SITUS DEPOSIT 20K BONUS 30K\", \"slot qris --scatter33\", \"slot dana --scatter33\", \"slot pulsa --scatter33\", \"JADWAL slot SINGAPORE JAM GACOR DAN POLA OLYMPUS\", \"slot toto togel macau\", \"bandar togel toto togel toto 4d\", \"judi bola nowgoal spbo unogoal\"], \"judol_elements\": {\"promo_keywords\": [\"bonus new member\", \"SITUS DEPOSIT 25K BONUS 25K\", \"SITUS DEPOSIT 20 BONUS 20\", \"SITUS DEPOSIT 20K BONUS 30K\", \"SITUS GACOR GAMPANG MAXWIN\", \"INFO PRAGMATIC GACOR MALAM INI\", \"JAM GACOR MAXWIN\", \"JAM GACOR SLOT MAHJONG WAYS\", \"JAM GACOR SUGAR MAXWIN\", \"JAM JACKPOT SLOT\", \"cashback slot\", \"freespin slot\", \"rollingan slot\", \"bonus freespin 5x\", \"bonus freespin 25x\", \"bonus freespin 100x\", \"bonus freespin 50x\", \"bonus freespin 20x\", \"bonus freespin 10x\"], \"rtp_mentions\": [\"rtp\", \"slot gacor --rtp(scatter33)\", \"rtpslot\"], \"togel_markets\": [\"togel\", \"slot toto togel macau\", \"bandar togel\", \"toto togel\", \"toto 4d\", \"JADWAL slot SINGAPORE JAM GACOR DAN POLA OLYMPUS\"], \"deposit_wd_cues\": [\"SITUS DEPOSIT 25K BONUS 25K\", \"SITUS DEPOSIT 20 BONUS 20\", \"SITUS DEPOSIT 20K BONUS 30K\", \"slot qris --scatter33\", \"slot dana --scatter33\", \"slot pulsa --scatter33\", \"slot 10k\", \"slot 5k\", \"slot qris\"]}, \"payment_instruments\": [{\"method\": \"QRIS\", \"detail\": \"slot qris --scatter33\", \"account_name\": \"\", \"notes\": \"QRIS disebut pada judul 'Slot QRIS Tanpa Potongan' dan daftar kata kunci\"}, {\"method\": \"E-wallet DANA\", \"detail\": \"slot dana --scatter33\", \"account_name\": \"\", \"notes\": \"\"}, {\"method\": \"Pulsa\", \"detail\": \"slot pulsa --scatter33\", \"account_name\": \"\", \"notes\": \"\"}], \"legal_claims\": [], \"dossier_summary_id\": \"jonathanscottlavine.com (HTTP 200, GitHub Pages 185.199.108.153, NS launch1/2.spaceship.net) memuat judul dan JSON-LD 'POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin' dengan kata kunci scatter33, slot gacor, rtp, togel, dan sbobet. Halaman memiliki tag <link rel='amphtml'> ke mirror Cloudflare Pages https://jonathanscot-link.pages.dev/amp/ dan https://jonathanscot-link.pages.dev/. Tombol MASUK/GABUNG pada AMP mengarah ke https://young-fire.parkun.workers.dev/?s=POKERSLOT-https://jonathanscottlavine.com/ yang HTTP 301 redirect ke https://traklylink.com/ketua-parkun?s=POKERSLOT-https://jonathanscottlavine.com/. Teks halaman didominasi istilah slot, togel, promo deposit (25K bonus 25K, 20K bonus 30K), QRIS, DANA, dan pulsa.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Judul dan JSON-LD menyebut 'POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin' serta kata kunci scatter33, slot gacor, rtp, togel, sbobet; halaman dipenuhi istilah slot, togel, dan promo deposit.",
+      "verbatim_quotes": [
+        "POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin",
+        "scatter33 slot gacor rtp togel sbobet",
+        "SITUS DEPOSIT 25K BONUS 25K SITUS DEPOSIT 20 BONUS 20 SITUS DEPOSIT 20K BONUS 30K",
+        "slot qris --scatter33",
+        "slot dana --scatter33",
+        "slot pulsa --scatter33",
+        "JADWAL slot SINGAPORE JAM GACOR DAN POLA OLYMPUS",
+        "slot toto togel macau",
+        "bandar togel toto togel toto 4d",
+        "judi bola nowgoal spbo unogoal"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "bonus new member",
+          "SITUS DEPOSIT 25K BONUS 25K",
+          "SITUS DEPOSIT 20 BONUS 20",
+          "SITUS DEPOSIT 20K BONUS 30K",
+          "SITUS GACOR GAMPANG MAXWIN",
+          "INFO PRAGMATIC GACOR MALAM INI",
+          "JAM GACOR MAXWIN",
+          "JAM GACOR SLOT MAHJONG WAYS",
+          "JAM GACOR SUGAR MAXWIN",
+          "JAM JACKPOT SLOT",
+          "cashback slot",
+          "freespin slot",
+          "rollingan slot",
+          "bonus freespin 5x",
+          "bonus freespin 25x",
+          "bonus freespin 100x",
+          "bonus freespin 50x",
+          "bonus freespin 20x",
+          "bonus freespin 10x"
+        ],
+        "rtp_mentions": [
+          "rtp",
+          "slot gacor --rtp(scatter33)",
+          "rtpslot"
+        ],
+        "togel_markets": [
+          "togel",
+          "slot toto togel macau",
+          "bandar togel",
+          "toto togel",
+          "toto 4d",
+          "JADWAL slot SINGAPORE JAM GACOR DAN POLA OLYMPUS"
+        ],
+        "deposit_wd_cues": [
+          "SITUS DEPOSIT 25K BONUS 25K",
+          "SITUS DEPOSIT 20 BONUS 20",
+          "SITUS DEPOSIT 20K BONUS 30K",
+          "slot qris --scatter33",
+          "slot dana --scatter33",
+          "slot pulsa --scatter33",
+          "slot 10k",
+          "slot 5k",
+          "slot qris"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "QRIS",
+          "detail": "slot qris --scatter33",
+          "account_name": "",
+          "notes": "QRIS disebut pada judul 'Slot QRIS Tanpa Potongan' dan daftar kata kunci"
+        },
+        {
+          "method": "E-wallet DANA",
+          "detail": "slot dana --scatter33",
+          "account_name": "",
+          "notes": ""
+        },
+        {
+          "method": "Pulsa",
+          "detail": "slot pulsa --scatter33",
+          "account_name": "",
+          "notes": ""
+        }
+      ],
+      "legal_claims": [],
+      "dossier_summary_id": "jonathanscottlavine.com (HTTP 200, GitHub Pages 185.199.108.153, NS launch1/2.spaceship.net) memuat judul dan JSON-LD 'POKERSLOT Slot QRIS Tanpa Potongan Sugar Rush 1000 dengan Peluang Maxwin' dengan kata kunci scatter33, slot gacor, rtp, togel, dan sbobet. Halaman memiliki tag <link rel='amphtml'> ke mirror Cloudflare Pages https://jonathanscot-link.pages.dev/amp/ dan https://jonathanscot-link.pages.dev/. Tombol MASUK/GABUNG pada AMP mengarah ke https://young-fire.parkun.workers.dev/?s=POKERSLOT-https://jonathanscottlavine.com/ yang HTTP 301 redirect ke https://traklylink.com/ketua-parkun?s=POKERSLOT-https://jonathanscottlavine.com/. Teks halaman didominasi istilah slot, togel, promo deposit (25K bonus 25K, 20K bonus 30K), QRIS, DANA, dan pulsa."
+    },
+    "usage": {
+      "completion_tokens": 1050,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3510,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 4560
+    },
+    "timestamp": "2026-12-06T11:42:36+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

@@ -22,7 +22,7 @@
     "registrar": "Realtime Register B.V.",
     "abuse_email": "rtr-security-threats@realtimeregister.com",
     "created": "2026-07-07T08:53:45Z",
-    "updated": "2026-12-05T16:10:13Z",
+    "updated": "2026-12-06T02:59:44Z",
     "raw_url": "https://rdap.verisign.com/com/v1/domain/uhecc08n9.com"
   },
   "tls_sans": [
@@ -66,9 +66,9 @@
     "content_sha256": "0f38d7e49a04b7a82280fd96d699c2f504564cbbe970055f6ff34cca6b7b48e5",
     "favicon_mmh3": -133811903,
     "signals": {
-      "title": "",
-      "text_length": 0,
-      "text_excerpt": "",
+      "title": "BW888.COM",
+      "text_length": 1394,
+      "text_excerpt": "Unduh app kami, menangkan hadiah super! Perbarui Masuk Daftar 🎁 REWARD MEMBER AKTIF • LOGIN HARI INI & CEK KESEMPATAN BONUS AKUN ANDA! 👥 AJAK TEMAN • BAGIKAN LINK & NIKMATI BENEFIT TAMBAHAN BERSAMA TEMAN ANDA. ✨ MEMBER VIP • MAIN RUTIN UNTUK MENINGKATKAN PELUANG REWARD HARIAN. 🔥 EVENT HARI INI • DEPOSIT AKTIF BERPELUANG MEMBUKA REWARD TAMBAHAN. Populer PG PP Jili FASTSPIN G759 FaChai JDB TOPPLAYER CP PLAYSON Spribe RUBYPLAY PANDA inout POPOK PLAYNGO YELLOWBAT KAGAMING Populer 100 Semua Semua 9,172,967,881.70 K Penyedia BW888.COM dioperasikan oleh BW888 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao. BW888.COM beroperasi di bawah Master License dari Gaming Services Provider, N.V. Nomor Lisensi: GLH-OCCHKTW0666862023 1. Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata. 2. Permainan ini mengandung pembelian dalam aplikasi (in-app purchases). 3. Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan. Unduh dan pasang aplikasi di desktop Anda untuk pengalaman bermain yang lebih lancar Aplikasi Cocok untuk IOS Aplikasi Cocok untuk Android ©2026 BW888.COM Seluruh hak cipta. 00:00:13 Beranda Promosi Undang Deposit Profil Jangan ingatkan lagi hari ini",
       "trackers": {
         "google_analytics": [],
         "google_tag_manager": [],
@@ -77,7 +77,17 @@
       },
       "nmid_candidates": [],
       "apk_urls": [],
-      "keywords_found": [],
+      "keywords_found": [
+        "bw888",
+        "slot",
+        "casino",
+        "deposit",
+        "penarikan",
+        "bonus",
+        "pg",
+        "pp",
+        "jili"
+      ],
       "favicon_url": "https://uhecc08n9.com/upload-buckets/s3/app-icon/5454772/icon.png",
       "candidate_links": []
     }
@@ -191,9 +201,67 @@
     }
   },
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\uhecc08n9\\uhecc08n9.com_20261205_231025\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\uhecc08n9\\uhecc08n9.com_20261205_231025\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\uhecc08n9\\uhecc08n9.com_20261205_231025\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\uhecc08n9\\uhecc08n9.com_20261205_231025\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\uhecc08n9\\uhecc08n9.com_20261205_231025\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut 'DEPOSIT AKTIF', 'bonus', 'reward harian', dan daftar penyedia permainan seperti PG, PP, Jili, JDB, Spribe; juga mencantumkan lisensi Curaçao dan peringatan permainan uang asli.\", \"verbatim_quotes\": [\"Unduh app kami, menangkan hadiah super!\", \"🎁 REWARD MEMBER AKTIF • LOGIN HARI INI & CEK KESEMPATAN BONUS AKUN ANDA!\", \"🔥 EVENT HARI INI • DEPOSIT AKTIF BERPELUANG MEMBUKA REWARD TAMBAHAN.\", \"Populer PG PP Jili FASTSPIN G759 FaChai JDB TOPPLAYER CP PLAYSON Spribe RUBYPLAY PANDA inout POPOK PLAYNGO YELLOWBAT KAGAMING\", \"Penyedia BW888.COM dioperasikan oleh BW888 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.\", \"Nomor Lisensi: GLH-OCCHKTW0666862023\", \"Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan.\"], \"judol_elements\": {\"promo_keywords\": [\"hadiah super\", \"REWARD MEMBER AKTIF\", \"BONUS AKUN\", \"AJAK TEMAN\", \"BENEFIT TAMBAHAN\", \"MEMBER VIP\", \"REWARD HARIAN\", \"EVENT HARI INI\", \"REWARD TAMBAHAN\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"DEPOSIT AKTIF BERPELUANG MEMBUKA REWARD TAMBAHAN\", \"Deposit\"]}, \"payment_instruments\": [], \"legal_claims\": [\"Penyedia BW888.COM dioperasikan oleh BW888 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.\", \"BW888.COM beroperasi di bawah Master License dari Gaming Services Provider, N.V. Nomor Lisensi: GLH-OCCHKTW0666862023\", \"Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.\", \"Permainan ini mengandung pembelian dalam aplikasi (in-app purchases).\"], \"dossier_summary_id\": \"BW888.COM (tenantId 5454772) adalah situs dengan elemen promosi deposit, bonus, dan reward member aktif. Halaman menampilkan daftar penyedia permainan seperti PG, PP, Jili, JDB, dan Spribe. Situs diklaim dioperasikan oleh BW888 N.V. dengan nomor registrasi 18662 di Curaçao dan lisensi GLH-OCCHKTW0666862023. Teks juga mencantumkan syarat pengguna 18 tahun ke atas dan peringatan terkait permainan uang asli.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut 'DEPOSIT AKTIF', 'bonus', 'reward harian', dan daftar penyedia permainan seperti PG, PP, Jili, JDB, Spribe; juga mencantumkan lisensi Curaçao dan peringatan permainan uang asli.",
+      "verbatim_quotes": [
+        "Unduh app kami, menangkan hadiah super!",
+        "🎁 REWARD MEMBER AKTIF • LOGIN HARI INI & CEK KESEMPATAN BONUS AKUN ANDA!",
+        "🔥 EVENT HARI INI • DEPOSIT AKTIF BERPELUANG MEMBUKA REWARD TAMBAHAN.",
+        "Populer PG PP Jili FASTSPIN G759 FaChai JDB TOPPLAYER CP PLAYSON Spribe RUBYPLAY PANDA inout POPOK PLAYNGO YELLOWBAT KAGAMING",
+        "Penyedia BW888.COM dioperasikan oleh BW888 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023",
+        "Kemenangan atau kekalahan dalam permainan sosial tidak menjamin hasil yang sama dalam permainan uang asli di masa depan."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "hadiah super",
+          "REWARD MEMBER AKTIF",
+          "BONUS AKUN",
+          "AJAK TEMAN",
+          "BENEFIT TAMBAHAN",
+          "MEMBER VIP",
+          "REWARD HARIAN",
+          "EVENT HARI INI",
+          "REWARD TAMBAHAN"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "DEPOSIT AKTIF BERPELUANG MEMBUKA REWARD TAMBAHAN",
+          "Deposit"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "Penyedia BW888.COM dioperasikan oleh BW888 N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.",
+        "BW888.COM beroperasi di bawah Master License dari Gaming Services Provider, N.V. Nomor Lisensi: GLH-OCCHKTW0666862023",
+        "Produk ini hanya untuk pengguna berusia 18 tahun ke atas dan ditujukan untuk tujuan hiburan semata.",
+        "Permainan ini mengandung pembelian dalam aplikasi (in-app purchases)."
+      ],
+      "dossier_summary_id": "BW888.COM (tenantId 5454772) adalah situs dengan elemen promosi deposit, bonus, dan reward member aktif. Halaman menampilkan daftar penyedia permainan seperti PG, PP, Jili, JDB, dan Spribe. Situs diklaim dioperasikan oleh BW888 N.V. dengan nomor registrasi 18662 di Curaçao dan lisensi GLH-OCCHKTW0666862023. Teks juga mencantumkan syarat pengguna 18 tahun ke atas dan peringatan terkait permainan uang asli."
+    },
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1484,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 2235
+    },
+    "timestamp": "2026-12-06T10:00:25+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

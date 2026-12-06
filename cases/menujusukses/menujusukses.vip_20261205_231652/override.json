@@ -1,9 +1,57 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "rel_canonical_slot69login1_amphtml_slot69group_ink_dan_302_kenangans69_lanjutmain69",
+    "ns_cloudflare_kembar_alice_justin_lanjutmain69_dan_ligasumut_dynadot",
+    "shared_asset_host_img_ligasumut_source_ligasumut_polaspadegaming_cdn_dynamic",
+    "registrar_kembar_spaceship_slot69login1_slot69group_polaspadegaming"
+  ],
+  "cluster_domains": [
+    "menujusukses.vip",
+    "slot69login1.com",
+    "panduan-main.slot69group.ink",
+    "kenangans69.com",
+    "lanjutmain69.click",
+    "ligasumut.com",
+    "polaspadegaming.com",
+    "linkapk.org"
+  ],
+  "cluster_domain_details": {
+    "menujusukses.vip": "Seed aktif HTTP 200 (Dynadot, NS ethan/treasure.ns.cloudflare.com); judul 'SLOT69: Panduan Bermain Situs Slot Gacor & Akses Masuk Utama Slot 69 Terbaru'; rel=canonical ke slot69login1.com & amphtml ke panduan-main.slot69group.ink",
+    "slot69login1.com": "HTTP 200 (Spaceship, NS naya/rory.ns.cloudflare.com); target eksplisit rel=canonical dari seed sekaligus tujuan HTTP 302 kenangans69.com/daftar/; berbagi aset identik img.ligasumut.com, source.ligasumut.com, lcpnn.ai/widget.js, ms.cdn-dynamic.com",
+    "panduan-main.slot69group.ink": "HTTP 200 (Spaceship — registrar identik dengan slot69login1.com & polaspadegaming.com; NS keyla/maciej.ns.cloudflare.com); target eksplisit rel=amphtml dari seed & canonical; menautkan kenangans69.com & lanjutmain69.click serta memakai img.ligasumut.com/SLOT69/",
+    "kenangans69.com": "HTTP 302 (/daftar/ -> https://slot69login1.com/, HTTP 200); registrar Dynadot (identik dengan seed); ditautkan langsung dari AMP panduan-main.slot69group.ink",
+    "lanjutmain69.click": "Ditautkan langsung dari AMP (/alternatif/ -> 302 telusurin.com/search?q=slot69; /apk/ -> 302 linkapk.org/2026/download?brand=slot69); Dynadot dengan pasangan Cloudflare NS identik alice/justin.ns.cloudflare.com bersama ligasumut.com",
+    "ligasumut.com": "Subdomain img.ligasumut.com & source.ligasumut.com menghosting seluruh banner SLOT69 (FLOATING-GIF-APK-SLOT69.gif, dll.) & skrip RTP untuk seed, canonical, serta AMP; Dynadot + NS identik alice/justin.ns.cloudflare.com dengan lanjutmain69.click",
+    "polaspadegaming.com": "Menghosting aset bermerek /assets/slot69login1/slot69.png yang dimuat langsung di DOM seed & canonical; registrar Spaceship (identik dengan slot69login1.com & slot69group.ink)",
+    "linkapk.org": "Portal unduhan APK (/2026/download?brand=slot69, HTTP 200 'Downloading...') tujuan redirect HTTP 302 langsung dari lanjutmain69.click/apk/ serta lokasi tautan /2025/Slot69.apk pada HTML seed"
+  },
+  "mirror_domains": [
+    "https://menujusukses.vip/",
+    "https://slot69login1.com/",
+    "https://panduan-main.slot69group.ink/",
+    "https://kenangans69.com/daftar/",
+    "https://lanjutmain69.click/alternatif/",
+    "https://lanjutmain69.click/apk/",
+    "https://linkapk.org/2026/download?brand=slot69"
+  ],
+  "ads_redirect_hops": [
+    "https://kenangans69.com/daftar/ -> 302 https://slot69login1.com/ (HTTP 200 mirror utama canonical SLOT69, 2 hop)",
+    "https://lanjutmain69.click/apk/ -> 302 https://linkapk.org/2026/download?brand=slot69 (HTTP 200 portal unduhan APK SLOT69, 2 hop)",
+    "https://lanjutmain69.click/alternatif/ -> 302 https://telusurin.com/search?q=slot69 (HTTP 200 portal pencarian link alternatif SLOT69, 2 hop)"
+  ],
   "apk_or_store": true,
   "apk_urls": [
-    "https://linkapk.org/2025/Slot69.apk"
+    "https://linkapk.org/2025/Slot69.apk (tertanam langsung pada HTML menujusukses.vip & slot69login1.com)",
+    "https://linkapk.org/2026/download?brand=slot69 (tujuan aktif HTTP 302 dari lanjutmain69.click/apk/ pada AMP SLOT69)"
   ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman situs yang diperiksa memajang badge dan klaim 'Lisensi', 'PAGCOR', 'MGA', 'GLI', 'BMM', 'iTech Labs', serta logo 'Infini88' tanpa mencantumkan nomor izin regulator yang dapat diverifikasi maupun identitas badan hukum pengelola",
+    "Ketidakkonsistenan klaim legalitas situs: pencantuman simultan lima lembaga regulator/auditor internasional (PAGCOR, MGA, GLI, BMM, iTech Labs) tanpa nomor lisensi sah bertentangan dengan pola operasional jaringan redirect & APK tidak resmi (linkapk.org/2025/Slot69.apk)"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://slot69login1.com/",
+  "cluster_shot_url": "https://panduan-main.slot69group.ink/",
+  "ads_shot_url": "https://telusurin.com/search?q=slot69",
+  "summary": "Situs menujusukses.vip (HTTP 200, Dynadot, Cloudflare NS ethan/treasure) mengoperasikan portal judi slot, casino, dan taruhan daring bermerek SLOT69 ('SLOT69: Panduan Bermain Situs Slot Gacor & Akses Masuk Utama Slot 69 Terbaru') dengan tautan rel=canonical ke https://slot69login1.com/ dan rel=amphtml ke https://panduan-main.slot69group.ink/. Penelusuran AMP, rantai redirect HTTP 302 (kenangans69.com/daftar/ -> slot69login1.com; lanjutmain69.click/apk/ -> linkapk.org/2026/download?brand=slot69; lanjutmain69.click/alternatif/ -> telusurin.com/search?q=slot69), NS Cloudflare kembar alice/justin (lanjutmain69.click & ligasumut.com), serta host aset khusus polaspadegaming.com (/assets/slot69login1/slot69.png) membuktikan klaster aktif 8 domain eTLD+1 unik. Situs juga mempromosikan unduhan Android Slot69.apk / linkapk.org serta mengklaim badge PAGCOR, MGA, GLI, BMM, dan iTech Labs tanpa badan hukum maupun nomor izin resmi."
 }

@@ -1,11 +1,26 @@
 {
   "category_claim": "judol",
   "signal_classes": [
-    "content_tracker"
+    "meta_pixel_2145949882935051_dan_2536660030184251",
+    "registrar_kembar_namecheap_gading389_space_dan_imbg_site"
   ],
   "cluster_domains": [
-    "gading389.space"
+    "gading389.space",
+    "imbg.site"
   ],
-  "apk_or_store": false,
-  "apk_urls": []
+  "cluster_domain_details": {
+    "gading389.space": "Seed aktif HTTP 200 (NameCheap, NS ashley/bruce.ns.cloudflare.com); judul 'GADING389 : Link Daftar Game Online Terbaru Dengan Bonus New Member 100% Di Awal'; Meta Pixel 2145949882935051 & 2536660030184251; pilihan 19 bank lokal pada /register",
+    "imbg.site": "Domain host aset khusus (NameCheap — registrar sama dengan seed; NS anastasia/kurt.ns.cloudflare.com) yang melayani logo & banner promosi GADING389 pada seluruh halaman /, /register, /promotion, /contact-us, /info/faq-deposit"
+  },
+  "affiliate_trackers": [
+    "Meta Pixel 2145949882935051",
+    "Meta Pixel 2536660030184251"
+  ],
+  "legal_claims": [
+    "Halaman beranda menampilkan badge batas usia '18+' serta deklarasi hak cipta GADING389 tanpa mencantumkan identitas badan hukum pengelola maupun nomor izin regulator perjudian resmi"
+  ],
+  "judol_shot_url": "https://gading389.space/promotion",
+  "cluster_shot_url": "https://gading389.space/register",
+  "ads_shot_url": "https://gading389.space/info/faq-deposit",
+  "summary": "Situs gading389.space (HTTP 200, NameCheap, Cloudflare NS ashley/bruce) mengoperasikan portal judi daring slot, casino, poker, lotre, dan sportsbook bermerek GADING389 ('Bonus New Member 100% Di Awal') dengan formulir pendaftaran /register yang menampilkan daftar 19 bank lokal (BCA, BNI, BRI, MANDIRI, CIMB, NEO, DANAMON, PERMATA, BSI, dll.) serta panduan setoran /info/faq-deposit. Domain ini menyematkan dua Meta Pixel aktif (2145949882935051 & 2536660030184251), memuat aset gambar dari imbg.site (NameCheap), serta memajang badge 18+ tanpa badan hukum maupun nomor izin resmi."
 }

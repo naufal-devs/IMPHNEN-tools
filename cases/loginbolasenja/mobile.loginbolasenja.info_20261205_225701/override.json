@@ -1,18 +1,43 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "ns_kembar_desiree_jake_namecheap_loginbolasenja_dan_bolasenja_pro",
+    "rel_canonical_bolasenja_pro_dan_tautan_bolasenja_net_promobolasenja",
+    "livechat_5801731_dan_chatinst_dpwdstarted_15446d84_identik",
+    "google_analytics_UA-107764440-39_dan_GTM-WZNR3CF"
   ],
   "cluster_domains": [
     "mobile.loginbolasenja.info",
-    "mobile.afb365asia.xyz",
-    "mobile.afb365elite.xyz",
-    "mobile.afb365play.xyz"
+    "bolasenja-pro.com",
+    "bolasenja.net",
+    "promobolasenja.com"
   ],
   "cluster_domain_details": {
-    "mobile.loginbolasenja.info": "Seed aktif HTTP 200 | google_analytics: UA-107764440-39",
-    "mobile.afb365asia.xyz": "tracker google_analytics:UA-107764440-39 == mobile.loginbolasenja.info",
-    "mobile.afb365elite.xyz": "tracker google_analytics:UA-107764440-39 == mobile.loginbolasenja.info",
-    "mobile.afb365play.xyz": "tracker google_analytics:UA-107764440-39 == mobile.loginbolasenja.info"
-  }
+    "mobile.loginbolasenja.info": "Seed aktif HTTP 200 (NameCheap, NS desiree/jake.ns.cloudflare.com); judul 'Bolasenja Situs Bandar judi Bola & Mix Parlay Bola Terpercaya'; UA-107764440-39; LiveChat 5801731; chatinst sk=15446d84-6403-41f4-b212-89521d1cb8b2; rel=canonical ke bolasenja-pro.com",
+    "bolasenja-pro.com": "HTTP 200 (NameCheap, NS identik desiree/jake.ns.cloudflare.com bersama seed); target eksplisit rel=canonical dari seed; GTM-WZNR3CF, LiveChat 5801731, chatinst sk=15446d84 indentik; menautkan bolasenja.net & promobolasenja.com",
+    "bolasenja.net": "HTTP 200 (NameCheap — registrar konsisten dengan ketiga domain lain, NS april/karl.ns.cloudflare.com); ditautkan langsung pada beranda mobile.loginbolasenja.info & bolasenja-pro.com",
+    "promobolasenja.com": "HTTP 200 (/promo.html & /slider.html, NameCheap, NS dayana/piotr.ns.cloudflare.com); dimuat langsung oleh seed & canonical; berbagi LiveChat direct.lc.chat/5801731/ identik serta referensi origin pendaftaran http://216.83.47.238/_View/Register.aspx"
+  },
+  "mirror_domains": [
+    "https://mobile.loginbolasenja.info/",
+    "https://bolasenja-pro.com/",
+    "https://bolasenja.net/",
+    "https://promobolasenja.com/promo.html",
+    "https://promobolasenja.com/slider.html"
+  ],
+  "affiliate_trackers": [
+    "UA-107764440-39",
+    "GTM-WZNR3CF",
+    "LiveChat direct.lc.chat/5801731/",
+    "chatinst.com/dpwdstarted?sk=15446d84-6403-41f4-b212-89521d1cb8b2"
+  ],
+  "legal_claims": [
+    "Halaman situs yang diperiksa memajang badge/teks 'GLI', 'Nexus', 'license', dan deklarasi 'Copyright' Bolasenja tanpa mencantumkan nomor lisensi regulator maupun identitas badan hukum pengelola",
+    "Ketidakkonsistenan legalitas: klaim lisensi 'GLI' dan deklarasi 'Bandar Terpercaya' tanpa badan hukum resmi bertentangan dengan arsitektur operasional yang menyematkan pendaftaran langsung ke IP mentah https://216.83.47.238/_View/Register.aspx pada laman promosi promobolasenja.com"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://promobolasenja.com/slider.html",
+  "cluster_shot_url": "https://bolasenja-pro.com/",
+  "ads_shot_url": "https://bolasenja.net/",
+  "summary": "Situs mobile.loginbolasenja.info (HTTP 200, NameCheap, Cloudflare NS desiree/jake) mengoperasikan portal judi bola mix parlay dan slot daring bermerek Bolasenja ('Bolasenja Situs Bandar judi Bola & Mix Parlay Bola Terpercaya') dengan kanal DANA, OVO, GOPAY, LinkAja. Domain seed terhubung via rel=canonical ke bolasenja-pro.com (berbagi NameCheap + pasangan NS kembar desiree/jake), bolasenja.net, dan promobolasenja.com (/promo.html & /slider.html), membentuk klaster aktif 4 domain eTLD+1 unik (3 anggota non-seed di cluster_claim) yang terikat bersama oleh LiveChat 5801731, widget dpwdstarted chatinst.com (sk=15446d84-6403-41f4-b212-89521d1cb8b2), serta pelacak UA-107764440-39 dan GTM-WZNR3CF. Situs menampilkan badge GLI/Nexus/Copyright tanpa badan hukum maupun nomor izin resmi."
 }

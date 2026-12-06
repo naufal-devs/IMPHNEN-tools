@@ -1,17 +1,78 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "konfigurasi_tenantId_5471847_dan_branding_71h_bet_71Hfang_png",
+    "rantai_rotator_302_71h_ke_tujuh_domain_landing_aktif",
+    "favicon_mmh3_934849895_dan_registrar_gransy_namecom"
   ],
   "cluster_domains": [
     "71h12.com",
-    "71h17.com"
+    "71h11.com",
+    "71h17.com",
+    "71h.com",
+    "71h.vip",
+    "71h77.com",
+    "71h88.com",
+    "71h99.com",
+    "gj2lme.com",
+    "iw49g7uq.com",
+    "te8dc6.com",
+    "8qam51.com",
+    "6jir54.com",
+    "bg2tea.com",
+    "lyvd53.com"
   ],
   "cluster_domain_details": {
-    "71h12.com": "Seed aktif HTTP 200 | favicon mmh3: 934849895",
-    "71h17.com": "Favicon mmh3 / sinyal klaster identik di cluster_map.json"
+    "71h12.com": "Seed aktif HTTP 200 (Gransy, s.r.o.); redirect 302 -> gj2lme.com; tenantId 5471847, siteName 71h.bet, favicon mmh3 934849895 (71Hfang.png)",
+    "71h11.com": "Seri 71h*; redirect 302 -> iw49g7uq.com; tenantId 5471847 & ikon 71Hfang.png identik",
+    "71h17.com": "Seri 71h* (Gransy, s.r.o.); redirect 302 -> iw49g7uq.com; favicon mmh3 934849895 identik",
+    "71h.com": "Domain merek seri 71h*; redirect 302 -> te8dc6.com; tenantId 5471847 & 71Hfang.png identik",
+    "71h.vip": "Domain merek .vip; redirect 302 -> 8qam51.com; tenantId 5471847 & 71Hfang.png identik",
+    "71h77.com": "Seri 71h*; redirect 302 -> 6jir54.com; tenantId 5471847 & 71Hfang.png identik",
+    "71h88.com": "Seri 71h*; redirect 302 -> bg2tea.com; tenantId 5471847 & 71Hfang.png identik",
+    "71h99.com": "Seri 71h*; redirect 302 -> lyvd53.com; tenantId 5471847 & 71Hfang.png identik",
+    "gj2lme.com": "Landing pool aktif HTTP 200 (Name.com, Inc.); tujuan 302 langsung dari 71h12.com; tenantId 5471847 (71h.bet) & screenshot CDP",
+    "iw49g7uq.com": "Landing pool aktif HTTP 200 (Name.com, Inc.); tujuan 302 dari 71h11.com & 71h17.com; tenantId 5471847 & screenshot CDP",
+    "te8dc6.com": "Landing pool aktif HTTP 200 (Name.com, Inc.); tujuan 302 dari 71h.com; tenantId 5471847 & screenshot CDP",
+    "8qam51.com": "Landing pool aktif HTTP 200; tujuan 302 dari 71h.vip; tenantId 5471847 & 71Hfang.png identik",
+    "6jir54.com": "Landing pool aktif HTTP 200; tujuan 302 dari 71h77.com; tenantId 5471847 & 71Hfang.png identik",
+    "bg2tea.com": "Landing pool aktif HTTP 200; tujuan 302 dari 71h88.com; tenantId 5471847 & 71Hfang.png identik",
+    "lyvd53.com": "Landing pool aktif HTTP 200; tujuan 302 dari 71h99.com; tenantId 5471847 & 71Hfang.png identik"
   },
+  "mirror_domains": [
+    "https://71h12.com/",
+    "https://71h11.com/",
+    "https://71h17.com/",
+    "https://71h.com/",
+    "https://71h.vip/",
+    "https://71h77.com/",
+    "https://71h88.com/",
+    "https://71h99.com/",
+    "https://gj2lme.com/",
+    "https://iw49g7uq.com/",
+    "https://te8dc6.com/",
+    "https://8qam51.com/",
+    "https://6jir54.com/",
+    "https://bg2tea.com/",
+    "https://lyvd53.com/"
+  ],
   "ads_redirect_hops": [
-    "https://71h12.com/ (302) -> https://gj2lme.com/?_ts=%3D%3DgMyUCN1UDOyAzN4QjN5cTMyITJ (200)"
-  ]
+    "https://71h12.com/ (302) -> https://gj2lme.com/ (200)",
+    "https://71h11.com/ & https://71h17.com/ (302) -> https://iw49g7uq.com/ (200)",
+    "https://71h.com/ (302) -> https://te8dc6.com/ (200)"
+  ],
+  "affiliate_trackers": [
+    "Audit pelacak: Google Analytics (GA4/UA), Google Tag Manager, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM SPA.",
+    "Identitas konfigurasi eksklusif window.__APP_CONFIG__: tenantId 5471847 (siteName 71h.bet, appIcon 71Hfang.png)"
+  ],
+  "apk_or_store": false,
+  "legal_claims": [
+    "Footer mencantumkan: '71H.bet dioperasikan oleh 71H N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, dan dilisensikan serta diawasi oleh Pemerintah Curaçao.' serta 'Master License dari Gaming Services Provider, N.V. Nomor Lisensi: GLH-OCCHKTW0666862023', badge '18+', dan '©2026 71h.bet Seluruh hak cipta.'",
+    "Kontradiksi internal: klausul menyatakan layanan 'hiburan semata' dan 'permainan sosial', sementara halaman aktif memasarkan 'SITUS SLOT & CASINO ONLINE TERPERCAYA', bonus 'GAJI VIP HINGGA 226000K', 'HUJAN ANGPAO 77777K', serta fitur Deposit."
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://gj2lme.com/",
+  "cluster_shot_url": "https://iw49g7uq.com/",
+  "ads_shot_url": "https://te8dc6.com/",
+  "summary": "Situs judi slot online 71h.bet pada seed 71h12.com (HTTP 200 aktif, registrar Gransy, s.r.o.) merotasi pengunjung via redirect HTTP 302 ke landing pool gj2lme.com serta menampilkan promosi slot/casino berbonus besar ('GAJI VIP HINGGA 226000K', 'HUJAN ANGPAO HINGGA 77777K', 'ABSEN HARIAN BONUS 257K') dan provider slot (PG, PP, Jili, FastSpin, Spribe, Evolution, Play'n GO, dll.). Pembongkaran konfigurasi window.__APP_CONFIG__ dan pelacakan redirect 302 mengonfirmasi klaster eksklusif 15 domain terafiliasi tenantId 5471847: delapan pintu masuk seri 71h* (71h12, 71h11, 71h17, 71h.com, 71h.vip, 71h77, 71h88, 71h99) yang seluruhnya berujung pada tujuh domain landing aktif (gj2lme.com, iw49g7uq.com, te8dc6.com, 8qam51.com, 6jir54.com, bg2tea.com, lyvd53.com) dengan favicon mmh3 934849895 dan aset 71Hfang.png identik."
 }

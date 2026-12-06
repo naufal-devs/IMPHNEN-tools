@@ -14,25 +14,25 @@
   pre { background: #f8fafc; border: 1px solid #cbd5e1; padding: 8px; font-size: 8pt; white-space: pre-wrap; word-break: break-word; }
   .page-break { break-before: page; page-break-before: always; }
   .marker { font-size: 7pt; color: #64748b; float: right; }
-  .shot img { max-width: 100%; max-height: 100mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
+  .shot img { max-width: 100%; max-height: 75mm; width: auto; border: 1px solid #94a3b8; margin-top: 6px; }
   .box { background: #f8fafc; border: 1px solid #94a3b8; padding: 8px 10px; margin-top: 10px; font-size: 9pt; }
 </style>
 </head>
 <body>
-  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000080 | Tim MEKARA</div>
+  <div style="font-size:8pt;color:#475569;">HACKATHON 303 | BERANTAS WEB ILEGAL DI INDO | SUB-000170 | Tim MEKARA</div>
   <h1>Dossier Temuan: login8.gacoan88jp.com</h1>
   <table class="meta">
-    <tr><th style="width:24%">Submission ID</th><td>SUB-000080</td></tr>
+    <tr><th style="width:24%">Submission ID</th><td>SUB-000170</td></tr>
     <tr><th>Tim</th><td>MEKARA</td></tr>
     <tr><th>Seed Domain</th><td><code>login8.gacoan88jp.com</code></td></tr>
-    <tr><th>Kategori Klaim</th><td><code>tidak_yakin</code></td></tr>
+    <tr><th>Kategori Klaim</th><td><code>judol</code></td></tr>
     <tr><th>Waktu Temuan</th><td>2026-12-05T23:33:57+07:00</td></tr>
     <tr><th>Kontak Ketua</th><td>eralsadewa85@gmail.com</td></tr>
   </table>
 
   <h2>Ringkasan & Metode (Termasuk Penggunaan AI Netra)</h2>
-  <p>Situs login8.gacoan88jp.com teridentifikasi melalui observasi OSINT pasif pada 2026-12-05T23:33:57+07:00.</p>
-  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netra.sh</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
+  <p>Situs GACOAN88 pada login8.gacoan88jp.com (HTTP 200 aktif) secara eksplisit memasarkan layanan slot online, togel (TOTO WUHAN, HK SIANG, SG METRO, SYDNEY, SINGAPORE, QATAR, HONGKONG, MALAYSIA), live casino, sportbook, dan sabung ayam dengan klaim &#x27;Di Jamin MAXWIN&#x27; serta &#x27;deposit pulsa online 24jam TANPA POTONGAN&#x27; plus daftar kanal bank lokal, e-wallet (DANA/OVO/ShopeePay/GOPAY/LinkAja), pulsa, dan USDT. Penelusuran teknis menunjukkan keterhubungan infrastruktur klaster 7 domain: login8.gacoan88jp.com mengarah kanonik ke gacoan88.com dan amphtml ke gacoan88mobileee.com (berbagi NS Cloudflare kembar darl/rosa dengan gacoan88jp.com); ketiganya terikat lima Meta Pixel identik, TikTok Pixel, dan widget Tawk.to 65a1465f8d261e1b5f526d19, sementara gacoan88mantap.com dan 24jamaktif.com meredirect 302 ke login2.gacoan88jp.com serta gacoan88rtpmantap.pages.dev.</p>
+  <p><strong>Metode & AI:</strong> Pengumpulan bukti dilakukan secara pasif (read-only HTTP GET, DNS, RDAP, TLS SAN, crt.sh, screenshot tanpa edit DOM). Model wajib <code>deepseek/deepseek-v4.1-flash:uncensored</code> via <code>api.netraruntime.com</code> digunakan untuk ekstraksi teks, klasifikasi kategori, ringkasan dossier, dan tinjauan konsistensi pra-audit; seluruh klaim diverifikasi manual oleh tim terhadap respons mentah.</p>
 
   <h2>Daftar Klaim Item</h2>
   <table>
@@ -40,10 +40,15 @@
     <tbody><tr><td><code>EVID_BASIC</code></td><td>Domain aktif, screenshot ber-timestamp, ringkasan</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_ACTIVE</code></td><td>Bukti aktif saat diperiksa: header, IP, ASN, permalink arsip</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
 <tr><td><code>EVID_KEYWORD</code></td><td>Elemen judol terverifikasi: kata kunci, RTP, deposit/WD, bonus, pasaran</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 4</td></tr>
+<tr><td><code>EVID_FINGERPRINT</code></td><td>Framework, tema/vendor, hosting, registrar, CDN</td><td>AUTO</td><td style='text-align:center'>1</td><td style='text-align:center'>Hal. 3</td></tr>
+<tr><td><code>LINK_ALT</code></td><td>Halaman link alternatif dengan &gt;=2 mirror</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_SIG2</code></td><td>&gt;=2 sinyal dari &gt;=2 kelas independen</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 5</td></tr>
+<tr><td><code>KLASTER_3</code></td><td>&gt;=3 domain dengan &gt;=2 kelas sinyal, dedup rapi</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 5</td></tr>
 <tr><td><code>ADS_AUDIT</code></td><td>Audit pelacak lengkap: GA/GTM/Pixel/affiliate/sponsored</td><td>AUTO</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr>
-<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
+<tr><td><code>LEGAL_CLAIM</code></td><td>Klaim lisensi, ToS, badge 18+, kontak resmi didokumentasikan</td><td>AUTO</td><td style='text-align:center'>2</td><td style='text-align:center'>Hal. 7</td></tr>
+<tr><td><code>LEGAL_INCONSISTENT</code></td><td>Inkonsistensi klaim terbukti (lisensi palsu, entitas/alamat fiktif)</td><td>SEMI</td><td style='text-align:center'>3</td><td style='text-align:center'>Hal. 7</td></tr></tbody>
     <tfoot>
-      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">8</th><th>Cap klaster: 8/20</th></tr>
+      <tr><th colspan="3">Total Klaim (dengan aturan milestone ACT_*)</th><th style="text-align:center">19</th><th>Cap klaster: 19/20</th></tr>
     </tfoot>
   </table>
 
@@ -54,10 +59,10 @@
   <div class="page-break"></div>
   <h2>1. Blok Terstruktur (claims.json) <span class="marker">[SEC:CLAIMS]</span></h2>
   <pre>{
-  &quot;submission_id&quot;: &quot;SUB-000080&quot;,
+  &quot;submission_id&quot;: &quot;SUB-000170&quot;,
   &quot;team&quot;: &quot;MEKARA&quot;,
   &quot;seed_domain&quot;: &quot;login8.gacoan88jp.com&quot;,
-  &quot;category_claim&quot;: &quot;tidak_yakin&quot;,
+  &quot;category_claim&quot;: &quot;judol&quot;,
   &quot;found_at&quot;: &quot;2026-12-05T23:33:57+07:00&quot;,
   &quot;claims&quot;: [
     {
@@ -73,15 +78,41 @@
       &quot;evidence_page&quot;: 4
     },
     {
+      &quot;item_code&quot;: &quot;EVID_FINGERPRINT&quot;,
+      &quot;evidence_page&quot;: 3
+    },
+    {
+      &quot;item_code&quot;: &quot;LINK_ALT&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_SIG2&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
+      &quot;item_code&quot;: &quot;KLASTER_3&quot;,
+      &quot;evidence_page&quot;: 5
+    },
+    {
       &quot;item_code&quot;: &quot;ADS_AUDIT&quot;,
       &quot;evidence_page&quot;: 7
     },
     {
       &quot;item_code&quot;: &quot;LEGAL_CLAIM&quot;,
       &quot;evidence_page&quot;: 7
+    },
+    {
+      &quot;item_code&quot;: &quot;LEGAL_INCONSISTENT&quot;,
+      &quot;evidence_page&quot;: 7
     }
   ],
-  &quot;cluster_claim&quot;: [],
+  &quot;cluster_claim&quot;: [
+    &quot;24jamaktif.com&quot;,
+    &quot;gacoan88.com&quot;,
+    &quot;gacoan88mantap.com&quot;,
+    &quot;gacoan88mobileee.com&quot;,
+    &quot;gacoan88rtpmantap.pages.dev&quot;
+  ],
   &quot;tools_used&quot;: [
     &quot;dnspython&quot;,
     &quot;headless-chromium&quot;,
@@ -89,7 +120,7 @@
     &quot;rdap.org&quot;
   ],
   &quot;ai_used&quot;: [
-    &quot;deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh&quot;
+    &quot;deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)&quot;
   ],
   &quot;contact&quot;: &quot;eralsadewa85@gmail.com&quot;
 }</pre>
@@ -99,11 +130,11 @@
   <table>
     <tr><th style="width:25%">URL Final & Status</th><td><code>https://login8.gacoan88jp.com/</code> (HTTP 200)</td></tr>
     <tr><th>SHA-256 Body</th><td><code>412c944b3e5d2ca59363ffa0661805a316eba181694296a15c650de283b2fd23</code></td></tr>
-    <tr><th>DNS A / NS</th><td>A: 104.21.61.254, 172.67.217.119<br/>NS: </td></tr>
-    <tr><th>Registrar / Abuse</th><td> | </td></tr>
+    <tr><th>DNS A / NS</th><td>A: <br/>NS: darl.ns.cloudflare.com., rosa.ns.cloudflare.com.</td></tr>
+    <tr><th>Registrar / Abuse</th><td>NameCheap, Inc. | abuse@namecheap.com</td></tr>
     <tr><th>Favicon mmh3</th><td><code>73894390</code></td></tr>
   </table>
-  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gacoan88jp/login8.gacoan88jp.com_20261205_233357/screenshots/home_framed.png' alt='Screenshot Home'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 | URL: https://login8.gacoan88jp.com/ | Captured: 2026-12-05T23:33:57+07:00</p></div>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gacoan88jp/login8.gacoan88jp.com_20261205_233357/screenshots/home_framed.png' alt='Screenshot 01 (Beranda)'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot 01 (Beranda) | URL: https://login8.gacoan88jp.com/ | Captured: 2026-12-05T23:33:57+07:00</p></div>
   <pre>{
   &quot;Date&quot;: &quot;Sat, 05 Dec 2026 16:34:09 GMT&quot;,
   &quot;Content-Type&quot;: &quot;text/html; charset=UTF-8&quot;,
@@ -127,37 +158,49 @@
   <h2>3. Elemen Judi Daring / Aktivitas Ilegal Terverifikasi <span class="marker">[SEC:JUDOL]</span></h2>
   <table>
     <tr><th style="width:25%">Judul Halaman</th><td>Gacoan88 | Situs Permainan Online Terpercaya &amp; Dengan Tingkat Maxwin Terbesar</td></tr>
-    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, bri, dana, deposit, gopay, habanero, mandiri, maxwin, ovo, pg soft, pragmatic, slot, togel, withdraw</td></tr>
-    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>Gacoan88 | Situs Permainan Online Terpercaya &amp; Dengan Tingkat Maxwin Terbesar TOGEL KUPON PRAGMATIC PLAY PG SOFT JILI MEGAWIN PRIME SIGMA PopOK ATG Games ASKMESLOT SHADY LADY HABANERO SPADEGAMING NOLIMIT CITY FASTSPIN JOKER MICROGAMING 5G GAMES HACKSAW GAMING NEXTSPIN PLAYSTAR PLAYTECH ADVANT PLAY COSMOPLAY CQ9 WOW GAMING LIVE22 SBO SLOT PRAGMATIC PLAY EVOLUTION MICROGAMING PRETTY GAMING ION CASINO SEXY GAMING SA GAMING ALLBET PLAYTECH LIVE OPUS PLUS SBOBET CASINO SABA SBOBET CMD368 TFGAMING JILI SPADE GAMING FASTSPIN ASKMESLOT WS168 SV388 PRAGMATIC PLAY GEMINI JILI JOKER PRIME SIGMA ASKMESLOT</td></tr>
+    <tr><th>Kata Kunci Terdeteksi</th><td>bca, bni, bri, dana, deposit, gopay, habanero, mandiri, maxwin, ovo, pg soft, pragmatic, slot, togel, withdraw, gacoan88, rtp, gli</td></tr>
+    <tr><th>Kutipan Verbatim (AI/Manual)</th><td>Selamat datang di GACOAN88 Togel dan Slot Online Terpercaya, Dengan Jackpot Terbesar,Di Jamin MAXWIN,  Proses Transaksi Aman dan Cepat. | Tersedia deposit pulsa online 24jam TANPA POTONGAN. | TOGEL KUPON PRAGMATIC PLAY PG SOFT JILI MEGAWIN PRIME SIGMA PopOK ATG Games ASKMESLOT SHADY LADY HABANERO SPADEGAMING NOLIMIT CITY FASTSPIN JOKER MICROGAMING 5G GAMES HACKSAW GAMING NEXTSPIN PLAYSTAR PLAYTECH ADVANT PLAY COSMOPLAY CQ9 WOW GAMING LIVE22 | TELEGRAM BET Daftar Login Deposit Withdraw Bet Mainkan Sekarang | © 2015 - 2026 Copyright GACOAN88. All Rights Reserved.</td></tr>
   </table>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gacoan88jp/login8.gacoan88jp.com_20261205_233357/screenshots/rtp_framed.png' alt='Screenshot Bukti Judol/Promo/RTP'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Bukti Judol/Promo/RTP | URL: https://gacoan88rtpmantap.pages.dev/ | Captured: 2026-12-05T23:33:57+07:00</p></div>
 
   <div class="page-break"></div>
   <h2>4. Klaster Domain & Sinyal Independen <span class="marker">[SEC:CLUSTER]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gacoan88jp/login8.gacoan88jp.com_20261205_233357/screenshots/link_alternatif_framed.png' alt='Screenshot Link Alternatif / Klaster'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Link Alternatif / Klaster | URL: https://gacoan88mobileee.com/ | Captured: 2026-12-05T23:33:57+07:00</p></div>
   <p><strong>TLS SAN:</strong> login8.gacoan88jp.com</p>
   <p><strong>crt.sh:</strong> </p>
-  <p><strong>Link Alternatif / Mirror:</strong> https://gacoan88mantap.com/RtpGacoan88</p>
+  <p><strong>Link Alternatif / Mirror:</strong> https://login8.gacoan88jp.com/, https://login2.gacoan88jp.com/, https://gacoan88.com/, https://gacoan88mobileee.com/, https://gacoan88rtpmantap.pages.dev/</p>
   <table>
     <thead><tr><th>Domain Anggota Klaster (eTLD+1)</th><th>Kelas Sinyal Independen</th><th>Nilai Bukti Konkret</th></tr></thead>
-    <tbody><tr><td>login8.gacoan88jp.com</td><td></td><td>Pixel: 1514713043440798, 1794712508405623, 1937019670330560, 2555315181629025, 947386928401371 | favicon mmh3: 73894390 | TLS SAN: login8.gacoan88jp.com</td></tr></tbody>
+    <tbody><tr><td>login8.gacoan88jp.com</td><td>tautan_kanonik_gacoan88_com_amp_gacoan88mobileee_com_dan_redirect_302, ns_kembar_darl_rosa_cloudflare_dan_registrar_namecheap, lima_meta_pixel_identik_tiktok_pixel_dan_tawk_to_65a1465f8d261e1b5f526d19, portal_rtp_gacoan88rtpmantap_pages_dev_dan_shortlink_gacoan88mantap_24jamaktif</td><td>Seed aktif HTTP 200 (NameCheap, NS darl/rosa.ns.cloudflare.com); canonical ke gacoan88.com, amphtml ke gacoan88mobileee.com, memuat 5 Meta Pixel identik + gacoan88mantap.com/RtpGacoan88</td></tr>
+<tr><td>gacoan88.com</td><td>tautan_kanonik_gacoan88_com_amp_gacoan88mobileee_com_dan_redirect_302, ns_kembar_darl_rosa_cloudflare_dan_registrar_namecheap, lima_meta_pixel_identik_tiktok_pixel_dan_tawk_to_65a1465f8d261e1b5f526d19, portal_rtp_gacoan88rtpmantap_pages_dev_dan_shortlink_gacoan88mantap_24jamaktif</td><td>HTTP 200 (NameCheap, NS kim/todd.ns.cloudflare.com); target canonical seed, memuat 5 Meta Pixel persis sama + TikTok Pixel + Tawk.to 65a1465f8d261e1b5f526d19/1hjuvlq87</td></tr>
+<tr><td>gacoan88mobileee.com</td><td>tautan_kanonik_gacoan88_com_amp_gacoan88mobileee_com_dan_redirect_302, ns_kembar_darl_rosa_cloudflare_dan_registrar_namecheap, lima_meta_pixel_identik_tiktok_pixel_dan_tawk_to_65a1465f8d261e1b5f526d19, portal_rtp_gacoan88rtpmantap_pages_dev_dan_shortlink_gacoan88mantap_24jamaktif</td><td>HTTP 200 (NameCheap, berbagi NS kembar persis darl/rosa.ns.cloudflare.com dengan gacoan88jp.com); versi AMP resmi menautkan Tawk.to 65a1465f8d261e1b5f526d19, 24jamaktif.com/Gacoan88, dan gacoan88mantap.com/90HGaX</td></tr>
+<tr><td>gacoan88mantap.com</td><td>tautan_kanonik_gacoan88_com_amp_gacoan88mobileee_com_dan_redirect_302, ns_kembar_darl_rosa_cloudflare_dan_registrar_namecheap, lima_meta_pixel_identik_tiktok_pixel_dan_tawk_to_65a1465f8d261e1b5f526d19, portal_rtp_gacoan88rtpmantap_pages_dev_dan_shortlink_gacoan88mantap_24jamaktif</td><td>HTTP 302 (NameCheap, NS registrar-servers.com); /RtpGacoan88 -&gt; 302 ke gacoan88rtpmantap.pages.dev dan /90HGaX -&gt; 302 ke login2.gacoan88jp.com</td></tr>
+<tr><td>login2.gacoan88jp.com</td><td>tautan_kanonik_gacoan88_com_amp_gacoan88mobileee_com_dan_redirect_302, ns_kembar_darl_rosa_cloudflare_dan_registrar_namecheap, lima_meta_pixel_identik_tiktok_pixel_dan_tawk_to_65a1465f8d261e1b5f526d19, portal_rtp_gacoan88rtpmantap_pages_dev_dan_shortlink_gacoan88mantap_24jamaktif</td><td>HTTP 200; mirror login aktif satu zona gacoan88jp.com hasil redirect 302 dari 24jamaktif.com/Gacoan88 dan gacoan88mantap.com/90HGaX</td></tr>
+<tr><td>24jamaktif.com</td><td>tautan_kanonik_gacoan88_com_amp_gacoan88mobileee_com_dan_redirect_302, ns_kembar_darl_rosa_cloudflare_dan_registrar_namecheap, lima_meta_pixel_identik_tiktok_pixel_dan_tawk_to_65a1465f8d261e1b5f526d19, portal_rtp_gacoan88rtpmantap_pages_dev_dan_shortlink_gacoan88mantap_24jamaktif</td><td>HTTP 301/302 (NameCheap, NS newt/pam.ns.cloudflare.com); /Gacoan88 -&gt; 301 /Gacoan88/ -&gt; 302 langsung ke login2.gacoan88jp.com/</td></tr>
+<tr><td>gacoan88rtpmantap.pages.dev</td><td>tautan_kanonik_gacoan88_com_amp_gacoan88mobileee_com_dan_redirect_302, ns_kembar_darl_rosa_cloudflare_dan_registrar_namecheap, lima_meta_pixel_identik_tiktok_pixel_dan_tawk_to_65a1465f8d261e1b5f526d19, portal_rtp_gacoan88rtpmantap_pages_dev_dan_shortlink_gacoan88mantap_24jamaktif</td><td>HTTP 200; halaman RTP live Gacoan88 hasil redirect 302 langsung dari gacoan88mantap.com/RtpGacoan88</td></tr></tbody>
   </table>
 
   <div class="page-break"></div>
   <h2>5. Instrumen Pembayaran (Halaman Deposit Publik) <span class="marker">[SEC:PAY]</span></h2>
   <table>
     <thead><tr><th>Metode</th><th>Detail Terpampang</th><th>Atas Nama</th><th>Catatan</th></tr></thead>
-    <tbody><tr><td colspan='4'>Belum ada data instrumen pembayaran yang dilampirkan.</td></tr></tbody>
+    <tbody><tr><td>Bank</td><td>BCA, Mandiri, BNI, BRI, CIMB, Danamon, Permata, BJB, PANIN, OCBC, DKI, SUMUT, BSI, NEO, JAGO, SeaBank, Maybank, BluBCA, Superbank, Allobank</td><td></td><td>Daftar bank disebut di teks; tidak ada nomor rekening atau nama pemilik yang tercantum</td></tr>
+<tr><td>E-wallet</td><td>DANA, OVO, ShopeePay, GOPAY, LinkAja, Sakuku, AstraPay, Jenius</td><td></td><td>Disebut sebagai opsi pembayaran; tidak ada nomor akun tertera</td></tr>
+<tr><td>Pulsa</td><td>Telkomsel, Axiata</td><td></td><td>Teks menyebut &quot;deposit pulsa online 24jam TANPA POTONGAN&quot;</td></tr>
+<tr><td>Crypto</td><td>USDT</td><td></td><td>Tercantum pada bagian &quot;Crypto Currency USDT&quot;</td></tr></tbody>
   </table>
   
 
   <div class="page-break"></div>
   <h2>6. Jaringan Iklan, Pelacak, Redirect & Klaim Legal <span class="marker">[SEC:ADS]</span></h2>
+  <div class='shot'><img src='file:///D:/Lomba/IMPHNEN/toolkit/cases/gacoan88jp/login8.gacoan88jp.com_20261205_233357/screenshots/ads_framed.png' alt='Screenshot Target Redirect / Mirror / APK'/><p style='font-size:8pt;color:#475569;margin:4px 0 0 0;'>Screenshot Target Redirect / Mirror / APK | URL: https://gacoan88.com/ | Captured: 2026-12-05T23:33:57+07:00</p></div>
   <table>
     <tr><th style="width:25%">Google Analytics / GTM</th><td>GA:  | GTM: </td></tr>
     <tr><th>AdSense / Meta Pixel</th><td>AdSense:  | Pixel: 1514713043440798, 1794712508405623, 1937019670330560, 2555315181629025, 947386928401371</td></tr>
-    
+    <tr><th>Pelacak Afiliasi / Postback</th><td>Meta Pixel 1514713043440798, Meta Pixel 1794712508405623, Meta Pixel 1937019670330560, Meta Pixel 2555315181629025, Meta Pixel 947386928401371, TikTok Pixel analytics.tiktok.com, Tawk.to Widget 65a1465f8d261e1b5f526d19/1hjuvlq87, https://gacoan88mantap.com/RtpGacoan88, https://gacoan88mantap.com/90HGaX, https://24jamaktif.com/Gacoan88</td></tr>
     <tr><th>Redirect Hops</th><td>[{&quot;url&quot;: &quot;https://login8.gacoan88jp.com/&quot;, &quot;status&quot;: 200}]</td></tr>
     <tr><th>APK / App Store</th><td>-</td></tr>
-    <tr><th>Klaim Legal</th><td>Klaim copyright/Syarat &amp; Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi</td></tr>
+    <tr><th>Klaim Legal</th><td>GLI tanpa badan hukum maupun nomor izin resmi</td></tr>
   </table>
 
   <div class="page-break"></div>

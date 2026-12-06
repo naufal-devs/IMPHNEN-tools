@@ -1,0 +1,78 @@
+{
+  "submission_id": "SUB-000029",
+  "team": "MEKARA",
+  "seed_domain": "77amanbola.xyz",
+  "category_claim": "judol",
+  "found_at": "2026-12-05T23:00:48+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 4
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 9
+    }
+  ],
+  "cluster_claim": [
+    "amanbola.beranibola.com",
+    "amanbola.me",
+    "amanbola2.vip",
+    "auto247.site",
+    "axlzoom.com",
+    "devpromombl.pages.dev",
+    "img2026fifa.com",
+    "link2026fifa.com",
+    "mblcuan77.click"
+  ],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

@@ -1,0 +1,73 @@
+{
+  "submission_id": "SUB-000031",
+  "team": "MEKARA",
+  "seed_domain": "arenadebatalla.com",
+  "category_claim": "judol",
+  "found_at": "2026-12-05T23:01:39+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_ACTIVE",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "EVID_FINGERPRINT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 12
+    },
+    {
+      "item_code": "ADS_STORE",
+      "evidence_page": 12
+    }
+  ],
+  "cluster_claim": [
+    "8180slot.online",
+    "an777.online",
+    "arenadebatalla-com.pages.dev",
+    "baru01web.online",
+    "big11web.online",
+    "download.tqvgfyip.com",
+    "fc888web.online",
+    "qtgame.online",
+    "rpvip1web.online",
+    "rvip1.online",
+    "vt38.online",
+    "x88vipweb.online"
+  ],
+  "tools_used": [
+    "dnspython",
+    "headless-chromium",
+    "python-requests",
+    "rdap.org"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

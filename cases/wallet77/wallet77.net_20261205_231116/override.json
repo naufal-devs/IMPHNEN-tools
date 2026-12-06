@@ -1,17 +1,42 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "tautan_amphtml_wallet77net_paitoangka_pages_dev_dan_magdalenas_top",
+    "rantai_redirect_302_magdalenas_top_menuju_jitu99_makeup",
+    "registrar_kembar_namesilo_llc_lintas_domain_klaster"
   ],
   "cluster_domains": [
     "wallet77.net",
-    "wallet77net-paitoangka.pages.dev"
+    "wallet77net-paitoangka.pages.dev",
+    "magdalenas.top",
+    "jitu99.makeup"
   ],
   "cluster_domain_details": {
-    "wallet77.net": "Seed aktif HTTP 200 | favicon mmh3: -2020653135",
-    "wallet77net-paitoangka.pages.dev": "judul_identik == wallet77.net"
+    "wallet77.net": "Seed aktif HTTP 200 (NameSilo, LLC, NS ns1/ns2.mariapilar56.com); judul 'WALLET77 - Menelusuri RTP Slot'; canonical & amphtml menunjuk wallet77net-paitoangka.pages.dev serta menautkan tombol DAFTAR/MASUK ke magdalenas.top/",
+    "wallet77net-paitoangka.pages.dev": "Mirror AMP aktif HTTP 200 dengan judul identik serta menautkan aset & magdalenas.top/ yang sama dengan seed",
+    "magdalenas.top": "Router redirect HTTP 302 (NameSilo, LLC, NS delilah/zac.ns.cloudflare.com) yang tertanam langsung di wallet77.net & AMP, mengarah ke https://jitu99.makeup/",
+    "jitu99.makeup": "Domain portal tujuan HTTP 302 langsung dari magdalenas.top/ (terdaftar di NameSilo, LLC, NS gfrault2.hostarmada.net)"
   },
+  "mirror_domains": [
+    "https://wallet77.net/",
+    "https://wallet77net-paitoangka.pages.dev/",
+    "https://magdalenas.top/",
+    "https://jitu99.makeup/"
+  ],
+  "ads_redirect_hops": [
+    "https://magdalenas.top/ (302) -> https://jitu99.makeup/"
+  ],
+  "affiliate_trackers": [
+    "Funnel tautan keluar router: https://magdalenas.top/ -> https://jitu99.makeup/",
+    "Audit pelacak: Google Analytics (GA4/UA), Google Tag Manager, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM wallet77.net maupun halaman AMP."
+  ],
+  "apk_or_store": false,
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman menampilkan menu 'Tentang Kami | Pusat Bantuan | Hubungi Kami | Daftar | Masuk' untuk merek WALLET77 / RTP Slot tanpa mencantumkan badan hukum, izin usaha, maupun penyelenggara resmi."
+  ],
+  "legal_inconsistent": false,
+  "judol_shot_url": "https://wallet77net-paitoangka.pages.dev/",
+  "cluster_shot_url": "https://wallet77net-paitoangka.pages.dev/",
+  "ads_shot_url": "https://wallet77net-paitoangka.pages.dev/",
+  "summary": "Situs WALLET77 pada wallet77.net (HTTP 200 aktif, NameSilo, LLC) mempromosikan portal akses permainan/RTP Slot ('WALLET77 - Menelusuri RTP Slot di Tengah Ramainya Percakapan Komunitas Digital') dengan tombol MASUK/DAFTAR ke https://magdalenas.top/ dan tag amphtml ke https://wallet77net-paitoangka.pages.dev/ (HTTP 200 dengan judul & tautan identik). Penelusuran HTTP membuktikan https://magdalenas.top/ (NameSilo, LLC) mengembalikan redirect 302 langsung menuju https://jitu99.makeup/ (juga terdaftar di NameSilo, LLC)."
 }

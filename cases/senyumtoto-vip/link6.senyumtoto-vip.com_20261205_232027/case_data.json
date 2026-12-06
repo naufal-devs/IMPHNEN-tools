@@ -7,21 +7,26 @@
   },
   "dns": {
     "A": [
-      "207.89.22.10",
-      "207.89.22.11"
+      "104.21.5.37",
+      "172.67.132.237"
     ],
-    "AAAA": [],
-    "NS": [],
+    "AAAA": [
+      "2606:4700:3030::6815:525",
+      "2606:4700:3030::ac43:84ed"
+    ],
+    "NS": [
+      "alberto.ns.cloudflare.com.",
+      "nelly.ns.cloudflare.com."
+    ],
     "MX": [],
     "TXT": []
   },
   "rdap": {
-    "registrar": null,
-    "abuse_email": null,
-    "created": null,
-    "updated": null,
-    "raw_url": "https://rdap.org/domain/link6.senyumtoto-vip.com",
-    "error": "HTTP 403"
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-08-14T03:25:15Z",
+    "updated": "2026-12-06T00:30:28Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/senyumtoto-vip.com"
   },
   "tls_sans": [
     "link6.senyumtoto-vip.com"
@@ -82,7 +87,12 @@
         "qris",
         "rtp",
         "slot",
-        "togel"
+        "togel",
+        "senyumtoto",
+        "livecasino",
+        "idnlive",
+        "apk",
+        "18+"
       ],
       "favicon_url": "https://link6.senyumtoto-vip.com/assets/img/cvp/favicon.png?v=5dn5kpudphccx3ahbyar",
       "candidate_links": [
@@ -224,8 +234,83 @@
       }
     }
   },
-  "screenshots": {},
-  "ai_analysis": null,
+  "screenshots": {
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\senyumtoto-vip\\link6.senyumtoto-vip.com_20261205_232027\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\senyumtoto-vip\\link6.senyumtoto-vip.com_20261205_232027\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\senyumtoto-vip\\link6.senyumtoto-vip.com_20261205_232027\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\senyumtoto-vip\\link6.senyumtoto-vip.com_20261205_232027\\screenshots\\ads_framed.png"
+  },
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Judul dan teks menyebut secara eksplisit 'Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru' serta 'Situs Slot Paling Gacor, Togel Online & IDN Live Casino Terpercaya', dengan menu RTP SLOT, JADWAL PASARAN, dan tautan APK.\", \"verbatim_quotes\": [\"SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru\", \"Selamat Datang Di SENYUMTOTO Situs Slot Paling Gacor, Togel Online & IDN Live Casino Terpercaya\", \"SENYUMTOTO | Situs Toto Togel Online Resmi & Bandar Slot Online Terbaik No.1 Di Indonesia\", \"Mulai dari slot online, toto togel, live casino, hingga sportsbook, semua tersedia dalam satu tempat\", \"Permainan ini dikenal dengan berbagai jenis taruhan seperti 2D, 3D, dan 4D\", \"RTP SLOT SENYUMTOTO 24-03-2024 12:44:27\", \"JADWAL PASARAN 08-11-2024 14:18:06\", \"Download Aplikasi Download dan Klaim Freechip\", \"© Copyright 2014 - 2026 SENYUMTOTO . All Rights Reserved.\"], \"judol_elements\": {\"promo_keywords\": [\"gacor\", \"VIP\", \"Freechip\", \"Promosi\", \"PROMO SENYUMTOTO\"], \"rtp_mentions\": [\"RTP SLOT SENYUMTOTO 24-03-2024 12:44:27\", \"Cek RTP Slot Hari Ini\"], \"togel_markets\": [\"2D\", \"3D\", \"4D\"], \"deposit_wd_cues\": [\"Deposit QRIS\", \"Jadwal Bank Bank Online ( ) / Bank Gangguan ( ) / Bank Offline ( )\"]}, \"payment_instruments\": [{\"method\": \"QRIS\", \"detail\": \"Deposit QRIS disebut pada judul halaman\", \"account_name\": \"\", \"notes\": \"Tidak ada nomor rekening atau nama pemilik yang tercantum di teks\"}, {\"method\": \"Bank\", \"detail\": \"Bagian 'Jadwal Bank' dengan kategori Bank Online / Bank Gangguan / Bank Offline\", \"account_name\": \"\", \"notes\": \"Nama bank tidak terisi dalam teks (kurung kosong)\"}], \"legal_claims\": [\"Situs Toto Togel Online Resmi & Bandar Slot Online Terbaik No.1 Di Indonesia\", \"badge 18+, Copyright tanpa badan hukum maupun nomor izin resmi\"], \"dossier_summary_id\": \"SENYUMTOTO (link6.senyumtoto-vip.com) memposisikan diri sebagai situs judi online dengan klaim 'Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru' dan 'Situs Slot Paling Gacor, Togel Online & IDN Live Casino Terpercaya'. Platform menawarkan slot online, toto togel (taruhan 2D/3D/4D), live casino, dan sportsbook dalam satu sistem, dilengkapi menu RTP SLOT, JADWAL PASARAN, serta unduhan APK. Deposit disebut via QRIS dan terdapat bagian Jadwal Bank, namun tanpa nomor rekening atau nama pemilik. Situs mengklaim 'Resmi' dan 'No.1 Di Indonesia' dengan badge 18+ tanpa mencantumkan badan hukum atau nomor izin.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Judul dan teks menyebut secara eksplisit 'Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru' serta 'Situs Slot Paling Gacor, Togel Online & IDN Live Casino Terpercaya', dengan menu RTP SLOT, JADWAL PASARAN, dan tautan APK.",
+      "verbatim_quotes": [
+        "SENYUMTOTO Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru",
+        "Selamat Datang Di SENYUMTOTO Situs Slot Paling Gacor, Togel Online & IDN Live Casino Terpercaya",
+        "SENYUMTOTO | Situs Toto Togel Online Resmi & Bandar Slot Online Terbaik No.1 Di Indonesia",
+        "Mulai dari slot online, toto togel, live casino, hingga sportsbook, semua tersedia dalam satu tempat",
+        "Permainan ini dikenal dengan berbagai jenis taruhan seperti 2D, 3D, dan 4D",
+        "RTP SLOT SENYUMTOTO 24-03-2024 12:44:27",
+        "JADWAL PASARAN 08-11-2024 14:18:06",
+        "Download Aplikasi Download dan Klaim Freechip",
+        "© Copyright 2014 - 2026 SENYUMTOTO . All Rights Reserved."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "gacor",
+          "VIP",
+          "Freechip",
+          "Promosi",
+          "PROMO SENYUMTOTO"
+        ],
+        "rtp_mentions": [
+          "RTP SLOT SENYUMTOTO 24-03-2024 12:44:27",
+          "Cek RTP Slot Hari Ini"
+        ],
+        "togel_markets": [
+          "2D",
+          "3D",
+          "4D"
+        ],
+        "deposit_wd_cues": [
+          "Deposit QRIS",
+          "Jadwal Bank Bank Online ( ) / Bank Gangguan ( ) / Bank Offline ( )"
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "QRIS",
+          "detail": "Deposit QRIS disebut pada judul halaman",
+          "account_name": "",
+          "notes": "Tidak ada nomor rekening atau nama pemilik yang tercantum di teks"
+        },
+        {
+          "method": "Bank",
+          "detail": "Bagian 'Jadwal Bank' dengan kategori Bank Online / Bank Gangguan / Bank Offline",
+          "account_name": "",
+          "notes": "Nama bank tidak terisi dalam teks (kurung kosong)"
+        }
+      ],
+      "legal_claims": [
+        "Situs Toto Togel Online Resmi & Bandar Slot Online Terbaik No.1 Di Indonesia",
+        "badge 18+, Copyright tanpa badan hukum maupun nomor izin resmi"
+      ],
+      "dossier_summary_id": "SENYUMTOTO (link6.senyumtoto-vip.com) memposisikan diri sebagai situs judi online dengan klaim 'Situs judi LIVECASINO IDNLIVE Deposit QRIS VIP Terbaru' dan 'Situs Slot Paling Gacor, Togel Online & IDN Live Casino Terpercaya'. Platform menawarkan slot online, toto togel (taruhan 2D/3D/4D), live casino, dan sportsbook dalam satu sistem, dilengkapi menu RTP SLOT, JADWAL PASARAN, serta unduhan APK. Deposit disebut via QRIS dan terdapat bagian Jadwal Bank, namun tanpa nomor rekening atau nama pemilik. Situs mengklaim 'Resmi' dan 'No.1 Di Indonesia' dengan badge 18+ tanpa mencantumkan badan hukum atau nomor izin."
+    },
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 3168,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 3979
+    },
+    "timestamp": "2026-12-06T07:30:39+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

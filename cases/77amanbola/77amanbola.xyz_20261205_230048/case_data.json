@@ -83,7 +83,16 @@
       "apk_urls": [],
       "keywords_found": [
         "deposit",
-        "slot"
+        "slot",
+        "amanbola",
+        "taruhan bola",
+        "mix parlay",
+        "live betting",
+        "qris",
+        "bri",
+        "bmm",
+        "mga",
+        "license"
       ],
       "favicon_url": "https://77amanbola.xyz/Images/favicon.ico",
       "candidate_links": []
@@ -91,9 +100,60 @@
   },
   "extra_pages": {},
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\77amanbola\\77amanbola.xyz_20261205_230048\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\77amanbola\\77amanbola.xyz_20261205_230048\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\77amanbola\\77amanbola.xyz_20261205_230048\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\77amanbola\\77amanbola.xyz_20261205_230048\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\77amanbola\\77amanbola.xyz_20261205_230048\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut secara eksplisit \\\"Taruhan Bola Online\\\", \\\"Sportsbook\\\", \\\"Mix parlay\\\", \\\"Live Casino, Poker, serta Slot Online\\\", dan \\\"bonus deposit\\\" — indikasi kuat situs judi online.\", \"verbatim_quotes\": [\"AMANBOLA | Taruhan Bola Online, Mix Parlay & Live Betting 2026\", \"Sportsbook AMANBOLA menampilkan jadwal pertandingan, waktu kick-off, odds, dan pilihan pasar taruhan untuk berbagai liga sepak bola domestik dan internasional.\", \"Mix parlay menggabungkan beberapa pilihan taruhan dalam satu tiket.\", \"Live Casino, Poker, serta Slot Online\", \"Halaman promo AMANBOLA memuat penawaran yang sedang berlaku, seperti bonus pendaftaran, bonus deposit, atau cashback, sesuai ketersediaan.\", \"Layanan pelanggan tersedia 24 jam untuk pertanyaan seputar akun, transaksi, dan aturan permainan.\"], \"judol_elements\": {\"promo_keywords\": [\"bonus pendaftaran\", \"bonus deposit\", \"cashback\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"bonus deposit\", \"aturan penarikan\", \"Batas penarikan dan pengecualian pasar juga dapat memengaruhi jumlah saldo yang bisa ditarik.\"]}, \"payment_instruments\": [], \"legal_claims\": [\"BMM\", \"MGA\", \"license\", \"© Copyright 2022 AmanBola ™ - All Right Reserved.\"], \"dossier_summary_id\": \"AMANBOLA (77amanbola.xyz) adalah situs taruhan bola online yang menampilkan sportsbook sepak bola domestik dan internasional, mix parlay, live betting, serta kategori live casino, poker, dan slot online. Halaman promo memuat bonus pendaftaran, bonus deposit, dan cashback dengan ketentuan masa berlaku serta aturan penarikan. Situs dapat diakses via browser di Android, iPhone, tablet, dan komputer, dengan layanan pelanggan 24 jam. Badge legal yang disebut mencakup BMM, MGA, dan license, namun hak cipta hanya mencantumkan \\\"© Copyright 2022 AmanBola ™\\\" tanpa badan hukum maupun nomor izin resmi.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut secara eksplisit \"Taruhan Bola Online\", \"Sportsbook\", \"Mix parlay\", \"Live Casino, Poker, serta Slot Online\", dan \"bonus deposit\" — indikasi kuat situs judi online.",
+      "verbatim_quotes": [
+        "AMANBOLA | Taruhan Bola Online, Mix Parlay & Live Betting 2026",
+        "Sportsbook AMANBOLA menampilkan jadwal pertandingan, waktu kick-off, odds, dan pilihan pasar taruhan untuk berbagai liga sepak bola domestik dan internasional.",
+        "Mix parlay menggabungkan beberapa pilihan taruhan dalam satu tiket.",
+        "Live Casino, Poker, serta Slot Online",
+        "Halaman promo AMANBOLA memuat penawaran yang sedang berlaku, seperti bonus pendaftaran, bonus deposit, atau cashback, sesuai ketersediaan.",
+        "Layanan pelanggan tersedia 24 jam untuk pertanyaan seputar akun, transaksi, dan aturan permainan."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "bonus pendaftaran",
+          "bonus deposit",
+          "cashback"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "bonus deposit",
+          "aturan penarikan",
+          "Batas penarikan dan pengecualian pasar juga dapat memengaruhi jumlah saldo yang bisa ditarik."
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "BMM",
+        "MGA",
+        "license",
+        "© Copyright 2022 AmanBola ™ - All Right Reserved."
+      ],
+      "dossier_summary_id": "AMANBOLA (77amanbola.xyz) adalah situs taruhan bola online yang menampilkan sportsbook sepak bola domestik dan internasional, mix parlay, live betting, serta kategori live casino, poker, dan slot online. Halaman promo memuat bonus pendaftaran, bonus deposit, dan cashback dengan ketentuan masa berlaku serta aturan penarikan. Situs dapat diakses via browser di Android, iPhone, tablet, dan komputer, dengan layanan pelanggan 24 jam. Badge legal yang disebut mencakup BMM, MGA, dan license, namun hak cipta hanya mencantumkan \"© Copyright 2022 AmanBola ™\" tanpa badan hukum maupun nomor izin resmi."
+    },
+    "usage": {
+      "completion_tokens": 529,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 2017,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 2546
+    },
+    "timestamp": "2026-12-06T08:31:43+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

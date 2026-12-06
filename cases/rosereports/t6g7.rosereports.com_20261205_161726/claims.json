@@ -7,15 +7,23 @@
   "claims": [
     {
       "item_code": "EVID_BASIC",
-      "evidence_page": 3
+      "evidence_page": 4
     },
     {
       "item_code": "EVID_ACTIVE",
-      "evidence_page": 3
+      "evidence_page": 4
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 5
     },
     {
       "item_code": "EVID_FINGERPRINT",
-      "evidence_page": 3
+      "evidence_page": 4
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 6
     },
     {
       "item_code": "KLASTER_SIG2",
@@ -24,12 +32,36 @@
     {
       "item_code": "KLASTER_3",
       "evidence_page": 6
+    },
+    {
+      "item_code": "KLASTER_10",
+      "evidence_page": 6
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "LEGAL_CLAIM",
+      "evidence_page": 9
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 9
     }
   ],
   "cluster_claim": [
+    "34r.com",
+    "34r.vip",
+    "34r11.com",
     "34r22.com",
     "34r33.com",
-    "34r44.com"
+    "34r44.com",
+    "34r55.com",
+    "34r66.com",
+    "34r77.com",
+    "34r88.com",
+    "34r99.com"
   ],
   "tools_used": [
     "crt.sh",
@@ -39,7 +71,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

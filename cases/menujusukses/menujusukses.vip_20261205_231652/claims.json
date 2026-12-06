@@ -2,7 +2,7 @@
   "submission_id": "SUB-000049",
   "team": "MEKARA",
   "seed_domain": "menujusukses.vip",
-  "category_claim": "tidak_yakin",
+  "category_claim": "judol",
   "found_at": "2026-12-05T23:16:52+07:00",
   "claims": [
     {
@@ -15,11 +15,27 @@
     },
     {
       "item_code": "EVID_KEYWORD",
-      "evidence_page": 5
+      "evidence_page": 4
     },
     {
       "item_code": "EVID_FINGERPRINT",
       "evidence_page": 3
+    },
+    {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_SIG2",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "KLASTER_3",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 8
     },
     {
       "item_code": "ADS_STORE",
@@ -28,9 +44,21 @@
     {
       "item_code": "LEGAL_CLAIM",
       "evidence_page": 8
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
+      "evidence_page": 8
     }
   ],
-  "cluster_claim": [],
+  "cluster_claim": [
+    "kenangans69.com",
+    "lanjutmain69.click",
+    "ligasumut.com",
+    "linkapk.org",
+    "panduan-main.slot69group.ink",
+    "polaspadegaming.com",
+    "slot69login1.com"
+  ],
   "tools_used": [
     "dnspython",
     "headless-chromium",
@@ -38,7 +66,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

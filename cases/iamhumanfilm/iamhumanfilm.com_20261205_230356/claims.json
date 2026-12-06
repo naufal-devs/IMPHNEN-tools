@@ -2,7 +2,7 @@
   "submission_id": "SUB-000036",
   "team": "MEKARA",
   "seed_domain": "iamhumanfilm.com",
-  "category_claim": "tidak_yakin",
+  "category_claim": "judol",
   "found_at": "2026-12-05T23:03:56+07:00",
   "claims": [
     {
@@ -22,16 +22,38 @@
       "evidence_page": 3
     },
     {
+      "item_code": "LINK_ALT",
+      "evidence_page": 5
+    },
+    {
       "item_code": "KLASTER_SIG2",
       "evidence_page": 5
     },
     {
+      "item_code": "KLASTER_3",
+      "evidence_page": 5
+    },
+    {
+      "item_code": "ADS_REDIRECT",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "ADS_AUDIT",
+      "evidence_page": 7
+    },
+    {
       "item_code": "LEGAL_CLAIM",
+      "evidence_page": 7
+    },
+    {
+      "item_code": "LEGAL_INCONSISTENT",
       "evidence_page": 7
     }
   ],
   "cluster_claim": [
-    "iamhumanbandot.pages.dev"
+    "iamhumanbandot.pages.dev",
+    "rajabandotstar17.com",
+    "sedap.me"
   ],
   "tools_used": [
     "dnspython",
@@ -40,7 +62,7 @@
     "rdap.org"
   ],
   "ai_used": [
-    "deepseek/deepseek-v4.1-flash:uncensored via api.netra.sh"
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
   ],
   "contact": "eralsadewa85@gmail.com"
 }

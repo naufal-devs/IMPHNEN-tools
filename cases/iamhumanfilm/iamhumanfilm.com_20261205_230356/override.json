@@ -1,17 +1,42 @@
 {
+  "category_claim": "judol",
   "signal_classes": [
-    "content_tracker_atau_favicon_apk",
-    "mirror_atau_klaster_terverifikasi"
+    "tautan_amphtml_iamhumanbandot_pages_dev_dan_aset_rajabandot_bersama",
+    "rantai_redirect_302_sedap_me_hoki2_menuju_rajabandotstar17_com",
+    "brand_cloaking_template_toko_samsung_dan_favicon_mmh3_minus1534848946"
   ],
   "cluster_domains": [
     "iamhumanfilm.com",
-    "iamhumanbandot.pages.dev"
+    "iamhumanbandot.pages.dev",
+    "sedap.me",
+    "rajabandotstar17.com"
   ],
   "cluster_domain_details": {
-    "iamhumanfilm.com": "Seed aktif HTTP 200 | favicon mmh3: -1534848946",
-    "iamhumanbandot.pages.dev": "judul_identik == iamhumanfilm.com"
+    "iamhumanfilm.com": "Seed aktif HTTP 200 (Network Solutions, LLC, NS addilyn/apollo.ns.cloudflare.com); menyamar sbg etalase Samsung Indonesia sambil mempromosikan 'SLOT GACOR - Agen Situs Slot 88 Resmi' / RAJABANDOT dan menyertakan amphtml -> iamhumanbandot.pages.dev",
+    "iamhumanbandot.pages.dev": "Halaman AMP resmi HTTP 200 dengan judul identik; memuat aset langsung iamhumanfilm.com/rajabandot-pimz-sadega.png, dragon.webp, serta tautan shortlink https://sedap.me/hoki2",
+    "sedap.me": "Shortlink aktif HTTP 302 (/hoki2, NS raphaela/weston.ns.cloudflare.com) yang tertanam di AMP iamhumanbandot.pages.dev dan mengalihkan langsung ke https://rajabandotstar17.com/register",
+    "rajabandotstar17.com": "Domain registrasi RAJABANDOT (CV. Rumahweb Indonesia, NS alberto/nelly.ns.cloudflare.com); tujuan 302 langsung dari sedap.me/hoki2 dan terdeteksi berstatus blokir kategori Gambling di jejaring ISP lokal"
   },
+  "mirror_domains": [
+    "https://iamhumanfilm.com/",
+    "https://iamhumanbandot.pages.dev/",
+    "https://sedap.me/hoki2",
+    "https://rajabandotstar17.com/register"
+  ],
+  "ads_redirect_hops": [
+    "https://sedap.me/hoki2 (302) -> https://rajabandotstar17.com/register"
+  ],
+  "affiliate_trackers": [
+    "Shortlink tracking / registrasi tertanam di AMP: https://sedap.me/hoki2 -> rajabandotstar17.com/register",
+    "Audit pelacak: GA4/UA, Google Tag Manager, Meta Pixel, dan Google AdSense tidak ditemukan pada DOM seed maupun halaman AMP (berbeda dari akun Adobe Launch milik halaman Samsung asli yang disalin)."
+  ],
+  "apk_or_store": false,
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman meniru antarmuka dan tautan resmi Samsung Indonesia (shop.samsung.com, account.samsung.com) sekaligus mengklaim 'Agen Situs Slot 88 Resmi' untuk merek RAJABANDOT tanpa badan hukum maupun nomor izin yang sah."
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://iamhumanbandot.pages.dev/",
+  "cluster_shot_url": "https://iamhumanbandot.pages.dev/",
+  "ads_shot_url": "https://iamhumanbandot.pages.dev/",
+  "summary": "Domain iamhumanfilm.com (HTTP 200 aktif, Network Solutions, LLC, NS addilyn/apollo.ns.cloudflare.com) melakukan brand cloaking menggunakan tiruan situs Samsung Indonesia untuk mempromosikan perjudian slot online RAJABANDOT ('SLOT GACOR - Agen Situs Slot 88 Resmi & Link RTP Slot 777 Hari Ini'). Halaman menyematkan amphtml ke https://iamhumanbandot.pages.dev/ (HTTP 200, berbagi judul identik serta memuat aset iamhumanfilm.com/rajabandot-pimz-sadega.png dan dragon.webp), yang seterusnya mengarahkan pengguna via shortlink HTTP 302 https://sedap.me/hoki2 menuju https://rajabandotstar17.com/register (CV. Rumahweb Indonesia, tercatat diblokir kategori Gambling pada jejaring ISP lokal)."
 }

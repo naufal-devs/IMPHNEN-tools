@@ -6,15 +6,12 @@
     "reason": "HTTP 200 aktif"
   },
   "dns": {
-    "A": [
-      "104.18.0.75",
-      "104.18.1.75"
+    "A": [],
+    "AAAA": [],
+    "NS": [
+      "james.ns.cloudflare.com.",
+      "margot.ns.cloudflare.com."
     ],
-    "AAAA": [
-      "2606:4700::6812:14b",
-      "2606:4700::6812:4b"
-    ],
-    "NS": [],
     "MX": [],
     "TXT": []
   },
@@ -66,9 +63,9 @@
     "content_sha256": "a6d0ff1337a681b1128d69ba493ff3ec45a08663d2aa555849fb13f750178b04",
     "favicon_mmh3": 1486990168,
     "signals": {
-      "title": "",
-      "text_length": 0,
-      "text_excerpt": "",
+      "title": "34R.vip — SLOT ONLINE GACOR & TERPERCAYA",
+      "text_length": 630,
+      "text_excerpt": "Unduh app kami, menangkan hadiah super! 34R.vip Masuk Daftar Deposit Penarikan VIP Promosi. DEPOSIT SEKARANG & NIKMATI BONUS SPESIAL HINGGA Rp6666K! Provider: PG, PP, Jili, FASTSPIN, G759, FaChai, JDB, TOPPLAYER, CP, PLAYSON, Spribe, RUBYPLAY, PANDA, inout, POPOK, Evolution, PLAYNGO, YELLOWBAT, KAGAMING. Unduh aplikasi Cocok untuk IOS & Android. 34R.VIP dioperasikan oleh 34R N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, beroperasi di bawah Master License dari Gaming Services Provider, N.V. Nomor Lisensi: GLH-OCCHKTW0666862023. ©2026 34R.vip Seluruh hak cipta.",
       "trackers": {
         "google_analytics": [],
         "google_tag_manager": [],
@@ -77,7 +74,17 @@
       },
       "nmid_candidates": [],
       "apk_urls": [],
-      "keywords_found": [],
+      "keywords_found": [
+        "34r.vip",
+        "slot",
+        "deposit",
+        "penarikan",
+        "vip",
+        "jackpot",
+        "pragmatic",
+        "pg",
+        "jili"
+      ],
       "favicon_url": "https://t6g7.rosereports.com/upload-buckets/s3/app-icon/4554756/1789711495433e3251572-80ac-418f-afe2-e43dc30dc8fc/33.png",
       "candidate_links": []
     }
@@ -298,12 +305,61 @@
   },
   "screenshots": {
     "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\home_framed.png",
-    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\link-alternatif_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\link_alternatif_framed.png",
     "/alternatif-link": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\alternatif-link_framed.png",
     "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\rtp_framed.png",
-    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\deposit_framed.png"
+    "/deposit": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\deposit_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\rosereports\\t6g7.rosereports.com_20261205_161726\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks memuat kata 'SLOT' pada judul, daftar provider game slot (PG, PP, Jili, Pragmatic), serta ajakan 'DEPOSIT SEKARANG' dan 'Penarikan' yang merupakan penanda situs judi online.\", \"verbatim_quotes\": [\"34R.vip Masuk Daftar Deposit Penarikan VIP Promosi.\", \"DEPOSIT SEKARANG & NIKMATI BONUS SPESIAL HINGGA Rp6666K!\", \"Provider: PG, PP, Jili, FASTSPIN, G759, FaChai, JDB, TOPPLAYER, CP, PLAYSON, Spribe, RUBYPLAY, PANDA, inout, POPOK, Evolution, PLAYNGO, YELLOWBAT, KAGAMING.\", \"34R.VIP dioperasikan oleh 34R N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, beroperasi di bawah Master License dari Gaming Services Provider, N.V.\", \"Nomor Lisensi: GLH-OCCHKTW0666862023.\"], \"judol_elements\": {\"promo_keywords\": [\"BONUS SPESIAL HINGGA Rp6666K\", \"VIP\", \"Promosi\"], \"rtp_mentions\": [], \"togel_markets\": [], \"deposit_wd_cues\": [\"Deposit\", \"Penarikan\", \"DEPOSIT SEKARANG\"]}, \"payment_instruments\": [], \"legal_claims\": [\"34R.VIP dioperasikan oleh 34R N.V., dengan nomor registrasi perusahaan 18662\", \"beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao\", \"beroperasi di bawah Master License dari Gaming Services Provider, N.V.\", \"Nomor Lisensi: GLH-OCCHKTW0666862023\"], \"dossier_summary_id\": \"34R.vip adalah situs berbahasa Indonesia yang menampilkan judul 'SLOT ONLINE GACOR & TERPERCAYA' dan menawarkan deposit, penarikan, serta bonus spesial hingga Rp6666K. Situs mencantumkan daftar provider game seperti PG, PP, Jili, dan Pragmatic Play. Secara legal, 34R.VIP diklaim dioperasikan oleh 34R N.V. dengan nomor registrasi perusahaan 18662, beralamat di Curaçao, dan beroperasi di bawah Master License Gaming Services Provider, N.V. dengan Nomor Lisensi GLH-OCCHKTW0666862023.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks memuat kata 'SLOT' pada judul, daftar provider game slot (PG, PP, Jili, Pragmatic), serta ajakan 'DEPOSIT SEKARANG' dan 'Penarikan' yang merupakan penanda situs judi online.",
+      "verbatim_quotes": [
+        "34R.vip Masuk Daftar Deposit Penarikan VIP Promosi.",
+        "DEPOSIT SEKARANG & NIKMATI BONUS SPESIAL HINGGA Rp6666K!",
+        "Provider: PG, PP, Jili, FASTSPIN, G759, FaChai, JDB, TOPPLAYER, CP, PLAYSON, Spribe, RUBYPLAY, PANDA, inout, POPOK, Evolution, PLAYNGO, YELLOWBAT, KAGAMING.",
+        "34R.VIP dioperasikan oleh 34R N.V., dengan nomor registrasi perusahaan 18662, beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao, beroperasi di bawah Master License dari Gaming Services Provider, N.V.",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "BONUS SPESIAL HINGGA Rp6666K",
+          "VIP",
+          "Promosi"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [],
+        "deposit_wd_cues": [
+          "Deposit",
+          "Penarikan",
+          "DEPOSIT SEKARANG"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "34R.VIP dioperasikan oleh 34R N.V., dengan nomor registrasi perusahaan 18662",
+        "beralamat di Zuikertuintjeweg Z/N (Zuikertuin Tower), Curaçao",
+        "beroperasi di bawah Master License dari Gaming Services Provider, N.V.",
+        "Nomor Lisensi: GLH-OCCHKTW0666862023"
+      ],
+      "dossier_summary_id": "34R.vip adalah situs berbahasa Indonesia yang menampilkan judul 'SLOT ONLINE GACOR & TERPERCAYA' dan menawarkan deposit, penarikan, serta bonus spesial hingga Rp6666K. Situs mencantumkan daftar provider game seperti PG, PP, Jili, dan Pragmatic Play. Secara legal, 34R.VIP diklaim dioperasikan oleh 34R N.V. dengan nomor registrasi perusahaan 18662, beralamat di Curaçao, dan beroperasi di bawah Master License Gaming Services Provider, N.V. dengan Nomor Lisensi GLH-OCCHKTW0666862023."
+    },
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 1031,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1634
+    },
+    "timestamp": "2026-12-06T09:39:41+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

@@ -53,72 +53,75 @@
 
 ---
 
-## 3. Status Terakhir: 21 Submission Sudah Direvisi (`__REVISI_OK`)
+## 3. Status Terakhir (2026-12-06 12:04 WIB) — Total 102 Entri
 
-Seluruh 21 folder di bawah ini **SUDAH LULUS validasi deterministik `Lampiran C`**, seluruh `evidence_page` terverifikasi memiliki **`images_on_page >= 1`**, sudah diekspor dengan akhiran **`__REVISI_OK`** dan file penanda `_SUDAH_REVISI_SIAP_KIRIM.txt` di dalam `build/submissions_ready/`:
+- **Sudah diupload (`build/submissions_ready/03_sudah_diupload/`):** **21** submission (`REVISI_OK_SUDAH_UPLOAD`, termasuk `SUB-000041` `rr78933.com` → Portal `CL-00664`).
+- **Siap upload (`build/submissions_ready/01_ada_klaster/` & `02_independen/`):** **34** folder berakhiran `__REVISI_OK` (sudah dipisah bersih dari yang belum revisi).
+- **Belum berstatus `REVISI_OK` (`build/submissions_ready/04_belum_revisi/`):** **47** folder (**39** kandidat aktif + **8** `SKIP` bentrok/non-judol).
 
-| ID | Seed Domain | Kategori | Hal. | Klaim | Klaster | Skor (Mentah -> Cap) | Status Portal Saat Terakhir |
-|---|---|---|---:|---:|---:|---|---|
-| `SUB-000001` | `igamble247game.cc` | `judol` | 12 | 12 | 9 | `25 -> 20/20` | Sudah submit #1 (versi lama hanya 12 poin; **siap Update di portal** agar 5 item nol pulih!) |
-| `SUB-000002` | `kofitoto88mm.site` | `judol` | 12 | 11 | 11 | `22 -> 20/20` | Sudah submit #2 (sudah dapat `20/20` di portal; Update opsional `+0` net) |
-| `SUB-000003` | `kingjr99indo.online` | `judol` | 10 | 11 | 3 | `22 -> 20/20` | Siap kirim baru |
-| `SUB-000004` | `lc014.terbit128.live` | `judol` | 10 | 10 | 2 | `19 -> 19/20` | Siap kirim baru *(jangan submit `SUB-000008`)* |
-| `SUB-000006` | `a.acep777.com` | `judol` | 8 | 8 | 4 | `16 -> 16/20` | Siap kirim baru |
-| `SUB-000007` | `nagatoto88.baby` | `judol` | 9 | 9 | 3 | `17 -> 17/20` | Siap kirim baru *(note: Netra `--ask-ai` 503 saat itu, deterministik LULUS)* |
-| `SUB-000013` | `citibet88sui.site` | `judol` | 12 | 10 | 7 | `19 -> 19/20` | Siap kirim baru *(jangan submit `SUB-000005`)* |
-| `SUB-000014` | `88visa.space` | `judol` | 9 | 10 | 6 | `19 -> 19/20` | Siap kirim baru |
-| `SUB-000015` | `mainb88.xyz` | `judol` | 9 | 10 | 3 | `19 -> 19/20` | Siap kirim baru |
-| `SUB-000016` | `huypizzaspeed.com` | `judol` | 9 | 10 | 4 | `19 -> 19/20` | Siap kirim baru |
-| `SUB-000018` | `harta138alternatif.org` | `judol` | 11 | 12 | 10 | `25 -> 20/20` | Siap kirim baru |
-| `SUB-000020` | `kidultotomacau.top` | `judol` | 11 | 12 | 13 | `25 -> 20/20` | Siap kirim baru *(jangan submit `SUB-000024`)* |
-| `SUB-000023` | `shakespearewallawalla.org` | `judol` | 9 | 10 | 6 | `19 -> 19/20` | Siap kirim baru |
-| `SUB-000025` | `summerwren.com` | `judol` | 10 | 10 | 5 | `19 -> 19/20` | Siap kirim baru |
-| `SUB-000026` | `thejuicekit.com` | `judol` | 9 | 10 | 6 | `20 -> 20/20` | Siap kirim baru *(note: Netra `--ask-ai` 503 sebelumnya; deterministik LULUS setelah tambah `EVID_KEYWORD`)* |
-| `SUB-000033` | `dukcapilagam.org` | `judol` | 9 | 9 | 10 | `16 -> 16/20` | Siap kirim baru |
-| `SUB-000041` | `rr78933.com` | `judol` | 11 | 13 | 22 | `28 -> 20/20` | Siap kirim baru *(klaster 22 domain RR789.APP, APK + App Store iOS, Curaçao GLH)* |
-| `SUB-000046` | `dadu4dtogel.com` | `judol` | 11 | 13 | 8 | `30 -> 20/20` | Siap kirim baru |
-| `SUB-000047` | `ketuaslotnusantara.com` | `judol` | 12 | 11 | 14 | `23 -> 20/20` | Siap kirim baru *(di folder `02_independen/`)* |
-| `SUB-000048` | `mabcafe.com` | `judol` | 11 | 11 | 7 | `22 -> 20/20` | Siap kirim baru *(di folder `02_independen/`)* |
-| `SUB-000050` | `slotunited-id.xyz` | `judol` | 12 | 11 | 5 | `22 -> 20/20` | Siap kirim baru *(di folder `02_independen/`)* |
-
-Detail lengkap daftar & skor tersedia di `build/submissions_ready/REKAP_REVISI.md` dan `build/submissions_ready/INDEX_SUBMISSIONS.csv`.
-
----
-
-## 4. DAFTAR BENTROK WAJIB HINDARI (DILARANG SUBMIT / REVISI)
-
-Jangan pernah merevisi atau menyubmit domain berikut karena berbagi ID pelacak / klaster dengan paket bernilai lebih tinggi yang sudah `__REVISI_OK`:
-
-- **`SUB-000005` (`airbet88pastijackpot11.xyz`)** — berbagi GA `G-T9MGEMJYS7` dengan `SUB-000013` (`citibet88sui.site`, `19/20`). **SKIP.**
-- **`SUB-000008` (`salsa18nice.com`)** — berbagi `G-4J67Q8JM32` / `GTM-N887RCZ3` dengan `SUB-000004` (`lc014.terbit128.live`, `19/20`). **SKIP.**
-- **`SUB-000024` (`shop.robo-kala.com`)** — berbagi `UA-39467830-1` / `GTM-KL7BC3L` dengan `SUB-000020` (`kidultotomacau.top`, `20/20`). **SKIP.**
-
-**Aturan Wajib sebelum mulai merevisi target apa pun:** Selalu cek silang semua `trackers` (GA, GTM, Meta Pixel) dan `cluster_claim` / `crtsh_domains` target baru terhadap seluruh `21` submission `__REVISI_OK` untuk memastikan `0` bentrok!
-
----
-
-## 5. Antrean Target Paling Menguntungkan Berikutnya (Sudah Disaring Bebas Bentrok)
-
-Dari hasil penyaringan terakhir (semuanya tercek `OV=[]` terhadap paket yang sudah selesai dan aktif `HTTP 200`):
-
-1. **`SUB-000019` (`jnetoto.uk`)** — estimasi awal `11/20`, 2 domain klaster, aktif `HTTP 200` (`2.08 MB` HTML) *(prioritas berikutnya)*
-2. **`SUB-000088` (`topbola16.site`)** — estimasi awal `11/20`, 2 domain klaster, aktif `HTTP 200`
-3. **`SUB-000067` (`budaya4dtogel1.com`)** — estimasi awal `11/20`, 1 domain klaster, aktif `HTTP 200`
-4. **`SUB-000066` (`bola.bbm88a.makeup`)** — estimasi awal `10/20`, 2 domain klaster, aktif `HTTP 200`
-5. Kandidat sisa lainnya di `build/submissions_ready/INDEX_SUBMISSIONS.csv` (filter `status_revisi == ""`, urutkan `skor_cap` tertinggi, lalu probe live HTTP, redirect chain, canonical, shortlink, APK, dan domain klaster nyata sebelum membangun ulang).
-
-*(Opsional jika target di `INDEX_SUBMISSIONS.csv` menipis: `build/hasil_filter_judol_indo.csv` berisi `924` domain judol Indo unik yang sudah dideduplikasi klaster, sementara `131` duplikat klaster diarsipkan di `build/report/duplikat_klaster_dihapus.csv`.)*
+| ID | Seed Domain | Klaster | Skor | Status |
+|---|---|---:|---:|---|
+| `SUB-000009` | `gading389.space` | 1 | 11 -> 11/20 | `REVISI_OK` |
+| `SUB-000010` | `t6g7.rosereports.com` | 11 | 22 -> 20/20 | `REVISI_OK` |
+| `SUB-000019` | `jnetoto.uk` | 5 | 22 -> 20/20 | `REVISI_OK` |
+| `SUB-000021` | `lymediseasesupportnetwork.org` | 9 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000022` | `mobile.loginbolasenja.info` | 3 | 19 -> 19/20 | `REVISI_OK` |
+| `SUB-000027` | `wow99.quest` | 4 | 22 -> 20/20 | `REVISI_OK` |
+| `SUB-000028` | `71h12.com` | 14 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000029` | `77amanbola.xyz` | 9 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000031` | `arenadebatalla.com` | 13 | 20 -> 20/20 | `REVISI_OK` |
+| `SUB-000032` | `d390vi4yt5.com` | 14 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000035` | `g0hiqlt.com` | 15 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000036` | `iamhumanfilm.com` | 3 | 22 -> 20/20 | `REVISI_OK` |
+| `SUB-000037` | `jonathanscottlavine.com` | 4 | 14 -> 14/20 | `REVISI_OK` |
+| `SUB-000038` | `login-sbobet.universalstreetgames.com` | 5 | 22 -> 20/20 | `REVISI_OK` |
+| `SUB-000042` | `togel.tamanbidadari.site` | 2 | 7 -> 7/20 | `REVISI_OK` |
+| `SUB-000043` | `uhecc08n9.com` | 9 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000044` | `wallet77.net` | 3 | 19 -> 19/20 | `REVISI_OK` |
+| `SUB-000049` | `menujusukses.vip` | 7 | 22 -> 20/20 | `REVISI_OK` |
+| `SUB-000051` | `stasiunplay.live` | 8 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000052` | `chabadofbacalar.com` | 8 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000054` | `link6.senyumtoto-vip.com` | 10 | 28 -> 20/20 | `REVISI_OK` |
+| `SUB-000056` | `login.aauw-il.org` | 6 | 22 -> 20/20 | `REVISI_OK` |
+| `SUB-000058` | `radio-taxi.es` | 5 | 21 -> 20/20 | `REVISI_OK` |
+| `SUB-000151` | `atlaswineandliquors.com` | 5 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000153` | `baru.titisupport.com` | 5 | 16 -> 16/20 | `REVISI_OK` |
+| `SUB-000156` | `bola.bbm88a.makeup` | 10 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000164` | `halterofiliamadrid.com` | 0 | 19 -> 19/20 | `REVISI_OK` |
+| `SUB-000166` | `jamtrik.com` | 5 | 16 -> 16/20 | `REVISI_OK` |
+| `SUB-000170` | `login8.gacoan88jp.com` | 5 | 19 -> 19/20 | `REVISI_OK` |
+| `SUB-000173` | `paris123sukses.xyz` | 5 | 19 -> 19/20 | `REVISI_OK` |
+| `SUB-000177` | `slot88kecil.com` | 2 | 22 -> 20/20 | `REVISI_OK` |
+| `SUB-000178` | `topbola16.site` | 4 | 19 -> 19/20 | `REVISI_OK` |
+| `SUB-000180` | `wisslot.com` | 8 | 25 -> 20/20 | `REVISI_OK` |
+| `SUB-000181` | `woles4dup.com` | 5 | 19 -> 19/20 | `REVISI_OK` |
 
 ---
 
-## 6. Instruksi Cara Kerja yang Diminta User
+## 4. Daftar `SKIP` Permanen (8 Entri — Jangan Disubmit / Direvisi)
 
-1. **Kerjakan satu per satu (strict 1-by-1):** Betulkan **1 submission saja**, lalu **BERHENTI** dan laporkan ke user hasil verifikasi lengkapnya (jumlah halaman, ukuran file, estimasi skor, `images_on_page >= 1` per klaim, temuan klaster/redirect/APK, catatan pra-audit AI bila dipakai, dan path berkas). Baru lanjut ke submission berikutnya setelah user membalas `lanjutkan`.
-2. **Prioritaskan yang paling menguntungkan saja:** Cari potensi penuh lewat OSINT pasif HTTP/DNS/TLS/redirect/shortlink/canonical/APK/payment pada domain tersebut (seperti yang sebelumnya menaikkan target `11–14/20` menjadi `19–20/20`), tanpa mengarang atau overclaim.
-3. **Verifikasi Wajib Sebelum Menandai `__REVISI_OK`:**
-   - Capture screenshot segar untuk seluruh seksi yang diklaim: `home` (`[SEC:ACTIVE]`), `/rtp` (`[SEC:JUDOL]`), `/link-alternatif` (`[SEC:CLUSTER]`), `/deposit` (`[SEC:PAY]`, bila klaim `PAY_*`), dan `ads` (`[SEC:ADS]`).
-   - Pastikan tidak ada nomor HP/NIK pribadi/template pihak ketiga yang bocor di `text_excerpt` atau `override.json` (redaksi jika berasal dari template cloaking).
-   - Jalankan `python dossier_builder.py --team MEKARA --contact eralsadewa85@gmail.com --submission-id SUB-XXXXXX --override <case_dir>/override.json <case_dir>/case_data.json`.
-   - Jalankan `python validate_submission.py <case_dir>/claims.json <case_dir>/dossier.pdf` (dan `--ask-ai` jika API key Netra aktif).
-   - Verifikasi via `pypdf` bahwa **setiap `evidence_page` pada `claims.json` memiliki `images_on_page >= 1`**.
-   - Salin `dossier.pdf` & `claims.json` ke folder `build/submissions_ready/.../SUB-XXXXXX_<domain>__REVISI_OK/`, tambahkan `_SUDAH_REVISI_SIAP_KIRIM.txt`, dan perbarui `build/submissions_ready/INDEX_SUBMISSIONS.csv` + `build/submissions_ready/REKAP_REVISI.md`.
+- **`SUB-000005` (`airbet88pastijackpot11.xyz`)** — SKIP: memakai airbet88 / GA yg sama dg SUB-000013 (sudah upload)
+- **`SUB-000008` (`salsa18nice.com`)** — SKIP: memakai GA G-4J67Q8JM32 & GTM-N887RCZ3 yg sama dg SUB-000004 (sudah upload)
+- **`SUB-000017` (`bookinghorse.com`)** — SKIP: memakai meubelkayumurah.pics & NS donna/pablo Dynadot (bewokwinnodexblue.com) yg sama dg SUB-000151
+- **`SUB-000024` (`shop.robo-kala.com`)** — SKIP: memakai UA-39467830-1 & GTM-KL7BC3L yg sama dg SUB-000020 (sudah upload)
+- **`SUB-000059` (`vaai.la`)** — SKIP: vaai.la adalah URL shortener umum non-judol (Portugis)
+- **`SUB-000152` (`b.quarkdaa.com`)** — SKIP: Quark Play (apk kasual/domino dl.quarkdominos.com, tanpa bukti judol eksplisit)
+- **`SUB-000157` (`budaya4dtogel1.com`)** — SKIP: www.budaya4d.com memakai GA G-X26HYP4083 & Pixel 165971065669324 yg sama dg SUB-000026
+- **`SUB-000171` (`nonnamariaspizzeriamenu.com`)** — SKIP: AMP linkshortener-ai88.com -> airbet88pastijackpot13.xyz (GA G-T9MGEMJYS7 sama dg SUB-000013)
+
+---
+
+## 5. Sisa Antrean Aktif Belum `REVISI_OK` (39 Domain di `04_belum_revisi/`)
+
+Detail lengkap selalu cek `build/submissions_ready/INDEX_SUBMISSIONS.csv` (`status_revisi == ""` & tidak diawali `SKIP:`). Daftar sisa aktif saat handoff:
+
+`SUB-000011` (eraplay88gg.com), `SUB-000030` (8812aosql.com), `SUB-000034` (fku478u4r.com), `SUB-000039` (q9o5.v0n2f4b.com), `SUB-000040` (rejekislots7.com), `SUB-000045` (z399vv3g.com), `SUB-000053` (eji650ul3q.big198.com), `SUB-000055` (ln.run), `SUB-000057` (magicly.bio), `SUB-000150` (4c8sy6.com), `SUB-000154` (bersama365online.com), `SUB-000155` (bigdrimliga.xyz), `SUB-000158` (cv7771.com), `SUB-000159` (f3231.com), `SUB-000160` (fb333.win), `SUB-000161` (gateway.macau303.city), `SUB-000162` (go2idr.com), `SUB-000163` (greatfalls-sc.org), `SUB-000165` (hot128.vip), `SUB-000167` (jodohtotogas12117.pro), `SUB-000168` (kraken128.co), `SUB-000169` (l7774.com), `SUB-000172` (pandoratt.com), `SUB-000174` (rajatechgroup.com), `SUB-000175` (rp4hub.com), `SUB-000176` (sdmuh1waru.com), `SUB-000179` (webyourcompany.com), `SUB-000182` (08anueodn5jf.com), `SUB-000183` (2.hongkongtoto.art), `SUB-000184` (222ik.lat), `SUB-000185` (3rkkk.com), `SUB-000186` (663id.com), `SUB-000187` (666ff22.com), `SUB-000188` (666i2k.com), `SUB-000189` (6rtwd.com), `SUB-000190` (777yk3kg.com), `SUB-000191` (99rk123abc.com), `SUB-000192` (9n9n7f.com), `SUB-000193` (about.physiotherapie-thieme-heiligenstadt.de)
+
+---
+
+## 6. Instruksi Cara Kerja Lanjutan
+
+1. **Kerjakan satu per satu (strict 1-by-1, jangan ditumpuk):** Sebelum membangun, cek silang bentrok `trackers` / `cluster_claim` / `crtsh_domains` terhadap seluruh entri `REVISI_OK` + `REVISI_OK_SUDAH_UPLOAD`.
+2. **Validasi wajib:** Jalankan `dossier_builder.py`, lalu `validate_submission.py --ask-ai` (catatan: `netra_client.py` sudah mendukung fallback `api.netraruntime.com` <-> `api.netra.sh` dengan 8x retry), cek `pypdf` agar tiap `evidence_page` punya `images_on_page >= 1` dan 0 nomor HP mentah.
+3. **Ekspor & Rapikan:** Pindahkan hasil ke `01_ada_klaster/` atau `02_independen/` dengan akhiran `__REVISI_OK`, hapus draft lama dari `04_belum_revisi/`, dan sinkronkan `INDEX_SUBMISSIONS.csv` + `REKAP_REVISI.md` (jangan membuat folder pemetaan klaster lagi; cukup pemisahan `01_ada_klaster`, `02_independen`, `03_sudah_diupload`, `04_belum_revisi`).
+4. **Perhatikan usia `found_at` (<= 24 jam):** Jika kasus lama dari `2026-12-05` sudah mendekati/melewati 24 jam saat divalidasi ulang, segarkan `found_at` bersama hasil probe HTTP & screenshot terbaru.

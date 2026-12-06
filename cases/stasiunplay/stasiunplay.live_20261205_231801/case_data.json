@@ -25,7 +25,7 @@
     "registrar": "NameCheap, Inc.",
     "abuse_email": "abuse@namecheap.com",
     "created": "2023-11-03T08:35:51.582Z",
-    "updated": "2026-12-05T16:18:04.311Z",
+    "updated": "2026-12-06T00:16:28.201Z",
     "raw_url": "https://rdap.identitydigital.services/rdap/domain/stasiunplay.live"
   },
   "tls_sans": [
@@ -97,7 +97,16 @@
         "rtp",
         "slot",
         "togel",
-        "withdraw"
+        "withdraw",
+        "stasiunplay",
+        "sbobet",
+        "casino",
+        "poker",
+        "idnlive",
+        "apk",
+        "pagcor",
+        "bmm",
+        "gli"
       ],
       "favicon_url": "https://media.mediatelekomunikasisejahtera.com/template/alpha/desktop/assets/stasiunplay/img/logo/favicon.webp?v=1.0",
       "candidate_links": [
@@ -264,9 +273,103 @@
     }
   },
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\stasiunplay\\stasiunplay.live_20261205_231801\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\stasiunplay\\stasiunplay.live_20261205_231801\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\stasiunplay\\stasiunplay.live_20261205_231801\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\stasiunplay\\stasiunplay.live_20261205_231801\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\stasiunplay\\stasiunplay.live_20261205_231801\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\":\"judol\",\"confidence_reason\":\"Teks secara eksplisit menyebut 'Situs Judi Slot Online Gacor', 'Taruhan Judi Bola Terpercaya', menyediakan slot, togel, live casino, sportsbook, serta deposit minimal Rp10.000 dan klaim lisensi PAGCOR/BMM.\",\"verbatim_quotes\":[\"Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya\",\"Selamat datang di Stasiunplay - Situs game Online Uang Asli Terlengkap & Terpercaya di Indonesia!\",\"Dengan minimal deposit Rp.10.000 kalian sudah bisa bermain serta mendapatkan kesempatan jackpot dari banyak game di sini, mulai dari slot online , togel, casino, dan lainnya.\",\"untuk slot rata-rata RTP winrate pada situs game slot online ini mencapai 98% membuat game menjadi mudah gacor atau jackpot.\",\"Stasiunplay adalah situs taruhan online resmi yang memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs\",\"Deposit Minimal: Rp10.000. Withdraw Minimal: Rp25.000.\",\"Bank Transfer: BCA, Mandiri, BNI, dan lainnya.\",\"E-Wallet: Dana, OVO, Gopay, dan LinkAja.\",\"QRIS: Lakukan pembayaran lebih praktis dengan QRIS , yang mendukung berbagai e-wallet dan aplikasi perbankan dalam satu kode QR universal.\"],\"judol_elements\":{\"promo_keywords\":[\"Cashback Mixparlay 100%\",\"Promo - Promo lain nya hanya di Stasiunplay\",\"promo yang bagus dan menarik untuk Membernya\",\"maksimal bonus yang bervariasi\"],\"rtp_mentions\":[\"rata-rata RTP winrate pada situs game slot online ini mencapai 98%\"],\"togel_markets\":[\"Singapore 4D\",\"Toto Macau 4D\",\"Toto Macau 5D\",\"Jowopools\",\"Jakarta 4D\",\"toto singapore\",\"toto macau\",\"toto sidney\",\"toto jowopools\",\"toto jakarta\",\"toto taipei\",\"toto saigon\"],\"deposit_wd_cues\":[\"Min Deposit: 10.000 IDR\",\"Deposit Minimal: Rp10.000\",\"Withdraw Minimal: Rp25.000\",\"Saldo akan otomatis masuk ke akun Anda dalam 1-5 menit.\"]},\"payment_instruments\":[{\"method\":\"Bank\",\"detail\":\"BCA, Mandiri, BNI, dan lainnya\",\"account_name\":\"\",\"notes\":\"Disebut sebagai metode deposit; tidak ada nomor rekening spesifik dalam teks.\"},{\"method\":\"E-wallet\",\"detail\":\"Dana, OVO, Gopay, dan LinkAja\",\"account_name\":\"\",\"notes\":\"Disebut sebagai metode deposit.\"},{\"method\":\"QRIS\",\"detail\":\"kode QR universal\",\"account_name\":\"\",\"notes\":\"Mendukung berbagai e-wallet dan aplikasi perbankan.\"},{\"method\":\"Virtual Account\",\"detail\":\"Tersedia melalui jaringan bank besar di Indonesia\",\"account_name\":\"\",\"notes\":\"Disebut sebagai metode deposit.\"}],\"legal_claims\":[\"memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs\",\"lisensi resmi dari PAGCOR dan BMM Testlabs\"],\"dossier_summary_id\":\"Stasiunplay.live memposisikan diri sebagai situs judi online dengan judul 'Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya'. Situs mencantumkan minimal deposit Rp10.000 dan withdraw minimal Rp25.000, serta metode pembayaran bank (BCA, Mandiri, BNI), e-wallet (Dana, OVO, Gopay, LinkAja), virtual account, dan QRIS. Klaim legalitas disebut berasal dari PAGCOR dan BMM testlabs. Permainan yang dipromosikan mencakup slot, sportsbook, live casino, togel, poker, dan tembak ikan.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks secara eksplisit menyebut 'Situs Judi Slot Online Gacor', 'Taruhan Judi Bola Terpercaya', menyediakan slot, togel, live casino, sportsbook, serta deposit minimal Rp10.000 dan klaim lisensi PAGCOR/BMM.",
+      "verbatim_quotes": [
+        "Stasiunplay: Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya",
+        "Selamat datang di Stasiunplay - Situs game Online Uang Asli Terlengkap & Terpercaya di Indonesia!",
+        "Dengan minimal deposit Rp.10.000 kalian sudah bisa bermain serta mendapatkan kesempatan jackpot dari banyak game di sini, mulai dari slot online , togel, casino, dan lainnya.",
+        "untuk slot rata-rata RTP winrate pada situs game slot online ini mencapai 98% membuat game menjadi mudah gacor atau jackpot.",
+        "Stasiunplay adalah situs taruhan online resmi yang memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs",
+        "Deposit Minimal: Rp10.000. Withdraw Minimal: Rp25.000.",
+        "Bank Transfer: BCA, Mandiri, BNI, dan lainnya.",
+        "E-Wallet: Dana, OVO, Gopay, dan LinkAja.",
+        "QRIS: Lakukan pembayaran lebih praktis dengan QRIS , yang mendukung berbagai e-wallet dan aplikasi perbankan dalam satu kode QR universal."
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "Cashback Mixparlay 100%",
+          "Promo - Promo lain nya hanya di Stasiunplay",
+          "promo yang bagus dan menarik untuk Membernya",
+          "maksimal bonus yang bervariasi"
+        ],
+        "rtp_mentions": [
+          "rata-rata RTP winrate pada situs game slot online ini mencapai 98%"
+        ],
+        "togel_markets": [
+          "Singapore 4D",
+          "Toto Macau 4D",
+          "Toto Macau 5D",
+          "Jowopools",
+          "Jakarta 4D",
+          "toto singapore",
+          "toto macau",
+          "toto sidney",
+          "toto jowopools",
+          "toto jakarta",
+          "toto taipei",
+          "toto saigon"
+        ],
+        "deposit_wd_cues": [
+          "Min Deposit: 10.000 IDR",
+          "Deposit Minimal: Rp10.000",
+          "Withdraw Minimal: Rp25.000",
+          "Saldo akan otomatis masuk ke akun Anda dalam 1-5 menit."
+        ]
+      },
+      "payment_instruments": [
+        {
+          "method": "Bank",
+          "detail": "BCA, Mandiri, BNI, dan lainnya",
+          "account_name": "",
+          "notes": "Disebut sebagai metode deposit; tidak ada nomor rekening spesifik dalam teks."
+        },
+        {
+          "method": "E-wallet",
+          "detail": "Dana, OVO, Gopay, dan LinkAja",
+          "account_name": "",
+          "notes": "Disebut sebagai metode deposit."
+        },
+        {
+          "method": "QRIS",
+          "detail": "kode QR universal",
+          "account_name": "",
+          "notes": "Mendukung berbagai e-wallet dan aplikasi perbankan."
+        },
+        {
+          "method": "Virtual Account",
+          "detail": "Tersedia melalui jaringan bank besar di Indonesia",
+          "account_name": "",
+          "notes": "Disebut sebagai metode deposit."
+        }
+      ],
+      "legal_claims": [
+        "memiliki legalitas lisensi dari PAGCOR (Philippine Amusement And Gaming Corporation) dan BMM testlabs",
+        "lisensi resmi dari PAGCOR dan BMM Testlabs"
+      ],
+      "dossier_summary_id": "Stasiunplay.live memposisikan diri sebagai situs judi online dengan judul 'Situs Judi Slot Online Gacor | Taruhan Judi Bola Terpercaya'. Situs mencantumkan minimal deposit Rp10.000 dan withdraw minimal Rp25.000, serta metode pembayaran bank (BCA, Mandiri, BNI), e-wallet (Dana, OVO, Gopay, LinkAja), virtual account, dan QRIS. Klaim legalitas disebut berasal dari PAGCOR dan BMM testlabs. Permainan yang dipromosikan mencakup slot, sportsbook, live casino, togel, poker, dan tembak ikan."
+    },
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 5622,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 6534
+    },
+    "timestamp": "2026-12-06T07:16:28+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",

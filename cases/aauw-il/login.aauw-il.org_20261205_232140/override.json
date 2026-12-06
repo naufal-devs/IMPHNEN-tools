@@ -1,10 +1,55 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "tautan_eksplisit_grab4d_official_cam_amp_grab4dofficial_lat_dan_bingurl_org",
+    "ns_kembar_arely_sullivan_dan_skip_zoe_registrar_namecheap",
+    "meta_pixel_1169284460940315_878490418013085_dan_kwai_pixel_nlav11187",
+    "distribusi_apk_grab4d_apk_dan_gr4_apk_bermerek_grab4d"
+  ],
+  "cluster_domains": [
+    "login.aauw-il.org",
+    "grab4d-official.cam",
+    "grab4dofficial.org",
+    "amp.grab4dofficial.lat",
+    "bingurl.org",
+    "assetsimg.store",
+    "grablivepools.asia"
+  ],
+  "cluster_domain_details": {
+    "login.aauw-il.org": "Seed aktif HTTP 200 (Cloudflare Registrar, NS alec/katelyn.ns.cloudflare.com); judul 'GRAB4D: Login & Daftar Togel Online Resmi Hadiah 4D x9800'; menautkan grab4d-official.cam, bingurl.org/grab4d, gr4.apk",
+    "grab4d-official.cam": "HTTP 200 (NameCheap, NS identik arely/sullivan.ns.cloudflare.com dengan grab4dofficial.org); ditautkan langsung dari seed; Meta Pixel 1169284460940315 & 878490418013085, Kwai Pixel nlav11187, grab4d.apk (20.647.696 byte), amp.grab4dofficial.lat & grab4dofficial.org",
+    "grab4dofficial.org": "HTTP 200 (NameCheap, NS identik arely/sullivan.ns.cloudflare.com bersama grab4d-official.cam); ditautkan langsung oleh grab4d-official.cam dan AMP amp.grab4dofficial.lat",
+    "amp.grab4dofficial.lat": "HTTP 200 (NameCheap, NS identik skip/zoe.ns.cloudflare.com bersama assetsimg.store); judul identik 'Grab4D Daftar Situs Online Terbaik & Bandar Terpercaya'; memuat assetsimg.store/uploads/grab4d/ & bingurl.org/grab4d",
+    "bingurl.org": "Shortlink khusus GRAB4D (/grab4d, NameCheap — konsisten dengan grab4d-official.cam/org/lat; NS arvind/eloise.ns.cloudflare.com) tertanam bersama di seed login.aauw-il.org, grab4d-official.cam, & AMP amp.grab4dofficial.lat",
+    "assetsimg.store": "HTTP 200 (/uploads/grab4d/bannergrab4d.png, favicon-grab4d.png, logo-grab4d.png); berbagi NS kembar persis skip/zoe.ns.cloudflare.com dengan amp.grab4dofficial.lat",
+    "grablivepools.asia": "HTTP 200 (NameCheap, NS cosmos/nova.dns-parking.com); situs livedraw terafiliasi yang tertaut langsung dari portal grab4d-official.cam"
+  },
+  "mirror_domains": [
+    "https://login.aauw-il.org/",
+    "https://grab4d-official.cam/",
+    "https://grab4dofficial.org/",
+    "https://amp.grab4dofficial.lat/",
+    "https://bingurl.org/grab4d",
+    "https://grablivepools.asia/"
+  ],
+  "affiliate_trackers": [
+    "Meta Pixel 1169284460940315",
+    "Meta Pixel 878490418013085",
+    "Kwai Pixel s1.kwai.net/kos/s101/nlav11187/pixel/events.js",
+    "https://bingurl.org/grab4d"
+  ],
   "apk_or_store": true,
   "apk_urls": [
-    "https://apk-depot.s3.ap-northeast-1.amazonaws.com/gr4.apk"
+    "https://dk4jo88env94i.cloudfront.net/grab4d.apk (HTTP 200 terverifikasi, 20.647.696 byte, tertaut di grab4d-official.cam)",
+    "https://apk-depot.s3.ap-northeast-1.amazonaws.com/gr4.apk (tertanam di login.aauw-il.org)"
   ],
   "legal_claims": [
-    "Badge/deklarasi batas usia 18+ terpampang di halaman publik",
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman situs yang diperiksa memajang badge batas usia '18+', label 'GLI', serta deklarasi 'Togel Online Resmi' tanpa mencantumkan identitas badan hukum pengelola maupun nomor izin regulator",
+    "Ketidakkonsistenan identitas domain (penyalahgunaan domain organisasi non-profit .org): subdomain login.aauw-il.org (domain cabang organisasi AAUW Illinois) mengoperasikan portal judi togel daring GRAB4D berhadiah '4D x9800' dan mendistribusikan APK eksternal gr4.apk/grab4d.apk"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://grab4d-official.cam/",
+  "cluster_shot_url": "https://amp.grab4dofficial.lat/",
+  "ads_shot_url": "https://grab4d-official.cam/",
+  "summary": "Subdomain login.aauw-il.org (HTTP 200, Cloudflare NS alec/katelyn) menyalahgunakan domain .org untuk menjalankan portal judi togel dan slot daring bermerek GRAB4D ('GRAB4D: Login & Daftar Togel Online Resmi Hadiah 4D x9800'). Dari beranda seed ditemukan tautan langsung ke grab4d-official.cam (Meta Pixel 1169284460940315 & 878490418013085, Kwai Pixel nlav11187, serta Android APK grab4d.apk HTTP 200 ukuran 20.647.696 byte), bingurl.org/grab4d, dan gr4.apk. Penelusuran lanjut mengunci amp.grab4dofficial.lat, grab4dofficial.org (NS kembar arely/sullivan bersama grab4d-official.cam), assetsimg.store/uploads/grab4d/ (NS kembar skip/zoe bersama grab4dofficial.lat), serta grablivepools.asia sehingga terbentuk klaster aktif 6 anggota non-seed (7 eTLD+1 unik bersama seed)."
 }

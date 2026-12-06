@@ -1,5 +1,57 @@
 {
+  "category_claim": "judol",
+  "signal_classes": [
+    "amphtml_pub_menautkan_okay_tokyo_depo5k_dan_tokyo88d_com",
+    "rantai_redirect_301_302_ke_tokyo88link_net_dan_ref_ty8depo5k",
+    "registrar_konsisten_namecheap_keempat_domain_tokyo88",
+    "host_aset_meubelkayumurah_pics_dan_distribusi_tokyo88_apk"
+  ],
+  "cluster_domains": [
+    "atlaswineandliquors.com",
+    "okay.tokyo",
+    "tokyo88d.com",
+    "login.tokyo88link.net",
+    "tokyoo88.com",
+    "meubelkayumurah.pics"
+  ],
+  "cluster_domain_details": {
+    "atlaswineandliquors.com": "Seed aktif HTTP 200 (GoDaddy, NS hattie/john.ns.cloudflare.com); menyematkan AMP pub.atlaswineandliquors.com & ikon tombol meubelkayumurah.pics di balik template cloaking Xiaomi Store (TOKYO88 : Situs Slot Depo 5K)",
+    "okay.tokyo": "Shortlink afiliasi aktif (/depo5k, NameCheap, NS lilith/vicente.ns.cloudflare.com) tertanam langsung di AMP pub.atlaswineandliquors.com; HTTP 301 -> login.tokyo88link.net/register?ref=ty8depo5k -> HTTP 302 /home?register&ref=ty8depo5k",
+    "tokyo88d.com": "Mirror aktif (/login/, NameCheap, NS sydney/valentin.ns.cloudflare.com) tertanam langsung di AMP pub.atlaswineandliquors.com & HTML tokyo88link.net; /login/ -> HTTP 301 -> tokyo88link.net/login -> HTTP 302 /home?login",
+    "login.tokyo88link.net": "Portal operasional aktif TOKYO88 (NameCheap, NS lady/norm.ns.cloudflare.com) tujuan akhir redirect okay.tokyo/depo5k & tokyo88d.com/login/; menyematkan https://d32j6o160xr4gf.cloudfront.net/tokyo88.apk (20.735.848 byte) dan tautan tokyoo88.com",
+    "tokyoo88.com": "Domain mirror TOKYO88 tertanam langsung pada HTML login.tokyo88link.net; registrar NameCheap (konsisten dengan okay.tokyo, tokyo88d.com, tokyo88link.net; NS heather/rex.ns.cloudflare.com)",
+    "meubelkayumurah.pics": "Host aset navigasi judi aktif (login.png, icondaftar.webp, iconlinkalternatif.webp, iconlivechat.webp, iconpromo-1.png) tertanam langsung pada DOM seed atlaswineandliquors.com (Dynadot, NS donna/pablo.ns.cloudflare.com)"
+  },
+  "mirror_domains": [
+    "https://atlaswineandliquors.com/",
+    "https://pub.atlaswineandliquors.com/",
+    "https://okay.tokyo/depo5k",
+    "https://tokyo88d.com/login/",
+    "https://login.tokyo88link.net/home?register&ref=ty8depo5k",
+    "https://tokyo88link.net/home?login",
+    "https://tokyoo88.com/"
+  ],
+  "ads_redirect_hops": [
+    "https://okay.tokyo/depo5k -> 301 https://login.tokyo88link.net/register?ref=ty8depo5k -> 302 https://login.tokyo88link.net/home?register&ref=ty8depo5k (HTTP 200 portal pendaftaran afiliasi TOKYO88, 3 hop <= 5)",
+    "https://tokyo88d.com/login/ -> 301 https://tokyo88link.net/login -> 302 https://tokyo88link.net/home?login (HTTP 200 portal login TOKYO88, 3 hop <= 5)"
+  ],
+  "affiliate_trackers": [
+    "https://okay.tokyo/depo5k (?ref=ty8depo5k)",
+    "G-M7BZ346GN7 (tersemat di halaman seed)",
+    "GTM-5KRKGGMR (tersemat di halaman seed)",
+    "GTM-N7BDPG6 (tersemat di halaman seed)"
+  ],
+  "apk_or_store": true,
+  "apk_urls": [
+    "https://d32j6o160xr4gf.cloudfront.net/tokyo88.apk (HTTP 200 terverifikasi, 20.735.848 byte, tertanam di login.tokyo88link.net)"
+  ],
   "legal_claims": [
-    "Klaim copyright/Syarat & Ketentuan tanpa identitas badan hukum maupun nomor lisensi resmi"
-  ]
+    "Halaman situs yang diperiksa menampilkan badge batas usia '18+', teks 'Copyright' pada beranda, serta logo 'GLI' dan 'NEXUS' pada portal login.tokyo88link.net tanpa mencantumkan nomor lisensi regulator maupun identitas badan hukum pengelola",
+    "Ketidakkonsistenan identitas & legalitas (cloaking): HTML seed mencatut skrip/aset Xiaomi Indonesia (mi.co.id, integrity.mi.com, i02.appmifile.com, trustarc.com) sekaligus mengoperasikan laman AMP slot TOKYO88 (pub.atlaswineandliquors.com) yang mengarahkan ke APK eksternal tokyo88.apk serta tautan afiliasi okay.tokyo/depo5k (?ref=ty8depo5k)"
+  ],
+  "legal_inconsistent": true,
+  "judol_shot_url": "https://pub.atlaswineandliquors.com/",
+  "cluster_shot_url": "https://tokyo88d.com/login/",
+  "ads_shot_url": "https://okay.tokyo/depo5k",
+  "summary": "Situs atlaswineandliquors.com (HTTP 200, GoDaddy, Cloudflare NS hattie/john) menjalankan cloaking toko perangkat Xiaomi (mi.co.id / integrity.mi.com / appmifile.com) yang menyematkan portal slot daring bermerek TOKYO88 ('TOKYO88 : Situs Slot Depo 5K PG Soft Terbaru Minimal Deposit 5000 via QRIS Gampang Jackpot') beserta laman AMP https://pub.atlaswineandliquors.com/ dan aset navigasi di meubelkayumurah.pics. Dari AMP tersebut terdapat tautan kampanye afiliasi https://okay.tokyo/depo5k (-> 301 -> 302 login.tokyo88link.net/home?register&ref=ty8depo5k) dan https://tokyo88d.com/login/ (-> 301 -> 302 tokyo88link.net/home?login) yang mendistribusikan file tokyo88.apk (HTTP 200, 20.735.848 byte) serta menautkan tokyoo88.com. Total klaster terverifikasi berjumlah 5 anggota non-seed di cluster_claim (6 domain eTLD+1 unik bersama seed), disertai rantai redirect 3-hop, pelacak GTM/GA & kode referral ?ref=ty8depo5k, serta kontradiksi cloaking merek."
 }

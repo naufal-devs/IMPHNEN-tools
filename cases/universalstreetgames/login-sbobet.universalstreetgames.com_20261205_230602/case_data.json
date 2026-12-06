@@ -14,17 +14,27 @@
       "2606:4700:3030::6815:3e6f",
       "2606:4700:3035::ac43:df5a"
     ],
-    "NS": [],
-    "MX": [],
-    "TXT": []
+    "NS": [
+      "camilo.ns.cloudflare.com.",
+      "meilani.ns.cloudflare.com."
+    ],
+    "MX": [
+      "10 eforward1.registrar-servers.com.",
+      "10 eforward2.registrar-servers.com.",
+      "10 eforward3.registrar-servers.com.",
+      "15 eforward4.registrar-servers.com.",
+      "20 eforward5.registrar-servers.com."
+    ],
+    "TXT": [
+      "v=spf1 include:spf.efwd.registrar-servers.com ~all"
+    ]
   },
   "rdap": {
-    "registrar": null,
-    "abuse_email": null,
-    "created": null,
-    "updated": null,
-    "raw_url": "https://rdap.org/domain/login-sbobet.universalstreetgames.com",
-    "error": "HTTP 403"
+    "registrar": "NameCheap, Inc.",
+    "abuse_email": "abuse@namecheap.com",
+    "created": "2026-08-08T14:35:22Z",
+    "updated": "2026-12-06T03:47:44Z",
+    "raw_url": "https://rdap.verisign.com/com/v1/domain/universalstreetgames.com"
   },
   "tls_sans": [
     "login-sbobet.universalstreetgames.com"
@@ -69,11 +79,22 @@
         "google_analytics": [],
         "google_tag_manager": [],
         "google_adsense": [],
-        "meta_pixel": []
+        "meta_pixel": [
+          "885388509470907"
+        ]
       },
       "nmid_candidates": [],
       "apk_urls": [],
-      "keywords_found": [],
+      "keywords_found": [
+        "gelastogel",
+        "sbobet",
+        "togel",
+        "slot",
+        "mix parlay",
+        "deposit",
+        "withdraw",
+        "4d"
+      ],
       "favicon_url": "https://veldrive.com/oBHWkge1/Gelastogel1.png",
       "candidate_links": [
         "https://lnkshort.net/gelaslogin1",
@@ -186,9 +207,64 @@
     }
   },
   "screenshots": {
-    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\universalstreetgames\\login-sbobet.universalstreetgames.com_20261205_230602\\screenshots\\home_framed.png"
+    "home": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\universalstreetgames\\login-sbobet.universalstreetgames.com_20261205_230602\\screenshots\\home_framed.png",
+    "/rtp": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\universalstreetgames\\login-sbobet.universalstreetgames.com_20261205_230602\\screenshots\\rtp_framed.png",
+    "/link-alternatif": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\universalstreetgames\\login-sbobet.universalstreetgames.com_20261205_230602\\screenshots\\link_alternatif_framed.png",
+    "ads": "D:\\Lomba\\IMPHNEN\\toolkit\\cases\\universalstreetgames\\login-sbobet.universalstreetgames.com_20261205_230602\\screenshots\\ads_framed.png"
   },
-  "ai_analysis": null,
+  "ai_analysis": {
+    "raw": "{\"suggested_category\": \"judol\", \"confidence_reason\": \"Teks menyebut 'taruhan mix parlay', 'agen bola', 'Toto Togel Online', 'Toto Slot Gacor', serta hadiah pasaran togel 4D/3D/2D dan minimal deposit/withdraw, yang merupakan penanda situs judi online.\", \"verbatim_quotes\": [\"GELASTOGEL - Marketplace Bola Sbobet Terpercaya Taruhan Mix Parlay dengan Hadiah Terbesar\", \"GELASTOGEL adalah link resmi agen bola yang menyediakan taruhan mix parlay dengan sistem fair play untuk semua pemain, akses super cepat tanpa hambatan dan bisa di gunakan dimanapun dan kapanpun.\", \"GELASTOGEL| SITUS AGEN TOGEL AMAN DAN TERPERCAYA | HADIAH PASARAN TOGEL TERBESAR 4D X 10.000, 3D X 1.000, 2D X 100 | MINIMAL DP RP 10.000, MINIMAL WD RP 25.000\", \"Situs Toto Togel Online & Toto Slot Gacor\", \"© Copyright 2026 By GELASTOGEL\"], \"judol_elements\": {\"promo_keywords\": [\"mix parlay\", \"sbobet\", \"togel\", \"slot\", \"4d\", \"hadiah terbesar\"], \"rtp_mentions\": [], \"togel_markets\": [\"4D X 10.000\", \"3D X 1.000\", \"2D X 100\"], \"deposit_wd_cues\": [\"MINIMAL DP RP 10.000\", \"MINIMAL WD RP 25.000\"]}, \"payment_instruments\": [], \"legal_claims\": [\"link resmi agen bola\", \"SITUS AGEN TOGEL AMAN DAN TERPERCAYA\"], \"dossier_summary_id\": \"GELASTOGEL adalah situs yang memposisikan diri sebagai marketplace bola Sbobet dan agen togel online, menyediakan taruhan mix parlay serta slot. Situs mencantumkan hadiah pasaran togel 4D X 10.000, 3D X 1.000, dan 2D X 100 dengan minimal deposit Rp 10.000 dan minimal withdraw Rp 25.000. Halaman menautkan login, daftar, dan unduh APK, serta memuat Meta Pixel 885388509470907. Kluster domain terkait mencakup gelasprofit.com, gelasprofit.fit, gelastogelup.com, dan lnkshort.net.\"}",
+    "parsed": {
+      "suggested_category": "judol",
+      "confidence_reason": "Teks menyebut 'taruhan mix parlay', 'agen bola', 'Toto Togel Online', 'Toto Slot Gacor', serta hadiah pasaran togel 4D/3D/2D dan minimal deposit/withdraw, yang merupakan penanda situs judi online.",
+      "verbatim_quotes": [
+        "GELASTOGEL - Marketplace Bola Sbobet Terpercaya Taruhan Mix Parlay dengan Hadiah Terbesar",
+        "GELASTOGEL adalah link resmi agen bola yang menyediakan taruhan mix parlay dengan sistem fair play untuk semua pemain, akses super cepat tanpa hambatan dan bisa di gunakan dimanapun dan kapanpun.",
+        "GELASTOGEL| SITUS AGEN TOGEL AMAN DAN TERPERCAYA | HADIAH PASARAN TOGEL TERBESAR 4D X 10.000, 3D X 1.000, 2D X 100 | MINIMAL DP RP 10.000, MINIMAL WD RP 25.000",
+        "Situs Toto Togel Online & Toto Slot Gacor",
+        "© Copyright 2026 By GELASTOGEL"
+      ],
+      "judol_elements": {
+        "promo_keywords": [
+          "mix parlay",
+          "sbobet",
+          "togel",
+          "slot",
+          "4d",
+          "hadiah terbesar"
+        ],
+        "rtp_mentions": [],
+        "togel_markets": [
+          "4D X 10.000",
+          "3D X 1.000",
+          "2D X 100"
+        ],
+        "deposit_wd_cues": [
+          "MINIMAL DP RP 10.000",
+          "MINIMAL WD RP 25.000"
+        ]
+      },
+      "payment_instruments": [],
+      "legal_claims": [
+        "link resmi agen bola",
+        "SITUS AGEN TOGEL AMAN DAN TERPERCAYA"
+      ],
+      "dossier_summary_id": "GELASTOGEL adalah situs yang memposisikan diri sebagai marketplace bola Sbobet dan agen togel online, menyediakan taruhan mix parlay serta slot. Situs mencantumkan hadiah pasaran togel 4D X 10.000, 3D X 1.000, dan 2D X 100 dengan minimal deposit Rp 10.000 dan minimal withdraw Rp 25.000. Halaman menautkan login, daftar, dan unduh APK, serta memuat Meta Pixel 885388509470907. Kluster domain terkait mencakup gelasprofit.com, gelasprofit.fit, gelastogelup.com, dan lnkshort.net."
+    },
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "prompt_tokens": 957,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 0,
+      "total_tokens": 1536
+    },
+    "timestamp": "2026-12-06T10:47:58+07:00"
+  },
   "tools_used": [
     "python-requests",
     "dnspython",
